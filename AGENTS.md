@@ -349,6 +349,25 @@ Course administration (student lists, teacher assignments, weekly schedules, and
 
 ---
 
+### AK. Interactive `Lesson Updates` Protocol (Semester 3 — Anti-Fatigue Student Handouts & Printable PDF Workflow)
+- **Trigger Shorthand**: Whenever the user requests a **`Lesson Update`** for a Semester 3 class (e.g., `Lesson Update M1 S3`), the assistant analyses the existing session in `data/course-data.js` and produces a complete, student-facing handout in `/Users/philparris/Documents/GSEA_semester_3/lesson updates/`.
+- **Core Goal (Breaking Regulatory Fatigue)**: Keep **100% of the existing Technical English (AT) core materials** (authentic EASA documents, comprehension checks, language clinics, spoken briefings, peer checklists, and safety checks) completely intact, while weaving in regular, lively interactive activities so the class feels active, social, and enjoyable rather than heavy.
+- **Mandatory Handout Structure**:
+  1. **Warm, Plain-English Introduction**: Explains what the class is about, why it matters in real airport operations, and a quick checklist of what students will practice.
+  2. **Alternating Rhythm (Core Step ↔ Energy Booster)**: Interject regular, subject-linked breaks between seated analytical tasks using a varied mix of:
+     - **Movement** (stand-up votes, pick-a-side room debates, walking partner swaps)
+     - **Whiteboard Drawing Relays** (Describer vs. Artist aviation diagram challenges)
+     - **Team Games & Quizzes** (buzz-in language showdowns, vocabulary board games/bingo, creative sentence rounds)
+     - **Spoken Twists** (surprise Wildcard Q&A cards, Boardroom Verdicts, quick pair relays)
+  3. **Print-to-PDF Ready Layout**: Clean plain-text structure with clear headers, `[ ]` checkboxes, write-in note lines, and neat tables so the `.txt` file converts smoothly into a student PDF printout.
+- **Strict Invariants Enforced**:
+  - Always use **Technical English (AT)** — never `"Aeronautical English"` (Rule 1.K).
+  - Plain, global B2 English with zero academic jargon and zero `"faculty"` (Rule 1.I).
+  - **Zero classroom timings or minute breakdowns** — paced strictly by Steps and Energy Boosters (Rule 1.Q).
+  - Zero decorative emojis inside the text handout (Rule 1.AG / 1.AI).
+
+---
+
 
 ## 2. Active Cohort Configuration (GSEA26A • 2026–2027)
 

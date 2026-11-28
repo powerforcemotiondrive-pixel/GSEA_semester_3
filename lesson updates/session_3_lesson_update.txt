@@ -1,0 +1,353 @@
+================================================================================
+ENAC GSEA — SEMESTER 3 | TECHNICAL ENGLISH (AT) | MODULE 1 — SESSION 3
+Special Requests & Runway Safety Cases
+Student Handout, Interactive Games & Activity Guide
+================================================================================
+
+--------------------------------------------------------------------------------
+INTRODUCTION: WHAT TODAY'S CLASS IS ABOUT
+--------------------------------------------------------------------------------
+Welcome to Session 3 of Technical English!
+
+Imagine an airport with one main runway discovers damaged drainage pipes under
+the end of the runway. Repairs will take 45 days. Shutting the airport down
+for six weeks would cancel hundreds of flights and leave thousands of
+passengers stranded. So how do airports keep planes landing safely while
+heavy construction happens right next to the runway?
+
+In this session, we step into the shoes of an Aerodrome Operations Team at
+Toulouse-Blagnac (LFBO). Instead of just reading a dry legal file from start to
+finish, we will break the topic up with movement, whiteboard drawing, fast team
+competitions, and lively roleplay.
+
+What You Will Practice Today:
+  [ ] Speaking clearly about real-world runway repair challenges.
+  [ ] Understanding how temporary safety permissions (Article 71 Exemptions)
+      work in practice.
+  [ ] Using clear connecting words (provided that, due to, in order to,
+      in lieu of, unless) to explain safety rules and reasons.
+  [ ] Reading and visualizing an authentic Runway 26 Exemption File
+      (EASA/ADR-EXEMP/2024-009).
+  [ ] Delivering a confident spoken briefing to airline pilots and answering
+      surprise operational questions.
+
+
+================================================================================
+ENERGY BOOSTER 1 — STAND-UP VOTE: "CLOSE IT OR FIX IT?"
+================================================================================
+Format: Whole Class (Standing & Moving)
+
+1. Stand up and push your chairs in.
+2. The classroom is split into two sides:
+     * LEFT SIDE OF THE ROOM:  "CLOSE RUNWAY 26 FOR 45 DAYS."
+                               (Zero risk, simple, no workarounds.)
+     * RIGHT SIDE OF THE ROOM: "KEEP RUNWAY 26 OPEN WITH EXTRA SAFETY RULES."
+                               (Keep airlines flying, manage the risk.)
+3. Walk to the side you agree with most.
+4. Pair up with someone standing on the OPPOSITE side and give ONE quick
+   spoken reason for your choice. Then swap partners once before sitting down.
+
+
+================================================================================
+STEP 1 (CORE) — KEEPING AIRPORTS OPEN & ENTRY CHECK
+================================================================================
+Format: Pairs (2 Students) — Spoken Brainstorm
+
+Part A — Pair Discussion Questions
+Talk through these three questions together in English (no writing needed yet):
+
+  1. What happens if an airport closes its main runway for a month? What is
+     the impact on airlines, passengers, and nearby regional airports?
+  2. Why is the grass or cleared area at the end of a runway (RESA) so
+     important for landing planes?
+  3. How can an airport prove that an unusual repair plan is just as safe as
+     following the normal rules?
+
+Part B — Entry Check (Quick Key Concepts)
+Discuss each question with your partner and jot down short notes in the spaces:
+
+  1. What does RESA stand for, and what is its job?
+     Notes: ____________________________________________________________________
+     ___________________________________________________________________________
+
+  2. What is a "Displaced Threshold"?
+     Notes: ____________________________________________________________________
+     ___________________________________________________________________________
+
+  3. In European aviation rules, what is an "Article 71 Exemption"?
+     Notes: ____________________________________________________________________
+     ___________________________________________________________________________
+
+  4. What is an "Airline Flight Operations Committee"?
+     Notes: ____________________________________________________________________
+     ___________________________________________________________________________
+
+
+================================================================================
+ENERGY BOOSTER 2 — BOARD DRAWING RELAY: "DRAW RUNWAY 26!"
+================================================================================
+Format: Teams of 3–4 at the Whiteboard (Moving & Drawing)
+
+Rules of the Game:
+  * Each team picks ONE "Artist" (at the whiteboard with a marker, facing the
+    board) and TWO/THREE "Describers" (holding the text in Step 2 below).
+  * Describers MUST NOT point, touch the marker, or draw. They can only give
+    spoken instructions in English!
+  * Switch Artists halfway through if you like so everyone moves.
+
+Your Mission — Draw Runway 26 at Toulouse-Blagnac (LFBO) Showing All 6 Items:
+  [ ] 1. Runway 26 with an excavation ditch / broken pipes at the end.
+  [ ] 2. The shortened RESA (55m instead of the normal 90m).
+  [ ] 3. The landing threshold moved forward by 180m (Displaced Threshold).
+  [ ] 4. A weather sign: NO landings if wet (water over 3 mm).
+  [ ] 5. A windsock showing max 15 knots crosswind (not 25 knots).
+  [ ] 6. A fire rescue truck parked at Holding Point B2 on standby.
+
+Team Scoring (Peer Judge Check — 1 Point Per Clear Item):
+  Your team score: _____ / 6   |   Bonus point for cleanest runway diagram: [ ]
+
+
+================================================================================
+STEP 2 (CORE) — READING THE RUNWAY WORK REQUEST
+================================================================================
+Format: Pairs or Small Groups — Document Scanning
+
+Read the simulated exemption file below and check whether your whiteboard
+drawing included every safety rule accurately.
+
++------------------------------------------------------------------------------+
+| EUROPEAN CIVIL AVIATION REGULATORY FRAMEWORK — OPERATIONAL EXEMPTION FILE    |
+| File Reference: EASA/ADR-EXEMP/2024-009                                      |
+| Legal Basis: Regulation (EU) 2018/1139, Article 71 (Urgent Operational Needs)|
+| Applicant: Aerodrome Operations Authority — Toulouse-Blagnac (LFBO)          |
+| Subject: Temporary 45-Day Exemption: RESA Length Reduction on Runway 26      |
++------------------------------------------------------------------------------+
+
+1. Operational Background & Problem Statement
+(a) Heavy rainfall during the previous winter caused subsoil subsidence beneath
+    the Runway 26 overrun area, damaging underground concrete stormwater
+    culverts (drainage pipes). Failure to replace them threatens runway
+    structural integrity.
+(b) To allow heavy excavation machinery and concrete pouring, the available
+    Runway End Safety Area (RESA) beyond the runway strip must be temporarily
+    reduced from the standard 90 metres down to 55 metres for 45 consecutive
+    days.
+
+2. Mandatory Compensatory Safety Rules (Flight Protection Barriers)
+Permission for this temporary reduction is granted PROVIDED THAT the aerodrome
+operator strictly enforces the following four mandatory safety rules:
+
+  * Rule 1 — Displaced Landing Threshold:
+    The landing threshold for Runway 26 shall be temporarily displaced by
+    180 metres down the runway so landing aircraft have full stopping distance
+    and touch down well beyond the works zone.
+
+  * Rule 2 — Wet Runway Ban:
+    Landings on Runway 26 shall be strictly prohibited whenever braking action
+    is degraded or water depth exceeds 3 millimetres (wet runway). Under these
+    conditions, arriving flights must divert to Runway 14/32 or an alternate
+    airport.
+
+  * Rule 3 — Crosswind Limitation:
+    The maximum allowable crosswind component on Runway 26 is capped at
+    15 knots (reduced from the standard 25 knots) to protect directional
+    control during landing rollout.
+
+  * Rule 4 — Dedicated Emergency Standby:
+    A dedicated Crash Fire Rescue (RFFS) major foam vehicle shall remain on
+    immediate 60-second standby at Holding Point B2 during all scheduled
+    flight movements.
+
+3. Notification
+The airport must publish official NOTAM and AIP Supplements at least 14 days
+before starting the works.
+
+--------------------------------------------------------------------------------
+Comprehension Check — Answer With Your Partner:
+--------------------------------------------------------------------------------
+  1. Why does the airport need to reduce the runway safety area (RESA)?
+     ___________________________________________________________________________
+
+  2. How many metres is the safety area reduced by?
+     ___________________________________________________________________________
+
+  3. Name the 4 safety rules protecting flights during the runway works:
+     1) ________________________________________________________________________
+     2) ________________________________________________________________________
+     3) ________________________________________________________________________
+     4) ________________________________________________________________________
+
+  4. What must arriving flights do if the runway becomes wet during rain?
+     ___________________________________________________________________________
+
+
+================================================================================
+ENERGY BOOSTER 3 — TEAM COMPETITION: "CONNECTOR SHOWDOWN" + BONUS ROUND
+================================================================================
+Format: Teams of 3–4 (Quiz & Creative Sentence Challenge)
+
+Before filling in the worksheet sentences in Step 3, play two fast rounds:
+
+Round 1 — Quick-Fire Buzz-In:
+  Your teacher reads a runway rule with a missing connecting word. The first
+  team to raise a hand (or shout their team callsign!) and name the right
+  connector wins 1 point:
+    * "You can land _________ the runway is dry."
+    * "We moved the threshold _________ protect stopping distance."
+    * "We installed flashing lights _________ standard white paint."
+    * "The RESA is shorter _________ urgent pipe repairs."
+    * "Divert to Runway 14/32 _________ the crosswind is 15 knots or less."
+
+Round 2 — Bonus Creative Challenge ("Invent an Airport Rule"):
+  Each team has one turn to invent the most memorable (or funniest!) realistic
+  airport safety rule using PROVIDED THAT or IN LIEU OF.
+  Write your team's sentence below and vote on the class winner:
+
+  Our team rule: _______________________________________________________________
+  ______________________________________________________________________________
+
+
+================================================================================
+STEP 3 (CORE) — CONNECTING WORDS CLINIC (EXPLAINING RULES & CONDITIONS)
+================================================================================
+Format: Individual & Pairs — Language Focus
+
+Reference Guide:
++--------------------------+--------------------+------------------------------+
+| Connecting Phrase        | Plain Meaning      | Runway Safety Example        |
++--------------------------+--------------------+------------------------------+
+| Provided that /          | Only if /          | Planes may land provided     |
+| As long as               | On condition that  | that the runway is dry.      |
++--------------------------+--------------------+------------------------------+
+| Due to /                 | Because of         | The RESA is reduced due to   |
+| Because of               | (+ noun phrase)    | urgent drainage repairs.     |
++--------------------------+--------------------+------------------------------+
+| In order to              | For the purpose of | We moved the line in order   |
+|                          | (+ base verb)      | to protect stopping space.   |
++--------------------------+--------------------+------------------------------+
+| In lieu of               | Instead of /       | We used orange markers in    |
+|                          | In place of        | lieu of white paint.         |
++--------------------------+--------------------+------------------------------+
+| Unless                   | Except if          | No landing unless crosswind  |
+|                          |                    | is 15 knots or less.         |
++--------------------------+--------------------+------------------------------+
+
+Practice Sentences — Choose the Best Connecting Phrase for Each Gap:
+
+  1. Aircraft may land on Runway 26 _______________________ the runway surface
+     is completely dry.
+     Options:  [ provided that ]   [ in lieu of ]   [ due to ]
+
+  2. The available safety area was temporarily reduced _______________________
+     urgent culvert reconstruction.
+     Options:  [ due to ]   [ in order to ]   [ unless ]
+
+  3. The threshold was displaced by 180 metres _______________________ give
+     pilots full stopping distance.
+     Options:  [ in order to ]   [ provided that ]   [ in lieu of ]
+
+  4. High-intensity flashing guard lights were installed _______________________
+     standard painted markings.
+     Options:  [ in lieu of ]   [ unless ]   [ due to ]
+
+  5. Approaching aircraft must divert to Runway 14/32 _______________________
+     the crosswind component is 15 knots or less.
+     Options:  [ unless ]   [ in order to ]   [ because of ]
+
+
+================================================================================
+STEP 4 (CORE) + ENERGY BOOSTER 4 — AIRLINE BRIEFING WITH "WILDCARD Q&A"
+================================================================================
+Format: Groups of 3 (Spoken Roleplay + Surprise Cards)
+
+Scenario:
+You are the GSEA Aerodrome Operations Officer briefing the Airline Flight
+Operations Committee two weeks before the Runway 26 repairs begin. Airline
+managers are worried about delays, diversions, and passenger disruption.
+
+Roles (Rotate so everyone gets a turn as Operations Officer):
+  * Role A — GSEA Operations Officer (Presenter):
+      Welcome airlines, explain why the repair is essential, present all
+      4 safety rules clearly, and reassure everyone that safety is 100% intact.
+  * Role B — Airline Flight Ops Manager (Questioner):
+      Listen closely and pull ONE "Wildcard" question below to challenge Role A!
+  * Role C — Peer Coach (Observer):
+      Listen with the checklist below, then give 2 positive points and 1 tip.
+
+WILDCARD Q&A CARDS (Role B picks one at random for a lively Q&A!):
+  [ ] Wildcard 1 (Sudden Storm): "What happens if heavy rain suddenly hits
+      while our Airbus A320 is already on final approach?"
+  [ ] Wildcard 2 (Gusting Wind): "Why did you drop the crosswind limit to
+      15 knots? Won't that force half our flights to divert?"
+  [ ] Wildcard 3 (Fuel & Cost): "Diverting to another airport costs our
+      airline thousands of euros. Why not just work at night only?"
+  [ ] Wildcard 4 (Local Press): "A local journalist heard the safety area was
+      cut in half. How do we tell passengers this airport is still safe?"
+  [ ] Wildcard 5 (Medical Flight): "If an urgent medical flight arrives in
+      light rain, can you make an exception to the wet runway ban?"
+  [ ] Wildcard 6 (Emergency Response): "If an aircraft does overrun, where
+      exactly is the fire truck parked and how fast can it reach the plane?"
+
+Useful Spoken Phrases for Your Briefing:
+  * "Good morning everyone. Today I will brief you on the Runway 26 works..."
+  * "The repairs are necessary due to damaged underground drainage pipes."
+  * "In order to keep all flights safe, we have added four strict rules."
+  * "First, the landing threshold is displaced by 180 metres..."
+  * "Aircraft may land provided that the runway is dry and crosswind is
+     15 knots or less."
+  * "Temporary flashing lights are installed in lieu of normal markings."
+  * "Thank you — are there any questions about our plan?"
+
+Peer Listening Checklist (Role C ticks each box during the briefing):
+  [ ] Explained all 4 safety rules (180m threshold, dry only, 15 kt wind, RFFS).
+  [ ] Used connecting words accurately (provided that, due to, in order to,
+      in lieu of, unless).
+  [ ] Spoke clearly, calmly, and directly without reading word-for-word.
+  [ ] Answered the Wildcard question with confidence and practical detail.
+
+
+================================================================================
+STEP 5 (CORE) + CLOSING GAME — "BOARDROOM VERDICT" & LIGHTNING RECAP
+================================================================================
+Format: Pairs -> Whole Class Board Vote
+
+Part A — Safety Check Table
+Work with your partner to fill in short notes for the final decision check:
+
+  1. What is the problem?
+     ___________________________________________________________________________
+
+  2. What could happen without extra rules?
+     ___________________________________________________________________________
+
+  3. Why is it safe anyway? (List the 4 protective rules briefly)
+     ___________________________________________________________________________
+     ___________________________________________________________________________
+
+  4. Our Verdict:   [  ] APPROVED (45 Days)     [  ] REJECTED
+
+Part B — Class "Boardroom Verdict" Vote
+Send one person from your pair to write APPROVED or REJECTED on the board and
+give a crisp 2-sentence defence of your decision using at least ONE connecting
+word (provided that, due to, in order to, in lieu of, or unless).
+
+--------------------------------------------------------------------------------
+KEY VOCABULARY LIGHTNING RECAP (SELF-CHECK)
+--------------------------------------------------------------------------------
+Tick the terms you can now explain out loud in simple English without looking:
+
+  [ ] RESA (Runway End Safety Area)     [ ] Displaced Threshold (180m)
+  [ ] Article 71 Exemption              [ ] Compensatory Safety Rule
+  [ ] Stormwater Culvert / Drainage     [ ] Crosswind Limit (15 knots)
+  [ ] Wet Runway Ban (> 3 mm)           [ ] RFFS Standby (Holding Point B2)
+  [ ] NOTAM & AIP Supplement            [ ] Provided that / As long as
+  [ ] In lieu of                        [ ] Due to / In order to / Unless
+
+Quick 3-2-1 Reflection Before You Leave:
+  * 3 technical words you learned today: _______________________________________
+  * 2 connecting phrases you used out loud: ____________________________________
+  * 1 question you still want to check next class: _____________________________
+
+================================================================================
+ENAC GSEA — Département LH / LAN • Semester 3 Technical English (AT)
+================================================================================
