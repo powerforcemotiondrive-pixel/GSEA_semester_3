@@ -1924,9 +1924,9 @@
     // ============================================================================
 
     function getModuleKey(str) {
-      const s = String(str || "").toLowerCase();
-      if (s.includes("1") || s.includes("documents") || s.includes("operations") || s.includes("easa") || s.includes("aerodrome")) return "Module 1";
-      if (s.includes("2") || s.includes("mtf")) return "Module 2";
+      const s = String(str || "").trim().toLowerCase();
+      if (/\b(?:module\s*|m)1\b/.test(s) || s === "1" || s.includes("documents") || s.includes("operations") || s.includes("easa") || s.includes("aerodrome")) return "Module 1";
+      if (/\b(?:module\s*|m)2\b/.test(s) || s === "2" || s.includes("mtf")) return "Module 2";
       return str;
     }
 
@@ -1943,9 +1943,9 @@
     }
 
     function getFormModuleValue(mod) {
-      const m = String(mod || "").toLowerCase();
-      if (m.includes("1") || m.includes("documents") || m.includes("operations") || m.includes("easa")) return "Aviation Documents";
-      if (m.includes("2") || m.includes("mtf")) return "MTF";
+      const m = String(mod || "").trim().toLowerCase();
+      if (/\b(?:module\s*|m)1\b/.test(m) || m === "1" || m.includes("documents") || m.includes("operations") || m.includes("easa")) return "Aviation Documents";
+      if (/\b(?:module\s*|m)2\b/.test(m) || m === "2" || m.includes("mtf")) return "MTF";
       return mod;
     }
 

@@ -2,7 +2,7 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-01T14:03:13.425Z
+# Generated: 2026-12-02T20:44:50.243Z
 # ============================================================================
 
 2c49c86b486132e254664baf8bf6a1944e0647d70027adb0fc387aa18026f3cf  imsmanifest.xml
@@ -10,7 +10,7 @@
 935546b1b71fbcf41fbaa3b870250c64e3e5cf70b75c561b93ddf3087021439e  index.html
 0c184f89a98becbb7e2e84aa59efd4e0fb92e93d155d3c3fdf2d27bbaa9baf19  admin.html
 0b62fff39205a614f4a54aac4b606f22da76d01d0cf8a9bf6f53a9c3c688d54f  presentation.html
-2656a7702fb0d8f05833acb614e3c5f84afdf82de784d9413ecae1122b179aba  portfolio.html
+6f780dcc398f317df5e5aa5befbfc2293cb70eeb9de03f6aa53444bf754afb66  portfolio.html
 27f1ccee85ee8b31c767e8f98cbfaaa5caccafd7f57cd32dfdea2741f7ffb519  output.css
 802c6576b93234f0919ba1cd6a75df844053f773f1a2e71b277ac463305b6f37  data/course-data.js
 bfac1fbaa7fb337e34eed50c87e7a9a449c5be80112aeed6c2ae0254e0724881  images/aas_m1card1.jpg
