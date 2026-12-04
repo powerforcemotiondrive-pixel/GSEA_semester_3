@@ -1,0 +1,546 @@
+================================================================================
+ENAC GSEA — SEMESTER 3 | TECHNICAL ENGLISH (AT) | MODULE 1 — SESSION 4
+Ground Inspection, Audit Findings & Aviation Case Studies
+(Fuel, Weight & Balance, and Aircraft Performance)
+Student Handout, Interactive Games & Case Dossiers
+================================================================================
+
+--------------------------------------------------------------------------------
+INTRODUCTION: WHAT TODAY'S CLASS IS ABOUT
+--------------------------------------------------------------------------------
+Welcome to Session 4 of Technical English!
+
+Today's class runs in two connected parts:
+
+  * PART 1 (HOUR 1) — GROUND INSPECTION & AUDIT FINDINGS:
+    Step into the boots of an EASA Airside Inspector at St. Exupery
+    International Aerodrome (LFSE). You will examine real inspection findings
+    (a fuel hydrant spill, overgrown grass hiding runway guard lights, and
+    missing FOD bins), use past modal deductions (must have, could have,
+    should have, can't have) to explain how each problem happened, and deliver
+    a crisp 3-bullet oral audit notice to the Airport Director.
+
+  * PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+    Working in 4 teams (2 pairs and 2 trios), each team becomes an accident
+    investigation panel for a completely different real-world fuel, weight &
+    balance, or takeoff performance event (Air Canada 143, Air Transat 236,
+    Air Midwest 5481, or Emirates 407). You will read authentic dispatch logs,
+    fuel/weight sheets, ATC transcripts, and CVR excerpts, then present a
+    clear spoken briefing covering Facts, Root Causes, and Safety Fixes.
+
+What You Will Practice Today:
+  [ ] Sorting airfield defects into Level 1 (immediate hazard) vs. Level 2
+      (30-day Corrective Action Plan) under EASA Part-ADR.AR.C.055.
+  [ ] Using past modal deductions (must have, could have, should have,
+      can't have + past participle) to reconstruct root causes objectively.
+  [ ] Delivering a clear 3-bullet spoken audit notice to an Airport Director.
+  [ ] Analyzing authentic dispatch, fuel, weight & balance, and CVR records
+      in a 4-team aviation case study workshop.
+  [ ] Presenting key facts, root causes, and safety fixes clearly in English
+      and answering peer questions.
+
+
+################################################################################
+PART 1 (HOUR 1) — GROUND INSPECTION & AUDIT FINDINGS
+################################################################################
+
+================================================================================
+ENERGY BOOSTER 1 — RAPID TRIAGE SPRINT: "LEVEL 1 STOP OR LEVEL 2 FIX?"
+================================================================================
+Format: Pairs (Desk Cards / Hand Signals — Fast Triage)
+
+Your teacher reads 6 quick airside defect alerts from an morning walkaround.
+Without speaking first, you and your partner hold up ONE signal at the same
+time:
+  * CLOSED FIST  = LEVEL 1 (Immediate hazard — close stand / stop operation now)
+  * OPEN PALM    = LEVEL 2 (Systemic gap — issue 30-day Corrective Action Plan)
+
+Quick Alerts:
+  1. Jet A-1 fuel pooling near an unsealed storm drain on Stand 14.   [ ] L1 [ ] L2
+  2. Wild grass 650 mm tall partially blocking Runway Guard Lights.    [ ] L1 [ ] L2
+  3. Missing covered magnetic FOD bin at a busy equipment staging bay.[ ] L1 [ ] L2
+  4. A fuel bowser driver wedged the deadman valve open with wire.     [ ] L1 [ ] L2
+  5. Paint fading on a non-active remote cargo stand parking line.    [ ] L1 [ ] L2
+  6. Loose stainless lockwire offcuts 10 m from an engine intake.     [ ] L1 [ ] L2
+
+Pair Defence:
+Pick ONE borderline item (#2 or #3) and give your neighbour a 2-sentence spoken
+reason why it is Level 1 or Level 2.
+
+
+================================================================================
+STEP 1 (CORE) — OPENING WARM-UP: FIELD OBSERVATIONS TO FORMAL REPORTS
+================================================================================
+Format: Pairs — Spoken Discussion
+
+Discuss these three real-world inspection questions with your partner before
+opening the official EASA report:
+
+  1. Imagine a 42 m2 Jet A-1 fuel spill on Stand 14 near a storm drain.
+     Describe the immediate physical hazards you see for nearby aircraft and
+     the ramp. What would you say over the radio to alert ground teams?
+     Spoken starter: "The primary danger is that kerosene could... so we need
+     to stop the flow and alert..."
+
+  2. In plain words, what is the practical difference between an immediate
+     flight hazard (Level 1) and a 30-day maintenance fix (Level 2)? Give a
+     simple everyday airport example of each.
+     Spoken starter: "A Level 1 finding poses an immediate safety hazard,
+     such as... whereas a Level 2 finding allows 30 days to fix..."
+
+  3. In an official safety debrief, why is saying "The driver must have been
+     rushed" more professional and constructive than saying "The driver was
+     careless"? How do past modals help us explain causes politely?
+     Notes: ____________________________________________________________________
+     ___________________________________________________________________________
+
+
+================================================================================
+STEP 2 (CORE) — EASA FIELD AUDIT DOSSIER & INSPECTION EXHIBITS
+================================================================================
+Format: Pairs or Small Groups — Document Scanning
+
++------------------------------------------------------------------------------+
+| OFFICIAL OVERSIGHT RECORD: EASA/ADR-INSP/2024-012                            |
+| Aerodrome: St. Exupery International Aerodrome (LFSE)                        |
+| Scope: Comprehensive Airside Inspection — Apron, Taxiways & GSE Staging      |
++------------------------------------------------------------------------------+
+
+EXHIBIT FIND-01 | LEVEL 1 FINDING | Stand 14 (Widebody Ramp)
+Rule: Point ADR.OPS.B.010 & ADR.OPS.B.025
+Title: Jet A-1 Fuel Hydrant Servicing Spill near Storm Drain
+Facts: A 42 m2 uncontained kerosene pool was expanding across Stand 14 concrete
+pavement, within 8.2 metres of an unsealed stormwater drain inlet. The deadman
+handle was mechanically jammed with wire, and the refueling crew had departed
+without deploying absorbent booms.
+Enforcement: Immediate stand closure enacted; aircraft boarding halted until
+RFFS washdown and boom containment confirmed.
+
+EXHIBIT FIND-02 | LEVEL 2 FINDING | Taxiway Bravo 2 (RWY 08L Holding Point)
+Rule: CS-ADR-DSN.M.710 & Point ADR.OPS.B.015
+Title: Obscured Runway Guard Lights (Wig-Wags)
+Facts: Elevated Configuration A flashing yellow guard lights were obscured by
+unmaintained wild grasses reaching 650 mm in height (maximum certified limit
+is 200 mm). Beam visibility was degraded by an estimated 60% during dusk taxiing.
+Enforcement: 30-day Corrective Action Plan issued; groundskeeping team
+dispatched for emergency grass cutting within 24 hours.
+
+EXHIBIT FIND-03 | LEVEL 2 FINDING | Stand 12 Equipment Staging Area (ESA)
+Rule: Point ADR.OPS.B.016 & CS-ADR-DSN.Q.850
+Title: Missing Covered Magnetic FOD Receptacles
+Facts: The mandatory covered magnetic FOD bin was absent from a high-traffic
+GSE parking staging zone. Inspectors discovered loose metallic lockwire offcuts,
+sheared bolt heads, and baggage tags scattered within 12 metres of active
+aircraft engine intake danger zones.
+Enforcement: 30-day CAP issued; immediate ground sweep completed; permanent
+magnetic bin re-installation required within 7 days.
+
+--------------------------------------------------------------------------------
+Comprehension Check — Jot Down Short Notes With Your Partner:
+--------------------------------------------------------------------------------
+  1. Why did FIND-01 trigger an immediate stand closure rather than a 30-day CAP?
+     ___________________________________________________________________________
+
+  2. In FIND-02, how tall was the wild grass vs. the certified maximum limit?
+     ___________________________________________________________________________
+
+  3. In FIND-03, what specific metallic FOD items were found near engine intakes?
+     ___________________________________________________________________________
+
+
+================================================================================
+ENERGY BOOSTER 2 — DETECTIVE CHAIN: "WHAT MUST HAVE HAPPENED?"
+================================================================================
+Format: Small Groups of 3–4 (Spoken Story Chain)
+
+Your group receives ONE mystery airfield clue:
+  * Clue A: "A baggage tug is wedged under a passenger boarding bridge."
+  * Clue B: "A runway edge light lens is shattered with fresh black tire marks."
+  * Clue C: "An aircraft pitot cover is still attached at the holding point."
+
+How to Play:
+  1. Student 1 states one logical past deduction using MUST HAVE + V3.
+  2. Student 2 adds a missed procedure using SHOULD HAVE + V3.
+  3. Student 3 adds a near-miss risk using COULD HAVE + V3.
+  4. Student 4 closes with an impossibility using CAN'T HAVE + V3.
+  Example: "The driver must have misjudged the height -> He should have used a
+  marshalling spotter -> The impact could have damaged the bridge hydraulics ->
+  He can't have checked the clearance sign."
+
+
+================================================================================
+STEP 3 (CORE) — LANGUAGE CLINIC: PAST MODAL DEDUCTIONS
+================================================================================
+Format: Individual & Pairs — Spoken Grammar Practice
+
+Formula:  Modal Verb (must / could / should / can't) + HAVE + Past Participle (V3)
+
++--------------------+--------------------------------+------------------------+
+| Structure          | Plain Meaning                  | Airside Example        |
++--------------------+--------------------------------+------------------------+
+| must have + V3     | 95% certainty: logical proof   | The driver must have   |
+|                    | from physical evidence         | jammed the valve.      |
++--------------------+--------------------------------+------------------------+
+| could have + V3    | Possibility: alternative       | The spill could have   |
+|                    | outcome that did not happen    | entered the drain.     |
++--------------------+--------------------------------+------------------------+
+| should have + V3   | Unfulfilled duty: standard     | The crew should have   |
+|                    | practice that was neglected    | mowed the grass.       |
++--------------------+--------------------------------+------------------------+
+| can't have + V3    | Impossibility: logical proof   | Pilots can't have seen |
+|                    | an event was impossible        | the hidden lights.     |
++--------------------+--------------------------------+------------------------+
+
+Common Trap: Never say or write "must of" or "should of". Always use HAVE
+("must have failed", "should have cleaned").
+
+Practice Drills — Write One Past Modal Deduction for Each Evidence Item:
+  1. Evidence: Puddle of Jet A-1 is 42 m2 wide and flowing towards drain.
+     Deduce what the refueling handler failed to do (must have):
+     ___________________________________________________________________________
+
+  2. Evidence: 650 mm tall weeds around Runway Guard Light fixture.
+     Deduce what the groundskeeping team neglected (should have):
+     ___________________________________________________________________________
+
+  3. Evidence: Metallic lockwire lying on apron pavement 10 m from engine intake.
+     Deduce the potential hazard (could have):
+     ___________________________________________________________________________
+
+  4. Evidence: Fuel hydrant pit was unattended while active pumping was underway.
+     Deduce what the technician failed to follow (can't have):
+     ___________________________________________________________________________
+
+
+================================================================================
+STEP 4 (CORE) — PHOTO-AUDIT CHALLENGE & 3-BULLET ORAL AUDIT NOTICE
+================================================================================
+Format: Pairs or Trios — Spoken Roleplay & Operational Debrief
+
+Part A — Photo-Audit Spoken Challenge
+Pick one finding (FIND-01 Stand 14 Fuel Spill, FIND-02 Taxiway B2 Guard Lights,
+or FIND-03 Stand 12 Missing FOD Bins). Partner A presents the findings using at
+least 3 past modal deductions and cites EASA Part-ADR.AR.C.055. Partner B acts
+as Safety Manager and asks challenging questions:
+  * "How can you be certain the driver must have jammed the deadman valve?"
+  * "What makes you classify this as Level 1 rather than Level 2?"
+  * "What immediate operational restrictions are you enacting on this stand?"
+
+Part B — Delivering the 3-Bullet Oral Audit Notice to the Airport Director
+Use this structure:
+  * Bullet 1 (Finding & Location): "Director, our audit team has recorded a
+    [Level 1 / Level 2] non-conformance at [Location] under Point [Standard]..."
+  * Bullet 2 (Root Cause Deduction): "Based on physical evidence, the operator
+    must have... and the condition could have resulted in..."
+  * Bullet 3 (Immediate Action & Deadline): "We have immediately enacted
+    [closure / restriction], and require a formal CAP within [immediate / 30 days]."
+
+Peer Checklist (Tick each box while listening to your partner):
+  [ ] Correctly classified Level 1 (immediate) vs. Level 2 (30-day CAP).
+  [ ] Used past modal deductions accurately (must have, could have, should have).
+  [ ] Kept the 3-bullet executive structure crisp and clear.
+  [ ] Proposed decisive immediate restrictions or clear corrective actions.
+
+Rules to Reality (Unscripted Pair Wrap-Up):
+Turn to your partner and give a fast spoken summary of one finding:
+  1) What was the physical problem?  2) Why did it happen?  3) What action was taken?
+
+
+################################################################################
+PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+FUEL, WEIGHT & BALANCE, AND AIRCRAFT PERFORMANCE
+################################################################################
+
+--------------------------------------------------------------------------------
+WORKSHOP SETUP & BRIEFING GUIDE (4 TEAMS — 4 DISTINCT INCIDENTS)
+--------------------------------------------------------------------------------
+Class Organization: 10 students divided into 4 teams (2 pairs and 2 trios).
+Each team investigates ONE unique case study below. No two teams present the
+same incident.
+
+Workshop Flow:
+  * Stage 1 — Setup & Assignment: Receive your team dossier and review the
+    3-part briefing template below.
+  * Stage 2 — Team Dossier Analysis & Prep: Read Documents A, B, and C
+    together, verify the numbers, and prepare your spoken briefing.
+  * Stage 3 — Team Briefings & Peer Q&A: Each team delivers a clear spoken
+    briefing (Facts, Root Causes, Safety Fixes) and answers class questions.
+  * Stage 4 — Whole-Class Debrief: Compare common themes across all 4 cases.
+
+Shared Briefing Structure (Use for Every Team Presentation):
+  1. KEY FACTS: Flight, aircraft, date, location, and what happened.
+  2. ROOT CAUSES: Technical, human, procedural, or calculation errors (use
+     past modal deductions: must have, could have, should have).
+  3. SAFETY FIXES: What concrete changes prevent this from happening again?
+
+Peer Q&A Tracker (Jot down 1 question to ask another team during briefings):
+  * Team 1 (Air Canada 143):   _________________________________________________
+  * Team 2 (Air Transat 236):  _________________________________________________
+  * Team 3 (Air Midwest 5481): _________________________________________________
+  * Team 4 (Emirates 407):     _________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 1: AIR CANADA FLIGHT 143 ("THE GIMLI GLIDER")
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 1                                                     |
+| Flight / Callsign: Air Canada 143 (ACA143) | Date: 23 July 1983              |
+| Aircraft: Boeing 767-233 (C-GAUN)          | Location: FL410 -> Gimli, MB    |
+| Core Theme: FQIS MEL Dispatch & Metric / Imperial Fuel Conversion Error      |
++------------------------------------------------------------------------------+
+
+TEAM 1 PRESENTATION PROMPT:
+Explain how a series of small maintenance and calculation errors left a brand-new
+Boeing 767 with less than half the fuel needed to reach Edmonton. Cover the MEL
+dispatch, the drip-stick calculation error (1.77 vs. 0.803), and the lessons
+for fuel verification procedures.
+
+--- DOCUMENT A: MAINTENANCE LOG & MEL DISPATCH EXTRACT -------------------------
+AIR CANADA TECHNICAL LOG — C-GAUN (B767-233) | 22–23 JULY 1983
+  * Defect Entry (22 July, Edmonton): Fuel Quantity Indication System (FQIS)
+    Channel A & B inoperative — all three cockpit fuel gauges blank.
+  * Maintenance Action: Circuit breaker pulled & collared; aircraft dispatched
+    under MEL 28-41-01 (Dispatch permitted provided fuel quantity is verified
+    by manual drip-stick measurement prior to each flight).
+  * Transit Note (Montreal Dorval YUL, 23 July): Ground engineer performed
+    float-stick (drip) check on left and right main tanks and center tank.
+    Refueling crew used metric litres on bowser meter (recently converted fleet)
+    and asked flight crew for specific gravity conversion factor.
+
+--- DOCUMENT B: FUEL CALCULATION & WEIGHT SHEET (YUL -> YEG) -------------------
+SECTOR: MONTREAL (CYUL) TO EDMONTON (CYEG) | REQUIRED TRIP + RESERVE: 22,300 kg
+  * Existing fuel measured by drip-sticks:
+      Left Wing: 62 cm  -> 3,758 L | Right Wing: 64 cm -> 3,924 L | Total: 7,682 L
+  * Conversion factor used by crew & refueler:
+      1.77 (pounds per litre — old Boeing 727/DC-9 imperial factor!)
+      Correct metric specific gravity for Jet A-1: 0.803 kg/L
+  * Crew calculation:
+      7,682 L x 1.77 = 13,597 (assumed kg, actually POUNDS = 6,168 kg!)
+      Fuel needed to reach 22,300 "kg": 22,300 - 13,597 = 8,703
+      8,703 / 1.77 = 4,917 L added at Montreal.
+  * ACTUAL FUEL ON BOARD AT TAKEOFF:
+      7,682 L + 4,917 L = 12,599 L x 0.803 kg/L = 10,117 kg (ONLY 45% OF REQUIRED!)
+
+--- DOCUMENT C: FLIGHT DATA & CVR EXCERPT (OVER RED LAKE, ONTARIO) -------------
+  * 23:58 UTC (FL410, 41,000 ft): Left fuel pressure low chime. Crew assumes
+    failed boost pump; diverts toward Winnipeg (CYWG).
+  * 00:08 UTC: Left engine (No. 1) flames out. Crew initiates single-engine
+    driftdown.
+  * 00:12 UTC: Right engine (No. 2) flames out -> Total loss of thrust,
+    normal AC electrical power, and main hydraulic pumps. Ram Air Turbine (RAT)
+    deployed automatically.
+  * CVR Excerpt:
+      CAPT: "Both engines out. All displays dark except standby instruments."
+      FO:   "Winnipeg is 65 miles... we won't make Winnipeg. Check Gimli —
+             former RCAF base, 12 miles, Runway 32L."
+  * Outcome: Crew executed a dead-stick forward slip to land on former Runway
+    32L (converted to drag-racing strip). Nose gear collapsed on rollout; all
+    61 passengers and 8 crew survived.
+
+Team 1 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 2: AIR TRANSAT FLIGHT 236 ("AZORES GLIDER")
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 2                                                     |
+| Flight / Callsign: Air Transat 236 (TSC236) | Date: 24 August 2001           |
+| Aircraft: Airbus A330-243 (C-GITS)          | Location: North Atlantic -> Lajes|
+| Core Theme: Incorrect Hydraulic Pipe Installation & Cross-Feed Fuel Leak     |
++------------------------------------------------------------------------------+
+
+TEAM 2 PRESENTATION PROMPT:
+Explain how an unauthorized part substitution during engine maintenance caused a
+major fuel leak mid-Atlantic, why opening the cross-feed valve made the fuel
+loss worse, and what cockpit alerts the crew misinterpreted before dual flameout.
+
+--- DOCUMENT A: MAINTENANCE WORK ORDER EXTRACT (TORONTO, 19 AUG 2001) ----------
+AIR TRANSAT LINE MAINTENANCE — ENGINE #2 (ROLLS-ROYCE TRENT 772B-60)
+  * Task: Engine #2 replacement prior to return to service.
+  * Part Discrepancy: Replacement engine lacked a compatible hydraulic pump
+    supply tube. Technician installed a hydraulic pipe from an older Trent
+    772 configuration (different part number) using force to align fittings.
+  * Clearance Defect: Resulting clearance between the steel hydraulic line
+    and the flexible Engine #2 main fuel feed hose was less than 2 mm
+    (Airbus AMM minimum clearance specification: 15 mm / 0.6 in).
+  * Sign-off: No duplicate independent inspection performed for clearance;
+    aircraft released to service.
+
+--- DOCUMENT B: FLIGHT DATA & FUEL LOG (UTC TIMESTAMPS) ------------------------
+ROUTE: TORONTO (CYYZ) TO LISBON (LPPT) | 293 PASSENGERS, 13 CREW
+  * 04:38 UTC (FL390): Vibration and chafing ruptures Engine #2 fuel line.
+    Fuel begins leaking into Engine #2 nacelle at ~5 tonnes/hour.
+  * 05:03 UTC: ECAM "ADV" — Oil Temp High / Oil Pressure Low on Engine #2.
+    (Leak cools oil? No—fuel leak triggered abnormal engine indications;
+    fuel imbalance develops: Right Wing Tank dropping rapidly).
+  * 05:36 UTC: ECAM "FUEL IMBALANCE" alert. Crew opens Cross-Feed Valve to
+    transfer fuel from Left Wing to Right Wing—unaware Right Wing has a
+    ruptured line. Left Wing fuel now drains directly out of Engine #2 leak.
+  * 05:45 UTC: Crew declares fuel emergency ("MAYDAY FUEL") and diverts to
+    Lajes Air Base (LPLA), Terceira Island, Azores (120 NM away).
+  * 06:13 UTC: Engine #2 flames out (fuel exhaustion) at FL345.
+  * 06:26 UTC: Engine #1 flames out (0 kg usable fuel remaining) at 65 NM
+    from Lajes. RAT deployed.
+
+--- DOCUMENT C: CVR EXCERPT & INVESTIGATION FINDINGS (GPIAA PORTUGAL) ----------
+  * CVR Excerpt (05:36 UTC):
+      FO:   "Fuel imbalance advisory. Right inner tank is 3 tonnes lower."
+      CAPT: "Open the cross-feed. Probably a fuel quantity sensor error or
+             computer glitch—we checked fuel at departure."
+  * Key Human Factors & Investigation Findings:
+    1. Crew disbelieved ECAM fuel quantity readings because they assumed an
+       A330 could not lose several tonnes of fuel without a cockpit "FUEL LEAK"
+       warning (no dedicated leak-rate sensor existed).
+    2. Checklist discipline: Crew applied the "Fuel Imbalance" procedure
+       without first verifying the "Fuel Leak" checklist conditions.
+    3. Outcome: 19-minute / 65 NM unpowered glide to Runway 33 at Lajes; hard
+       landing blew 8 main tires, all 306 occupants survived.
+
+Team 2 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 3: AIR MIDWEST FLIGHT 5481
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 3                                                     |
+| Flight / Callsign: Air Midwest 5481 (AMW5481) | Date: 8 January 2003         |
+| Aircraft: Beechcraft 1900D (N233YV)           | Location: Charlotte (KCLT)   |
+| Core Theme: Out-of-Limits Aft CG (Outdated Weights) & Elevator Cable Error   |
++------------------------------------------------------------------------------+
+
+TEAM 3 PRESENTATION PROMPT:
+Explain the two separate errors—one in weight & balance loading and one in
+flight-control maintenance—that combined to make Flight 5481 uncontrollable
+immediately after takeoff from Charlotte.
+
+--- DOCUMENT A: MAINTENANCE LOG — ELEVATOR CONTROL SYSTEM (6 JAN 2003) ---------
+RAYTHEON AEROSPACE / CONTRACT LINE STATION (HUNTINGTON, WV)
+  * Scheduled Task: Detail 6 inspection — Pitch control cable tension check.
+  * Maintenance Error: Apprentice mechanic adjusted elevator turnbuckles
+    without a supervisor present, skipping steps in the Beech 1900D AMM.
+    Turnbuckle tension was set unevenly, restricting full nose-down elevator
+    travel from the certified 14 degrees down to only 7 degrees down.
+  * Post-Maintenance Check: Required functional control-travel check with
+    calibrated protractor was signed off without actually being measured.
+
+--- DOCUMENT B: WEIGHT & BALANCE LOAD MANIFEST (KCLT -> KGSP) ------------------
+FLIGHT: CHARLOTTE (KCLT) TO GREENVILLE-SPARTANBURG (KGSP) | 19 PAX, 2 CREW
+  * FAA Standard Average Passenger Weights Used (1936-era AC 120-27C):
+      Assumed adult winter weight: 175 lb (79.4 kg) including carry-on bag.
+      Assumed checked bag weight:  20 lb (9.1 kg) per bag.
+  * Actual Post-Accident Recovered Weights:
+      Actual average passenger weight: ~195 lb (20 lb heavier per person!).
+      Heavy aft baggage compartment (23 checked bags, avg 35–40 lb each,
+      including two oversized bags ~70–80 lb).
+  * Weight & Balance Result:
+      Aircraft was ~580 lb (263 kg) over Maximum Takeoff Weight (17,120 lb).
+      Center of Gravity (CG) was 5% AFT of the certified aft CG limit!
+
+--- DOCUMENT C: CVR / FDR EXCERPT & NTSB FINDINGS ------------------------------
+  * 13:46:35 UTC (Takeoff Roll, RWY 18R, KCLT):
+      Aircraft rotates at Vr. Extreme aft CG causes immediate uncommanded
+      pitch-up to +20 degrees, rising rapidly past +52 degrees nose-up.
+  * CVR Excerpt:
+      CAPT: "Whoa! Help me push! Push down!"
+      FO:   "I'm pushing! Full forward—it's not moving!" (Control column
+             hitting mechanical stop at 7 deg instead of 14 deg nose-down).
+      [13:47:12 UTC — Stall warning horn; aircraft impacts hangar 37 seconds
+       after liftoff. 21 fatalities.]
+  * NTSB Safety Fixes:
+    1. FAA immediately ordered airlines to survey actual passenger weights and
+       updated AC 120-27D/E (adding +20 lb to standard adult averages).
+    2. Mandatory independent inspector sign-off for all primary flight control
+       rigging adjustments.
+
+Team 3 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 4: EMIRATES FLIGHT 407
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 4                                                     |
+| Flight / Callsign: Emirates 407 (UAE407) | Date: 20 March 2009               |
+| Aircraft: Airbus A340-500 (A6-ERG)       | Location: Melbourne (YMML) RWY 16 |
+| Core Theme: EFB Takeoff Weight Entry Error (262.9 t vs. 362.9 t) & Tailstrike|
++------------------------------------------------------------------------------+
+
+TEAM 4 PRESENTATION PROMPT:
+Explain how a single-digit typing error on an Electronic Flight Bag (EFB)
+reduced takeoff thrust and rotation speed so severely that a widebody A340-500
+struck its tail and barely cleared the runway perimeter fence at Melbourne.
+
+--- DOCUMENT A: LOADSHEET & EFB TAKEOFF PERFORMANCE CALCULATION ----------------
+MELBOURNE (YMML) TO DUBAI (OMDB) | RWY 16 (3,657 m / 12,000 ft) | TEMP: 22 C
+  * Official Final Loadsheet (ACARS):
+      Actual Takeoff Weight (TOW): 362.9 tonnes (362,900 kg)
+  * First Officer EFB Laptop Input (Fatigue / Late Roster):
+      Entered TOW into EFB: 262.9 tonnes  <-- 100 TONNES TOO LOW!
+  * Resulting EFB Performance Output vs. Required Values:
+      Computed FLEX Temp:  74 C (excessive thrust reduction -> ~77% N1 only)
+      Computed Vr (Rotate): 144 kt (Required Vr for 362.9 t was ~171 kt — 27 kt
+                            TOO LOW!)
+  * Cross-Check Failure: Captain entered EFB figures into the MCDU without
+    independently recalculating or catching the 100-tonne mismatch against the
+    printed ACARS loadsheet.
+
+--- DOCUMENT B: ATC TRANSCRIPT & FLIGHT DATA RECORD (YMML RWY 16) --------------
+  * 11:29:10 UTC [TWR]: "Emirates 407, Runway 16, cleared for takeoff."
+  * 11:29:45 UTC [FDR]: Brakes released. Low acceleration due to 74 C FLEX
+    thrust on a 362.9-tonne airframe.
+  * 11:30:38 UTC [FDR]: Crew rotates at 144 kt. Insufficient lift; aircraft
+    remains on runway; tail scrapes asphalt for 510 metres!
+  * 11:30:44 UTC [FDR]: Captain selects TOGA (maximum takeoff thrust) 5 seconds
+    after initial rotation. Aircraft lifts off 148 m BEYOND the paved end of
+    Runway 16, clipping approach lights and localizer antenna array!
+  * 11:32:05 UTC [UAE407]: "Melbourne Tower, Emirates 407, we suspect a
+    tailstrike on departure. Request fuel dump area and return to land."
+
+--- DOCUMENT C: ATSB HUMAN FACTORS & SAFETY RECOMMENDATIONS --------------------
+  * Key ATSB Findings:
+    1. Crew Fatigue: Captain had worked 98 hours in the previous 14 days; First
+       Officer had 88 hours. Both were flying a late-night departure after
+       circadian disruption.
+    2. Software Design Flaw: The EFB software had no automated gross-weight
+       sanity check comparing entered TOW against historical A340-500 Zero
+       Fuel Weight + Block Fuel limits, and no direct ACARS-to-EFB link.
+    3. Safety Fixes Implemented:
+       - Airlines added mandatory "Gross Error Check" comparing EFB TOW vs.
+         FMS/ACARS weight within +/- 2 tonnes.
+       - Airbus introduced Takeoff Monitoring / Weight Sanity alerts on newer
+         FMS/EFB software baselines.
+
+Team 4 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+--------------------------------------------------------------------------------
+KEY VOCABULARY LIGHTNING RECAP (SELF-CHECK)
+--------------------------------------------------------------------------------
+Tick the terms you can now explain out loud in simple English without looking:
+
+  [ ] Level 1 Finding (Immediate Hazard)  [ ] Level 2 Finding (30-Day CAP)
+  [ ] Past Modal Deduction (must/could/should/can't have + V3)
+  [ ] Deadman Valve / Absorbent Booms     [ ] Runway Guard Lights (Wig-Wags)
+  [ ] FOD (Foreign Object Debris)         [ ] MEL (Minimum Equipment List)
+  [ ] Specific Gravity (kg/L vs. lb/L)    [ ] Cross-Feed Valve / Fuel Imbalance
+  [ ] Center of Gravity (Aft CG Limit)    [ ] EFB (Electronic Flight Bag) / FLEX
+
+Quick 3-2-1 Reflection Before You Leave:
+  * 3 technical terms you used out loud today: _________________________________
+  * 2 past modal deductions you made: __________________________________________
+  * 1 safety lesson that stood out from Hour 2: ________________________________
+
+================================================================================
+ENAC GSEA — Département LH / LAN • Semester 3 Technical English (AT)
+================================================================================

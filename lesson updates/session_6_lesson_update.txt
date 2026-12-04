@@ -1,0 +1,519 @@
+================================================================================
+ENAC GSEA — SEMESTER 3 | TECHNICAL ENGLISH (AT) | MODULE 1 — SESSION 6
+Corrective Action Plans (CAP) & Aviation Case Studies
+(Runway Incursions, Weather & ATC Communication Breakdown)
+Student Handout, Interactive Games & Case Dossiers
+================================================================================
+
+--------------------------------------------------------------------------------
+INTRODUCTION: WHAT TODAY'S CLASS IS ABOUT
+--------------------------------------------------------------------------------
+Welcome to Session 6 of Technical English!
+
+Today's class runs in two connected parts:
+
+  * PART 1 (HOUR 1) — THE CORRECTIVE ACTION PLAN (CAP) & COMPLIANCE REVIEW:
+    When EASA or DGAC inspectors issue an audit finding, an airport cannot
+    just promise to fix it later. Under Regulation (EU) 139/2014
+    Part-ADR.OR.D.005, the operator must put immediate safety protections in
+    place (interim risk mitigations) and negotiate binding milestones. You
+    will review real airfield CAPs (runway rubber friction decay, corroded
+    blast fences, and fuel bund joints), practice formal commitment phrases,
+    and prepare for your Session 7 peer-teaching workshop.
+
+  * PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+    Working in 4 teams (2 pairs and 2 trios), each team investigates a
+    completely different real-world runway incursion, severe weather, or ATC
+    communication breakdown (Milan Linate 2001, Tenerife 1977, Air France 358,
+    or Aeroflot 593). You will read authentic weather/METARs, ground/ATC
+    transcripts, and CVR records, then present Facts, Root Causes, and Safety
+    Fixes to the class.
+
+What You Will Practice Today:
+  [ ] Classifying Level 1 (24–48h immediate hazard) vs. Level 2 (30-day CAP)
+      findings under EASA Part-ADR.OR.D.005.
+  [ ] Designing interim operational safeguards (NOTAMs, thrust/wind limits)
+      and verifiable engineering milestones.
+  [ ] Negotiating compliance deadlines using formal commitment phrases
+      (undertake to, in the interim, subject to concurrence, conditional upon).
+  [ ] Planning your Session 7 peer-teaching pod domain and roles.
+  [ ] Analyzing authentic runway, weather, and ATC/CVR dossiers in a 4-team
+      aviation case study workshop.
+
+
+################################################################################
+PART 1 (HOUR 1) — THE CORRECTIVE ACTION PLAN (CAP) & COMPLIANCE REVIEW
+################################################################################
+
+================================================================================
+ENERGY BOOSTER 1 — "INSPECTOR DESK SWAP" (RAPID COMPLIANCE PITCH)
+================================================================================
+Format: Pairs (Fast Role Swap — Spoken Only)
+
+Sit facing your partner. One person is the Airport Manager; the other is the
+DGAC/EASA Inspector.
+  * Round 1: Airport Manager gets this problem: "Runway 14L touchdown friction
+    dropped to mu = 0.31 (minimum is 0.34) due to rubber build-up."
+    Give a 2-sentence immediate protection plan (interim mitigation) before
+    night hydro-blasting can start. Inspector asks ONE tough verification
+    question ("How do we know pilots see the warning?").
+  * Round 2 (Swap Partners & Roles!): New Manager gets: "Holding Point P1
+    blast fence bolts are rusted through." Give a 2-sentence interim fix;
+    new Inspector challenges it!
+
+
+================================================================================
+STEP 1 (CORE) — OPENING BRIEFING & AIRSIDE CAP EXHIBITS
+================================================================================
+Format: Pairs — Spoken Spot-Check & Exhibit Review
+
+Part A — Key Regulatory Baseline & Entry Spot-Check
+Under Regulation (EU) No 139/2014 Part-ADR.OR.D.005:
+  * Level 1 Findings hazard aircraft operations immediately and require
+    action within 24–48 hours.
+  * Level 2 Findings represent systemic gaps requiring an agreed 30-day CAP.
+
+Discuss these 4 questions with your partner:
+  1. What is the critical operational difference between a Level 1 and Level 2
+     audit finding under EASA Part-ADR.OR.D.005?
+     Notes: ____________________________________________________________________
+  2. What is an "interim risk mitigation" and why must an operator enforce one
+     before permanent engineering works begin?
+     Notes: ____________________________________________________________________
+  3. What Continuous Friction Measuring Equipment (CFME) coefficient triggers
+     a mandatory finding for runway rubber contamination? (mu < _____)
+  4. What does "authority concurrence" mean in the EASA CAP process?
+     Notes: ____________________________________________________________________
+
+Part B — Three Airside Remediation Exhibits
+Review each exhibit with your partner and agree on the immediate risk and fix:
+  * Exhibit A (LFBO Fuel Depot — Tank Bund 03 | Level 2 — 2026-ADR-038):
+    Concrete secondary containment joint sealant degraded. Immediate fix:
+    daily visual checks + portable spill-booms pending elastomeric resealing.
+  * Exhibit B (Runway 14L Touchdown Zone 0–600m | Level 1 — 2026-ADR-041):
+    Friction decayed to mu = 0.31 (below 0.34 minimum). Immediate fix: NOTAM
+    restricting wet landings + factored distance margins until UHP
+    hydro-blasting restores mu >= 0.52.
+  * Exhibit C (Holding Point P1 — Taxiway Papa | Level 2 — 2026-ADR-042):
+    Blast fence base bolts severely corroded; 3 panels loose and FOD mesh
+    torn over 40 m. Immediate fix: temporary barriers within 48h, then
+    marine-grade epoxy anchors + nylon FOD netting within 30 days.
+
+
+================================================================================
+STEP 2 (CORE) — EASA PART-ADR.OR.D.005 CAP DOSSIER
+================================================================================
+Format: Small Groups — Document Scanning
+
++------------------------------------------------------------------------------+
+| CORRECTIVE ACTION PLAN (CAP) DOSSIER — LFBO OVERSIGHT                        |
+| Authority: DGAC / EASA Aerodrome Oversight (#FR.DSAC.2024-04)                |
+| Status: Provisional Concurrence Granted — Verification Pending               |
++------------------------------------------------------------------------------+
+
+FINDING 2026-ADR-041 (LEVEL 1 — Significant Safety Hazard)
+  * Standard: EASA CS-ADR-DSN.B.015 & Part-ADR.OPS.B.015
+  * Survey Data: CFME recorded average mu = 0.31 at 65 km/h (1.0 mm water).
+    Transverse grooves 85% blocked by vulcanized rubber.
+  * Interim Mitigation: Permanent NOTAM: "RWY 14L FIRST 600M BRAKING ACTION
+    POOR WHEN WET. TAILWIND LANDINGS PROHIBITED EXCEEDING 5 KT." (+15% wet
+    landing distance margin).
+  * Definitive Plan: 4 nights UHP hydro-blasting (2,200 bar) over 28,000 m2,
+    followed by 3 calibration CFME runs at 65 km/h and 95 km/h.
+  * Closure Condition: Physical verification of CFME mu >= 0.52 across all
+    three runs (Target: 28 October).
+
+FINDING 2026-ADR-042 (LEVEL 2 — Infrastructure Non-Compliance)
+  * Standard: EASA CS-ADR-DSN.D.260 & Part-ADR.OPS.B.070
+  * Defect Data: Holding Point P1 blast fence base bolts rusted; 3 panels
+    unseated; FOD netting torn over 40 metres.
+  * Interim Mitigation: Service road checkpoint Delta closed during widebody
+    departures; ATC instructs departing aircraft at P1 to use idle thrust
+    until aligned with centerline.
+  * Definitive Plan: Hot-dip galvanized Grade 316 stainless anchors (rated
+    150-kt jet exhaust / 45 kN pull-out), new curved panels, high-tension mesh.
+  * Closure Condition: Certified 45 kN pull-out torque test certificates and
+    photographic proof (Target: 30 November).
+
+
+================================================================================
+ENERGY BOOSTER 2 — "UPGRADE THE WEAK PROMISE" TEAM CHALLENGE
+================================================================================
+Format: Teams of 3–4 (Spoken Rewrite Game)
+
+Your team receives 4 weak, vague emails from a stressed airport manager.
+Rewrite each one OUT LOUD into a crisp, binding regulatory promise using:
+  [undertake to]  [in the interim]  [subject to concurrence]  [conditional upon]
+
+  1. Weak: "We will try to wash the rubber off the runway sometime next month."
+     Upgrade: __________________________________________________________________
+  2. Weak: "Pilots should probably be careful on Runway 14L when it rains."
+     Upgrade: __________________________________________________________________
+  3. Weak: "We think our 45-day fence schedule is okay, let us know."
+     Upgrade: __________________________________________________________________
+  4. Weak: "You can close Finding 041 once we tell you the truck finished."
+     Upgrade: __________________________________________________________________
+
+
+================================================================================
+STEP 3 (CORE) — LANGUAGE CLINIC: COMMITMENT PHRASES FOR NEGOTIATION
+================================================================================
+Format: Individual & Pairs — Language Practice
+
++-----------------------------------+------------------------------------------+
+| Commitment Phrase                 | Regulatory Meaning & Pattern             |
++-----------------------------------+------------------------------------------+
+| we formally undertake to          | Legally binding promise:                 |
+|                                   | undertake to + [base verb] within [time] |
++-----------------------------------+------------------------------------------+
+| in the interim, the operator shall| Immediate temporary safeguard:           |
+|                                   | In the interim, [subject] shall + [verb] |
++-----------------------------------+------------------------------------------+
+| subject to authority concurrence  | Depends on regulator approval:           |
+|                                   | Subject to your concurrence, we will...  |
++-----------------------------------+------------------------------------------+
+| conditional upon physical         | Closure depends on auditable proof:      |
+| verification                      | conditional upon verification of [test]  |
++-----------------------------------+------------------------------------------+
+| we respectfully submit that       | Polite, diplomatic pushback:             |
+|                                   | We respectfully submit that [clause]     |
++-----------------------------------+------------------------------------------+
+
+Practice Drills — Complete Each Sentence:
+  1. The operator _____________________ complete UHP rubber removal within
+     14 nights.  [formally undertakes to / respectfully submits that]
+  2. _____________________, ATC shall restrict all aircraft at P1 to idle
+     breakaway thrust.  [Subject to concurrence / In the interim]
+  3. The revised 45-day blast fence schedule is valid _____________________
+     from the state oversight directorate.  [subject to authority concurrence /
+     conditional upon]
+  4. Level 1 closure remains _____________________ on-site CFME calibration
+     runs confirming mu >= 0.52.  [conditional upon physical verification of /
+     in the interim]
+  5. _____________________ closing the entire runway is disproportionate given
+     our nighttime hydro-blasting capacity.  [We respectfully submit that /
+     In the interim]
+
+
+================================================================================
+STEP 4 (CORE) — NEGOTIATION ROLEPLAY & SESSION 7 WORKSHOP BRIEF
+================================================================================
+Format: Pairs (Negotiation) -> Small Groups (Session 7 Pod Planning)
+
+Part A — Operator vs. Inspector Negotiation Roleplay
+  * Role A (Aerodrome Safety & Compliance Manager): Present the CAP timeline,
+    defend why civil works need 30 days, and show interim NOTAMs keep flights
+    safe. Use: "We formally undertake to...", "In the interim...", "Subject to
+    your concurrence...", "We respectfully submit that..."
+  * Role B (DGAC / EASA Inspector): Challenge the Level 1 timeline, demand
+    CFME mu >= 0.52 traces and 45 kN torque certificates, and ask: "What
+    contingency procedure is in place if the hydro-blasting truck breaks down?"
+
+Peer Checklist:
+  [ ] Distinguished Level 1 (24–48h) vs. Level 2 (30-day CAP) accurately.
+  [ ] Used formal commitment phrases clearly and diplomatically.
+  [ ] Proposed auditable milestones and enforceable interim NOTAMs.
+
+Part B — Session 7 Flipped Peer-Teaching Workshop Brief
+In Session 7, your pod of 3–4 students leads a peer-teaching class on ONE
+domain below. Note your pod's domain and team roles now:
+  * Pod 1: Runway Surface Condition Reporting & GRF (CFME & SNOWTAMs)
+  * Pod 2: Apron Vehicle Safety & Pushback Telematics (GSE speed & logs)
+  * Pod 3: Wildlife Hazard Management & Habitat Auditing (grass & dispersal)
+  * Pod 4: Airfield Audit Non-Conformities & CAP Negotiation
+  Roles: [ ] Lead Facilitator  [ ] Activity Controller  [ ] Vocab Coach  [ ] Debriefer
+  Our Pod Topic & First Idea: __________________________________________________
+
+Rules to Reality (Unscripted Pair Wrap-Up):
+Explain to your partner: "Why can't an aerodrome operator simply promise to
+fix a finding next year?" Use at least 2 commitment phrases.
+
+
+################################################################################
+PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+RUNWAY INCURSIONS, WEATHER & ATC COMMUNICATION BREAKDOWN
+################################################################################
+
+--------------------------------------------------------------------------------
+WORKSHOP SETUP & BRIEFING GUIDE (4 TEAMS — 4 DISTINCT INCIDENTS)
+--------------------------------------------------------------------------------
+Class Organization: 10 students divided into 4 teams (2 pairs and 2 trios).
+Each team investigates ONE unique case study below. No two teams present the
+same incident.
+
+Workshop Flow:
+  * Stage 1 — Setup & Assignment: Receive your team dossier and review the
+    3-part briefing template.
+  * Stage 2 — Team Dossier Analysis & Prep: Read Documents A, B, and C
+    together, verify the operational details, and prepare your spoken briefing.
+  * Stage 3 — Team Briefings & Peer Q&A: Each team presents Facts, Root
+    Causes, and Safety Fixes and answers class questions.
+  * Stage 4 — Whole-Class Debrief: Compare common themes across all 4 cases.
+
+Peer Q&A Tracker (Jot down 1 question to ask another team during briefings):
+  * Team 1 (Milan Linate 2001):   ______________________________________________
+  * Team 2 (Tenerife 1977):       ______________________________________________
+  * Team 3 (Air France 358):      ______________________________________________
+  * Team 4 (Aeroflot 593):        ______________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 1: MILAN LINATE DISASTER
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 1                                                     |
+| Flight / Callsign: SAS 686 (MD-87) & Citation (D-IEVX) | Date: 8 Oct 2001    |
+| Aircraft: MD-87 (SE-DMA) & Cessna 525A (D-IEVX)        | Location: Milan LIML|
+| Core Theme: CAT III Fog (RVR 50–100 m), Unmapped "S4" Sign & Disabled Radars |
++------------------------------------------------------------------------------+
+
+TEAM 1 PRESENTATION PROMPT:
+Explain how low-visibility fog, confusing taxiway markings, disabled airfield
+safety barriers, and an unverified "S4" radio report combined to cause a
+runway collision on Runway 36R at Milan Linate.
+
+--- DOCUMENT A: WEATHER & AIRPORT INFRASTRUCTURE STATUS (LIML, 8 OCT 2001) ---
+MILAN LINATE AIRPORT (LIML) — LOW VISIBILITY PROCEDURES (CAT III)
+  * Weather (METAR 06:10 UTC):
+      Wind: Calm | Visibility: < 200 m (thick radiation fog)
+      Runway Visual Range (RVR): RWY 36R Touchdown 100 m / Midpoint 50 m /
+      Stop-end 100 m (far below normal visual taxiing sightlines!).
+  * Airfield Equipment & Signage Deficiencies (ANSV Audit Findings):
+    1. Ground Movement Radar (ASMI) had been INOPERATIVE for years due to
+       delayed upgrade installation.
+    2. Runway Incursion Stop-Bar lights at Taxiway R6 holding point were
+       DEACTIVATED (switched off to avoid false alarms).
+    3. Pavement markings on Taxiway R6 were faded; Taxiway "S4" sign existed
+       on the ground but was NOT shown on controller airport maps!
+
+--- DOCUMENT B: ATC RADIO TRANSCRIPT (GROUND 121.8 / TOWER 118.1 — UTC) -------
+  * 05:54 UTC [GND]: "D-IEVX, taxi north via Romeo 5, hold short of runway,
+    report at the stop bar." (Controller expects Cessna on R5 -> North Apron).
+  * 05:58 UTC [D-IEVX]: Crew misses R5 turn in dense fog and turns onto
+    Taxiway R6—which leads directly onto active Runway 36R!
+  * 06:05:18 UTC [D-IEVX -> GND]: "Delta Echo Victor X-ray is approaching
+    Sierra 4." (Controller does NOT know where "S4" is—never asks Cessna
+    to stop or clarify!).
+  * 06:08:20 UTC [D-IEVX]: Enters active Runway 36R without clearance.
+  * 06:09:20 UTC [TWR]: "Scandinavian 686, Runway 36R, cleared for takeoff."
+  * 06:10:18 UTC: SAS 686 (rotating at ~146 kt) collides with D-IEVX in fog
+    on RWY 36R, then impacts baggage hangar. 118 fatalities.
+
+--- DOCUMENT C: ANSV INVESTIGATION & SAFETY RECOMMENDATIONS --------------------
+  * Key ANSV Findings:
+    1. Non-Standard Readback & Unfamiliar Signage: Neither pilot nor
+       controller challenged the unfamiliar "S4" position report.
+    2. Missing Technical Barriers: Both ASMI ground radar and R6 stop-bars
+       were switched off during CAT III fog operations.
+    3. Safety Fixes Implemented:
+       - Mandatory Surface Movement Radar (SMR) and active stop-bars for
+         all CAT II/III low-visibility operations.
+       - Standardized ICAO taxiway naming and mandatory progressive taxi
+         instructions when visibility drops below RVR 400 m.
+
+Team 1 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 2: TENERIFE AIRPORT DISASTER
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 2                                                     |
+| Flight / Callsign: KLM 4805 & Pan Am 1736  | Date: 27 March 1977             |
+| Aircraft: Two Boeing 747s (PH-BUF / N736PA)| Location: Los Rodeos (GCXO)     |
+| Core Theme: Dense Fog, Stepped Radio Transmissions & Non-Standard Phrasing   |
++------------------------------------------------------------------------------+
+
+TEAM 2 PRESENTATION PROMPT:
+Explain how diversion congestion, dense fog, non-standard ATC phrasing, and
+a blocked ("stepped-on") radio transmission led KLM 4805 to begin takeoff
+while Pan Am 1736 was still taxiing on the same runway.
+
+--- DOCUMENT A: AIRPORT CONGESTION & WEATHER LOG (LOS RODEOS, GCXO) ----------
+TENERIFE NORTH — LOS RODEOS (GCXO) | SINGLE RUNWAY 12/30 (3,400 m)
+  * Diversion Congestion: Bomb threat at Las Palmas (GCLP) diverted 5+
+    widebody jets to small Los Rodeos airport. Main apron full; aircraft
+    parked on taxiways, forcing departing 747s to backtaxi down RWY 12/30!
+  * Weather Deterioration (16:50–17:06 UTC):
+      Low stratus cloud / dense fog swept across the airfield. Visibility
+      dropped rapidly below 300 m (neither tower nor crews could see each
+      other down the runway).
+  * Flight Crew Pressure:
+      KLM Captain was approaching strict Dutch duty-time limits and had just
+      taken on 55,000 litres of extra fuel at Tenerife, making the 747 heavy.
+
+--- DOCUMENT B: ATC & CVR TRANSCRIPT (TOWER 118.7 MHz — UTC TIMESTAMPS) --------
+  * 17:05:44 UTC [KLM 4805]: "KLM 4805 is now ready for takeoff and we are
+    waiting for our ATC clearance." (KLM is lined up at Runway 30 end).
+  * 17:05:53 UTC [TWR]: "KLM 8705 [sic], you are cleared to the Papa Beacon,
+    climb to and maintain FL090, right turn after takeoff..." (NOTE: This was
+    an AIRWAYS ROUTE clearance—NOT a takeoff clearance!).
+  * 17:06:09 UTC [KLM 4805]: Reads back route clearance and adds non-standard
+    words: "We are now at takeoff!" (Releases brakes and spools up engines!).
+  * 17:06:18 UTC [TWR]: "OK... standby for takeoff, I will call you."
+  * 17:06:19 UTC [PAN AM 1736] (AT EXACT SAME SECOND AS TOWER!):
+      "No, uh, we are still taxiing down the runway, the Clipper 1736!"
+      RESULT: Simultaneous transmissions created a 3-second loud squeal
+      (heterodyne) in the KLM cockpit—KLM crew heard neither Tower's
+      "standby" nor Pan Am's warning!
+
+--- DOCUMENT C: CVR EXCERPT & ICAO PHRASEOLOGY REFORMS ------------------------
+  * KLM CVR Excerpt (17:06:32 UTC — 12 Seconds Before Impact):
+      KLM FLIGHT ENGINEER: "Is he not clear then, that Pan American?"
+      KLM CAPTAIN (emphatically): "Oh, yes!" (Continues takeoff roll).
+      [17:06:50 UTC — KLM rotates over Pan Am at Exit C3/C4; 583 fatalities.]
+  * Permanent Global ICAO Reforms:
+    1. Strict Separation of Clearances: Words "TAKEOFF" and "CLEARED FOR
+       TAKEOFF" may ONLY be used when an aircraft is actually cleared to
+       depart. Route clearances use "DEPARTURE" ("ready for departure").
+    2. Mandatory Readback & Crew Resource Management (CRM): Any crew member
+       doubt requires an immediate abort/clarification; junior crew empowered
+       to challenge the Captain.
+
+Team 2 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 3: AIR FRANCE FLIGHT 358
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 3                                                     |
+| Flight / Callsign: Air France 358 (AFR358) | Date: 2 August 2005             |
+| Aircraft: Airbus A340-313 (F-GLZQ)         | Location: Toronto (CYYZ) 24L    |
+| Core Theme: Thunderstorm Microburst, Late Touchdown & Delayed Reversers      |
++------------------------------------------------------------------------------+
+
+TEAM 3 PRESENTATION PROMPT:
+Explain how a convective thunderstorm microburst affected Air France 358 on
+short final to Toronto Runway 24L, why touchdown occurred nearly halfway down
+a 9,000-ft runway, and why braking/reverse thrust could not stop the jet.
+
+--- DOCUMENT A: WEATHER & RUNWAY CONDITION REPORT (TORONTO PEARSON CYYZ) -------
+METAR / SPECI CYYZ 022000Z 29018G28KT 1500 +TSRA SQ BKN008CB 23/21 Q1010
+  * Active Convective Storm:
+      Severe thunderstorm (+TSRA) sitting directly over Runway 24L (9,000 ft
+      / 2,743 m long). Visibility degraded by torrential rain to < 1,500 m.
+  * Wind Shift (Microburst Signature):
+      On approach, crew initially faced a headwind. Below 300 ft AGL, storm
+      outflow shifted wind rapidly to a 10–15 knot TAILWIND + heavy downdraft.
+  * Runway Surface:
+      Flooded asphalt with standing water; poor braking action reported by
+      preceding traffic, with Etobicoke Creek ravine just 300 m past RWY end.
+
+--- DOCUMENT B: FLIGHT DATA & ATC TRANSCRIPT (CYYZ RWY 24L — UTC) --------------
+  * 19:58:10 UTC [TWR]: "Air France 358, Runway 24L, cleared to land, wind
+    300 at 20 gusting 30, heavy rain."
+  * 20:01:40 UTC [FDR]: Below 300 ft, aircraft encounters sudden tailwind
+    and increases airspeed; crew flares high over flooded runway.
+  * 20:02:00 UTC [FDR — TOUCHDOWN]:
+      Aircraft floats and touches down ~3,800 ft (1,160 m) PAST the threshold!
+      Only ~5,200 ft (1,580 m) of flooded runway remains ahead.
+  * 20:02:12.8 UTC [FDR]: Thrust reversers selected 12.8 seconds AFTER
+    touchdown (full reverse thrust not reached until 16.4 seconds!).
+  * 20:02:35 UTC [FDR]: Aircraft exits end of RWY 24L at ~80 knots into
+    Etobicoke Creek ravine and catches fire. All 309 occupants evacuate in
+    under 90 seconds (zero fatalities!).
+
+--- DOCUMENT C: TSB CANADA INVESTIGATION & SAFETY LESSONS ----------------------
+  * Key TSB Findings:
+    1. Unstable Approach / Go-Around Bias: Despite heavy rain losing visual
+       contact with runway end and tailwind shift in the flare, crew did not
+       initiate a go-around.
+    2. Delayed Deceleration: Delayed spoiler/reverser selection consumed over
+       2,000 ft of critical stopping distance on a contaminated surface.
+    3. Safety Fixes Implemented:
+       - Airlines reinforced strict "Touchdown Zone Limit" go-around rules
+         (if not on the ground by 3,000 ft / end of touchdown zone, GO AROUND).
+       - Enhanced convective weather approach bans and water-drainage audits.
+
+Team 3 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 4: AEROFLOT FLIGHT 593
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 4                                                     |
+| Flight / Callsign: Aeroflot 593 (AFL593) | Date: 23 March 1994               |
+| Aircraft: Airbus A310-304 (F-OGQS)       | Location: Near Mezhdurechensk   |
+| Core Theme: Sterile Cockpit Violation & Silent Autopilot Disconnection       |
++------------------------------------------------------------------------------+
+
+TEAM 4 PRESENTATION PROMPT:
+Explain how a sterile cockpit violation led to an unnoticed partial autopilot
+disconnection on an Airbus A310, why no loud alarm warned the pilots, and how
+confusing recovery actions ended in a high-speed spiral dive.
+
+--- DOCUMENT A: FLIGHT DISPATCH & AIRBUS A310 AUTOMATION DESIGN NOTE -----------
+AEROFLOT RUSSIAN INTERNATIONAL AIRLINES — MOSCOW (UUEE) TO HONG KONG (VHHH)
+  * Cruise Phase: Night flight at FL330 (33,000 ft), Autopilot 1 engaged.
+  * Airbus A310 Autopilot Design Feature:
+      Applying sustained manual force (> 12–15 kg / ~30 seconds) to the
+      control column overrides and DISCONNECTS ONLY the AILERON (roll) channel
+      of the autopilot, leaving PITCH and AUTOTHROTTLE engaged!
+  * Alerting Trap:
+      Because the disconnection was triggered by control-wheel force rather
+      than the disconnect pushbutton, NO aural ("cavalry charge") warning
+      sounded—only a small status change appeared on the Flight Mode
+      Annunciator (FMA).
+
+--- DOCUMENT B: FLIGHT DATA & CVR EXCERPT (UTC TIMESTAMPS) ---------------------
+  * 17:43 UTC [CVR]: Captain allows his 12-year-old daughter and 15-year-old
+    son to visit the cockpit and sit in the Captain's left seat while
+    autopilot is engaged (serious Sterile Cockpit / security violation).
+  * 17:54:15 UTC [FDR]: Son turns control column slightly left, then applies
+    continuous right pressure for > 30 seconds.
+  * 17:54:45 UTC [FDR]: Autopilot aileron channel silently disconnects! Aircraft
+    begins rolling slowly right past 15 deg -> 30 deg -> 45 deg bank!
+  * 17:55:02 UTC [CVR]:
+      SON: "Why is it turning?"
+      CAPT (from behind seat): "Is it turning by itself?"
+      FO:  "We're banking! 45 degrees!" (High G-load pins Captain back out of
+           the left seat; autopilot pitch channel pulls nose up to hold
+           altitude, bleeding airspeed into an aerodynamic stall!).
+  * 17:56:10 UTC: Aircraft enters steep spiral dive; crew recovers briefly at
+    low altitude but impacts terrain near Mezhdurechensk (75 fatalities).
+
+--- DOCUMENT C: MAK INVESTIGATION & AUTOMATION HUMAN FACTORS -------------------
+  * Key MAK Findings:
+    1. Sterile Cockpit & Flight Deck Discipline: Unauthorized occupants at
+       active flight controls created distraction and unintended control input.
+    2. Mode Awareness Gap: Neither pilot recognized that the roll channel had
+       reverted to manual control while pitch remained in autopilot.
+    3. Safety Fixes Implemented:
+       - Strict global cockpit access & sterile-cockpit enforcement rules.
+       - Enhanced pilot training on partial autopilot overrides, FMA mode
+         monitoring, and upset/spiral recovery.
+
+Team 4 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+--------------------------------------------------------------------------------
+KEY VOCABULARY LIGHTNING RECAP (SELF-CHECK)
+--------------------------------------------------------------------------------
+Tick the terms you can now explain out loud in simple English without looking:
+
+  [ ] Corrective Action Plan (CAP)        [ ] Interim Risk Mitigation / NOTAM
+  [ ] Authority Concurrence               [ ] CFME Friction Coefficient (mu)
+  [ ] Commitment Phrases (undertake to, in the interim, subject to concurrence,
+      conditional upon, we respectfully submit that)
+  [ ] Runway Visual Range (RVR / CAT III) [ ] Runway Incursion / Stop-Bar
+  [ ] Heterodyne (Stepped-On Radio)       [ ] Microburst / Touchdown Zone Limit
+  [ ] Sterile Cockpit / Mode Awareness    [ ] FMA (Flight Mode Annunciator)
+
+Quick 3-2-1 Reflection Before You Leave:
+  * 3 technical terms you used out loud today: _________________________________
+  * 2 formal commitment phrases you spoke: _____________________________________
+  * 1 communication or weather lesson from Hour 2: _____________________________
+
+================================================================================
+ENAC GSEA — Département LH / LAN • Semester 3 Technical English (AT)
+================================================================================

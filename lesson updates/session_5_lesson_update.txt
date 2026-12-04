@@ -1,0 +1,547 @@
+================================================================================
+ENAC GSEA — SEMESTER 3 | TECHNICAL ENGLISH (AT) | MODULE 1 — SESSION 5
+Multi-Source Incident Investigation & Aviation Case Studies
+(Maintenance Oversight, Automation & Systems Management)
+Student Handout, Interactive Games & Case Dossiers
+================================================================================
+
+--------------------------------------------------------------------------------
+INTRODUCTION: WHAT TODAY'S CLASS IS ABOUT
+--------------------------------------------------------------------------------
+Welcome to Session 5 of Technical English!
+
+Today's class runs in two connected parts:
+
+  * PART 1 (HOUR 1) — MULTI-SOURCE INCIDENT INVESTIGATION & ROOT CAUSE ANALYSIS:
+    When an airside incident happens, reports arrive in pieces: ATC radio
+    logs, weather observations (METAR/SPECI), maintenance logbooks (MEL), and
+    witness statements (MOR). You will piece together Occurrence BEA/EASA-2024-089
+    (Air France 182 at Toulouse-Blagnac), apply James Reason's Swiss Cheese
+    Model, use clear cause-and-effect connecting phrases, and deliver an
+    executive investigation debrief.
+
+  * PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+    Working in 4 teams (2 pairs and 2 trios), each team investigates a
+    completely different real-world maintenance, automation, or systems
+    incident (British Airways 5390, Qantas 32, Turkish Airlines 1951, or
+    Hapag-Lloyd 3378). You will inspect authentic maintenance logs, flight data,
+    ATC transcripts, and CVR records, then present Facts, Root Causes, and
+    Safety Fixes to the class.
+
+What You Will Practice Today:
+  [ ] Cross-referencing 4 operational sources (ATC, METAR/SPECI, Tech Log, MOR)
+      to build an unbroken incident timeline.
+  [ ] Separating background organizational flaws (latent conditions) from
+      frontline slips (active failures) using the Swiss Cheese Model.
+  [ ] Using cause-and-effect phrases (stemming from, triggered by, resulting in,
+      attributable to, consequently) accurately in speech.
+  [ ] Delivering a structured oral investigation debrief with safety fixes.
+  [ ] Analyzing authentic maintenance, ECAM/automation, and systems dossiers
+      in a 4-team aviation case study workshop.
+
+
+################################################################################
+PART 1 (HOUR 1) — MULTI-SOURCE INCIDENT INVESTIGATION & ROOT CAUSE ANALYSIS
+################################################################################
+
+================================================================================
+ENERGY BOOSTER 1 — EVIDENCE JIGSAW: "SPOT THE HIDDEN CONTRADICTION"
+================================================================================
+Format: 4-Student Table Relay (Speaking & Listening — No Showing Paper!)
+
+Before opening the full dossier in Step 2, sit in groups of 4. Each student
+takes ONE clue strip below and reads it aloud WITHOUT showing their paper:
+  * Student A (ATC Clue): "At 14:52, Tower cleared AF182 to land on RWY 14L,
+    warning of 34-knot gusts and standing water on the touchdown zone."
+  * Student B (Weather Clue): "SPECI at 14:50Z reports 4 mm standing water
+    covering 100% of RWY 14L — officially contaminated."
+  * Student C (Tech Log Clue): "Anti-Skid Valve #2 was deferred under MEL
+    32-42-01A. Dispatch is permitted ONLY on dry runways unless recalculated."
+  * Student D (Driver MOR Clue): "The pushback shear pin snapped at 14:24
+    because a catering truck crossed in front of us during turnaround rush."
+
+Team Mission (Spoken Only):
+  1. Put the 4 events in exact chronological order.
+  2. Name the ONE hidden contradiction between the Tech Log and the landing!
+
+
+================================================================================
+STEP 1 (CORE) — OPENING BASELINE & PHYSICAL INCIDENT EXHIBITS
+================================================================================
+Format: Pairs — Spoken Spot-Check & Photo Analysis
+
+Part A — Key Operational Baseline & Entry Spot-Check
+Under Regulation (EU) 376/2014, Mandatory Occurrence Reports (MORs) must be
+submitted within 72 hours. Towbar shear pins are sacrificial safety devices
+designed to break cleanly under abnormal loads to protect the nose gear strut.
+Standing water deeper than 3 mm over 25%+ of a runway classifies it as
+"contaminated" (EASA CS-ADR-DSN). James Reason's Swiss Cheese Model separates
+latent conditions (dormant organizational defects) from active failures
+(immediate frontline human slips).
+
+Discuss these 4 quick questions with your partner using the target starters:
+  1. Using "must be submitted within...", what is the statutory deadline under
+     Regulation (EU) 376/2014 for filing an MOR?
+     Notes: ____________________________________________________________________
+  2. Using "designed to break in order to protect...", explain the purpose of
+     a towbar shear pin.
+     Notes: ____________________________________________________________________
+  3. Using "exceeds" and "classified as contaminated", state the EASA
+     standing water threshold for asphalt runways.
+     Notes: ____________________________________________________________________
+  4. Using "whereas", contrast a latent condition with an active failure.
+     Notes: ____________________________________________________________________
+
+Part B — Physical Incident Evidence (Three Airside Exhibits)
+Review these three occurrence scenes with your partner and describe each one
+out loud using cause-and-effect words:
+  * Exhibit 01 (Stand 14 — Ramp Pushback Shear Pin Failure):
+    During pushback in heavy rain, the tug driver made an abrupt steering turn
+    while braking hard. The calibrated shear pin snapped as designed, stopping
+    the tug before structural nose gear damage occurred.
+  * Exhibit 02 (Runway 14L — Contaminated Runway Excursion into Turf):
+    During rollout on RWY 14L with 4 mm standing water, the right main gear
+    veered off the paved shoulder into waterlogged grass due to hydroplaning
+    and a deferred anti-skid defect.
+  * Exhibit 03 (Stand 22 — Engine Nacelle Strike by Ground Equipment):
+    A mobile belt loader rolled forward during 35-knot gusts and scraped a
+    40 cm gouge in a turbofan nacelle because the operator forgot wheel chocks
+    under turnaround time pressure.
+
+
+================================================================================
+STEP 2 (CORE) — MULTI-SOURCE INCIDENT DOSSIER (BEA/EASA-2024-089)
+================================================================================
+Format: Small Groups — Cross-Referencing Four Operational Sources
+
++------------------------------------------------------------------------------+
+| OCCURRENCE DOSSIER: BEA/EASA-2024-089                                        |
+| Toulouse-Blagnac (LFBO) — Pushback Failure & Runway Excursion Synthesis      |
++------------------------------------------------------------------------------+
+
+EXHIBIT A: ATC RADIO TRANSCRIPT (Ground 121.9 / Tower 118.1)
+  14:22:15 [AFR182]   - Blagnac Ground, Air France 182, Stand 14, request push
+                        and start, Information Echo.
+  14:22:20 [GND]      - Air France 182, pushback approved facing west, expect
+                        Runway 14L via Taxiway Bravo.
+  14:24:05 [AFR182]   - Ground, Air France 182, hold push! The towbar shear pin
+                        just snapped. Towbar is disconnected.
+  14:24:12 [GND]      - Air France 182, understood, hold position. Standby for
+                        airport operations inspection vehicle.
+  14:28:40 [TUG-LEAD] - Apron Operations, Tug 4, shear pin broke due to standing
+                        water slickness and sudden brake application.
+  14:52:10 [AFR182]   - Blagnac Tower, Air France 182, final approach RWY 14L.
+  14:52:18 [TWR]      - Air France 182, cleared to land RWY 14L, wind 190 at
+                        22 kt gusting 34. Caution standing water on touchdown.
+  14:53:02 [AFR182]   - Tower, Air France 182, we have veered right off the
+                        centerline onto the soft strip! Request emergency help!
+
+EXHIBIT B: WEATHER DECODE (METAR/SPECI LFBO)
+  METAR 1430Z: 19020G32KT 150V230 4500 +RA FEW008 BKN015 OVC030 14/13 Q1006
+  SPECI 1450Z: 20024G36KT 3000 +TSRA BKN006 OVC012CB 13/13 Q1004 WS ALL RWY
+               RWY 14L 4/5/5 100% STANDING WATER 4MM=
+  * Wind: 200 deg at 24 kt, gusting 36 kt (>20 kt crosswind on RWY 14L).
+  * Weather: Heavy thunderstorm (+TSRA), CB at 1,200 ft, windshear all runways.
+  * Runway: 100% standing water averaging 4 mm (hydroplaning threshold).
+
+EXHIBIT C: TECHNICAL MAINTENANCE LOG (A320-200 F-GTAZ)
+  * Item 01 (12 Oct): Right Main Gear Anti-Skid Valve #2 intermittent fault.
+    Deferred under MEL 32-42-01A (Category C: 10-day window; part on backorder).
+    Operational Constraint: Dispatch permitted on dry runways (+25% stopping
+    penalty); contaminated runway requires explicit crew recalculation.
+  * Item 02 (14 Oct 10:15): Tire #3 tread depth 2.1 mm (min limit 2.0 mm).
+    Signed off serviceable, but water channeling reduced by >60%.
+
+EXHIBIT D: MANDATORY OCCURRENCE REPORTS (MOR STATEMENTS)
+  * Captain (AFR182): "Upon selecting reverse thrust, aircraft developed an
+    uncontrollable right yaw. Right brake pedal gave zero deceleration. We
+    drifted onto the grass shoulder at ~35 knots."
+  * Pushback Driver (Stand 14): "Severe 20-minute turnaround delay pressure.
+    Ground frequency jammed. A catering truck crossed in front of us; I hit
+    emergency brakes and the shear pin snapped."
+  * Lead Line Technician: "Replacement anti-skid valve requested 3 days ago,
+    but central logistics delayed shipment. Aircraft cleared under schedule
+    pressure despite deteriorating forecast."
+
+
+================================================================================
+ENERGY BOOSTER 2 — DOMINO CAUSE-AND-EFFECT RELAY
+================================================================================
+Format: Pairs (Fast Spoken Chain — No Writing)
+
+Connect these 4 scrambled clues into ONE smooth spoken story using at least
+three connecting words (stemming from, triggered by, resulting in,
+attributable to, consequently):
+  [A] Logistics delayed the anti-skid valve for 3 days.
+  [B] Heavy rain left 4 mm of standing water on Runway 14L.
+  [C] The aircraft hydroplaned and veered onto the grass shoulder.
+  [D] Right-side braking failed during landing rollout.
+
+
+================================================================================
+STEP 3 (CORE) — CAUSE-AND-EFFECT CLINIC & SWISS CHEESE MATRIX
+================================================================================
+Format: Individual & Pairs
+
+Part A — Cause-and-Effect Language Clinic
++--------------------+-----------------------------+---------------------------+
+| Phrase             | Plain Meaning / Use         | Example                   |
++--------------------+-----------------------------+---------------------------+
+| stemming from      | Points back to background   | Control loss was a risk   |
+|                    | organizational origins      | stemming from delays.     |
++--------------------+-----------------------------+---------------------------+
+| triggered by       | Names the immediate spark   | The pin fracture was      |
+|                    | or frontline action         | triggered by hard braking.|
++--------------------+-----------------------------+---------------------------+
+| resulting in       | Connects to the physical    | Standing water caused     |
+| (+ noun / -ing)    | outcome or consequence      | skidding, resulting in... |
++--------------------+-----------------------------+---------------------------+
+| attributable to    | Assigns main operational    | The mix-up was            |
+|                    | cause or responsibility     | attributable to radio jam.|
++--------------------+-----------------------------+---------------------------+
+| consequently       | Introduces the logical      | Water reached 4 mm;       |
+|                    | operational effect          | consequently, RWY closed. |
++--------------------+-----------------------------+---------------------------+
+
+Practice Drills — Choose the Best Connector for Each Sentence:
+  1. The towbar shear pin fracture was _________________ the tug driver's sudden
+     application of emergency brakes.  [triggered by / stemming from / consequently]
+  2. Operating with a deferred anti-skid valve was a latent risk _______________
+     logistics delays.  [attributable to / resulting in / stemming from]
+  3. The aircraft hydroplaned at 85 knots, _________________ a veer onto the
+     grass shoulder.  [resulting in / triggered by / stemming from]
+  4. The apron vehicle crossing was _________________ ground frequency
+     congestion.  [consequently / attributable to / resulting in]
+  5. Standing water reached 4 mm; _________________, the operator suspended
+     operations on Runway 14L.  [stemming from / consequently / triggered by]
+
+Part B — Swiss Cheese Model Root Cause Matrix (Fill in 1 Key Point per Layer)
+  * Layer 1 — Latent Organizational Failures (Management / Logistics / MEL):
+    ____________________________________________________________________________
+  * Layer 2 — Local Working Conditions (Weather / Radio / Apron Congestion):
+    ____________________________________________________________________________
+  * Layer 3 — Active Failures & Unsafe Acts (Frontline Decisions / Slips):
+    ____________________________________________________________________________
+  * Layer 4 — Defenses & Mitigations (What Held vs. What Failed):
+    ____________________________________________________________________________
+
+
+================================================================================
+STEP 4 (CORE) — EXECUTIVE INVESTIGATION DEBRIEF & SAFETY CHECK
+================================================================================
+Format: Pairs or Small Groups — Spoken Briefing
+
+Deliver a crisp spoken debriefing to the Airport Safety Directorate:
+  1. Occurrence Overview: Date, location, aircraft, and event sequence.
+  2. Causal Analysis: Link latent failures to active triggers with connectors.
+  3. Regulatory Compliance: Cite Regulation (EU) 376/2014 & (EU) 139/2014.
+  4. Preventive Safety Fixes: Propose 2 concrete operational recommendations.
+
+Peer Listening Checklist:
+  [ ] Clearly separated latent organizational conditions from active slips.
+  [ ] Used cause-and-effect connectors accurately.
+  [ ] Cited Regulation (EU) 376/2014 (72h MOR) and (EU) 139/2014.
+  [ ] Proposed 2 practical safety fixes instead of blaming frontline staff.
+
+Rules to Reality (Unscripted Pair Wrap-Up):
+Without looking at your notes, explain to your partner: "Why did AF182 end up
+on the grass?" Use at least 2 cause-and-effect connectors and 1 latent failure.
+
+
+################################################################################
+PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+MAINTENANCE OVERSIGHT, AUTOMATION & SYSTEMS MANAGEMENT
+################################################################################
+
+--------------------------------------------------------------------------------
+WORKSHOP SETUP & BRIEFING GUIDE (4 TEAMS — 4 DISTINCT INCIDENTS)
+--------------------------------------------------------------------------------
+Class Organization: 10 students divided into 4 teams (2 pairs and 2 trios).
+Each team investigates ONE unique case study below. No two teams present the
+same incident.
+
+Workshop Flow:
+  * Stage 1 — Setup & Assignment: Receive your team dossier and review the
+    3-part briefing template.
+  * Stage 2 — Team Dossier Analysis & Prep: Read Documents A, B, and C
+    together, check the technical numbers, and prepare your spoken briefing.
+  * Stage 3 — Team Briefings & Peer Q&A: Each team presents Facts, Root
+    Causes, and Safety Fixes and answers class questions.
+  * Stage 4 — Whole-Class Debrief: Compare common themes across all 4 cases.
+
+Peer Q&A Tracker (Jot down 1 question to ask another team during briefings):
+  * Team 1 (British Airways 5390): _____________________________________________
+  * Team 2 (Qantas 32):            _____________________________________________
+  * Team 3 (Turkish Airlines 1951):_____________________________________________
+  * Team 4 (Hapag-Lloyd 3378):     _____________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 1: BRITISH AIRWAYS FLIGHT 5390
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 1                                                     |
+| Flight / Callsign: British Airways 5390 (BAW5390) | Date: 10 June 1990       |
+| Aircraft: BAC 1-11-528FL (G-BJRT)                 | Location: FL173 -> EGHI  |
+| Core Theme: Night-Shift Windscreen Bolts (A211-7D vs. 8D) & Decompression   |
++------------------------------------------------------------------------------+
+
+TEAM 1 PRESENTATION PROMPT:
+Explain how a routine overnight windscreen replacement led to explosive
+decompression at 17,300 ft, why the shift maintenance manager chose the wrong
+bolts, and what human factors and stores safeguards were changed afterward.
+
+--- DOCUMENT A: MAINTENANCE LOG & PARTS STORES EXTRACT (BIRMINGHAM, NIGHT) ---
+BRITISH AIRWAYS LINE MAINTENANCE — G-BJRT | 9–10 JUNE 1990 (02:00–05:00 LOCAL)
+  * Work Order: Replace cracked No. 1 left-hand cockpit windscreen.
+  * Required Hardware per Illustrated Parts Catalogue (IPC):
+      84 x A211-8D bolts (Length: 0.7 in | Thread Diameter: 0.164 in / #8).
+  * Actual Hardware Installed by Shift Maintenance Manager:
+      84 x A211-7D bolts (Length: 0.6 in | Diameter: 0.138 in — 0.026 in
+      NARROWER than specified!).
+  * How the Error Happened:
+      Manager removed old bolts (actually non-standard 7D fitted previously)
+      and walked to unlit stores carousel to match bolts visually by eye
+      instead of checking the Aircraft Maintenance Manual (AMM) part number.
+      Stores label was ignored; torque wrench clicked only because nuts
+      bottomed out on unthreaded shank, giving a false sense of tightness.
+
+--- DOCUMENT B: FLIGHT DATA & ATC RADIO TRANSCRIPT (UTC TIMESTAMPS) ------------
+ROUTE: BIRMINGHAM (EGBB) TO MALAGA (LEMG) | 81 PASSENGERS, 6 CREW
+  * 07:20 UTC (Climb): Aircraft passes Flight Level 173 (17,300 ft). Cabin
+    differential pressure reaches ~6.5 psi.
+  * 07:33:14 UTC [FDR]: Left cockpit windscreen blows completely outward!
+    Explosive decompression; Captain is pulled halfway out of cockpit window
+    frame, legs pinned over control yoke (disengaging autopilot).
+  * 07:33:45 UTC [BAW5390 -> London Control]:
+      "Mayday, Mayday, Speedbird 5390! Windscreen blown out! Descending
+       rapidly to Flight Level 110, request immediate diversion!"
+  * 07:36:10 UTC [ATC]: "Speedbird 5390, cleared FL110, turn heading 180 for
+    Southampton (EGHI). Runway 02 available, 2,000 metres."
+  * 07:55 UTC: First Officer completes overweight single-pilot landing at
+    Southampton with cabin crew holding Captain's ankles inside cockpit.
+
+--- DOCUMENT C: CVR / AAIB HUMAN FACTORS FINDINGS ----------------------------
+  * Key AAIB Investigation Findings:
+    1. Poor Lighting & Vision: Shift manager did not wear his prescription
+       glasses and worked under dim hangar lighting without a torch.
+    2. Visual Matching Culture: Selecting parts by physical comparison ("looks
+       the same") instead of strict part-number verification in the AMM/IPC.
+    3. Lack of Independent Inspection: Manager performed and signed off his own
+       work on a critical pressurized structural component during a busy night
+       shift (4.5-hour window).
+    4. Outcome: All 87 aboard survived (Captain suffered frostbite and arm
+       fractures). AAIB mandated dual-sign-off on pressure-boundary tasks.
+
+Team 1 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 2: QANTAS FLIGHT 32
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 2                                                     |
+| Flight / Callsign: Qantas 32 (QFA32)   | Date: 4 November 2010               |
+| Aircraft: Airbus A380-842 (VH-OQA)     | Location: Over Batam -> Singapore   |
+| Core Theme: Uncontained Trent 900 Failure & ECAM Alert Saturation            |
++------------------------------------------------------------------------------+
+
+TEAM 2 PRESENTATION PROMPT:
+Explain the manufacturing defect that caused an uncontained Engine #2 failure,
+how shrapnel damaged multiple aircraft systems, and how 5 pilots managed over
+50 ECAM alerts and an overweight emergency landing at Singapore.
+
+--- DOCUMENT A: ENGINE MANUFACTURING & SAFETY DEFECT SUMMARY (ATSB) ----------
+ROLLS-ROYCE TRENT 972-84 (ENGINE #2 — LEFT INBOARD)
+  * Root Manufacturing Defect:
+      A stub pipe feeding oil to the High/Intermediate Pressure (HP/IP)
+      turbine bearing structure was counter-bored off-center during machining,
+      leaving wall thickness on one side far thinner than specified.
+  * Failure Sequence:
+      Fatigue crack opened in the thin wall -> pressurized oil leaked into
+      the hot HP/IP buffer space -> internal oil fire heated the IP turbine
+      disc -> disc burst at high RPM, ejecting high-energy shrapnel through
+      the nacelle and left wing!
+
+--- DOCUMENT B: SYSTEMS DAMAGE & ECAM ALERT LOG (UTC TIMESTAMPS) -------------
+ROUTE: SINGAPORE (WSSS) TO SYDNEY (YSSY) | 440 PASSENGERS, 29 CREW
+  * 02:01:12 UTC (Climbing through FL070 over Batam Island):
+      Two loud bangs. Uncontained failure of Engine #2. Shrapnel severs:
+      - Left Wing Front & Rear Spars (structural damage)
+      - Green Hydraulic System (total fluid loss) & Yellow partial loss
+      - Left Wing Fuel Tanks (active fuel leak + unusable transfer)
+      - Aileron / Spoiler / Flap actuators & anti-skid braking channels
+      - Engine #1 & #4 FADEC data cables (Engine #1 stuck at climb thrust!)
+  * 02:01–02:55 UTC (Cockpit ECAM Flood):
+      54+ sequential ECAM failure messages appear on cockpit displays.
+      Crew enters holding pattern east of Singapore to work through ECAM
+      checklists systematically (took 50 minutes!).
+  * 03:46 UTC: Aircraft lands at Singapore Runway 20C at ~432 tonnes (above
+    normal max landing weight, with 140-metre stopping margin remaining).
+
+--- DOCUMENT C: CREW RESOURCE MANAGEMENT (CRM) & SAFETY LESSONS --------------
+  * Flight Deck Composition:
+      5 experienced pilots onboard (Captain, FO, SO, plus Check Captain and
+      Supervising Check Captain conducting a line check).
+  * Workload Strategy:
+      1. Captain flew manually ("fly the airplane first") while FO and Check
+         Captains divided ECAM checklists and landing-distance calculations.
+      2. Landing Distance Performance Application (LDPA) initially refused to
+         compute because too many simultaneous failures existed—crew removed
+         minor items to obtain a safe stopping margin.
+      3. Post-Landing Challenge: Engine #1 could not be shut down normally
+         because shrapnel severed control wiring; RFFS sprayed foam for 2.5
+         hours until fuel starved. All 469 people evacuated safely.
+
+Team 2 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 3: TURKISH AIRLINES FLIGHT 1951
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 3                                                     |
+| Flight / Callsign: Turkish 1951 (THY1951) | Date: 25 February 2009           |
+| Aircraft: Boeing 737-800 (TC-JGE)         | Location: Amsterdam (EHAM) 18R   |
+| Core Theme: Faulty Radio Altimeter (-8 ft) & Autothrottle Retard Mode        |
++------------------------------------------------------------------------------+
+
+TEAM 3 PRESENTATION PROMPT:
+Explain how a single malfunctioning radio altimeter tricked the autothrottle
+into reducing thrust to idle at 1,950 ft on approach to Schiphol, and why the
+three-pilot crew did not catch the airspeed decay until stall warning sounded.
+
+--- DOCUMENT A: TECHNICAL LOG & PRIOR DEFECT HISTORY (23–25 FEB 2009) --------
+BOEING 737-800 (TC-JGE) — RADIO ALTIMETER SYSTEM (RA 1 LEFT / RA 2 RIGHT)
+  * Prior Technical Log Entries (Unresolved Root Cause):
+      On two previous flights, Left Radio Altimeter (RA 1) intermittently
+      dropped to "-8 feet" during cruise/approach, triggering false GPWS
+      "LANDING GEAR" alerts. Maintenance reset system / swapped transceiver
+      without isolating intermittent antenna/coaxial wiring fault.
+  * System Architecture Trap:
+      On Boeing 737-800, Left Radio Altimeter (RA 1) feeds the Autothrottle
+      (A/T) computer directly—even when Autopilot B (Right) is flying!
+      At RA < 27 ft, Autothrottle automatically enters "RETARD FLARE" mode
+      and pulls both thrust levers back to IDLE for touchdown.
+
+--- DOCUMENT B: FLIGHT DATA & ATC TRANSCRIPT (APPROACH RWY 18R, EHAM) --------
+  * 09:24:02 UTC (1,950 ft AGL, ILS RWY 18R):
+      RA 1 suddenly jumps from 1,950 ft to "-8 ft".
+      Autothrottle commands "RETARD" -> throttles move to IDLE.
+      FMA (Flight Mode Annunciator) changes to "RETARD", then "ARM".
+      Autopilot B pitches nose UP to hold the ILS glideslope without engine
+      thrust -> airspeed begins decaying rapidly from 144 kt!
+  * 09:25:12 UTC [TWR]: "Turkish 1951, wind 210 degrees 10 knots, Runway 18R,
+    cleared to land."
+  * 09:25:25 UTC [FDR]: Airspeed drops below 100 kt (target Vref was 144 kt);
+    pitch rises to +10 deg nose-up.
+  * 09:25:31 UTC [FDR]: Stick shaker stall warning activates at 460 ft AGL,
+    airspeed 83 kt. Aircraft impacts plowed field 1.5 km short of RWY 18R.
+
+--- DOCUMENT C: CVR EXCERPT & DUTCH SAFETY BOARD (OVV) FINDINGS --------------
+  * CVR Excerpt (High Cockpit Workload — Line Training Flight):
+      [09:24:15] FO (under training) notes: "Radio altimeter..." (no follow-up).
+      [09:24:40] Safety Pilot (jumpseat) and Captain busy completing Landing
+                 Checklist late due to high-speed ATC vectoring on short final.
+      [09:25:32] Stick shaker rattles!
+      CAPT: "I have!" (pushes throttles forward, but releases momentarily,
+            allowing A/T in ARM mode to pull throttles back to idle for 9 sec
+            before crew overrides to full thrust—too late to recover altitude).
+  * OVV Safety Fixes:
+      Boeing issued Fleet Bulletin & software update requiring dual RA-1 / RA-2
+      cross-comparison before A/T RETARD flare engagement.
+
+Team 3 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 4: HAPAG-LLOYD FLIGHT 3378
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 4                                                     |
+| Flight / Callsign: Hapag-Lloyd 3378 (HLF3378) | Date: 12 July 2000           |
+| Aircraft: Airbus A310-304 (D-AHLB)            | Location: Vienna (LOWW) RWY 34|
+| Core Theme: Gear Retraction Failure, FMS Fuel Miscalculation & Glide         |
++------------------------------------------------------------------------------+
+
+TEAM 4 PRESENTATION PROMPT:
+Explain why the crew continued flying toward Germany with the landing gear
+stuck down, why the Flight Management System (FMS) gave an overly optimistic
+fuel prediction, and how the flight ended in a dual-engine flameout near Vienna.
+
+--- DOCUMENT A: MAINTENANCE LOG & DEPARTURE DEFECT (CHANIA, GREECE) ----------
+AIRBUS A310-304 (D-AHLB) | ROUTE: CHANIA (LGSA) TO HANOVER (EDDV) | 142 PAX
+  * Departure Take-off (09:59 UTC):
+      Immediately after liftoff, Main Landing Gear doors failed to close and
+      gear remained extended ("GEAR NOT UPLOCKED" ECAM warning).
+  * Mechanical Root Cause (Found Post-Crash):
+      A locknut on a main gear hydraulic actuator linkage had backed off
+      because a locking washer tab was not properly bent during prior work.
+  * QRH Checklist Violation:
+      Airbus A310 Abnormal Checklist for "L/G NOT UPLOCKED" required crew to
+      check fuel penalty (gear down increases drag & fuel burn by ~50–60%!)
+      and seriously consider diverting to the nearest suitable airport.
+
+--- DOCUMENT B: FMS FUEL PREDICTION VS. ACTUAL FUEL BURN (UTC) ---------------
+  * Crew Decision (10:15 UTC):
+      Captain chose NOT to divert to Athens (closer) or return to Chania,
+      intending to reach Munich (EDDM) or Hanover with gear extended at FL200.
+  * The FMS Software Trap:
+      The Airbus A310 Flight Management System (FMS) computed remaining fuel at
+      destination using CLEAN aircraft drag tables—it did NOT automatically
+      factor in the massive aerodynamic drag of extended landing gear!
+  * Fuel State Progression:
+      10:30 UTC: FMS predicts 3.2 t remaining at Munich -> Crew feels safe.
+      11:55 UTC: Actual fuel gauges drop far faster than FMS prediction!
+      12:08 UTC: Low fuel warnings activate; crew diverts to Vienna (LOWW).
+      12:26 UTC: Right engine flames out (fuel exhaustion) 12 NM from LOWW.
+      12:30 UTC: Left engine flames out; aircraft glides to RWY 34 threshold.
+
+--- DOCUMENT C: ATC TRANSCRIPT & AUSTRIAN INVESTIGATION FINDINGS ---------------
+  * 12:22 UTC [HLF3378 -> Vienna Approach]:
+      "Wien Radar, Hapag-Lloyd 3378, requesting direct Runway 34, priority
+       landing, we have low fuel." (Crew did NOT declare MAYDAY until 12:26!).
+  * 12:27 UTC [HLF3378]:
+      "Mayday, Mayday, Hapag-Lloyd 3378, one engine out, low fuel!"
+  * 12:34 UTC: Aircraft touches down 660 m short of RWY 34, wingtip strikes
+    approach lights and ground; slides onto runway intact. 26 minor injuries,
+    zero fatalities.
+  * Key Investigation Findings:
+    1. Automation Bias: Captain trusted FMS fuel predictions over raw fuel-flow
+       and fuel-quantity gauges.
+    2. Delayed Emergency Declaration: Crew waited until engine flameout to
+       declare MAYDAY, losing priority vectoring earlier.
+
+Team 4 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+--------------------------------------------------------------------------------
+KEY VOCABULARY LIGHTNING RECAP (SELF-CHECK)
+--------------------------------------------------------------------------------
+Tick the terms you can now explain out loud in simple English without looking:
+
+  [ ] Mandatory Occurrence Report (MOR — 72h under EU 376/2014)
+  [ ] Towbar Shear Pin (Sacrificial Safety Device)
+  [ ] Contaminated Runway (> 3 mm standing water)
+  [ ] Swiss Cheese Model (Latent Conditions vs. Active Failures)
+  [ ] Cause-and-Effect Phrases (stemming from, triggered by, resulting in,
+      attributable to, consequently)
+  [ ] Uncontained Engine Failure           [ ] ECAM Alert Saturation
+  [ ] Radio Altimeter / A/T Retard Mode    [ ] Automation Bias / FMS Fuel Trap
+
+Quick 3-2-1 Reflection Before You Leave:
+  * 3 technical terms you used out loud today: _________________________________
+  * 2 cause-and-effect sentences you spoke: ____________________________________
+  * 1 system or maintenance lesson from Hour 2: ________________________________
+
+================================================================================
+ENAC GSEA — Département LH / LAN • Semester 3 Technical English (AT)
+================================================================================

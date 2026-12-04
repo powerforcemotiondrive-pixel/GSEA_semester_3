@@ -1,7 +1,8 @@
 ================================================================================
 ENAC GSEA — SEMESTER 3 | TECHNICAL ENGLISH (AT) | MODULE 1 — SESSION 3
-Special Requests & Runway Safety Cases
-Student Handout, Interactive Games & Activity Guide
+Special Requests, Runway Safety Cases & Aviation Case Studies
+(Runway Construction, RESA, Closed Runways & Approach Alignment)
+Student Handout, Interactive Games & Case Dossiers
 ================================================================================
 
 --------------------------------------------------------------------------------
@@ -30,7 +31,13 @@ What You Will Practice Today:
       (EASA/ADR-EXEMP/2024-009).
   [ ] Delivering a confident spoken briefing to airline pilots and answering
       surprise operational questions.
+  [ ] Analyzing authentic NOTAMs, runway/RESA charts, ATC transcripts, and CVR
+      records in a 4-team aviation case study workshop.
 
+
+################################################################################
+PART 1 (HOUR 1) — SPECIAL REQUESTS & RUNWAY SAFETY CASES
+################################################################################
 
 ================================================================================
 ENERGY BOOSTER 1 — STAND-UP VOTE: "CLOSE IT OR FIX IT?"
@@ -331,6 +338,275 @@ Send one person from your pair to write APPROVED or REJECTED on the board and
 give a crisp 2-sentence defence of your decision using at least ONE connecting
 word (provided that, due to, in order to, in lieu of, or unless).
 
+
+################################################################################
+PART 2 (HOUR 2) — AVIATION CASE STUDY WORKSHOP:
+RUNWAY CONSTRUCTION, RESA, CLOSED RUNWAYS & APPROACH ALIGNMENT
+################################################################################
+
+--------------------------------------------------------------------------------
+WORKSHOP SETUP & BRIEFING GUIDE (4 TEAMS — 4 DISTINCT INCIDENTS)
+--------------------------------------------------------------------------------
+Class Organization: 10 students divided into 4 teams (2 pairs and 2 trios).
+Each team investigates ONE unique case study below. No two teams present the
+same incident.
+
+Workshop Flow:
+  * Stage 1 — Setup & Assignment: Receive your team dossier and review the
+    3-part briefing template below.
+  * Stage 2 — Team Dossier Analysis & Prep: Read Documents A, B, and C
+    together, check the operational details, and prepare your spoken briefing.
+  * Stage 3 — Team Briefings & Peer Q&A: Each team delivers a clear spoken
+    briefing (Facts, Root Causes, Safety Fixes) and answers class questions.
+  * Stage 4 — Whole-Class Debrief: Compare common themes across all 4 cases.
+
+Shared Briefing Structure (Use for Every Team Presentation):
+  1. KEY FACTS: Flight, aircraft, date, location, and what happened.
+  2. ROOT CAUSES: Infrastructure, NOTAM, weather, or cockpit errors (use
+     connecting words: provided that, due to, in order to, in lieu of, unless).
+  3. SAFETY FIXES: What concrete changes prevent this from happening again?
+
+Peer Q&A Tracker (Jot down 1 question to ask another team during briefings):
+  * Team 1 (Singapore Airlines 006): ___________________________________________
+  * Team 2 (Comair 5191):            ___________________________________________
+  * Team 3 (Southwest 1248):         ___________________________________________
+  * Team 4 (Air Canada 759):         ___________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 1: SINGAPORE AIRLINES FLIGHT 006
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 1                                                     |
+| Flight / Callsign: Singapore 006 (SIA006) | Date: 31 October 2000            |
+| Aircraft: Boeing 747-412 (9V-SPK)         | Location: Taipei (RCTP) RWY 05R  |
+| Core Theme: Typhoon Visibility, Closed Runway Works & Wrong-Runway Takeoff   |
++------------------------------------------------------------------------------+
+
+TEAM 1 PRESENTATION PROMPT:
+Explain how a typhoon, active runway construction, missing taxiway closure
+signs, and cockpit navigation clues combined to cause a Boeing 747 to take off
+on a closed runway (05R) instead of the active parallel runway (05L).
+
+--- DOCUMENT A: WEATHER, NOTAM & AIRPORT CONSTRUCTION LOG (RCTP) ---------------
+TAIPEI CHIANG KAI-SHEK AIRPORT (RCTP) — 31 OCTOBER 2000
+  * Weather (METAR 15:00 UTC — Typhoon Xangsane):
+      Wind: 020 deg at 28 kt, gusting 50 kt | Visibility: 500 m in heavy rain
+      RVR Runway 05L: 450 m (gusts and driving rain obscuring taxiway signs).
+  * Active NOTAM A0606/00 (Runway Closure):
+      Runway 05R CLOSED for drainage & pavement construction (13 Sep – 22 Nov).
+      Concrete Jersey barriers, two excavators, and steel plates parked on
+      RWY 05R ~1,200 m down from the threshold.
+  * Airfield Signage & Lighting Gaps (ASC Audit):
+      Runway 05R centerline and edge lights were OFF, but green taxiway
+      centerline lights led straight onto RWY 05R (with no physical barrier
+      or lighted "X" closure marker blocking the entry taxiway N1!).
+
+--- DOCUMENT B: ATC RADIO TRANSCRIPT & FDR DATA (UTC TIMESTAMPS) ---------------
+  * 15:12 UTC [TWR]: "Singapore 006, taxi via Sierra-Sierra, hold short of
+    Runway 05L." (Aircraft taxis in heavy rain; N1 connects to 05R, then 05L).
+  * 15:15:22 UTC [SIA006]: Crew turns onto closed Runway 05R at Taxiway N1,
+    mistaking it for Runway 05L (only 215 m short of 05L!).
+  * 15:16:00 UTC [TWR]: "Singapore 006, Runway 05L, cleared for takeoff, wind
+    020 at 36 knots." (Airport had no Surface Movement Radar!).
+  * 15:17:04 UTC [FDR]: Brakes released on closed RWY 05R.
+  * 15:17:36 UTC [FDR]: At ~131 knots, 747 strikes concrete barriers and two
+    excavators on RWY 05R; fuselage splits and catches fire (83 fatalities,
+    96 survivors).
+
+--- DOCUMENT C: CVR EXCERPT & ASC TAIWAN SAFETY RECOMMENDATIONS ----------------
+  * CVR Excerpt (Lined Up on Closed RWY 05R — 15:16:40 UTC):
+      PARAVISUAL DISPLAY (PVD) / ILS: Both cockpit PVD & ILS localizer showed
+      the aircraft was OFFSET to the right of Runway 05L centerline—crew did
+      not cross-check or reject the lineup!
+      CAPT (just before impact): "Something is on the runway!"
+  * Permanent Safety Fixes (ASC Taiwan):
+    1. Mandatory physical barriers and lighted "X" markers at all taxiway
+       entrances leading to closed construction runways.
+    2. Installation of Surface Movement Radar (ASDE-X) and Runway Status Lights
+       (RWSL) at major hubs.
+
+Team 1 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 2: COMAIR FLIGHT 5191
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 2                                                     |
+| Flight / Callsign: Comair 5191 (COM5191) | Date: 27 August 2006              |
+| Aircraft: Bombardier CRJ-100 (N431CA)    | Location: Lexington (KLEX) RWY 26 |
+| Core Theme: Overnight Construction Repaving, Outdated Chart & Short Runway   |
++------------------------------------------------------------------------------+
+
+TEAM 2 PRESENTATION PROMPT:
+Explain how recent runway/taxiway construction repaving, an outdated airport
+diagram, a single-controller tower, and a missed heading check caused a CRJ-100
+to attempt takeoff from an unlit 3,500-ft runway instead of 7,003-ft Runway 22.
+
+--- DOCUMENT A: AIRPORT CONSTRUCTION & CHARTING LOG (LEXINGTON KLEX) -----------
+BLUE GRASS AIRPORT (KLEX) — PRE-DAWN DEPARTURE (10:00 UTC / 06:00 LOCAL)
+  * Runway Layout & Construction Changes:
+      RWY 22 (Main Commercial Runway): 7,003 ft (2,135 m), fully lit.
+      RWY 26 (Intersecting General Aviation Runway): 3,500 ft (1,067 m), UNLIT.
+      Just 7 days earlier, taxiway Alpha was repaved and rerouted—old Taxiway
+      Alpha-7 was closed and crews now crossed RWY 26 to reach RWY 22.
+  * Charting & Staffing Factors:
+      Crew's onboard Jeppesen airport diagram was OUTDATED (still showed old
+      taxiway geometry prior to repaving).
+      Tower was staffed by ONE lone controller (working clearance, ground, and
+      tower simultaneously) who turned away to do administrative paperwork
+      after issuing takeoff clearance.
+
+--- DOCUMENT B: ATC & FDR TRANSCRIPT (KLEX — UTC TIMESTAMPS) -------------------
+  * 10:02:18 UTC [COM5191]: "Lexington Tower, Comair 5191, ready to taxi."
+  * 10:02:23 UTC [TWR]: "Comair 5191, taxi to Runway 22."
+  * 10:04:50 UTC [FDR]: Crew stops at RWY 26 hold-short line, then turns onto
+    RWY 26 (heading ~264 deg) instead of crossing it to reach RWY 22 (~224 deg).
+  * 10:05:30 UTC [TWR]: "Comair 5191, Runway 22, cleared for takeoff."
+  * 10:06:15 UTC [FDR]: Aircraft accelerates down unlit 3,500-ft RWY 26, runs
+    off the paved end at ~137 knots, and impacts trees/terrain (49 fatalities,
+    1 survivor — the First Officer).
+
+--- DOCUMENT C: CVR EXCERPT & NTSB SAFETY REFORMS ------------------------------
+  * CVR Excerpt (Takeoff Roll on RWY 26 — 10:06:02 UTC):
+      FO:   "That is weird with no lights."
+      CAPT: "Yeah." (Crew did NOT check magnetic compass / PFD heading 264 deg
+            against assigned Runway 22 heading 224 deg — a 40-degree error!).
+      Note: Crew had engaged in non-essential conversation during taxi
+            (Sterile Cockpit breach).
+  * NTSB Safety Fixes:
+    1. FAA banned single-controller midnight shifts at towered airports and
+       required clearer construction NOTAMs & taxiway hold-short markings.
+    2. Airlines mandated verbal "Heading / Runway Verification" callouts before
+       entering any active runway.
+
+Team 2 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 3: SOUTHWEST AIRLINES FLIGHT 1248
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 3                                                     |
+| Flight / Callsign: Southwest 1248 (SWA1248) | Date: 8 December 2005          |
+| Aircraft: Boeing 737-7H4 (N471WN)           | Location: Chicago Midway (KMDW)|
+| Core Theme: Constrained RESA, Snow Contamination & Delayed Reverse Thrust    |
++------------------------------------------------------------------------------+
+
+TEAM 3 PRESENTATION PROMPT:
+Explain why Chicago Midway Runway 31C had almost no Runway End Safety Area
+(RESA) before 2005, how snow-contaminated braking reports and an 8-kt tailwind
+left zero safety margin, and how delayed reverse thrust caused a street overrun.
+
+--- DOCUMENT A: WEATHER, RUNWAY & RESA DATA (CHICAGO MIDWAY KMDW) --------------
+  * Runway 31C Dimensions & Constrained RESA (Pre-2006):
+      Length: 6,522 ft (1,988 m) — surrounded directly by city streets and
+      residential buildings with only ~82 ft of overrun before perimeter fence!
+  * Weather (METAR 01:00 UTC):
+      Wind: 090 deg at 11 kt (creating an 8-knot TAILWIND component on RWY 31C!)
+      Visibility: 1/2 mile in heavy snow; 1 inch wet snow on runway.
+  * Braking Action Reports:
+      Preceding aircraft reported "FAIR" for first half, "POOR" for second
+      half of Runway 31C. Crew's onboard performance laptop used "FAIR" braking
+      only (leaving just ~30–40 ft stopping margin on paper!).
+
+--- DOCUMENT B: ATC & FDR DATA (KMDW RWY 31C — UTC TIMESTAMPS) -----------------
+  * 01:12:40 UTC [TWR]: "Southwest 1248, Runway 31C, cleared to land, braking
+    action fair first half, poor second half."
+  * 01:14:48 UTC [FDR — TOUCHDOWN]:
+      Aircraft touches down ~1,250 ft past threshold (~5,270 ft remaining).
+      Autobrake MAX selected; speedbrakes deploy automatically.
+  * 01:15:06 UTC [FDR]: Thrust reversers NOT selected until 18 SECONDS AFTER
+    touchdown (crew focused on manual brake pedals as autobrakes appeared weak;
+    unfamiliarity with new 737-700 autobrake feel).
+  * 01:15:22 UTC [FDR]: Aircraft crashes through perimeter fence at ~53 knots
+    onto Central Avenue, striking two cars (1 child fatality on street;
+    all 103 aboard survived).
+
+--- DOCUMENT C: NTSB FINDINGS & RESA / EMAS SAFETY FIXES -----------------------
+  * Key NTSB Findings:
+    1. Zero Safety Margin: Dispatching onto a short, snow-contaminated runway
+       with an 8-kt tailwind and "POOR" second-half braking left no room for
+       even a minor delay in reverse thrust.
+    2. Reverse Thrust Priority: Pilots must deploy thrust reversers IMMEDIATELY
+       on touchdown (they are most effective at high speed!).
+    3. Safety Fixes Implemented:
+       - FAA mandated a minimum +15% landing distance safety margin for all
+         contaminated runway arrival calculations.
+       - Engineered Materials Arresting System (EMAS — crushable concrete beds)
+         installed at Midway and constrained-RESA airports worldwide.
+
+Team 3 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+================================================================================
+CASE DOSSIER — TEAM 4: AIR CANADA FLIGHT 759
+================================================================================
++------------------------------------------------------------------------------+
+| INCIDENT HEADER — TEAM 4                                                     |
+| Flight / Callsign: Air Canada 759 (ACA759) | Date: 7 July 2017               |
+| Aircraft: Airbus A320-211 (C-FKCK)         | Location: San Francisco (KSFO)  |
+| Core Theme: Closed Runway Construction NOTAM & Night Taxiway Alignment       |
++------------------------------------------------------------------------------+
+
+TEAM 4 PRESENTATION PROMPT:
+Explain how a construction NOTAM closing Runway 28L created a night visual
+illusion at San Francisco, why the crew aligned with occupied Taxiway Charlie
+instead of Runway 28R, and how close the jet came to four widebody aircraft.
+
+--- DOCUMENT A: NOTAM, CONSTRUCTION & NIGHT LIGHTING SETUP (KSFO) --------------
+SAN FRANCISCO INTERNATIONAL (KSFO) — 7 JULY 2017 (06:50 UTC / 23:50 LOCAL)
+  * Parallel Runway Construction NOTAM:
+      Runway 28L (left parallel) CLOSED for overnight repaving/construction.
+      All RWY 28L approach and runway edge lights switched OFF (completely dark).
+  * Visual Illusion on Final Approach:
+      With 28L dark, ONLY two parallel lighted strips were visible at night:
+      - Active Runway 28R (bright white/green lights)
+      - Parallel Taxiway Charlie (blue edge lights, holding 4 widebody jets
+        queued for departure: United 787, Philippine A340, United 737, United
+        787!).
+  * Crew Condition:
+      Captain had been awake ~19 hours; First Officer ~12 hours (circadian low).
+
+--- DOCUMENT B: ATC RADIO TRANSCRIPT & FDR DATA (KSFO — UTC TIMESTAMPS) --------
+  * 06:46:20 UTC [TWR]: "Air Canada 759, cleared visual approach Runway 28R."
+  * 06:54:50 UTC [FDR]: Crew sees two lit strips—mistakenly assumes the LEFT
+    lit strip (actually RWY 28R!) is closed 28L, and aligns with the RIGHT
+    lit strip (Taxiway Charlie!).
+  * 06:55:46 UTC [ACA759]: "Tower, Air Canada 759, we see some lights on the
+    runway there, can you confirm we're cleared to land?"
+  * 06:55:52 UTC [TWR]: "Air Canada 759, cleared to land 28R, there's no one
+    on 28R but you."
+  * 06:56:01 UTC [UAL1 on Taxiway C]: "Where is this guy going?! He's on the
+    taxiway!"
+  * 06:56:05 UTC [TWR]: "Air Canada go around!"
+  * 06:56:07 UTC [FDR]: Crew initiates TOGA go-around, descending to 59 feet
+    AGL—passing just 14 feet above the tail of Philippine Airlines A340!
+
+--- DOCUMENT C: NTSB INVESTIGATION & SAFETY RECOMMENDATIONS --------------------
+  * Key NTSB Findings:
+    1. NOTAM Overload: Crucial runway closure details were buried on page 8 of
+       a dense 27-page dispatch NOTAM packet.
+    2. Visual Approach Trap: Crew flew a night visual approach without tuning
+       the Runway 28R ILS localizer or RNAV lateral guidance as a backup check.
+    3. Safety Fixes Implemented:
+       - Prominent, high-intensity flashing "X" markers required on closed
+         parallel runways.
+       - Airlines mandated ILS/RNAV lateral tuning on all night visual
+         approaches to parallel runways, plus modernized graphical NOTAMs.
+
+Team 4 Prep Notes:
+________________________________________________________________________________
+________________________________________________________________________________
+
+
 --------------------------------------------------------------------------------
 KEY VOCABULARY LIGHTNING RECAP (SELF-CHECK)
 --------------------------------------------------------------------------------
@@ -342,6 +618,9 @@ Tick the terms you can now explain out loud in simple English without looking:
   [ ] Wet Runway Ban (> 3 mm)           [ ] RFFS Standby (Holding Point B2)
   [ ] NOTAM & AIP Supplement            [ ] Provided that / As long as
   [ ] In lieu of                        [ ] Due to / In order to / Unless
+  [ ] Wrong-Runway Takeoff              [ ] Lighted "X" Closure Marker
+  [ ] EMAS (Arresting System Bed)       [ ] Braking Action / Tailwind Limit
+  [ ] Night Visual Approach Trap        [ ] Magnetic Heading Cross-Check
 
 Quick 3-2-1 Reflection Before You Leave:
   * 3 technical words you learned today: _______________________________________
