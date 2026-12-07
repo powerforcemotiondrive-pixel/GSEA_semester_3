@@ -9,7 +9,7 @@
         return "";
       }
 
-      let html = '<div class="rounded-xl border border-slate-200/90 bg-slate-50/70 p-3.5 space-y-3 mb-3 text-left">';
+      let html = '<div class="border-0 sm:border sm:border-slate-200/90 bg-transparent sm:bg-slate-50/70 px-0 py-2 sm:p-3.5 space-y-2.5 sm:space-y-3 mb-3 text-left rounded-none">';
 
       // 1. Activity Mode Pills Bar
       if (badges.length > 0) {
@@ -22,12 +22,12 @@
             text = String(b || "");
           }
           if (text && !text.toLowerCase().includes("timing")) {
-            badgePills += '<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white text-slate-700 border border-slate-200/80 shadow-2xs">' + text + '</span>';
+            badgePills += '<span class="inline-flex items-center px-2 sm:px-2.5 py-0.5 rounded-none text-[10.5px] sm:text-[11px] font-semibold bg-slate-100/80 sm:bg-white text-slate-700 border border-slate-200">' + text + '</span>';
           }
         });
         if (badgePills) {
           html += '<div class="flex flex-wrap items-center gap-1.5">';
-          html += '<span class="text-[10px] font-black uppercase tracking-wider text-slate-400 mr-1">Activity Mode:</span>';
+          html += '<span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 mr-1">Activity Mode:</span>';
           html += badgePills;
           html += '</div>';
         }
@@ -35,10 +35,10 @@
 
       // 2. Student Action Steps & Deliverable
       if (steps.length > 0 || deliverable) {
-        html += '<div class="p-3 bg-white border border-blue-200/80 rounded-xl space-y-2 shadow-2xs">';
-        html += '<div class="flex items-center gap-2 text-blue-900 border-b border-blue-100 pb-1.5">';
-        html += '<svg width="15" height="15" class="text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>';
-        html += '<span class="text-xs font-bold uppercase tracking-wide text-blue-950">Student Instructions &amp; Action Steps</span>';
+        html += '<div class="border-t border-slate-200 sm:border sm:border-sky-200 bg-transparent sm:bg-white px-0 pt-2.5 pb-2 sm:p-3 rounded-none space-y-2">';
+        html += '<div class="flex items-center gap-2 text-slate-900 border-b border-slate-200 pb-1.5">';
+        html += '<svg width="15" height="15" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>';
+        html += '<span class="text-xs font-bold uppercase tracking-wide text-slate-900">Student Instructions &amp; Action Steps</span>';
         html += '</div>';
 
         if (steps.length > 0) {
@@ -48,12 +48,12 @@
             if (typeof st === "object" && st !== null) {
               const prefix = st.step || st.title || "";
               const detail = st.detail || st.desc || st.text || "";
-              stepHtml = (prefix ? '<strong class="text-slate-900 font-bold">' + prefix + ':</strong> ' : "") + detail;
+              stepHtml = (prefix ? '<strong class="text-slate-900 font-semibold">' + prefix + ':</strong> ' : "") + detail;
             } else {
               stepHtml = String(st || "");
             }
             html += '<li class="flex items-start gap-2">';
-            html += '<span class="w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0 mt-1.5"></span>';
+            html += '<span class="w-1.5 h-1.5 rounded-none bg-[#009FE3] shrink-0 mt-1.5"></span>';
             html += '<span>' + stepHtml + '</span>';
             html += '</li>';
           });
@@ -61,9 +61,9 @@
         }
 
         if (deliverable) {
-          html += '<div class="mt-2 pt-2 border-t border-blue-100/80 flex items-start gap-2 text-xs">';
-          html += '<span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-100 shrink-0 mt-0.5">Expected Output</span>';
-          html += '<span class="text-blue-950 font-semibold">' + deliverable + '</span>';
+          html += '<div class="mt-2 pt-2 border-t border-slate-200 flex items-start gap-2 text-xs">';
+          html += '<span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] bg-sky-50 border border-sky-200 shrink-0 mt-0.5">Expected Output</span>';
+          html += '<span class="text-slate-800 font-medium">' + deliverable + '</span>';
           html += '</div>';
         }
 
@@ -72,18 +72,18 @@
 
       // 3. Collapsible Teacher Tips & Speaking Prompts
       if (teacherNotes && (typeof teacherNotes !== "object" || (Array.isArray(teacherNotes) ? teacherNotes.length > 0 : Object.keys(teacherNotes).length > 0))) {
-        html += '<details class="group rounded-xl border border-purple-200 bg-purple-50/50 p-2.5 transition-all text-xs">';
-        html += '<summary class="flex items-center justify-between font-bold text-purple-950 cursor-pointer select-none">';
+        html += '<details class="group rounded-none border border-slate-200 bg-slate-50 p-2.5 transition-colors text-xs">';
+        html += '<summary class="flex items-center justify-between font-semibold text-slate-900 cursor-pointer select-none">';
         html += '<span class="flex items-center gap-2">';
-        html += '<svg width="15" height="15" class="text-purple-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>';
+        html += '<svg width="15" height="15" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>';
         html += '<span>Teacher Tips &amp; Speaking Prompts</span>';
         html += '</span>';
-        html += '<span class="text-[11px] text-purple-700 font-semibold group-open:rotate-180 transition-transform duration-200">▾</span>';
+        html += '<span class="text-[11px] text-slate-600 font-semibold group-open:rotate-180 transition-transform duration-200">▾</span>';
         html += '</summary>';
-        html += '<div class="mt-2 pt-2 border-t border-purple-200/80 text-purple-900 leading-relaxed pl-6 space-y-1">';
+        html += '<div class="mt-2 pt-2 border-t border-slate-200 text-slate-700 leading-relaxed pl-6 space-y-1">';
         if (Array.isArray(teacherNotes)) {
           teacherNotes.forEach(tn => {
-            html += '<p class="flex items-start gap-1.5"><span class="text-purple-600 font-bold">&bull;</span><span>' + tn + '</span></p>';
+            html += '<p class="flex items-start gap-1.5"><span class="text-[#0284c7] font-bold">&bull;</span><span>' + tn + '</span></p>';
           });
         } else {
           html += teacherNotes;

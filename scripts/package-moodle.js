@@ -66,6 +66,7 @@ const includeList = [
   'CHECKSUMS.sha256',
   'index.html',
   'output.css',
+  'fonts',
   'data',
   'images',
   'docs',

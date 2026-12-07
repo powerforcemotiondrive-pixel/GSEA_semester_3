@@ -1,6 +1,6 @@
 {
   "name": "gsea-semester3-scorm",
-  "version": "1.0.0",
+  "version": "2.0.1",
   "description": "ENAC GSEA Semester 3 English Learning Portal and SCORM 1.2 Package",
   "main": "index.html",
   "scripts": {

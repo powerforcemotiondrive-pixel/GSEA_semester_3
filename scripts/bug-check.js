@@ -377,8 +377,8 @@ if (fs.existsSync(courseDataPath)) {
     const cdCode = fs.readFileSync(courseDataPath, 'utf8');
     const sandbox = { window: {} };
     vm.createContext(sandbox);
-    vm.runInContext(cdCode, sandbox);
-    const cd = sandbox.window.COURSE_DATA;
+    vm.runInContext(cdCode + '\n;if (typeof COURSE_DATA !== "undefined") window.COURSE_DATA = COURSE_DATA;', sandbox);
+    const cd = sandbox.window.COURSE_DATA || {};
 
     let checkedSessions = 0;
     const schemaIssues = [];

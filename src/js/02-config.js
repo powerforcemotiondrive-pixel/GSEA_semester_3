@@ -57,7 +57,7 @@
 
       const images = moduleImages[modNumber] || moduleImages[1];
 
-      const formativeEvaluationNotice = `Everything we practice in class helps you build practical confidence for your evaluation in Session ${feSessionNum}. Remember that your teacher will adapt the pace and omit parts as needed—active speaking comes first. If you need help with your English at any time, contact: <a href="mailto:philip.parris@enac.fr" class="underline font-bold text-amber-950">philip.parris@enac.fr</a>.`;
+      const formativeEvaluationNotice = `Everything we practice in class helps you build practical confidence for your evaluation in Session ${feSessionNum}. Remember that your teacher will adapt the pace and omit parts as needed—active speaking comes first. If you need help with your English at any time, contact: <a href="mailto:philip.parris@enac.fr" class="underline font-semibold text-[#0284c7] hover:text-[#0369a1]">philip.parris@enac.fr</a>.`;
 
       const aasDescriptions = {
         1: {
@@ -162,37 +162,46 @@
         });
       }
 
+      pages.push({
+        tag: "Technical English • Portfolio",
+        title: "Learning Portfolio",
+        description: "Open your GSEA Semester 3 Formative Learning Portfolio to log weekly classroom vocabulary, pronunciation notes, self-study reflections, and Formative Evaluation readiness.",
+        sessionNum: modNumber === 1 ? 11 : 11,
+        isPortfolio: true,
+        imageUrl: "images/course_admin.jpg"
+      });
+
       return pages;
     };
 
     const AAS_MODULE_THEMES = {
       1: {
-        primary: "#152438", // Deep Midnight Navy (Aerodrome Apron at Dusk)
-        primaryDark: "#0d1724",
-        primaryDarker: "#070c14",
-        accent: "#d97706", // Runway Amber / Beacon Gold
-        accentDark: "#b45309",
-        accentDarker: "#92400e",
-        highlight: "#fef3c7",
-        worksheet: "#152438",
-        worksheetDark: "#0d1724",
-        activeMenuBg: "rgba(217, 119, 6, 0.12)",
-        activeMenuText: "#d97706",
-        activeMenuBorder: "#d97706"
+        primary: "#1e293b",
+        primaryDark: "#0f172a",
+        primaryDarker: "#0f172a",
+        accent: "#009FE3",
+        accentDark: "#0284c7",
+        accentDarker: "#0369a1",
+        highlight: "#f0f9ff",
+        worksheet: "#1e293b",
+        worksheetDark: "#0f172a",
+        activeMenuBg: "rgba(0, 159, 227, 0.08)",
+        activeMenuText: "#0f172a",
+        activeMenuBorder: "#009FE3"
       },
       2: {
-        primary: "#182b42", // Stratosphere Blue (Flight Physics & Cruising)
-        primaryDark: "#101f31",
-        primaryDarker: "#0a1420",
-        accent: "#0284c7", // Aero Horizon Cyan
-        accentDark: "#0369a1",
-        accentDarker: "#075985",
-        highlight: "#e0f2fe",
-        worksheet: "#182b42",
-        worksheetDark: "#101f31",
-        activeMenuBg: "rgba(2, 132, 199, 0.12)",
-        activeMenuText: "#0284c7",
-        activeMenuBorder: "#0284c7"
+        primary: "#1e293b",
+        primaryDark: "#0f172a",
+        primaryDarker: "#0f172a",
+        accent: "#009FE3",
+        accentDark: "#0284c7",
+        accentDarker: "#0369a1",
+        highlight: "#f0f9ff",
+        worksheet: "#1e293b",
+        worksheetDark: "#0f172a",
+        activeMenuBg: "rgba(0, 159, 227, 0.08)",
+        activeMenuText: "#0f172a",
+        activeMenuBorder: "#009FE3"
       }
     };
 
@@ -203,7 +212,7 @@
         id: "aas",
         code: "AT",
         name: "Technical English",
-        footerDesc: "GSEA Semester 3 Technical English (AT) • Phil PARRIS (LH/LAN) • v1.0.0",
+        footerDesc: "GSEA Semester 3 Technical English (AT) • Phil PARRIS (LH/LAN) • V2.0.1",
         modules: [
           {
             id: 1,

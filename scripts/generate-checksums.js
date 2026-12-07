@@ -39,7 +39,8 @@ function generateChecksums() {
     'presentation.html',
     'portfolio.html',
     'immersion.html',
-    'output.css'
+    'output.css',
+    'fonts'
   ];
 
   // Add data/, images/, and docs/

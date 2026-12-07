@@ -46,6 +46,7 @@ const includeItems = [
   'package.json',
   'imsmanifest.xml',
   'src',
+  'fonts',
   'data',
   'images',
   'scripts',

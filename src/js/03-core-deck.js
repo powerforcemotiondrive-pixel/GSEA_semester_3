@@ -3,8 +3,10 @@
       window.addEventListener('beforeunload', () => ScormAPI.finish());
       window.addEventListener('pagehide', () => ScormAPI.finish());
       window.addEventListener('unload', () => ScormAPI.finish());
-      document.getElementById('prev-btn').addEventListener('click', () => stepDeck(-1));
-      document.getElementById('next-btn').addEventListener('click', () => stepDeck(1));
+      const prevBtn = document.getElementById('prev-btn');
+      if (prevBtn) prevBtn.addEventListener('click', () => stepDeck(-1));
+      const nextBtn = document.getElementById('next-btn');
+      if (nextBtn) nextBtn.addEventListener('click', () => stepDeck(1));
 
 
       // Modal Drawer Close triggers
@@ -50,6 +52,14 @@
 
         if (e.key === 'Escape' && isOverviewModalOpen) {
           closeSessionOverviewModal();
+          return;
+        }
+
+        const vocabModalEl = document.getElementById('vocab-activities-modal');
+        const isVocabModalOpen = vocabModalEl && !vocabModalEl.classList.contains('hidden');
+
+        if (e.key === 'Escape' && isVocabModalOpen) {
+          closeVocabActivitiesModal();
           return;
         }
 
@@ -271,13 +281,13 @@
     }
 
     function updateHeaderIconAndFooter() {
-      const iconBox = document.getElementById('deck-icon-box');
-      if (iconBox) {
-        iconBox.innerHTML = `<svg width="20" height="20" style="width: 20px; height: 20px;" class="w-5 h-5 text-white shrink-0" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>`;
-      }
       const mainTitle = document.getElementById('deck-main-title');
       if (mainTitle) {
-        mainTitle.textContent = 'GSEA SEMESTER 3 AT (LV125E)';
+        mainTitle.textContent = 'GSEA Semester 3 AT';
+      }
+      const courseCode = document.getElementById('deck-course-code');
+      if (courseCode) {
+        courseCode.textContent = 'LV125E';
       }
       const footerTrack = document.getElementById('footer-curriculum-track');
       if (footerTrack) {
@@ -295,42 +305,19 @@
       const aasBtn = document.getElementById('prog-btn-aas');
       if (!agBtn || !aasBtn) return;
 
-      const currentTheme = modulesData[currentModuleIndex];
-
       // AG is permanently disabled in Semester 3
       agBtn.disabled = true;
       agBtn.setAttribute('aria-disabled', 'true');
       agBtn.setAttribute('aria-selected', 'false');
-      agBtn.style.backgroundColor = 'transparent';
-      agBtn.style.borderColor = 'transparent';
-      agBtn.style.color = 'rgba(255, 255, 255, 0.3)';
-      agBtn.style.boxShadow = 'none';
-      agBtn.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs font-semibold transition-all cursor-not-allowed flex items-center gap-1 opacity-40 border border-transparent select-none";
+      agBtn.className = "px-1 py-1 rounded-none text-xs font-mono font-medium transition-colors cursor-not-allowed flex items-center gap-1.5 border-b-2 border-transparent text-slate-500 opacity-40 select-none";
       agBtn.onmouseenter = null;
       agBtn.onmouseleave = null;
 
       // AT is active in Semester 3
       aasBtn.setAttribute('aria-selected', 'true');
-      aasBtn.style.backgroundColor = currentTheme.accent;
-      aasBtn.style.borderColor = currentTheme.accentDark;
-      aasBtn.style.color = '#ffffff';
-      aasBtn.style.boxShadow = '0 1px 3px rgba(0, 0, 0, 0.2)';
-      aasBtn.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs font-bold transition-all cursor-pointer flex items-center gap-1 border shadow-xs hover:-translate-y-[1px] active:translate-y-0";
-      aasBtn.onmouseenter = () => { aasBtn.style.backgroundColor = currentTheme.accentDark; };
-      aasBtn.onmouseleave = () => { aasBtn.style.backgroundColor = currentTheme.accent; };
-
-      // Synchronize Course Deck Portfolio launch button with active track (AT)
-      const deckPortBtn = document.getElementById('deck-portfolio-btn');
-      if (deckPortBtn) {
-        deckPortBtn.setAttribute('data-track', 'aas');
-        const dot = document.getElementById('deck-port-dot');
-        const label = document.getElementById('deck-port-label');
-        if (dot) dot.className = "w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse";
-        if (label) label.innerText = "AT Portfolio";
-      }
-      if (typeof syncPortfolioDrawerTrack === 'function') {
-        syncPortfolioDrawerTrack('aas');
-      }
+      aasBtn.className = "px-1 py-1 rounded-none text-xs font-mono font-semibold transition-colors cursor-pointer flex items-center gap-1.5 border-b-2 border-[#009FE3] text-white";
+      aasBtn.onmouseenter = null;
+      aasBtn.onmouseleave = null;
     }
 
     function switchProgram(progKey, targetMod = null, targetCard = null) {
@@ -413,7 +400,6 @@
       const container = document.getElementById('module-selector-container');
       if (!container) return;
       container.innerHTML = '';
-      const currentTheme = modulesData[currentModuleIndex];
 
       modulesData.forEach((mod, idx) => {
         const isDisabled = !!(mod.disabled || mod.isMuted || idx >= 2);
@@ -428,51 +414,25 @@
           const mutedTitle = (mod.disabled || mod.isMuted) ? `Module 0${idx + 1} (Muted / Coming Soon)` : `Module 0${idx + 1} (Not scheduled in Semester 3)`;
           btn.setAttribute('aria-label', mutedTitle);
           btn.setAttribute('title', mutedTitle);
-          btn.style.backgroundColor = 'transparent';
-          btn.style.borderColor = 'transparent';
-          btn.style.color = 'rgba(255, 255, 255, 0.3)';
-          btn.style.boxShadow = 'none';
-          btn.className = "flex items-center justify-center px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs font-semibold tracking-wide transition-all border border-transparent cursor-not-allowed select-none opacity-35";
+          btn.className = "flex items-center justify-center px-1 py-1 rounded-none text-xs font-mono tabular-nums font-medium tracking-wide transition-colors border-b-2 border-transparent cursor-not-allowed select-none opacity-40 text-slate-500";
         } else if (isSelected) {
           btn.setAttribute('aria-pressed', 'true');
           btn.setAttribute('aria-label', `Module 0${idx + 1}: ${mod.subtitle || mod.name}`);
           btn.setAttribute('title', `Module 0${idx + 1}: ${mod.subtitle || mod.name}`);
-          // Sharp elevated active module tab (MOD 1 / MOD 2)
-          btn.style.backgroundColor = currentTheme.accent;
-          btn.style.borderColor = currentTheme.accentDark;
-          btn.style.color = '#ffffff';
-          btn.style.boxShadow = '0 1px 3px rgba(0, 0, 0, 0.2)';
-          btn.className = "flex items-center justify-center px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs font-black tracking-wide transition-all border cursor-pointer select-none shadow-xs hover:-translate-y-[1px] active:translate-y-0 text-white";
-          btn.onmouseenter = () => {
-            btn.style.backgroundColor = currentTheme.accentDark;
-          };
-          btn.onmouseleave = () => {
-            btn.style.backgroundColor = currentTheme.accent;
-          };
+          btn.className = "flex items-center justify-center px-1 py-1 rounded-none text-xs font-mono tabular-nums font-semibold tracking-wide transition-colors border-b-2 border-[#009FE3] cursor-pointer select-none text-white";
         } else {
           btn.setAttribute('aria-pressed', 'false');
           btn.setAttribute('aria-label', `Module 0${idx + 1}: ${mod.subtitle || mod.name}`);
           btn.setAttribute('title', `Module 0${idx + 1}: ${mod.subtitle || mod.name}`);
-          // Sleek dark cockpit segmented tab (MOD 1 / MOD 2)
-          btn.style.backgroundColor = 'transparent';
-          btn.style.borderColor = 'transparent';
-          btn.style.color = 'rgba(255, 255, 255, 0.72)';
-          btn.style.boxShadow = 'none';
-          btn.className = "flex items-center justify-center px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs font-semibold tracking-wide transition-all border border-transparent cursor-pointer select-none text-white/70 hover:text-white hover:bg-white/10 hover:-translate-y-[1px] active:translate-y-0";
-          btn.onmouseenter = () => {
-            btn.style.backgroundColor = 'rgba(255, 255, 255, 0.15)';
-            btn.style.color = '#ffffff';
-          };
-          btn.onmouseleave = () => {
-            btn.style.backgroundColor = 'transparent';
-            btn.style.color = 'rgba(255, 255, 255, 0.72)';
-          };
+          btn.className = "flex items-center justify-center px-1 py-1 rounded-none text-xs font-mono tabular-nums font-medium tracking-wide transition-colors border-b-2 border-transparent cursor-pointer select-none text-slate-400 hover:text-white";
         }
 
-        btn.innerHTML = `<span class="font-mono font-bold text-[10.5px] sm:text-xs tracking-tight">MOD ${idx + 1}</span>`;
+        btn.textContent = `MOD ${idx + 1}`;
 
         if (!isDisabled) {
           btn.addEventListener('click', () => {
+            closeModalDrawer();
+            closePortfolioDrawer();
             switchModule(idx, 0);
           });
         }
@@ -513,135 +473,17 @@
     }
 
     function applyTheme(mod) {
-      // Header background and border
-      const header = document.getElementById('deck-header');
-      if (header) {
-        header.style.backgroundColor = mod.primary;
-        header.style.borderColor = mod.primaryDark;
-      }
-
-      // Header icon container
-      const iconBox = document.getElementById('deck-icon-box');
-      if (iconBox) {
-        iconBox.style.backgroundColor = mod.accent;
-      }
-
-      // Header Main Title & Subheader
       const mainTitle = document.getElementById('deck-main-title');
       if (mainTitle) {
-        mainTitle.textContent = 'GSEA SEMESTER 3 AT (LV125E)';
+        mainTitle.textContent = 'GSEA Semester 3 AT';
       }
 
       const subtitle = document.getElementById('deck-subtitle');
       if (subtitle) {
         subtitle.textContent = `${mod.name} - ${mod.subtitle}`;
-        subtitle.style.color = mod.highlight;
       }
 
-      // Counter badge
-      const counterBadge = document.getElementById('counter-badge');
-      if (counterBadge) {
-        counterBadge.style.backgroundColor = mod.primaryDark;
-        counterBadge.style.borderColor = mod.primaryDarker;
-      }
-
-      // Prev and Next navigation buttons
-      const prevBtn = document.getElementById('prev-btn');
-      if (prevBtn) {
-        prevBtn.style.backgroundColor = mod.primaryDark;
-        prevBtn.style.borderColor = mod.primaryDarker;
-        prevBtn.onmouseenter = () => { if (!prevBtn.disabled) prevBtn.style.backgroundColor = mod.primaryDarker; };
-        prevBtn.onmouseleave = () => { if (!prevBtn.disabled) prevBtn.style.backgroundColor = mod.primaryDark; };
-      }
-
-      const nextBtn = document.getElementById('next-btn');
-      if (nextBtn) {
-        nextBtn.style.backgroundColor = mod.accent;
-        nextBtn.style.borderColor = mod.accentDark;
-        nextBtn.onmouseenter = () => { if (!nextBtn.disabled) nextBtn.style.backgroundColor = mod.accentDark; };
-        nextBtn.onmouseleave = () => { if (!nextBtn.disabled) nextBtn.style.backgroundColor = mod.accent; };
-      }
-
-      // Skills Footer Area with module color harmony & Audio Pronunciation
-      const skillsEl = document.getElementById('card-skills');
-      if (skillsEl) {
-        skillsEl.style.setProperty('--skills-color', mod.primaryDark);
-        skillsEl.style.setProperty('--skills-accent', mod.accent);
-        skillsEl.innerHTML = `
-          <div class="flex items-center justify-between pb-1.5 mb-2 border-b border-slate-200/70 select-none">
-            <div class="flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-wider text-slate-500">
-              <svg width="13" height="13" class="shrink-0 transition-colors" style="color: var(--skills-accent);" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
-              <span class="transition-colors font-extrabold" style="color: var(--skills-color);">Continuous Assessment Criteria</span>
-            </div>
-            <span class="text-[9.5px] font-mono text-slate-400 font-medium hidden sm:inline">Click to explore criteria</span>
-          </div>
-          <div class="grid grid-cols-2 sm:grid-cols-5 gap-y-2 gap-x-2.5">
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Fluency')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Fluency</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/ˈfluː.ən.si/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Grammar')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Grammar</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/ˈɡræm.ər/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Vocabulary')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Vocabulary</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/vəˈkæb.jʊ.lər.i/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Pronunciation')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Pronunciation</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/prəˌnʌn.siˈeɪ.shən/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Comprehension')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Comprehension</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/ˌkɒm.prɪˈhen.ʃən/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Discussion')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Discussion</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/dɪˈskʌʃ.ən/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Correction')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Correction</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/kəˈrek.ʃən/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Interaction')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Interaction</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/ˌɪn.təˈræk.ʃən/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Assessment')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Assessment</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/əˈses.mənt/</span></div>
-            <div class="skill-tile flex flex-col p-1.5 rounded-lg border border-transparent transition-all cursor-pointer select-none group hover:bg-white hover:border-slate-300 hover:shadow-2xs" role="button" tabindex="0" onclick="showCriteriaModal('Portfolio')" title="Click to view criteria guide"><span class="skill-word text-[11.5px] font-extrabold uppercase tracking-wide">Portfolio</span><span class="text-[9.5px] text-slate-400 font-mono mt-0.5 group-hover:text-slate-600 transition-colors">/pɔːtˈfəʊ.li.əʊ/</span></div>
-          </div>
-        `;
-      }
-
-      // Flight deck ribbon matching theme
-      const ribbon = document.getElementById('flight-deck-ribbon');
-      if (ribbon) {
-        ribbon.style.backgroundColor = mod.primaryDark;
-        ribbon.style.borderColor = mod.primaryDarker;
-      }
-
-      // Dynamic GSEA 26A Flight Deck HUD Callsign Badge Theme
-      const promoBadge = document.getElementById('promo-callsign-badge');
-      const promoDot = document.getElementById('promo-badge-dot');
-      const promoText = document.getElementById('promo-badge-text');
-      if (promoBadge && promoDot) {
-        promoDot.style.backgroundColor = mod.accent;
-        promoDot.style.boxShadow = `0 0 8px ${mod.accent}`;
-        promoBadge.style.borderColor = `${mod.accent}55`;
-        promoBadge.style.boxShadow = `0 0 14px ${mod.accent}25, inset 0 1px 0 rgba(255, 255, 255, 0.12)`;
-        if (promoText) {
-          promoText.style.color = '#ffffff';
-        }
-        promoBadge.onmouseenter = () => {
-          promoBadge.style.borderColor = mod.accent;
-          promoBadge.style.boxShadow = `0 0 18px ${mod.accent}60, inset 0 1px 0 rgba(255, 255, 255, 0.25)`;
-        };
-        promoBadge.onmouseleave = () => {
-          promoBadge.style.borderColor = `${mod.accent}55`;
-          promoBadge.style.boxShadow = `0 0 14px ${mod.accent}25, inset 0 1px 0 rgba(255, 255, 255, 0.12)`;
-        };
-      }
-
-      // Dynamic Canvas Backdrop and Floating Card Shadow based on active Module
-      const agCanvasThemes = {
-        1: { bg: '#fffaf5', bgClass: 'bg-canvas-mod1', shadowClass: 'shadow-card-mod1' },
-        2: { bg: '#f0fdf4', bgClass: 'bg-canvas-mod3', shadowClass: 'shadow-card-mod3' },
-        3: { bg: '#f1f5f9', bgClass: 'bg-canvas-mod2', shadowClass: 'shadow-card-mod2' }
-      };
-      const aasCanvasThemes = {
-        1: { bg: '#f1f5f9', bgClass: 'bg-canvas-mod2', shadowClass: 'shadow-card-mod1' },
-        2: { bg: '#edf4fa', bgClass: 'bg-canvas-mod2', shadowClass: 'shadow-card-mod2' },
-        3: { bg: '#edf5f4', bgClass: 'bg-canvas-mod3', shadowClass: 'shadow-card-mod3' }
-      };
-
-      const canvasThemes = currentProgram === 'aas' ? aasCanvasThemes : agCanvasThemes;
-      const cTheme = canvasThemes[mod.id] || canvasThemes[1];
-      document.body.style.backgroundColor = cTheme.bg;
-      document.body.classList.remove('bg-canvas-mod1', 'bg-canvas-mod2', 'bg-canvas-mod3');
-      document.body.classList.add(cTheme.bgClass);
-
-      const deckCanvas = document.querySelector('.moodle-deck-canvas');
-      if (deckCanvas) {
-        deckCanvas.classList.remove('shadow-card-mod1', 'shadow-card-mod2', 'shadow-card-mod3');
-        deckCanvas.classList.add(cTheme.shadowClass);
-      }
+      document.body.style.backgroundColor = '#f1f5f9';
     }
 
     function buildMenu() {
@@ -649,53 +491,26 @@
       if (!menuEl) return;
       menuEl.innerHTML = '';
       const mod = modulesData[currentModuleIndex];
-      const isMod1 = (currentModuleIndex === 0 || (mod && mod.id === 1));
 
       mod.pages.forEach((page, idx) => {
-        // Module 1 Section Split: Part 1 - EASA Docs (Sessions 1-3)
-        if (isMod1 && page.sessionNum === 1) {
+        if (page.sessionNum === 1) {
           const divider = document.createElement('div');
-          divider.className = "pt-2 pb-1 px-1 flex items-center gap-1.5 text-[9px] font-mono font-bold uppercase tracking-widest text-slate-400 select-none";
-          divider.innerHTML = `
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-            <span>EASA Docs (S1 - S3)</span>
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-          `;
-          menuEl.appendChild(divider);
-        }
-
-        // Module 1 Section Split: Part 2 - Safety, Audits & FE (Sessions 4-7)
-        if (isMod1 && page.sessionNum === 4) {
-          const divider = document.createElement('div');
-          divider.className = "pt-2.5 pb-1 px-1 flex items-center gap-1.5 text-[9px] font-mono font-bold uppercase tracking-widest text-slate-400 select-none";
-          divider.innerHTML = `
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-            <span>Safety, Audits &amp; FE (S4 - S7)</span>
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-          `;
-          menuEl.appendChild(divider);
-        }
-
-        // Module 2 Section Split: MTF Prep (Sessions 1-8)
-        if (!isMod1 && page.sessionNum === 1) {
-          const divider = document.createElement('div');
-          divider.className = "pt-2 pb-1 px-1 flex items-center gap-1.5 text-[9px] font-mono font-bold uppercase tracking-widest text-slate-400 select-none";
-          divider.innerHTML = `
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-            <span>MTF ICAO Prep (S1 - S8)</span>
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-          `;
+          divider.className = "mt-1.5 pt-2 pb-1 px-3 border-t border-slate-200/80 text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 select-none";
+          divider.textContent = "Core Lessons";
           menuEl.appendChild(divider);
         }
 
         if (page.isAdmin) {
           const divider = document.createElement('div');
-          divider.className = "pt-2 pb-0.5 px-1 flex items-center gap-1.5 text-[9px] font-mono font-bold uppercase tracking-widest text-slate-400 select-none";
-          divider.innerHTML = `
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-            <span>Admin &amp; Guides</span>
-            <span class="h-px bg-slate-200/90 flex-1"></span>
-          `;
+          divider.className = "mt-1.5 pt-2 pb-1 px-3 border-t border-slate-200/80 text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 select-none";
+          divider.textContent = "Admin & Guides";
+          menuEl.appendChild(divider);
+        }
+
+        if (page.isPortfolio) {
+          const divider = document.createElement('div');
+          divider.className = "mt-1.5 pt-2 pb-1 px-3 border-t border-slate-200/80 text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 select-none";
+          divider.textContent = "Portfolio";
           menuEl.appendChild(divider);
         }
 
@@ -703,34 +518,28 @@
         item.type = 'button';
         item.setAttribute('data-card-idx', idx);
         const badgeNum = page.isNoticeboard ? '00' : (page.sessionNum < 10 ? `0${page.sessionNum}` : `${page.sessionNum}`);
+        const cleanTitle = page.title.replace(/^Session\s+\d+\s*[-–:]\s*/i, '');
 
         if (page.isMuted) {
-          item.setAttribute('aria-label', `${page.title} (Muted)`);
+          item.setAttribute('aria-label', `${cleanTitle} (Muted)`);
           item.setAttribute('disabled', 'true');
-          item.className = "flight-strip-card w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-medium flex items-center justify-between border border-slate-200/60 bg-slate-100/60 text-slate-400 cursor-not-allowed opacity-60 select-none";
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-2 border-transparent text-slate-400 cursor-not-allowed opacity-55 select-none";
           item.innerHTML = `
-            <div class="flex items-center gap-2 min-w-0 pr-1 pointer-events-none">
-              <span class="flight-strip-badge font-mono text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-400 border border-slate-300/50">${badgeNum}</span>
-              <span class="flight-strip-title truncate text-xs text-slate-400 font-medium pointer-events-none">${page.title}</span>
-            </div>
-            <span class="text-[9px] font-mono uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded bg-slate-200 text-slate-500 border border-slate-300/60 shrink-0">Muted</span>
+            <span class="flight-strip-badge font-mono tabular-nums text-[11px] text-slate-400 shrink-0">${badgeNum}</span>
+            <span class="flight-strip-title truncate flex-1">${cleanTitle}</span>
           `;
         } else {
-          item.setAttribute('aria-label', `Navigate to ${page.title}`);
-          const rightHtml = `<svg class="flight-strip-chevron w-3.5 h-3.5 shrink-0 opacity-40 transition-all pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>`;
-          const leftIcon = page.isNoticeboard
-            ? `<svg width="12" height="12" class="w-3 h-3 text-amber-500 shrink-0 mr-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>`
-            : '';
-
+          item.setAttribute('aria-label', `Navigate to ${cleanTitle}`);
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-2 border-transparent text-slate-700 hover:bg-slate-200/70 hover:text-slate-900 cursor-pointer transition-colors";
           item.innerHTML = `
-            <div class="flex items-center gap-2 min-w-0 pr-1 pointer-events-none">
-              <span class="flight-strip-badge font-mono text-[10px] font-bold px-1.5 py-0.5 rounded transition-all">${badgeNum}</span>
-              ${leftIcon}
-              <span class="flight-strip-title truncate text-xs transition-all pointer-events-none">${page.title}</span>
-            </div>
-            ${rightHtml}
+            <span class="flight-strip-badge font-mono tabular-nums text-[11px] text-slate-400 shrink-0">${badgeNum}</span>
+            <span class="flight-strip-title truncate flex-1">${cleanTitle}</span>
           `;
-          item.addEventListener('click', () => renderCard(idx));
+          item.addEventListener('click', () => {
+            closeModalDrawer();
+            closePortfolioDrawer();
+            renderCard(idx);
+          });
         }
         menuEl.appendChild(item);
       });
@@ -748,78 +557,17 @@
         if (page && page.isMuted) return;
 
         const isActive = idx === activeIdx;
-        const isCoreUnit = page && (page.isNoticeboard || (!page.isAdmin && !page.isObjectives && !page.isImmersion && !page.isDocsHub));
         const badge = item.querySelector('.flight-strip-badge');
-        const title = item.querySelector('.flight-strip-title');
-        const chevron = item.querySelector('.flight-strip-chevron');
 
         if (isActive) {
-          item.className = "flight-strip-card group w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center justify-between border cursor-pointer shadow-2xs";
-          if (isCoreUnit) {
-            item.style.backgroundColor = '#ffffff';
-            item.style.borderColor = '#cbd5e1';
-          } else {
-            item.style.backgroundColor = '#e2e8f0';
-            item.style.borderColor = '#94a3b8';
-          }
-          item.style.borderLeft = `3px solid ${mod.accent}`;
-          if (title) {
-            title.style.color = '#0f172a';
-            title.className = "flight-strip-title truncate text-xs font-bold text-slate-900 transition-all pointer-events-none";
-          }
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] bg-white text-slate-900 font-semibold border-l-2 border-[#009FE3] cursor-pointer transition-colors";
           if (badge) {
-            badge.style.backgroundColor = '#ffffff';
-            badge.style.color = mod.accent;
-            badge.style.border = isCoreUnit ? '1px solid #cbd5e1' : '1px solid #94a3b8';
-            badge.style.fontWeight = '800';
-          }
-          if (chevron) {
-            chevron.style.color = mod.accent;
-            chevron.style.opacity = '0.9';
-            chevron.style.transform = 'none';
+            badge.className = "flight-strip-badge font-mono tabular-nums text-[11px] text-[#009FE3] font-semibold shrink-0";
           }
         } else {
-          item.style.borderLeft = '';
-          if (isCoreUnit) {
-            // Core Teaching & FE Units (Clean White / Slate Border)
-            item.className = "flight-strip-card group w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center justify-between border border-slate-200/90 bg-white hover:bg-slate-50 hover:border-slate-300 text-slate-800 hover:text-slate-900 hover:shadow-2xs hover:translate-x-[3px] cursor-pointer";
-            item.style.backgroundColor = '#ffffff';
-            item.style.borderColor = '#e2e8f0';
-            if (title) {
-              title.style.color = '#1e293b';
-              title.className = "flight-strip-title truncate text-xs font-semibold text-slate-800 group-hover:text-slate-900 transition-all pointer-events-none";
-            }
-            if (badge) {
-              badge.style.backgroundColor = '#f1f5f9';
-              badge.style.color = '#475569';
-              badge.style.border = '1px solid #e2e8f0';
-              badge.style.fontWeight = '700';
-            }
-            if (chevron) {
-              chevron.style.color = '#64748b';
-              chevron.style.opacity = '0.35';
-              chevron.style.transform = 'none';
-            }
-          } else {
-            // Administrative & Reference Frameworks (Grounded Slate-200 / Touch Darker)
-            item.className = "flight-strip-card group w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center justify-between border border-slate-300/80 bg-slate-200/70 hover:bg-slate-200 hover:border-slate-400/80 text-slate-700 hover:text-slate-900 hover:shadow-2xs hover:translate-x-[3px] cursor-pointer";
-            item.style.backgroundColor = '#e2e8f0';
-            item.style.borderColor = '#cbd5e1';
-            if (title) {
-              title.style.color = '#334155';
-              title.className = "flight-strip-title truncate text-xs font-medium text-slate-700 group-hover:text-slate-900 transition-all pointer-events-none";
-            }
-            if (badge) {
-              badge.style.backgroundColor = '#cbd5e1';
-              badge.style.color = '#1e293b';
-              badge.style.border = '1px solid #94a3b8';
-              badge.style.fontWeight = '700';
-            }
-            if (chevron) {
-              chevron.style.color = '#64748b';
-              chevron.style.opacity = '0.35';
-              chevron.style.transform = 'none';
-            }
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-2 border-transparent text-slate-700 hover:bg-slate-200/70 hover:text-slate-900 cursor-pointer transition-colors";
+          if (badge) {
+            badge.className = "flight-strip-badge font-mono tabular-nums text-[11px] text-slate-400 shrink-0";
           }
         }
       });
@@ -848,15 +596,15 @@
           `;
 
           const calloutsHtml = `
-            <div class="p-3.5 bg-white border border-slate-200/90 rounded-xl flex items-start gap-2.5 shadow-2xs h-full">
-              <span class="text-[10px] font-mono font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-slate-200 text-slate-700 shrink-0 mt-0.5">Key Areas</span>
+            <div class="p-3.5 bg-white border border-slate-200 rounded-none flex items-start gap-2.5 h-full">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-slate-100 border border-slate-200 text-slate-700 shrink-0 mt-0.5">Key Areas</span>
               <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
                 ${areasText}
               </p>
             </div>
-            <div class="p-3.5 bg-emerald-50/70 border border-emerald-200/80 rounded-xl flex items-start gap-2.5 shadow-2xs h-full">
-              <span class="text-[10px] font-mono font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-emerald-200/90 text-emerald-900 shrink-0 mt-0.5">Framework</span>
-              <p class="text-xs sm:text-sm text-emerald-950 font-medium leading-relaxed">
+            <div class="p-3.5 bg-emerald-50 border border-emerald-200 rounded-none flex items-start gap-2.5 h-full">
+              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-emerald-100 border border-emerald-200 text-emerald-800 shrink-0 mt-0.5">Framework</span>
+              <p class="text-xs sm:text-sm text-emerald-900 font-medium leading-relaxed">
                 ${whyText}
               </p>
             </div>
@@ -894,8 +642,8 @@
         if (overviewText) {
           const focusLabel = (page && page.isImmersion) ? 'Academic Goals' : 'Focus';
           calloutsHtml += `
-            <div class="p-3.5 bg-white border border-slate-200/90 rounded-xl flex items-start gap-2.5 shadow-2xs h-full">
-              <span class="inline-flex items-center text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-700 shrink-0 mt-0.5">${focusLabel}</span>
+            <div class="p-3.5 bg-white border border-slate-200 rounded-none flex items-start gap-2.5 h-full">
+              <span class="inline-flex items-center text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-slate-100 border border-slate-200 text-slate-700 shrink-0 mt-0.5">${focusLabel}</span>
               <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
                 ${overviewText}
               </p>
@@ -906,9 +654,9 @@
         if (milestoneText) {
           const badgeText = (page && page.isFe) ? 'FE Target' : ((page && page.isAdmin) ? 'Admin Action' : (page && page.isImmersion ? 'Homestay' : (page && page.isObjectives ? 'Syllabus' : (page && page.isDocsHub ? 'Course Docs' : 'FE Tip'))));
           calloutsHtml += `
-            <div class="p-3.5 bg-white border border-slate-200/90 rounded-xl flex items-start gap-2.5 shadow-2xs h-full">
-              <span class="inline-flex items-center text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-900 text-amber-300 shrink-0 mt-0.5">${badgeText}</span>
-              <p class="text-xs sm:text-sm text-amber-950 leading-relaxed font-normal">
+            <div class="p-3.5 bg-sky-50 border border-sky-200 rounded-none flex items-start gap-2.5 h-full">
+              <span class="inline-flex items-center text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-white border border-sky-200 text-[#0284c7] shrink-0 mt-0.5">${badgeText}</span>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
                 ${milestoneText}
               </p>
             </div>
@@ -968,22 +716,18 @@
         }
       }
 
-      // Update card tag pill (Option A Balanced Horizontal Grid)
+      // Update card tag pill
       const tagPill = document.getElementById('card-tag-pill');
       if (tagPill) {
-        let tagText = page.tag || (page.isAdmin ? "Administration" : (page.isFe ? "Formative Evaluation" : (page.isObjectives ? "Curriculum" : (page.isDocsHub ? "Documentation Hub" : (page.isImmersion ? "Immersion" : `Session ${String(page.sessionNum || (currentIndex + 1)).padStart(2, '0')}`)))));
+        let tagText = page.tag || (page.isPortfolio ? "Portfolio" : (page.isAdmin ? "Administration" : (page.isFe ? "Formative Evaluation" : (page.isObjectives ? "Curriculum" : (page.isDocsHub ? "Documentation Hub" : (page.isImmersion ? "Immersion" : `Session ${String(page.sessionNum || (currentIndex + 1)).padStart(2, '0')}`))))));
         tagPill.textContent = tagText;
-        const pillAccent = mod.accent || mod.primary;
-        const pillText = mod.accentDark || mod.primary;
-        tagPill.style.color = pillText;
-        tagPill.style.borderColor = `${pillAccent}33`;
-        tagPill.style.backgroundColor = `${pillAccent}12`;
       }
 
       // Update card title
       const cardHeading = document.getElementById('card-heading');
-      cardHeading.textContent = page.title;
-      cardHeading.style.color = mod.primary;
+      if (cardHeading) {
+        cardHeading.textContent = page.title;
+      }
 
       // Update card description & twin callout tiles (Option A Balanced Horizontal Grid)
       const descContent = formatCardDescription(page.description, page, currentIndex);
@@ -1044,90 +788,56 @@
       const createThemedCTA = (label, tabKey, fallbackHref) => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = "inline-flex items-center gap-2 text-white px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-bold tracking-wide shadow-xs transition-all duration-150 cursor-pointer select-none border border-black/10 hover:shadow-md hover:-translate-y-[1px] active:translate-y-0";
-        const ctaBg = mod.accent || mod.primary;
-        const ctaHover = mod.accentDark || mod.primaryDark;
-        btn.style.backgroundColor = ctaBg;
-        btn.onmouseenter = () => btn.style.backgroundColor = ctaHover;
-        btn.onmouseleave = () => btn.style.backgroundColor = ctaBg;
-        btn.innerHTML = `<span>${label}</span> <span class="font-bold text-sm leading-none" aria-hidden="true">⇥</span>`;
+        btn.className = "inline-flex items-center gap-2 bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white px-4 py-2 rounded-none text-xs font-semibold tracking-wide transition-colors cursor-pointer select-none";
+        btn.innerHTML = `<span>${label}</span> <span aria-hidden="true">&rarr;</span>`;
         btn.addEventListener('click', () => {
           openModalDrawer(tabKey, mod.id, sNumber, fallbackHref);
         });
         return btn;
       };
 
-      if (page.isImmersion) {
+      if (page.isPortfolio) {
+        const portBtn = document.createElement('button');
+        portBtn.type = 'button';
+        portBtn.className = "inline-flex items-center gap-2 bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white px-4 py-2 rounded-none text-xs font-semibold tracking-wide transition-colors cursor-pointer select-none";
+        portBtn.innerHTML = `<span>Open Learning Portfolio</span> <span aria-hidden="true">&rarr;</span>`;
+        portBtn.addEventListener('click', () => {
+          openPortfolioDrawer('aas');
+        });
+        actionContainer.appendChild(portBtn);
+      } else if (page.isImmersion) {
         actionContainer.appendChild(createThemedCTA("Open Immersion Guide", "immersion_overview", "immersion.html"));
       } else if (page.isDocsHub || page.title.includes("Document Library") || page.title.includes("Student Book")) {
         actionContainer.appendChild(createThemedCTA("Open Document Library", "docs_hub", ""));
-        const directBookBtn = document.createElement('a');
-        directBookBtn.href = "docs/GSEA_S3_M1_Full_Student_Book.pdf";
-        directBookBtn.target = "_blank";
-        directBookBtn.rel = "noopener noreferrer";
-        directBookBtn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-lg text-xs font-bold tracking-wide shadow-xs transition-all duration-150 cursor-pointer select-none border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 hover:shadow-md hover:-translate-y-[1px]";
-        directBookBtn.innerHTML = `<svg class="w-3.5 h-3.5 text-red-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"/></svg><span>Download Full Book (PDF)</span>`;
-        actionContainer.appendChild(directBookBtn);
       } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
         actionContainer.appendChild(createThemedCTA("Open Student Guide", "student_guide", ""));
       } else if (page.isAdmin) {
-        actionContainer.appendChild(createThemedCTA("Open Resources", "admin_groups", "admin.html"));
+        actionContainer.appendChild(createThemedCTA("Open Course Admin", "admin_groups", "admin.html"));
       } else if (page.detailsUrl) {
         actionContainer.appendChild(createThemedCTA("Open Resources", "ddrs", ""));
       } else if (page.isFe) {
         actionContainer.appendChild(createThemedCTA("Open Resources", "fe_guidelines", ""));
-
-        // Secondary CTA: Overview & Task Pop-Up for Session 7
-        if (page.isFe && mod.id === 1) {
-          const overviewBtn = document.createElement('button');
-          overviewBtn.type = 'button';
-          overviewBtn.className = "inline-flex items-center gap-2 text-white px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-bold tracking-wide shadow-xs transition-all duration-150 cursor-pointer select-none border border-black/10 hover:shadow-md hover:-translate-y-[1px] active:translate-y-0";
-          const ctaBg = mod.accent || mod.primary;
-          const ctaHover = mod.accentDark || mod.primaryDark;
-          overviewBtn.style.backgroundColor = ctaBg;
-          overviewBtn.onmouseenter = () => overviewBtn.style.backgroundColor = ctaHover;
-          overviewBtn.onmouseleave = () => overviewBtn.style.backgroundColor = ctaBg;
-          overviewBtn.innerHTML = `<span>Session Overview</span> <span class="font-bold text-sm leading-none" aria-hidden="true">⇥</span>`;
-          overviewBtn.title = "Open Session Overview & 10 Useful Words";
-          overviewBtn.addEventListener('click', () => {
-            openSessionOverviewModal(mod.id, sNumber);
-          });
-          actionContainer.appendChild(overviewBtn);
-        }
       } else {
-        // Sessions 1 to 6: In-deck modal workspace hub
         actionContainer.appendChild(createThemedCTA("Open Resources", "content", ""));
-
-        // Secondary CTA: Overview & Task Pop-Up (matching module highlight/accent color like Semester 1)
-        const overviewBtn = document.createElement('button');
-        overviewBtn.type = 'button';
-        overviewBtn.className = "inline-flex items-center gap-2 text-white px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs font-bold tracking-wide shadow-xs transition-all duration-150 cursor-pointer select-none border border-black/10 hover:shadow-md hover:-translate-y-[1px] active:translate-y-0";
-        const ctaBg = mod.accent || mod.primary;
-        const ctaHover = mod.accentDark || mod.primaryDark;
-        overviewBtn.style.backgroundColor = ctaBg;
-        overviewBtn.onmouseenter = () => overviewBtn.style.backgroundColor = ctaHover;
-        overviewBtn.onmouseleave = () => overviewBtn.style.backgroundColor = ctaBg;
-        overviewBtn.innerHTML = `<span>Overview &amp; Task</span> <span class="font-bold text-sm leading-none" aria-hidden="true">⇥</span>`;
-        overviewBtn.title = "Open Session Overview, 10 Useful Words & Authentic EASA Task";
-        overviewBtn.addEventListener('click', () => {
-          openSessionOverviewModal(mod.id, sNumber);
-        });
-        actionContainer.appendChild(overviewBtn);
       }
 
       const accessiblePages = pages.filter(p => !p.isMuted);
       const isNextDisabled = (currentIndex === pages.length - 1) || (pages[currentIndex + 1] && pages[currentIndex + 1].isMuted);
 
+      const counterBadgeEl = document.getElementById('counter-badge');
+      const footerStatusEl = document.getElementById('footer-status');
       if (page.isNoticeboard) {
-        document.getElementById('counter-badge').textContent = `Noticeboard`;
-        document.getElementById('footer-status').textContent = `Active: Student Noticeboard • GSEA 25A`;
+        if (counterBadgeEl) counterBadgeEl.textContent = `Noticeboard`;
+        if (footerStatusEl) footerStatusEl.textContent = `Active: Student Noticeboard • GSEA25A`;
       } else {
-        document.getElementById('counter-badge').textContent = `${currentIndex + 1} of ${accessiblePages.length}`;
-        document.getElementById('footer-status').textContent = `Active: ${mod.name} - ${page.title}`;
+        if (counterBadgeEl) counterBadgeEl.textContent = `${currentIndex + 1} of ${accessiblePages.length}`;
+        if (footerStatusEl) footerStatusEl.textContent = `Active: ${mod.name} - ${page.title}`;
       }
 
-      document.getElementById('prev-btn').disabled = (currentIndex === 0);
-      document.getElementById('next-btn').disabled = isNextDisabled;
+      const prevBtnEl = document.getElementById('prev-btn');
+      const nextBtnEl = document.getElementById('next-btn');
+      if (prevBtnEl) prevBtnEl.disabled = (currentIndex === 0);
+      if (nextBtnEl) nextBtnEl.disabled = isNextDisabled;
 
       updateMenu(currentIndex);
       try {
@@ -1403,7 +1113,7 @@
       const audioBtn = document.getElementById('criteria-modal-audio-btn');
       const bodyEl = document.getElementById('criteria-modal-body');
 
-      const mod = modulesData[currentModuleIndex] || { accent: '#ea580c', primaryDark: '#0f172a' };
+      const mod = modulesData[currentModuleIndex] || { accent: '#009FE3', primaryDark: '#0f172a' };
 
       if (titleEl) titleEl.textContent = data.word;
       if (ipaEl) ipaEl.textContent = data.ipa;
@@ -1419,16 +1129,16 @@
       if (bodyEl) {
         bodyEl.innerHTML = `
           <!-- Section 1: Plain English Definition -->
-          <div class="p-3.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
+          <div class="p-3.5 rounded-none bg-white border border-slate-200/90">
             <div class="flex items-center gap-2 mb-1.5 text-slate-900 font-bold text-xs uppercase tracking-wider">
-              <span class="w-2 h-2 rounded-full" style="background-color: ${mod.accent};"></span>
+              <span class="w-2 h-2 rounded-none" style="background-color: ${mod.accent};"></span>
               <span>Plain B2 Definition</span>
             </div>
             <p class="text-xs sm:text-[13px] leading-relaxed text-slate-700">${data.definition}</p>
           </div>
 
           <!-- Section 2: Why It Matters in Aviation & Professional English -->
-          <div class="p-3.5 rounded-xl bg-sky-50/70 border border-sky-100 shadow-2xs">
+          <div class="p-3.5 rounded-none bg-sky-50/70 border border-sky-100">
             <div class="flex items-center gap-2 mb-1.5 text-sky-950 font-bold text-xs uppercase tracking-wider">
               <svg class="w-3.5 h-3.5 text-sky-600 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
               <span>Why It Matters in Aviation Operations &amp; Safety</span>
@@ -1437,7 +1147,7 @@
           </div>
 
           <!-- Section 3: Operational Benchmark & Assessment Strategy -->
-          <div class="p-3.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
+          <div class="p-3.5 rounded-none bg-white border border-slate-200/90">
             <div class="flex items-center gap-2 mb-1.5 text-amber-950 font-bold text-xs uppercase tracking-wider">
               <svg class="w-3.5 h-3.5 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
               <span>Operational Benchmark &amp; Assessment Strategy</span>
@@ -1446,7 +1156,7 @@
           </div>
 
           <!-- Section 4: Practical Spoken Strategy / Phrase -->
-          <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-100 shadow-2xs">
+          <div class="p-3.5 rounded-none bg-emerald-50/70 border border-emerald-100">
             <div class="flex items-center gap-2 mb-1.5 text-emerald-950 font-bold text-xs uppercase tracking-wider">
               <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
               <span>Useful Spoken Pattern for Class</span>
@@ -1503,17 +1213,17 @@
       const modCourse = progData[modNum] || rootData[modNum] || {};
       const sessionData = (modCourse.sessions && modCourse.sessions[sessionNum]) || {};
       const overview = sessionData.overview;
-      const modTheme = modulesData[modNum - 1] || { accent: '#2563eb', primary: '#1e3a8a', primaryDark: '#172554' };
+      const modTheme = modulesData[modNum - 1] || { accent: '#009FE3', primary: '#1e293b', primaryDark: '#0f172a' };
       const progConfig = PROGRAMS_CONFIG[progKey] || PROGRAMS_CONFIG.aas;
       const trackName = progConfig.name || 'Technical English';
 
       if (trackTagEl) trackTagEl.textContent = `${progConfig.code} • ${trackName}`;
       if (sessionNumEl) sessionNumEl.textContent = `Session 0${sessionNum}`;
       if (badgeEl) {
-        badgeEl.style.backgroundColor = modTheme.accent || '#2563eb';
+        badgeEl.style.backgroundColor = modTheme.accent || '#009FE3';
       }
       if (headerEl) {
-        headerEl.style.backgroundColor = modTheme.primaryDark || '#172554';
+        headerEl.style.backgroundColor = modTheme.primaryDark || '#0f172a';
       }
 
       const targetPageForOverview = modTheme.pages && (modTheme.pages.find(p => p.sessionNum === sessionNum) || modTheme.pages[sessionNum - 1]);
@@ -1556,11 +1266,11 @@
     }
 
     function renderOverviewBodyHTML(overview, sessionData, modTheme) {
-      const accent = modTheme.accent || '#2563eb';
+      const accent = modTheme.accent || '#009FE3';
 
       // 1. Note to Students & Teachers (Permanent Instruction)
       const noteHTML = `
-        <div class="p-3.5 sm:p-4 rounded-xl bg-white border border-slate-200/90 text-slate-800 text-xs sm:text-[13px] leading-relaxed shadow-2xs space-y-2.5">
+        <div class="p-3.5 sm:p-4 rounded-none bg-white border border-slate-200/90 text-slate-800 text-xs sm:text-[13px] leading-relaxed space-y-2.5">
           <div class="flex items-center gap-2 font-bold text-amber-900 uppercase tracking-wider text-[11px]">
             <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
@@ -1599,14 +1309,14 @@
       }
 
       const keyTermsHTML = terms.map((t, idx) => `
-        <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200/80 hover:bg-slate-100/80 transition-colors flex flex-col justify-between">
+        <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200/80 hover:bg-slate-100/80 transition-colors flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-1 mb-1">
               <div class="flex items-center gap-1.5 min-w-0">
                 <span class="text-[10px] font-mono font-bold text-slate-400">#${idx + 1}</span>
                 <span class="font-bold text-xs text-slate-900 truncate">${t.term}</span>
               </div>
-              <button type="button" onclick="speakWord('${t.term.replace(/'/g, "\\'")}')" class="p-1 rounded text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition-colors cursor-pointer shrink-0" title="Listen to pronunciation">
+              <button type="button" onclick="speakWord('${t.term.replace(/'/g, "\\'")}')" class="p-1 rounded-none text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition-colors cursor-pointer shrink-0" title="Listen to pronunciation">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
               </button>
             </div>
@@ -1648,9 +1358,9 @@
         const docNote = doc.moodleNote || "Also available in your ENAC Moodle course space under Regulatory Documentation";
         const docButtonText = doc.buttonText || (docTitle.includes("BEA") || docTitle.includes("Incident") ? "Open Incident Dossier (PDF)" : "Open EASA Extract (PDF)");
         documentBannerHTML = `
-          <div class="p-3.5 bg-white border border-emerald-300 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs">
+          <div class="p-3.5 bg-white border border-emerald-300 rounded-none flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div class="flex items-center gap-3 min-w-0">
-              <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg shrink-0 shadow-2xs">
+              <div class="w-10 h-10 rounded-none bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg shrink-0">
                 </div>
               <div class="min-w-0">
                 <div class="text-xs font-bold text-slate-900 truncate">${docTitle}</div>
@@ -1658,7 +1368,7 @@
                 <div class="text-[10.5px] text-emerald-700 font-semibold mt-0.5">${docNote}</div>
               </div>
             </div>
-            <a href="${docPath}" target="_blank" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-emerald-700 hover:bg-emerald-800 shadow-xs transition-all cursor-pointer shrink-0 w-full sm:w-auto">
+            <a href="${docPath}" target="_blank" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-none text-xs font-bold text-white bg-emerald-700 hover:bg-emerald-700 transition-all cursor-pointer shrink-0 w-full sm:w-auto">
               <span>${docButtonText}</span>
               <span aria-hidden="true">&rarr;</span>
             </a>
@@ -1670,7 +1380,7 @@
       let checkingPhrasesHTML = '';
       if (task.checkingPhrases && task.checkingPhrases.length > 0) {
         checkingPhrasesHTML = `
-          <div class="p-3 rounded-lg bg-emerald-100/70 border border-emerald-200/90 space-y-1.5">
+          <div class="p-3 rounded-none bg-emerald-100/70 border border-emerald-200/90 space-y-1.5">
             <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-950">Active Checking &amp; Interrupting Phrases (Partner B)</div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs text-emerald-950 font-medium">
               ${task.checkingPhrases.map(cp => `<div class="flex items-center gap-1.5"><span class="text-emerald-700 font-bold">&bull;</span><span>${cp}</span></div>`).join('')}
@@ -1699,10 +1409,10 @@
       }
 
       const statementsHTML = rawStatements.map((item, idx) => `
-        <div class="p-3.5 rounded-xl bg-white border border-emerald-200/90 shadow-2xs space-y-1.5">
+        <div class="p-3.5 rounded-none bg-white border border-emerald-200/90 space-y-1.5">
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2">
-              <span class="px-2 py-0.5 rounded-md bg-emerald-700 text-white font-bold text-[10px] uppercase tracking-wider">${item.group || `Group ${idx + 1}`} Statement</span>
+              <span class="px-2 py-0.5 rounded-none bg-emerald-700 text-white font-bold text-[10px] uppercase tracking-wider">${item.group || `Group ${idx + 1}`} Statement</span>
               <span class="text-[11px] font-semibold text-slate-500">Discuss &amp; defend your operational position</span>
             </div>
           </div>
@@ -1713,7 +1423,7 @@
       `).join('');
 
       const phrasesHTML = (task.usefulPhrases || []).map(ph => `
-        <span class="inline-block px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-900 font-medium text-[11px]">${ph}</span>
+        <span class="inline-block px-2.5 py-1 rounded-none bg-emerald-50 border border-emerald-200 text-emerald-900 font-medium text-[11px]">${ph}</span>
       `).join('');
 
       return `
@@ -1721,16 +1431,16 @@
         ${noteHTML}
 
         <!-- Section 1: About This Session -->
-        <div class="p-4 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
+        <div class="p-4 rounded-none bg-white border border-slate-200/90">
           <div class="flex items-center gap-2 mb-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
-            <span class="w-2.5 h-2.5 rounded-full" style="background-color: ${accent};"></span>
+            <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${accent};"></span>
             <span>About This Session</span>
           </div>
           <p class="text-slate-700 leading-relaxed text-xs sm:text-[13px]">${intro}</p>
         </div>
 
         <!-- Section 2: Why This Subject Matters -->
-        <div class="p-4 rounded-xl bg-sky-50/70 border border-sky-100 shadow-2xs">
+        <div class="p-4 rounded-none bg-sky-50/70 border border-sky-100">
           <div class="flex items-center gap-2 mb-2 text-sky-950 font-bold text-xs uppercase tracking-wider">
             <svg class="w-4 h-4 text-sky-600 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
             <span>Why This Subject Matters</span>
@@ -1739,10 +1449,10 @@
         </div>
 
         <!-- Section 3: 10 Useful Words -->
-        <div class="p-4 rounded-xl bg-white border border-slate-200/90 shadow-2xs space-y-3">
+        <div class="p-4 rounded-none bg-white border border-slate-200/90 space-y-3">
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
-              <span class="w-2.5 h-2.5 rounded-full" style="background-color: ${accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${accent};"></span>
               <span>10 Useful Words for This Session</span>
             </div>
             <span class="text-[11px] font-mono text-slate-400">Click speaker to listen</span>
@@ -1754,16 +1464,16 @@
 
 ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.session === 7 || sessionData.session === '7')) || !task || (!task.instructions && !task.title)) ? '' : `
         <!-- Section 4: ADDITIONAL SPEAKING ACTIVITY -->
-        <div class="p-4 sm:p-5 rounded-xl bg-emerald-50/80 border border-emerald-200 shadow-2xs space-y-4">
+        <div class="p-4 sm:p-5 rounded-none bg-emerald-50/80 border border-emerald-200 space-y-4">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-emerald-200/80 pb-3">
             <div>
-              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-700 text-white font-black text-[10px] uppercase tracking-wider mb-1">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-none bg-emerald-700 text-white font-bold text-[10px] uppercase tracking-wider mb-1">
                 <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
                 <span>ADDITIONAL SPEAKING ACTIVITY</span>
               </div>
               <h4 class="text-sm font-bold text-emerald-950">${task.title}</h4>
             </div>
-            <span class="inline-flex items-center text-[11px] font-semibold text-emerald-800 bg-white px-2.5 py-1 rounded-md border border-emerald-200 shrink-0">
+            <span class="inline-flex items-center text-[11px] font-semibold text-emerald-800 bg-white px-2.5 py-1 rounded-none border border-emerald-200 shrink-0">
               Authentic EASA Workshop • Pairs / Trios
             </span>
           </div>
@@ -1790,7 +1500,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
           </div>
 
-          <div class="p-3 rounded-lg bg-white border border-emerald-200/90 shadow-2xs space-y-1.5">
+          <div class="p-3 rounded-none bg-white border border-emerald-200/90 space-y-1.5">
             <div class="text-[11px] font-bold uppercase tracking-wider text-slate-800">Useful Speaking Phrases for Your Spoken Summary</div>
             <div class="flex flex-wrap gap-1.5">
               ${phrasesHTML}
@@ -1863,28 +1573,19 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       modalState.toeicSelected = null;
       modalState.standaloneUrl = standaloneUrl || '#';
 
-      // Close portfolio drawer if open
+      // Close portfolio workspace if open
       const portModal = document.getElementById('deck-portfolio-modal');
       if (portModal && !portModal.classList.contains('hidden')) {
-        closePortfolioDrawer();
+        portModal.classList.add('hidden');
+        portModal.classList.remove('flex');
       }
 
       const modalEl = document.getElementById('deck-resource-modal');
-      const backdropEl = document.getElementById('resource-modal-backdrop');
-      const drawerEl = document.getElementById('deck-modal-drawer');
-      const headerEl = document.getElementById('modal-header');
+      const noticeboardView = document.getElementById('deck-noticeboard-view');
+      const cardView = document.getElementById('deck-card-view');
       const tagEl = document.getElementById('modal-tag');
       const titleEl = document.getElementById('modal-title');
       const ddrsTabBtn = document.getElementById('modal-tab-ddrs');
-
-      const theme = (modulesData && modulesData[modalState.modNum - 1]) || (modulesData && modulesData[0]) || { primary: "#1e293b", primaryDark: "#0f172a", accent: "#d97706" };
-      headerEl.style.backgroundColor = theme.primary;
-      headerEl.style.borderColor = theme.primaryDark;
-      if (tagEl && theme.accent) {
-        tagEl.style.borderColor = theme.accent + "55";
-        tagEl.style.backgroundColor = theme.accent + "22";
-        tagEl.style.color = "#ffffff";
-      }
 
       const progConfig = PROGRAMS_CONFIG[modalState.program] || PROGRAMS_CONFIG.ag;
       const activeModForModal = modulesData[modalState.modNum - 1];
@@ -2018,7 +1719,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         if (feObjectivesTab) feObjectivesTab.classList.add('hidden'); // Merged into Guidelines & Objectives
         if (feCriteriaTab) feCriteriaTab.classList.remove('hidden');
 
-        // For Module 1 Session 7: Show Guidelines & Objectives, Criteria, Live Classroom Studio, and Notes (strictly hide Plan, Vocab, Materials)
+        // For Module 1 Session 7: Show Guidelines & Objectives, Criteria, Live Classroom Studio, and Assessment Criteria
         if (modalState.sessionNum === 7 && modalState.modNum === 1) {
           if (feGuidelinesTab) feGuidelinesTab.classList.remove('hidden');
           if (feObjectivesTab) feObjectivesTab.classList.add('hidden');
@@ -2027,10 +1728,10 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           if (tabPlan) tabPlan.classList.add('hidden');
           const tabVocab = document.getElementById('modal-tab-revision');
           const tabMat = document.getElementById('modal-tab-materials');
-          const tabNotes = document.getElementById('modal-tab-notepad');
+          const tabCriteria = document.getElementById('modal-tab-criteria');
           if (tabVocab) tabVocab.classList.add('hidden');
           if (tabMat) tabMat.classList.add('hidden');
-          if (tabNotes) tabNotes.classList.remove('hidden');
+          if (tabCriteria) tabCriteria.classList.remove('hidden');
 
           if (['plan', 'objectives', 'revision', 'materials', 'fe_objectives'].includes(modalState.tab)) {
             modalState.tab = 'fe_guidelines';
@@ -2079,35 +1780,21 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         const hasLessonContent = Boolean(activeSessionData.lessonContent);
 
         standardTabs.forEach(t => t.classList.remove('hidden'));
-
-        const hasSlides = Boolean(activeSessionData.presentation && activeSessionData.presentation.slides && activeSessionData.presentation.slides.length > 0);
-        if (tabSlides) {
-          if (hasSlides) {
-            tabSlides.classList.remove('hidden');
-          } else {
-            tabSlides.classList.add('hidden');
-          }
-        }
-
-        const toeicGuideTab = document.getElementById('modal-tab-toeic-guide');
-        if (toeicGuideTab) toeicGuideTab.classList.add('hidden');
-        const tabToeic = document.getElementById('modal-tab-toeic');
-        if (tabToeic) tabToeic.classList.add('hidden');
+        if (tabSlides) tabSlides.classList.add('hidden');
+        if (tabObjectives) tabObjectives.classList.add('hidden');
+        if (tabPlan) tabPlan.classList.add('hidden');
+        if (tabPlanObj) tabPlanObj.classList.add('hidden');
 
         if (hasLessonContent) {
-          if (tabObjectives) tabObjectives.classList.add('hidden');
-          if (tabPlan) tabPlan.classList.add('hidden');
-          if (tabPlanObj) tabPlanObj.classList.remove('hidden');
           if (tabContent) tabContent.classList.remove('hidden');
-          if (modalState.tab === 'objectives' || modalState.tab === 'plan') {
-            modalState.tab = 'plan_obj';
+          if (['objectives', 'plan', 'plan_obj', 'notepad', 'toeic', 'toeic_guide'].includes(modalState.tab)) {
+            modalState.tab = 'content';
           }
         } else {
-          if (tabPlanObj) tabPlanObj.classList.add('hidden');
           if (tabContent) tabContent.classList.add('hidden');
           if (tabObjectives) tabObjectives.classList.remove('hidden');
           if (tabPlan) tabPlan.classList.remove('hidden');
-          if (modalState.tab === 'plan_obj') {
+          if (['content', 'plan_obj', 'notepad', 'toeic', 'toeic_guide'].includes(modalState.tab)) {
             modalState.tab = 'objectives';
           }
         }
@@ -2118,31 +1805,35 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         titleEl.textContent = (activeTargetPage && activeTargetPage.title) || `Session ${modalState.sessionNum}`;
       }
 
-      modalEl.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-      void modalEl.offsetWidth; // trigger reflow
-      backdropEl.classList.remove('opacity-0');
-      backdropEl.classList.add('opacity-100');
-      drawerEl.classList.remove('translate-x-full');
+      if (noticeboardView) noticeboardView.classList.add('hidden');
+      if (cardView) cardView.classList.add('hidden');
+      if (modalEl) {
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+      }
+      const contentPanel = document.querySelector('.content-panel');
+      if (contentPanel) contentPanel.scrollTop = 0;
 
       switchModalTab(modalState.tab);
     }
 
     function closeModalDrawer() {
       const modalEl = document.getElementById('deck-resource-modal');
-      const backdropEl = document.getElementById('resource-modal-backdrop');
-      const drawerEl = document.getElementById('deck-modal-drawer');
       if (!modalEl || modalEl.classList.contains('hidden')) return;
 
-      backdropEl.classList.remove('opacity-100');
-      backdropEl.classList.add('opacity-0');
-      drawerEl.classList.add('translate-x-full');
-      document.body.style.overflow = '';
+      modalEl.classList.add('hidden');
+      modalEl.classList.remove('flex');
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 
-      setTimeout(() => {
-        modalEl.classList.add('hidden');
-        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      }, 300);
+      const mod = modulesData[currentModuleIndex];
+      const page = mod && mod.pages && mod.pages[currentIndex];
+      const noticeboardView = document.getElementById('deck-noticeboard-view');
+      const cardView = document.getElementById('deck-card-view');
+      if (page && page.isNoticeboard) {
+        if (noticeboardView) noticeboardView.classList.remove('hidden');
+      } else {
+        if (cardView) cardView.classList.remove('hidden');
+      }
     }
 
     function toggleDeckFullScreen() {
@@ -2168,58 +1859,24 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
     window.switchModalTab = switchModalTab;
 
     window.syncPortfolioDrawerHeader = function() {
-      const iconBox = document.getElementById('portfolio-drawer-icon');
-      const iconAg = document.getElementById('portfolio-drawer-icon-ag');
-      const iconAas = document.getElementById('portfolio-drawer-icon-aas');
       const titleEl = document.getElementById('portfolio-drawer-title');
-      const subtitleEl = document.getElementById('portfolio-drawer-subtitle');
-      const drawerBtnAg = document.getElementById('drawer-tab-btn-ag');
-      const drawerBtnAas = document.getElementById('drawer-tab-btn-aas');
-
-      const drawerFooterBadge = document.getElementById('drawer-footer-track-badge');
-      const drawerFooterTitle = document.getElementById('drawer-footer-course-title');
-      const drawerFooterVersion = document.getElementById('drawer-footer-version-badge');
-
-      if (iconBox) iconBox.className = "w-8 h-8 rounded-lg flex items-center justify-center shrink-0 text-white bg-blue-600 shadow-xs";
-      if (iconAg) iconAg.classList.add("hidden");
-      if (iconAas) iconAas.classList.remove("hidden");
-      if (titleEl) titleEl.innerText = "GSEA SEMESTER 3 AT";
-      if (subtitleEl) subtitleEl.innerText = "Technical English (LV125E) • Formative Learning Portfolio: Classroom Operations & Live Traffic Self-Study";
-      if (drawerBtnAg) {
-        drawerBtnAg.disabled = true;
-        drawerBtnAg.setAttribute('aria-disabled', 'true');
-        drawerBtnAg.className = "px-2 py-1 rounded text-[11px] font-semibold transition-all cursor-not-allowed text-white/30 opacity-40 select-none";
-      }
-      if (drawerBtnAas) drawerBtnAas.className = "px-2 py-1 rounded text-[11px] font-black transition-all cursor-pointer text-white bg-blue-600 shadow-xs";
-      if (drawerFooterBadge) {
-        drawerFooterBadge.innerText = "AT • LV125E";
-        drawerFooterBadge.className = "px-2 py-0.5 rounded text-[10px] font-mono font-bold text-white bg-blue-600 shadow-xs shrink-0";
-      }
-      if (drawerFooterTitle) drawerFooterTitle.innerText = "GSEA Semester 3 Technical English (AT)";
-      if (drawerFooterVersion) drawerFooterVersion.className = "font-mono text-blue-400 font-bold bg-black/40 px-2 py-0.5 rounded border border-white/10 text-[10px] sm:text-xs";
+      if (titleEl) titleEl.innerText = "GSEA Semester 3 AT — Learning Portfolio";
     };
 
     window.openPortfolioDrawer = function() {
       const activeTrack = 'aas';
-      const targetUrl = `portfolio.html?track=${activeTrack}&_v=1.2.0`;
+      const targetUrl = `portfolio.html?track=${activeTrack}&_v=2.0.1`;
 
       const modalEl = document.getElementById('deck-portfolio-modal');
-      const backdropEl = document.getElementById('portfolio-modal-backdrop');
-      const drawerEl = document.getElementById('deck-portfolio-drawer');
       const iframeEl = document.getElementById('portfolio-drawer-iframe');
+      const noticeboardView = document.getElementById('deck-noticeboard-view');
+      const cardView = document.getElementById('deck-card-view');
 
-      if (!modalEl || !drawerEl || !iframeEl) return;
+      if (!modalEl || !iframeEl) return;
 
-      // Close session resource modal if open
-      const resModal = document.getElementById('deck-resource-modal');
-      if (resModal && !resModal.classList.contains('hidden')) {
-        closeModalDrawer();
-      }
-
-      // Update Header branding
+      closeModalDrawer();
       window.syncPortfolioDrawerHeader(activeTrack);
 
-      // Sync iframe content
       const loadedTrack = iframeEl.getAttribute('data-loaded-track');
       if (loadedTrack !== activeTrack || iframeEl.src === 'about:blank' || !iframeEl.src) {
         iframeEl.src = targetUrl;
@@ -2229,34 +1886,32 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           if (iframeEl.contentWindow && typeof iframeEl.contentWindow.switchTrack === 'function') {
             iframeEl.contentWindow.switchTrack(activeTrack, false);
           }
-        } catch (e) {
-          // ignore cross-frame errors
-        }
+        } catch (e) {}
       }
 
+      if (noticeboardView) noticeboardView.classList.add('hidden');
+      if (cardView) cardView.classList.add('hidden');
       modalEl.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-      void modalEl.offsetWidth; // trigger reflow
-
-      backdropEl.classList.remove('opacity-0');
-      backdropEl.classList.add('opacity-100');
-      drawerEl.classList.remove('translate-x-full');
+      modalEl.classList.add('flex');
+      const contentPanel = document.querySelector('.content-panel');
+      if (contentPanel) contentPanel.scrollTop = 0;
     };
 
     window.closePortfolioDrawer = function() {
       const modalEl = document.getElementById('deck-portfolio-modal');
-      const backdropEl = document.getElementById('portfolio-modal-backdrop');
-      const drawerEl = document.getElementById('deck-portfolio-drawer');
       if (!modalEl || modalEl.classList.contains('hidden')) return;
 
-      backdropEl.classList.remove('opacity-100');
-      backdropEl.classList.add('opacity-0');
-      drawerEl.classList.add('translate-x-full');
-      document.body.style.overflow = '';
-
-      setTimeout(() => {
-        modalEl.classList.add('hidden');
-      }, 300);
+      modalEl.classList.add('hidden');
+      modalEl.classList.remove('flex');
+      const mod = modulesData[currentModuleIndex];
+      const page = mod && mod.pages && mod.pages[currentIndex];
+      const noticeboardView = document.getElementById('deck-noticeboard-view');
+      const cardView = document.getElementById('deck-card-view');
+      if (page && page.isNoticeboard) {
+        if (noticeboardView) noticeboardView.classList.remove('hidden');
+      } else {
+        if (cardView) cardView.classList.remove('hidden');
+      }
     };
 
     window.setDrawerTrack = function(trackKey) {
@@ -2280,23 +1935,19 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
     function switchModalTab(tabKey) {
       modalState.tab = tabKey;
-      const theme = (modulesData && modulesData[modalState.modNum - 1]) || (modulesData && modulesData[0]) || {};
-      const activeColor = theme.accent || "#d97706";
       const tabBtns = document.querySelectorAll('.modal-tab-btn');
       tabBtns.forEach(btn => {
         if (btn.disabled) return;
         const isSelected = btn.getAttribute('data-tab') === tabKey;
         if (isSelected) {
-          btn.style.backgroundColor = activeColor;
-          btn.classList.add('text-white', 'shadow-xs', 'font-bold');
-          btn.classList.remove('text-slate-200', 'text-white/80', 'hover:bg-white/10', 'bg-white/25');
+          btn.classList.add('text-[#009FE3]', 'border-[#009FE3]', 'font-semibold');
+          btn.classList.remove('text-slate-600', 'border-transparent', 'font-medium', 'hover:text-slate-900');
           if (btn.scrollIntoView) {
             btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
           }
         } else {
-          btn.style.backgroundColor = "transparent";
-          btn.classList.remove('text-white', 'shadow-xs', 'font-bold', 'bg-white/25');
-          btn.classList.add('text-slate-200', 'hover:bg-white/10');
+          btn.classList.remove('text-[#009FE3]', 'border-[#009FE3]', 'font-semibold');
+          btn.classList.add('text-slate-600', 'border-transparent', 'font-medium', 'hover:text-slate-900');
         }
       });
 
@@ -2343,14 +1994,14 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         const obj = sessionData.objectives || { items: [], summary: '' };
         bodyEl.innerHTML = `
           <div class="space-y-4">
-            <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div class="p-4 bg-white border border-slate-200 rounded-none">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Session Objectives Overview</span>
               <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mt-1">${obj.summary || 'Key competencies targeted in this session.'}</p>
             </div>
             <div class="space-y-2.5">
               ${(obj.items || []).map(item => `
-                <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-xl shadow-xs hover:border-slate-300 transition-all">
-                  <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shrink-0 shadow-xs" style="background-color: ${theme.primary};">${item.num}</span>
+                <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none hover:border-slate-300 transition-all">
+                  <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">${item.num}</span>
                   <div>
                     <h4 class="text-xs sm:text-sm font-bold text-slate-800">${item.title}</h4>
                     <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">${item.description}</p>
@@ -2364,17 +2015,17 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         const plan = sessionData.lessonPlan || { items: [], summary: '' };
         bodyEl.innerHTML = `
           <div class="space-y-4">
-            <div class="p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div class="p-4 bg-white border border-slate-200 rounded-none">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Session Outline &amp; Stages</span>
               <p class="text-xs sm:text-sm text-slate-700 leading-relaxed mt-1">${plan.summary || 'Pacing and breakdown across the 2-hour lesson.'}</p>
             </div>
             <div class="space-y-2.5">
               ${(plan.items || []).map((item, idx) => `
-                <div class="grid grid-cols-[68px_1fr] items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl shadow-xs">
-                  <span class="text-white text-xs font-black py-1 rounded-md text-center shrink-0 shadow-xs" style="background-color: ${theme.primary};">${item.part || item.step || ('Part ' + (idx + 1))}</span>
+                <div class="grid grid-cols-[68px_1fr] items-center gap-3 p-3 bg-white border border-slate-200 rounded-none">
+                  <span class="text-white text-xs font-bold py-1 rounded-none text-center shrink-0" style="background-color: ${theme.primary};">${item.part || item.step || ('Part ' + (idx + 1))}</span>
                   <div>
                     <div class="flex items-center gap-1.5">
-                      <span class="text-xs font-black" style="color: ${theme.accent};">${idx + 1}.</span>
+                      <span class="text-xs font-bold" style="color: ${theme.accent};">${idx + 1}.</span>
                       <h4 class="text-xs sm:text-sm font-bold text-slate-800">${item.title}</h4>
                     </div>
                     <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">${item.description}</p>
@@ -2392,17 +2043,116 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         renderRevisionTab(sessionData, theme);
       } else if (modalState.tab === 'materials') {
         renderMaterialsTab(sessionData, theme);
-      } else if (modalState.tab === 'notepad') {
-        renderNotepadTab(sessionData, theme);
+      } else if (modalState.tab === 'criteria') {
+        renderAssessmentCriteriaTab(theme);
       } else if (modalState.tab === 'slides') {
         renderPresentationSlideDeckTab(sessionData, theme);
-      } else if (modalState.tab === 'toeic' || modalState.tab === 'toeic_guide') {
-        modalState.tab = 'content';
-        renderLessonContentTab(sessionData, theme);
       } else if (modalState.tab === 'ddrs') {
         renderDdrsTab(theme);
       }
     }
+
+    function renderAssessmentCriteriaTab(theme) {
+      const bodyEl = document.getElementById('modal-body');
+      if (!bodyEl) return;
+      const entries = Object.values(CRITERIA_DATA || {});
+      bodyEl.innerHTML = `
+        <div class="space-y-4">
+          <div class="bg-white border border-slate-200 p-4 sm:p-5 rounded-none">
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#009FE3] block">Continuous Spoken Assessment</span>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">10 Assessment Criteria &amp; ICAO Rating Dimensions</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Expand any criterion below to review its definition, aviation safety relevance, operational standard, and practical speaking strategy. Click Listen to hear pronunciation.</p>
+          </div>
+          <div class="space-y-2">
+            ${entries.map((item, idx) => `
+              <details class="group bg-white border border-slate-200 rounded-none" ${idx === 0 ? 'open' : ''}>
+                <summary class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer select-none hover:bg-slate-50 transition-colors">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <span class="font-mono text-[11px] font-semibold text-[#009FE3] shrink-0">${String(idx + 1).padStart(2, '0')}</span>
+                    <span class="text-sm font-bold text-slate-900">${item.word}</span>
+                    <span class="font-mono text-xs text-slate-500 hidden sm:inline">${item.ipa}</span>
+                  </div>
+                  <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" onclick="event.preventDefault(); event.stopPropagation(); speakWord('${item.word}')" class="px-2 py-0.5 text-[11px] font-mono font-semibold text-[#0284c7] bg-sky-50 border border-sky-200 hover:bg-sky-100 rounded-none cursor-pointer transition-colors">Listen</button>
+                    <span class="text-xs text-slate-400 group-open:rotate-180 transition-transform">&#9662;</span>
+                  </div>
+                </summary>
+                <div class="px-4 pb-4 pt-3 border-t border-slate-200 bg-slate-50/50 space-y-2.5 text-xs sm:text-[13px] text-slate-700">
+                  <div class="font-mono text-[10.5px] uppercase tracking-wider text-[#0284c7]">${item.category} &bull; ${item.ipa}</div>
+                  <p><strong class="text-slate-900">Definition:</strong> ${item.definition}</p>
+                  <p><strong class="text-slate-900">Aviation Context:</strong> ${item.aviation}</p>
+                  <p><strong class="text-slate-900">Operational Standard:</strong> ${item.operational}</p>
+                  <div class="p-2.5 bg-sky-50 border border-sky-200 border-l-2 border-l-[#009FE3] text-slate-800">
+                    <strong class="text-slate-900">Speaking Strategy:</strong> ${item.strategy}
+                  </div>
+                </div>
+              </details>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    window.openVocabActivitiesModal = function() {
+      const modalEl = document.getElementById('vocab-activities-modal');
+      const backdropEl = document.getElementById('vocab-activities-backdrop');
+      const cardEl = document.getElementById('vocab-activities-card');
+      const bodyEl = document.getElementById('vocab-activities-body');
+      if (!modalEl || !bodyEl) return;
+
+      const games = [
+        { title: "Taboo / Forbidden Words", mode: "Pairs or Teams • 8–10 mins", desc: "Explain a key aviation term to your partner without saying the word itself or its root." },
+        { title: "30-Second Operational Pitch", mode: "Pairs • 5–8 mins", desc: "Pick 3 vocabulary words from the lesson and use all 3 naturally in a 30-second ramp or safety briefing." },
+        { title: "Back-to-the-Board Hot Seat", mode: "Small Groups • 10 mins", desc: "One student faces away from the board while teammates give real-world clues to help them guess the term." },
+        { title: "Pronunciation Stress Relay", mode: "Pairs • 5 mins", desc: "Read terms aloud using the IPA stress guide; your partner marks the stressed syllable and gives immediate feedback." },
+        { title: "Sentence Upgrade Challenge", mode: "Pairs • 8 mins", desc: "Take a vague sentence ('There is a problem on the apron') and rebuild it using 2 precise lesson terms." },
+        { title: "True or False Safety Claim", mode: "Groups of 3 • 8 mins", desc: "Create two true operational statements and one false one using lesson vocabulary; classmates spot the false claim." },
+        { title: "Radio Readback Drill", mode: "Pairs • 6 mins", desc: "Dictate a short operational instruction containing 2 target terms; your partner reads it back accurately from memory." },
+        { title: "Category Sort & Justify", mode: "Pairs • 6 mins", desc: "Group the lesson's 10 terms into Urgent Safety, Routine Ops, or Regulatory Compliance and defend your choices." },
+        { title: "Picture / Diagram Callout", mode: "Pairs • 8 mins", desc: "Point to a zone on the session diagram or photo and describe what is happening using at least 4 target terms." },
+        { title: "2-Minute Vocabulary Chain", mode: "Circle / Group • 5 mins", desc: "Each speaker adds one sentence to a shared incident story, weaving in the next vocabulary item on the list." }
+      ];
+
+      bodyEl.innerHTML = games.map((g, i) => `
+        <div class="p-3 bg-white border border-slate-200 rounded-none flex items-start gap-3">
+          <span class="font-mono text-xs font-semibold text-[#009FE3] shrink-0 mt-0.5">${String(i + 1).padStart(2, '0')}</span>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <h4 class="text-xs sm:text-sm font-bold text-slate-900">${g.title}</h4>
+              <span class="font-mono text-[10px] px-1.5 py-0.5 bg-sky-50 border border-sky-200 text-[#0284c7]">${g.mode}</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">${g.desc}</p>
+          </div>
+        </div>
+      `).join('');
+
+      modalEl.classList.remove('hidden');
+      void modalEl.offsetWidth;
+      if (backdropEl) {
+        backdropEl.classList.remove('opacity-0');
+        backdropEl.classList.add('opacity-100');
+      }
+      if (cardEl) {
+        cardEl.classList.remove('opacity-0');
+        cardEl.classList.add('opacity-100');
+      }
+    };
+
+    window.closeVocabActivitiesModal = function() {
+      const modalEl = document.getElementById('vocab-activities-modal');
+      const backdropEl = document.getElementById('vocab-activities-backdrop');
+      const cardEl = document.getElementById('vocab-activities-card');
+      if (!modalEl || modalEl.classList.contains('hidden')) return;
+      if (backdropEl) {
+        backdropEl.classList.remove('opacity-100');
+        backdropEl.classList.add('opacity-0');
+      }
+      if (cardEl) {
+        cardEl.classList.remove('opacity-100');
+        cardEl.classList.add('opacity-0');
+      }
+      setTimeout(() => modalEl.classList.add('hidden'), 180);
+    };
 
     function renderLessonPlanObjectivesTab(sessionData, theme) {
       const bodyEl = document.getElementById('modal-body');
@@ -2413,17 +2163,17 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       bodyEl.innerHTML = `
         <div class="space-y-6">
           <!-- Session Header / Summary Card -->
-          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-xl shadow-xs">
+          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-none">
             <div class="flex items-center justify-between gap-3 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-bold text-white uppercase tracking-wider shadow-xs" style="background-color: ${theme.primary};">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-none text-[11px] font-bold text-white uppercase tracking-wider" style="background-color: ${theme.primary};">
                 2-Hour Session Plan &amp; Learning Targets
               </span>
-              <button onclick="switchModalTab('content')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-bold text-white shadow-xs hover:shadow-md transition-all cursor-pointer" style="background-color: ${theme.accent};">
+              <button onclick="switchModalTab('content')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold text-white transition-all cursor-pointer" style="background-color: ${theme.accent};">
                 <span>View Lesson Content</span>
                 <span aria-hidden="true">&rarr;</span>
               </button>
             </div>
-            <h3 class="text-base sm:text-lg font-black text-slate-800">${obj.title || 'Ground Operations & Turnaround'}</h3>
+            <h3 class="text-base sm:text-lg font-bold text-slate-800">${obj.title || 'Ground Operations & Turnaround'}</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-1.5">${obj.summary || ''}</p>
           </div>
 
@@ -2435,8 +2185,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
               ${(obj.items || []).map(item => `
-                <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-xl shadow-xs hover:border-slate-300 transition-all">
-                  <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shrink-0 shadow-xs" style="background-color: ${theme.primary};">${item.num}</span>
+                <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none hover:border-slate-300 transition-all">
+                  <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">${item.num}</span>
                   <div>
                     <h5 class="text-xs sm:text-sm font-bold text-slate-800">${item.title}</h5>
                     <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-1">${item.description}</p>
@@ -2454,11 +2204,11 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
             <div class="space-y-2.5">
               ${(plan.items || []).map((item, idx) => `
-                <div class="grid grid-cols-[68px_1fr] items-center gap-3 p-3.5 bg-white border border-slate-200 rounded-xl shadow-xs">
-                  <span class="text-white text-xs font-black py-1.5 rounded-md text-center shrink-0 shadow-xs" style="background-color: ${theme.primary};">${item.part || item.step || ('Part ' + (idx + 1))}</span>
+                <div class="grid grid-cols-[68px_1fr] items-center gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
+                  <span class="text-white text-xs font-bold py-1.5 rounded-none text-center shrink-0" style="background-color: ${theme.primary};">${item.part || item.step || ('Part ' + (idx + 1))}</span>
                   <div>
                     <div class="flex items-center gap-1.5">
-                      <span class="text-xs font-black" style="color: ${theme.accent};">${idx + 1}.</span>
+                      <span class="text-xs font-bold" style="color: ${theme.accent};">${idx + 1}.</span>
                       <h5 class="text-xs sm:text-sm font-bold text-slate-800">${item.title}</h5>
                     </div>
                     <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-1">${item.description}</p>
@@ -2469,12 +2219,12 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           </div>
 
           <!-- Bottom Action Switcher -->
-          <div class="p-4 bg-slate-100 rounded-xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="p-4 bg-slate-100 rounded-none border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
             <div>
               <p class="text-xs font-bold text-slate-700">Ready to proceed to classroom activities?</p>
               <p class="text-[11px] text-slate-500">${modalState.sessionNum === 1 ? 'Access the aviation news warm-up, speed-dating survey, modals practice, and EU261 role-play.' : (modalState.sessionNum === 2 ? 'Access the terminal flow map, spatial prepositions practice, apron access role-play, and guidance workshop.' : (modalState.sessionNum >= 4 ? 'Access the aviation roles overview, roles & responsibilities practice, day-in-the-life simulations, and career dilemma debate.' : 'Access the interactive vehicle cards, turnaround clock, and role-play simulations.'))}</p>
             </div>
-            <button onclick="switchModalTab('content')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold text-white shadow-xs hover:shadow-md transition-all cursor-pointer" style="background-color: ${theme.primary};">
+            <button onclick="switchModalTab('content')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2 rounded-none text-xs font-bold text-white transition-all cursor-pointer" style="background-color: ${theme.primary};">
               <span>Open Lesson Content</span>
               <span aria-hidden="true">&rarr;</span>
             </button>
@@ -2490,20 +2240,20 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       if (!modal) {
         modal = document.createElement('div');
         modal.id = 'gsea-image-lightbox-modal';
-        modal.className = 'fixed inset-0 z-[200] bg-slate-950/90 backdrop-blur-sm flex flex-col items-center justify-center p-4 transition-opacity';
+        modal.className = 'fixed inset-0 z-[200] bg-slate-950/90  flex flex-col items-center justify-center p-4 transition-opacity';
         modal.onclick = function(e) {
           if (e.target === modal) modal.classList.add('hidden');
         };
         document.body.appendChild(modal);
       }
       modal.innerHTML = `
-        <div class="relative max-w-4xl max-h-[92vh] bg-slate-900 border border-slate-700 rounded-2xl overflow-hidden shadow-2xl flex flex-col w-full" onclick="event.stopPropagation()">
+        <div class="relative max-w-4xl max-h-[92vh] bg-slate-800 border border-slate-700 rounded-none overflow-hidden flex flex-col w-full" onclick="event.stopPropagation()">
           <div class="flex items-center justify-between px-4 py-2.5 bg-slate-950 border-b border-slate-800 text-white text-xs font-bold">
             <span class="truncate">${title || 'Ramp Photo Exhibit'}</span>
-            <button type="button" onclick="document.getElementById('gsea-image-lightbox-modal').classList.add('hidden')" class="px-2 py-0.5 rounded hover:bg-slate-800 text-slate-400 hover:text-white cursor-pointer transition-colors text-base font-bold">&times;</button>
+            <button type="button" onclick="document.getElementById('gsea-image-lightbox-modal').classList.add('hidden')" class="px-2 py-0.5 rounded-none hover:bg-slate-800 text-slate-400 hover:text-white cursor-pointer transition-colors text-base font-bold">&times;</button>
           </div>
           <div class="p-2 sm:p-3 overflow-auto flex items-center justify-center bg-black/60">
-            <img src="${src}" alt="${title || 'Exhibit'}" class="max-w-full max-h-[76vh] object-contain rounded-lg shadow-md">
+            <img src="${src}" alt="${title || 'Exhibit'}" class="max-w-full max-h-[76vh] object-contain rounded-none">
           </div>
         </div>
       `;
@@ -2522,7 +2272,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       if (!modal) {
         modal = document.createElement("div");
         modal.id = "gsea-article-reader-modal";
-        modal.className = "fixed inset-0 z-[200] bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 overflow-y-auto";
+        modal.className = "fixed inset-0 z-[200] bg-slate-950/85  flex items-center justify-center p-3 sm:p-4 overflow-y-auto";
         modal.onclick = function(e) {
           if (e.target === modal) window.closeArticleReader();
         };
@@ -2556,7 +2306,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       let takeawaysHTML = "";
       if (a.takeaways && a.takeaways.length > 0) {
         takeawaysHTML = `
-          <div class="p-3.5 bg-slate-900 text-white rounded-xl space-y-1.5 my-4">
+          <div class="p-3.5 bg-slate-800 text-white rounded-none space-y-1.5 my-4">
             <span class="text-[10px] font-bold font-mono uppercase tracking-wider text-sky-400">KEY OPERATIONAL TAKEAWAYS</span>
             <ul class="space-y-1 text-xs text-slate-200">
               ${a.takeaways.map(t => `<li class="flex items-start gap-1.5"><span class="text-sky-400 font-bold">&bull;</span><span>${t}</span></li>`).join("")}
@@ -2568,35 +2318,35 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       let vocabHTML = "";
       if (a.vocab && a.vocab.length > 0) {
         vocabHTML = `
-          <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-xl space-y-1.5 my-4">
+          <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-none space-y-1.5 my-4">
             <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-900">Spoken Technical Vocabulary in Context</span>
             <div class="flex flex-wrap gap-1.5">
-              ${a.vocab.map(v => `<span class="px-2 py-0.5 rounded bg-white border border-emerald-300 text-emerald-950 font-bold text-[11px]">${v}</span>`).join("")}
+              ${a.vocab.map(v => `<span class="px-2 py-0.5 rounded-none bg-white border border-emerald-300 text-emerald-950 font-bold text-[11px]">${v}</span>`).join("")}
             </div>
           </div>
         `;
       }
 
       modal.innerHTML = `
-        <div class="relative w-full max-w-2xl max-h-[92vh] bg-white border border-slate-300 rounded-2xl shadow-2xl overflow-hidden flex flex-col my-auto" onclick="event.stopPropagation()">
+        <div class="relative w-full max-w-2xl max-h-[92vh] bg-white border border-slate-300 rounded-none overflow-hidden flex flex-col my-auto" onclick="event.stopPropagation()">
           
           <!-- Top Header Bar -->
-          <div class="px-4 py-3 bg-slate-900 border-b border-slate-800 text-white flex items-center justify-between gap-3 shrink-0">
+          <div class="px-4 py-3 bg-slate-800 border-b border-slate-800 text-white flex items-center justify-between gap-3 shrink-0">
             <div class="flex items-center gap-2 min-w-0">
-              <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider bg-sky-500 text-white shrink-0">${topic}</span>
+              <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-sky-500 text-white shrink-0">${topic}</span>
               <span class="text-[11px] font-semibold text-slate-300 truncate">${sourceTag}</span>
               <span class="text-slate-500 text-xs">&bull;</span>
               <span class="text-[11px] font-medium text-slate-400 shrink-0">${readTime}</span>
             </div>
-            <button type="button" onclick="window.closeArticleReader()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer shrink-0 text-base font-bold" title="Close reader">&times;</button>
+            <button type="button" onclick="window.closeArticleReader()" class="p-1.5 rounded-none text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer shrink-0 text-base font-bold" title="Close reader">&times;</button>
           </div>
 
           <!-- Scrollable Body Content -->
           <div class="p-4 sm:p-6 overflow-y-auto space-y-3">
-            <h2 class="text-base sm:text-xl font-black text-slate-900 leading-snug">${heading}</h2>
+            <h2 class="text-base sm:text-xl font-bold text-slate-900 leading-snug">${heading}</h2>
             
             ${snippet ? `
-              <div class="p-3 rounded-xl bg-slate-50 text-slate-600 text-xs sm:text-[13px] italic leading-relaxed">
+              <div class="p-3 rounded-none bg-slate-50 text-slate-600 text-xs sm:text-[13px] italic leading-relaxed">
                 ${snippet}
               </div>
             ` : ""}
@@ -2614,7 +2364,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             <a href="${url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-slate-900 underline transition-colors">
               <span>View Official Regulatory Source ↗</span>
             </a>
-            <button type="button" onclick="window.closeArticleReader()" class="px-4 py-1.5 rounded-lg text-xs font-bold text-white bg-slate-900 hover:bg-black transition-all cursor-pointer shadow-xs">
+            <button type="button" onclick="window.closeArticleReader()" class="px-4 py-1.5 rounded-none text-xs font-bold text-white bg-slate-800 hover:bg-black transition-all cursor-pointer">
               Close Reader
             </button>
           </div>
@@ -2943,15 +2693,15 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       const heroSubtitle = "Welcome to Semester 3 Technical English! Here is your home bulletin for weekly lessons, EASA regulations, MTF ICAO Level 4 exam preparation, study resources, and course announcements.";
 
       noticeboardEl.innerHTML = `
-        <!-- 1. Arrival Banner (Cinematic Technical Airfield Hero Banner) -->
-        <div class="relative overflow-hidden rounded-2xl border border-slate-200/90 bg-slate-900 shadow-sm">
-          <div class="relative w-full h-48 sm:h-60 md:h-64">
+        <!-- 1. Arrival Banner -->
+        <div class="relative overflow-hidden rounded-none border border-slate-200 bg-slate-800">
+          <div class="relative w-full h-36 sm:h-44 md:h-48">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="w-full h-full object-cover object-center select-none" />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex flex-col justify-end p-4 sm:p-6 space-y-1 sm:space-y-1.5">
-              <span class="text-[10.5px] sm:text-[11px] font-mono font-bold text-sky-400 uppercase tracking-wider">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent flex flex-col justify-end p-4 sm:p-5 space-y-1">
+              <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
                 ${heroBadge}
               </span>
-              <h2 class="text-xl sm:text-2xl md:text-3xl font-black text-white leading-tight tracking-tight">
+              <h2 class="text-xl sm:text-2xl font-bold text-white leading-tight tracking-tight">
                 Student Noticeboard
               </h2>
               <p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-2xl">
@@ -2961,23 +2711,21 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           </div>
         </div>
 
-        <!-- 1b. Semester 3 Overview & Student Success Strategy -->
-        <div class="rounded-2xl border border-sky-200/90 bg-gradient-to-br from-sky-50/80 via-white to-indigo-50/40 p-4 sm:p-5 shadow-2xs space-y-3.5">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-sky-100">
-            <div class="flex items-start sm:items-center">
-              <div>
-                <div class="flex items-center gap-2">
-                  <span class="text-[10px] font-mono font-extrabold uppercase tracking-wider text-sky-700 bg-sky-100/80 border border-sky-200 px-2 py-0.5 rounded">Course Roadmap</span>
-                  <span class="text-[11px] font-mono text-slate-400 hidden sm:inline">LV125E Technical English</span>
-                </div>
-                <h3 class="text-sm sm:text-base font-extrabold text-slate-900 leading-tight mt-0.5">
-                  Semester 3 Technical English: What to Expect &amp; How to Succeed
-                </h3>
+        <!-- 1b. Course Roadmap Card (Uniform 1px border-slate-200) -->
+        <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-3.5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-200">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] bg-sky-50 border border-sky-200 px-2 py-0.5 rounded-none">Course Roadmap</span>
+                <span class="text-[11px] font-mono text-slate-500 hidden sm:inline">LV125E Technical English</span>
               </div>
+              <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-tight mt-1">
+                Semester 3 Technical English: What to Expect &amp; How to Succeed
+              </h3>
             </div>
-            <button type="button" onclick="window.openSemester3OverviewModal()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white text-xs font-bold shadow-xs hover:shadow transition-all cursor-pointer self-start sm:self-auto shrink-0">
+            <button type="button" onclick="window.openSemester3OverviewModal()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-none bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white text-xs font-semibold transition-colors cursor-pointer self-start sm:self-auto shrink-0">
               <span>Open Full Guide &amp; Tips</span>
-              <span class="text-xs">➔</span>
+              <span aria-hidden="true">&rarr;</span>
             </button>
           </div>
 
@@ -2986,96 +2734,85 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           </p>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-0.5 text-[11px]">
-            <div class="p-2.5 rounded-xl bg-white/90 border border-sky-100 shadow-2xs flex items-start gap-2">
-              <span class="text-base leading-none"></span>
-              <div>
-                <div class="font-bold text-slate-900 leading-tight">Document Literacy</div>
-                <div class="text-[10.5px] text-slate-500 mt-0.5">EASA Part-ADR &amp; ICAO rules</div>
-              </div>
+            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">01</div>
+              <div class="font-bold text-slate-900 leading-tight mt-0.5">Document Literacy</div>
+              <div class="text-[10.5px] text-slate-500 mt-0.5">EASA Part-ADR &amp; ICAO rules</div>
             </div>
-            <div class="p-2.5 rounded-xl bg-white/90 border border-sky-100 shadow-2xs flex items-start gap-2">
-              <span class="text-base leading-none"></span>
-              <div>
-                <div class="font-bold text-slate-900 leading-tight">Spoken Synthesis</div>
-                <div class="text-[10.5px] text-slate-500 mt-0.5">Briefings &amp; Session 7 FE1</div>
-              </div>
+            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">02</div>
+              <div class="font-bold text-slate-900 leading-tight mt-0.5">Spoken Synthesis</div>
+              <div class="text-[10.5px] text-slate-500 mt-0.5">Briefings &amp; Session 7 FE1</div>
             </div>
-            <div class="p-2.5 rounded-xl bg-white/90 border border-sky-100 shadow-2xs flex items-start gap-2">
-              <span class="text-base leading-none"></span>
-              <div>
-                <div class="font-bold text-slate-900 leading-tight">Weekly Self-Study</div>
-                <div class="text-[10.5px] text-slate-500 mt-0.5">Live Traffic (1h/wk eCampus)</div>
-              </div>
+            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">03</div>
+              <div class="font-bold text-slate-900 leading-tight mt-0.5">Weekly Self-Study</div>
+              <div class="text-[10.5px] text-slate-500 mt-0.5">Live Traffic (1h/wk eCampus)</div>
             </div>
-            <div class="p-2.5 rounded-xl bg-white/90 border border-sky-100 shadow-2xs flex items-start gap-2">
-              <span class="text-base leading-none"></span>
-              <div>
-                <div class="font-bold text-slate-900 leading-tight">MTF Exam Target</div>
-                <div class="text-[10.5px] text-slate-500 mt-0.5">Week 12 • ICAO Level 4+</div>
-              </div>
+            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">04</div>
+              <div class="font-bold text-slate-900 leading-tight mt-0.5">MTF Exam Target</div>
+              <div class="text-[10.5px] text-slate-500 mt-0.5">Week 12 • ICAO Level 4+</div>
             </div>
           </div>
         </div>
 
-        <!-- 2. Mobile-First Quick Launchers Bar (Cockpit Action Cards) -->
+        <!-- 2. Quick Navigation Bar -->
         <div class="space-y-2">
           <div class="flex items-center justify-between px-1">
-            <span class="text-[10.5px] font-mono font-bold uppercase tracking-wider text-slate-500">QUICK NAVIGATION</span>
+            <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-slate-500">QUICK NAVIGATION</span>
             <span class="text-[10px] font-mono text-slate-400 hidden sm:inline">1-Click Direct Access</span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3">
             <!-- Button 1: Jump to Active Lesson -->
-            <button type="button" onclick="switchModule(${activeModIdx}, ${activeCardIdx})" class="group flex items-center justify-between px-3.5 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 hover:border-slate-300 shadow-2xs hover:shadow-xs transition-all cursor-pointer text-left">
+            <button type="button" onclick="switchModule(${activeModIdx}, ${activeCardIdx})" class="flex items-center justify-between px-3.5 py-3 rounded-none bg-white hover:bg-slate-50 border border-slate-200 hover:border-[#009FE3] transition-colors cursor-pointer text-left">
               <div class="min-w-0">
-                <div class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-300/60 font-mono w-fit">ACTIVE LESSON</div>
-                <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-0.5">Jump to Today's Lesson</div>
+                <div class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-sky-50 text-[#0284c7] border border-sky-200 font-mono w-fit">ACTIVE LESSON</div>
+                <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-1">Jump to Today's Lesson</div>
                 <div class="text-[10.5px] font-mono text-slate-500 truncate mt-0.5">Week ${activeInfo.weekNum} &bull; ${activeSessionName}</div>
               </div>
-              <span class="text-amber-500 group-hover:translate-x-1 transition-transform font-bold text-sm ml-2 shrink-0">&rarr;</span>
+              <span class="text-[#009FE3] font-bold text-sm ml-2 shrink-0">&rarr;</span>
             </button>
 
             <!-- Button 2: Weekly Calendar -->
-            <button type="button" onclick="openModalDrawer('admin_calendar', 1, 8)" class="group flex items-center justify-between px-3.5 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 hover:border-slate-300 shadow-2xs hover:shadow-xs transition-all cursor-pointer text-left">
+            <button type="button" onclick="openModalDrawer('admin_calendar', 1, 8)" class="flex items-center justify-between px-3.5 py-3 rounded-none bg-white hover:bg-slate-50 border border-slate-200 hover:border-slate-300 transition-colors cursor-pointer text-left">
               <div class="min-w-0">
-                <div class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono w-fit">SCHEDULE</div>
-                <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-0.5">Weekly Calendar</div>
+                <div class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono w-fit">SCHEDULE</div>
+                <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-1">Weekly Calendar</div>
                 <div class="text-[10.5px] font-mono text-slate-500 truncate mt-0.5">Dates, rooms &amp; rotas</div>
               </div>
-              <span class="text-slate-400 group-hover:translate-x-1 transition-transform font-bold text-sm ml-2 shrink-0">&rarr;</span>
+              <span class="text-slate-400 font-bold text-sm ml-2 shrink-0">&rarr;</span>
             </button>
 
-            <!-- Button 3: Portfolio Summary -->
-            <button type="button" onclick="openModalDrawer('portfolio_summary', 1, 8)" class="group flex items-center justify-between px-3.5 py-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 hover:border-slate-300 shadow-2xs hover:shadow-xs transition-all cursor-pointer text-left">
+            <!-- Button 3: Learning Portfolio -->
+            <button type="button" onclick="openPortfolioDrawer('aas')" class="flex items-center justify-between px-3.5 py-3 rounded-none bg-white hover:bg-slate-50 border border-slate-200 hover:border-slate-300 transition-colors cursor-pointer text-left">
               <div class="min-w-0">
-                <div class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono w-fit">COHORT INSIGHTS</div>
-                <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-0.5">Portfolio Summary</div>
-                <div class="text-[10.5px] font-mono text-slate-500 truncate mt-0.5">Buzzwords &amp; grammar traps</div>
+                <div class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono w-fit">PORTFOLIO</div>
+                <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-1">Learning Portfolio</div>
+                <div class="text-[10.5px] font-mono text-slate-500 truncate mt-0.5">Log vocabulary &amp; reflections</div>
               </div>
-              <span class="text-slate-400 group-hover:translate-x-1 transition-transform font-bold text-sm ml-2 shrink-0">&rarr;</span>
+              <span class="text-slate-400 font-bold text-sm ml-2 shrink-0">&rarr;</span>
             </button>
           </div>
         </div>
 
-        <!-- Section Divider: Clean Horizontal Separation -->
-        <div class="pt-2 pb-1">
-          <div class="h-px bg-slate-200/90"></div>
+        <!-- Section Divider -->
+        <div class="pt-1">
+          <div class="h-px bg-slate-200"></div>
         </div>
 
         <!-- 3. Weekly Announcements & Course Focus -->
         <div class="space-y-2.5">
           <div class="flex items-center justify-between px-1">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-sky-500"></span>
-              <span class="text-xs font-black uppercase tracking-wider text-slate-800 font-mono">This Week's Course Focus</span>
-            </div>
-            <span class="text-[10.5px] font-mono font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded border border-slate-200/60">Week ${activeInfo.weekNum} • Module ${activeInfo.modIdx + 1}</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-800 font-mono">This Week's Course Focus</span>
+            <span class="text-[10.5px] font-mono font-semibold text-slate-600 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200">Week ${activeInfo.weekNum} • Module ${activeInfo.modIdx + 1}</span>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
             <!-- Announcement 1: Active Class Overview -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs space-y-1.5">
+            <div class="p-4 rounded-none border border-slate-200 bg-white space-y-1.5">
               <div class="flex items-center justify-between">
-                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">FRIDAY &bull; TECHNICAL ENGLISH</span>
+                <span class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">FRIDAY &bull; TECHNICAL ENGLISH</span>
                 <span class="text-[10.5px] font-mono text-slate-500 font-medium">13:15 – 15:15</span>
               </div>
               <h3 class="text-xs sm:text-sm font-bold text-slate-900">
@@ -3087,9 +2824,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
 
             <!-- Announcement 2: Assessment Focus -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs space-y-1.5">
+            <div class="p-4 rounded-none border border-slate-200 bg-white space-y-1.5">
               <div class="flex items-center justify-between">
-                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">${activeInfo.isFe ? "ACTIVE EVALUATION" : "ASSESSMENT MILESTONES"}</span>
+                <span class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">${activeInfo.isFe ? "ACTIVE EVALUATION" : "ASSESSMENT MILESTONES"}</span>
                 <span class="text-[10.5px] font-mono text-slate-500 font-medium">Week ${activeInfo.feWeek} &amp; Week 12</span>
               </div>
               <h3 class="text-xs sm:text-sm font-bold text-slate-900">
@@ -3101,9 +2838,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
 
             <!-- Announcement 3: Portfolio Habit -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs space-y-1.5">
+            <div class="p-4 rounded-none border border-slate-200/90 bg-white space-y-1.5">
               <div class="flex items-center justify-between">
-                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">PORTFOLIO HABIT</span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">PORTFOLIO HABIT</span>
                 <span class="text-[10.5px] font-mono text-emerald-700 font-medium">Continuous Practice</span>
               </div>
               <h3 class="text-xs sm:text-sm font-bold text-emerald-950">
@@ -3115,9 +2852,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
 
             <!-- Announcement 4: Regulatory Precision -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs space-y-1.5">
+            <div class="p-4 rounded-none border border-slate-200/90 bg-white space-y-1.5">
               <div class="flex items-center justify-between">
-                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">TECHNICAL METHOD</span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">TECHNICAL METHOD</span>
                 <span class="text-[10.5px] font-mono text-amber-700 font-medium">EASA Standards</span>
               </div>
               <h3 class="text-xs sm:text-sm font-bold text-amber-950">
@@ -3139,10 +2876,10 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
             <!-- Card 1: Ground Safety Audit -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs flex flex-col justify-between space-y-3">
+            <div class="p-4 rounded-none border border-slate-200/90 bg-white flex flex-col justify-between space-y-3">
               <div class="space-y-2">
                 <div class="flex items-center justify-between">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">EASA REGULATORY AUDIT</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">EASA REGULATORY AUDIT</span>
                   <span class="text-[10px] font-mono text-slate-400 font-semibold">Part-ADR.AR.C.055 • 4 min</span>
                 </div>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
@@ -3152,17 +2889,17 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   How airside safety inspectors identify, document, and categorize aerodrome non-conformities—from Jet A-1 fuel spill containment to runway rubber removal.
                 </p>
               </div>
-              <button type="button" onclick="window.openArticleReader(4, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs shadow-2xs transition-all cursor-pointer">
+              <button type="button" onclick="window.openArticleReader(4, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs transition-all cursor-pointer">
                 <span>Read Technical Article</span>
                 <span class="font-bold text-sm leading-none">⇥</span>
               </button>
             </div>
 
             <!-- Card 2: Corrective Action Plan (CAP) -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs flex flex-col justify-between space-y-3">
+            <div class="p-4 rounded-none border border-slate-200/90 bg-white flex flex-col justify-between space-y-3">
               <div class="space-y-2">
                 <div class="flex items-center justify-between">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200">Safety Management</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200">Safety Management</span>
                   <span class="text-[10px] font-mono text-slate-400 font-semibold">Part-ADR.OR.D.005 • 5 min</span>
                 </div>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
@@ -3172,7 +2909,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   How aerodrome operators formulate root-cause analyses, prevent hazard recurrence, and present verifiable safety enhancements to authority auditors.
                 </p>
               </div>
-              <button type="button" onclick="window.openArticleReader(6, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs shadow-2xs transition-all cursor-pointer">
+              <button type="button" onclick="window.openArticleReader(6, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-[#009FE3] hover:bg-amber-50 text-amber-800 text-white font-bold text-xs transition-all cursor-pointer">
                 <span>Read Technical Article</span>
                 <span class="font-bold text-sm leading-none">⇥</span>
               </button>
@@ -3189,11 +2926,11 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">
             <!-- Left Card: Weekly Recommended Listening (YouTube Video Player) -->
-            <div class="p-4 rounded-xl border border-slate-200/90 bg-white shadow-2xs flex flex-col justify-between space-y-3">
+            <div class="p-4 rounded-none border border-slate-200/90 bg-white flex flex-col justify-between space-y-3">
               <div class="space-y-2">
                 <div class="flex items-center justify-between gap-1 pb-1 border-b border-slate-100">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-rose-50 text-rose-800 border border-rose-200">Recommended Listening • Week ${weeklyMedia.week}</span>
-                  <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 px-2 py-0.5 rounded-full shrink-0 no-underline transition-all">Watch on YouTube ↗</a>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-rose-50 text-rose-800 border border-rose-200">Recommended Listening • Week ${weeklyMedia.week}</span>
+                  <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 px-2 py-0.5 rounded-none shrink-0 no-underline transition-all">Watch on YouTube ↗</a>
                 </div>
                 <div>
                   <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug line-clamp-1" title="${weeklyMedia.title}">
@@ -3203,21 +2940,21 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                 </div>
 
                 <!-- Dual-Mode Player (Live Iframe on Web Server / LMS, Interactive Video Poster on Local file://) -->
-                <div class="aspect-video w-full my-2 bg-slate-950 rounded-lg overflow-hidden border border-slate-200 shadow-inner relative group">
+                <div class="aspect-video w-full my-2 bg-slate-950 rounded-none overflow-hidden border border-slate-200 relative group">
                   ${(typeof window !== 'undefined' && window.location && window.location.protocol === 'file:') ? `
                     <!-- Local / Offline Poster Card (Prevents YouTube Error 153 on file://) -->
-                    <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="relative w-full h-full block bg-slate-900 overflow-hidden no-underline group/thumb cursor-pointer">
+                    <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="relative w-full h-full block bg-slate-800 overflow-hidden no-underline group/thumb cursor-pointer">
                       <img src="https://img.youtube.com/vi/${weeklyMedia.videoId}/hqdefault.jpg" alt="${weeklyMedia.title}" class="w-full h-full object-cover opacity-70 group-hover/thumb:opacity-90 group-hover/thumb:scale-105 transition-all duration-300" onerror="this.style.display='none'" />
                       <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20 flex flex-col justify-between p-3">
                         <div class="flex items-center justify-between">
-                          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[10px] font-bold font-mono bg-rose-600/90 text-white shadow-xs">
+                          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-none text-[10px] font-bold font-mono bg-rose-700/90 text-white">
                             <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
                             <span>YouTube</span>
                           </span>
-                          <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-black/70 text-slate-200">${weeklyMedia.duration}</span>
+                          <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold bg-black/70 text-slate-200">${weeklyMedia.duration}</span>
                         </div>
                         <div class="flex flex-col items-center justify-center my-auto">
-                          <div class="w-12 h-12 rounded-full bg-rose-600 hover:bg-rose-500 text-white flex items-center justify-center shadow-lg group-hover/thumb:scale-110 transition-transform">
+                          <div class="w-12 h-12 rounded-none bg-rose-700 hover:bg-rose-500 text-white flex items-center justify-center group-hover/thumb:scale-110 transition-transform">
                             <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                           </div>
                           <span class="text-white text-xs font-bold mt-2 drop-shadow-sm">Watch Video on YouTube</span>
@@ -3246,10 +2983,10 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
 
             <!-- Right Card: e-Campus Homework Schedule -->
-            <div class="p-4 rounded-xl border border-sky-200/90 bg-gradient-to-br from-white via-sky-50/20 to-sky-50/50 shadow-2xs flex flex-col justify-between space-y-3">
+            <div class="p-4 rounded-none border border-sky-200/90 bg-gradient-to-br from-white via-sky-50/20 to-sky-50/50 flex flex-col justify-between space-y-3">
               <div class="space-y-3">
                 <div class="flex items-center justify-between gap-1 pb-1 border-b border-sky-100">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-sky-100 text-sky-900 border border-sky-200">Weekly Homework</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-sky-100 text-sky-900 border border-sky-200">Weekly Homework</span>
                   <span class="text-[10px] font-mono text-sky-700 font-bold">e-Campus Course ID 175</span>
                 </div>
 
@@ -3263,12 +3000,12 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                 </div>
 
                 <!-- Active Week Homework Focus Box -->
-                <div class="p-3.5 rounded-lg bg-sky-100/70 border border-sky-200 space-y-1.5">
+                <div class="p-3.5 rounded-none bg-sky-100/70 border border-sky-200 space-y-1.5">
                   <div class="flex items-center justify-between">
                     <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-sky-900">Current Assigned Tasks</span>
-                    <span class="px-2 py-0.5 rounded text-[10px] font-extrabold uppercase tracking-wider bg-sky-600 text-white shadow-2xs">Week ${weeklyMedia.week} Active</span>
+                    <span class="px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-sky-600 text-white">Week ${weeklyMedia.week} Active</span>
                   </div>
-                  <div class="text-sm font-extrabold text-sky-950 flex items-center gap-1.5">
+                  <div class="text-sm font-semibold text-sky-950 flex items-center gap-1.5">
                     <span>Complete:</span>
                     <span class="underline decoration-sky-400 font-mono">${weeklyMedia.currentHomework}</span>
                   </div>
@@ -3279,14 +3016,14 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
                 <!-- Quick links -->
                 <div class="space-y-1.5 pt-1">
-                  <a href="${weeklyMedia.moodleUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs shadow-2xs transition-all no-underline cursor-pointer">
+                  <a href="${weeklyMedia.moodleUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-none bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs transition-all no-underline cursor-pointer">
                     <span>Open e-Campus Moodle Portal (Course 175)</span>
                     <span class="font-bold text-sm leading-none">↗</span>
                   </a>
 
-                  <button type="button" onclick="window.openHomeworkScheduleModal()" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs border border-slate-300 shadow-2xs transition-all cursor-pointer">
+                  <button type="button" onclick="window.openHomeworkScheduleModal()" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs border border-slate-300 transition-all cursor-pointer">
                     <span>View Full 15-Week Homework Schedule</span>
-                    <span class="text-xs text-slate-400">➔</span>
+                    <span class="text-xs text-slate-400"></span>
                   </button>
                 </div>
               </div>
@@ -3300,10 +3037,10 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         </div>
 
         <!-- 6. Course Administration & Teaching Team Directory -->
-        <div class="p-4 sm:p-5 rounded-xl border border-slate-200/80 bg-white shadow-2xs space-y-3 text-xs text-slate-700">
+        <div class="p-4 sm:p-5 rounded-none border border-slate-200/80 bg-white space-y-3 text-xs text-slate-700">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/80 pb-2.5">
             <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              
               <span class="font-bold text-slate-900 uppercase tracking-wide text-[11px]">Teaching Team &amp; Course Administration</span>
             </div>
             <span class="text-[10.5px] font-mono text-slate-500">ENAC Département LH/LAN</span>
@@ -3311,7 +3048,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-[11.5px] sm:text-xs">
             <!-- Box 1: Course Coordinator -->
-            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200/70 space-y-1">
+            <div class="p-3 rounded-none bg-slate-50 border border-slate-200/70 space-y-1">
               <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500">Course Coordinator</div>
               <div class="font-bold text-slate-900 text-sm">Phil PARRIS</div>
               <div class="text-slate-600 font-mono text-[11px]">philip.parris@enac.fr</div>
@@ -3319,7 +3056,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
 
             <!-- Box 2: Technical English Teachers -->
-            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200/70 space-y-1">
+            <div class="p-3 rounded-none bg-slate-50 border border-slate-200/70 space-y-1">
               <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-sky-700">Technical English (LV125E)</div>
               <div class="text-slate-900 font-semibold text-xs pt-0.5">
                 <div><span class="font-mono text-slate-500 text-[10.5px]">Group A:</span> ${teacherA}</div>
@@ -3330,8 +3067,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             </div>
 
             <!-- Box 3: Key Assessment Milestones -->
-            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200/70 space-y-1">
-              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-purple-700">Key Milestones</div>
+            <div class="p-3 rounded-none bg-slate-50 border border-slate-200/70 space-y-1">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-sky-700">Key Milestones</div>
               <div class="text-slate-900 font-semibold text-xs pt-0.5">
                 <div><span class="font-mono text-slate-500 text-[10.5px]">Session 7:</span> FE1 Team Workshop</div>
                 <div class="mt-0.5"><span class="font-mono text-slate-500 text-[10.5px]">Week 12:</span> MTF Exam</div>
@@ -3359,7 +3096,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       if (!modal) {
         modal = document.createElement('div');
         modal.id = 's3-overview-guide-modal';
-        modal.className = 'fixed inset-0 z-[95] bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto hidden';
+        modal.className = 'fixed inset-0 z-[95] bg-slate-950/80  flex items-center justify-center p-3 sm:p-6 overflow-y-auto hidden';
         modal.setAttribute('role', 'dialog');
         modal.setAttribute('aria-modal', 'true');
         modal.setAttribute('aria-labelledby', 's3-modal-title');
@@ -3368,22 +3105,22 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         };
 
         modal.innerHTML = `
-          <div class="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[90vh] my-auto">
+          <div class="relative w-full max-w-4xl bg-white rounded-none border border-slate-200 overflow-hidden flex flex-col max-h-[90vh] my-auto">
             <!-- Header -->
             <div class="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 text-white p-4 sm:p-6 border-b border-sky-900/60 flex items-start justify-between gap-4 shrink-0">
               <div>
-                <div class="inline-flex items-center gap-1.5 font-mono text-[10.5px] font-bold tracking-wider uppercase text-sky-400 bg-sky-950/90 border border-sky-800/80 px-2.5 py-0.5 rounded-full">
+                <div class="inline-flex items-center gap-1.5 font-mono text-[10.5px] font-bold tracking-wider uppercase text-sky-400 bg-sky-950/90 border border-sky-800/80 px-2.5 py-0.5 rounded-none">
                   <span>GSEA SEMESTER 3 • TECHNICAL ENGLISH (LV125E)</span>
                 </div>
-                <h2 id="s3-modal-title" class="text-lg sm:text-2xl font-black text-white mt-1.5 leading-tight">
+                <h2 id="s3-modal-title" class="text-lg sm:text-2xl font-bold text-white mt-1.5 leading-tight">
                   Semester 3 Overview &amp; Student Success Guide
                 </h2>
                 <p class="text-xs sm:text-sm text-slate-300 font-normal mt-1 leading-relaxed max-w-2xl">
                   What to expect, key competencies, weekly self-study requirements, and strategies for success.
                 </p>
               </div>
-              <button type="button" onclick="window.closeSemester3OverviewModal()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white flex items-center justify-center transition-colors cursor-pointer shrink-0 text-base sm:text-lg font-bold" aria-label="Close modal">
-                ✕
+              <button type="button" onclick="window.closeSemester3OverviewModal()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-none bg-white/10 hover:bg-white/20 active:bg-white/30 text-white flex items-center justify-center transition-colors cursor-pointer shrink-0 text-base sm:text-lg font-bold" aria-label="Close modal">
+                
               </button>
             </div>
 
@@ -3394,7 +3131,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               <div class="space-y-3">
                 <div class="flex items-center gap-2">
                   <span class="text-base"></span>
-                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 uppercase tracking-wide">
+                  <h3 class="text-sm sm:text-base font-semibold text-slate-900 uppercase tracking-wide">
                     1. What Will You Do This Semester? The Dual-Core Approach
                   </h3>
                 </div>
@@ -3404,9 +3141,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">
                   <!-- Core 1: Reading Complex Technical Documents -->
-                  <div class="p-4 rounded-xl bg-sky-50/60 border border-sky-200/80 space-y-2">
+                  <div class="p-4 rounded-none bg-sky-50/60 border border-sky-200/80 space-y-2">
                     <div class="flex items-center gap-2 text-sky-900 font-bold text-xs sm:text-sm">
-                      <span class="p-1 rounded bg-sky-200/70 text-sky-800 text-xs"></span>
+                      <span class="p-1 rounded-none bg-sky-200/70 text-sky-800 text-xs"></span>
                       <span>A. Reading Complex Technical Documents</span>
                     </div>
                     <p class="text-[12px] sm:text-[12.5px] text-slate-700 leading-relaxed">
@@ -3414,15 +3151,15 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                     </p>
                     <ul class="text-[11.5px] sm:text-xs text-slate-600 space-y-1.5 list-disc list-inside">
                       <li><strong class="text-slate-800">EASA &amp; ICAO Regulations:</strong> Easy Access Rules (Part-ADR), CS-ADR-DSN specifications, and ICAO Annex 14 aerodrome design standards.</li>
-                      <li><strong class="text-slate-800">Regulatory Precision:</strong> Recognizing the vital legal distinction between mandatory rules (<code class="bg-sky-100 text-sky-900 px-1 py-0.5 rounded font-mono text-[10.5px]">shall / must</code>), recommended compliance (<code class="bg-sky-100 text-sky-900 px-1 py-0.5 rounded font-mono text-[10.5px]">should</code>), and optional permissions (<code class="bg-sky-100 text-sky-900 px-1 py-0.5 rounded font-mono text-[10.5px]">may</code>).</li>
+                      <li><strong class="text-slate-800">Regulatory Precision:</strong> Recognizing the vital legal distinction between mandatory rules (<code class="bg-sky-100 text-sky-900 px-1 py-0.5 rounded-none font-mono text-[10.5px]">shall / must</code>), recommended compliance (<code class="bg-sky-100 text-sky-900 px-1 py-0.5 rounded-none font-mono text-[10.5px]">should</code>), and optional permissions (<code class="bg-sky-100 text-sky-900 px-1 py-0.5 rounded-none font-mono text-[10.5px]">may</code>).</li>
                       <li><strong class="text-slate-800">Incident Reports:</strong> Reviewing official BEA and AAIB accident investigation reports to extract safety findings quickly.</li>
                     </ul>
                   </div>
 
                   <!-- Core 2: Spoken Operational Synthesis -->
-                  <div class="p-4 rounded-xl bg-indigo-50/60 border border-indigo-200/80 space-y-2">
-                    <div class="flex items-center gap-2 text-indigo-900 font-bold text-xs sm:text-sm">
-                      <span class="p-1 rounded bg-indigo-200/70 text-indigo-800 text-xs"></span>
+                  <div class="p-4 rounded-none bg-sky-50/60 border border-sky-200/80 space-y-2">
+                    <div class="flex items-center gap-2 text-slate-800 font-bold text-xs sm:text-sm">
+                      <span class="p-1 rounded-none bg-sky-200/70 text-slate-800 text-xs"></span>
                       <span>B. Spoken Operational Synthesis</span>
                     </div>
                     <p class="text-[12px] sm:text-[12.5px] text-slate-700 leading-relaxed">
@@ -3441,24 +3178,24 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               <div class="space-y-3 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-2">
                   <span class="text-base"></span>
-                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 uppercase tracking-wide">
+                  <h3 class="text-sm sm:text-base font-semibold text-slate-900 uppercase tracking-wide">
                     2. Why Are You Doing These Lessons? Your Future Career Advantage
                   </h3>
                 </div>
-                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+                <div class="p-4 rounded-none bg-slate-50 border border-slate-200 space-y-2.5">
                   <p class="text-slate-700 leading-relaxed">
                     As future GSEA graduates and TSEEAC professionals in aerodrome operations, safety oversight, and air transport management, English is not just an academic subject—it is the universal operating language of civil aviation.
                   </p>
                   <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs pt-1">
-                    <div class="p-3 rounded-lg bg-white border border-slate-200 shadow-2xs space-y-1">
+                    <div class="p-3 rounded-none bg-white border border-slate-200 space-y-1">
                       <div class="font-bold text-slate-900">International Airfield Teams</div>
                       <p class="text-[11.5px] text-slate-500 leading-relaxed">You will coordinate with multinational airlines, foreign civil aviation inspectors, and global equipment manufacturers.</p>
                     </div>
-                    <div class="p-3 rounded-lg bg-white border border-slate-200 shadow-2xs space-y-1">
+                    <div class="p-3 rounded-none bg-white border border-slate-200 space-y-1">
                       <div class="font-bold text-slate-900">Zero Ambiguity in Safety</div>
                       <p class="text-[11.5px] text-slate-500 leading-relaxed">Safety depends on precision. A misunderstanding of an EASA directive or NOTAM can lead to runway closures or safety incidents.</p>
                     </div>
-                    <div class="p-3 rounded-lg bg-white border border-slate-200 shadow-2xs space-y-1">
+                    <div class="p-3 rounded-none bg-white border border-slate-200 space-y-1">
                       <div class="font-bold text-slate-900">Executive Career Mobility</div>
                       <p class="text-[11.5px] text-slate-500 leading-relaxed">GSEA and TSEEAC professionals who can summarize complex regulations clearly to management and operational teams advance rapidly into key technical leadership roles.</p>
                     </div>
@@ -3470,15 +3207,15 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               <div class="space-y-3 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-2">
                   <span class="text-base"></span>
-                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 uppercase tracking-wide">
+                  <h3 class="text-sm sm:text-base font-semibold text-slate-900 uppercase tracking-wide">
                     3. Weekly Self-Study: "Live Traffic" on eCampus (1 Hour / Week)
                   </h3>
                 </div>
-                <div class="p-4 rounded-xl bg-gradient-to-r from-amber-50/60 via-white to-sky-50/50 border border-amber-200/80 space-y-3">
+                <div class="p-4 rounded-none bg-gradient-to-r from-amber-50/60 via-white to-sky-50/50 border border-amber-200/80 space-y-3">
                   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <div class="flex items-center gap-2">
                       <span class="font-bold text-xs sm:text-sm text-amber-900">Mandatory Weekly Self-Study Programme</span>
-                      <span class="text-[10px] font-mono font-extrabold uppercase bg-amber-100 text-amber-800 border border-amber-300 px-2 py-0.5 rounded">1 Hour / Week</span>
+                      <span class="text-[10px] font-mono font-semibold uppercase bg-amber-100 text-amber-800 border border-amber-300 px-2 py-0.5 rounded-none">1 Hour / Week</span>
                     </div>
                     <span class="text-[11px] font-mono text-slate-500">Available on ENAC eCampus</span>
                   </div>
@@ -3486,13 +3223,13 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                     In addition to your 2-hour classroom sessions, you have an official self-study course on <strong class="text-slate-900">ENAC eCampus</strong> called <strong class="text-slate-900">"Live Traffic"</strong>. This programme provides authentic listening practice and technical reading comprehension.
                   </p>
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-                    <div class="p-3 rounded-lg bg-white/90 border border-amber-200/60 shadow-2xs space-y-1">
+                    <div class="p-3 rounded-none bg-white/90 border border-amber-200/60 space-y-1">
                       <div class="font-bold text-amber-900">What does Live Traffic include?</div>
                       <p class="text-[11.5px] text-slate-600 leading-relaxed">
                         Real-world ATC tower and ground communications, cockpit voice recordings, pilot debriefings, and authentic technical aviation audio from around the world.
                       </p>
                     </div>
-                    <div class="p-3 rounded-lg bg-white/90 border border-amber-200/60 shadow-2xs space-y-1">
+                    <div class="p-3 rounded-none bg-white/90 border border-amber-200/60 space-y-1">
                       <div class="font-bold text-sky-900">How does it prepare you for the MTF Exam?</div>
                       <p class="text-[11.5px] text-slate-600 leading-relaxed">
                         The Week 12 MTF Exam tests your technical listening comprehension under pressure. Doing 1 hour per week trains your ear to decode international accents and noisy radio transmissions with ease.
@@ -3505,14 +3242,14 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               <!-- Section 4: 4 Practical Tips on How to Succeed -->
               <div class="space-y-3 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-2">
-                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 uppercase tracking-wide font-mono">
+                  <h3 class="text-sm sm:text-base font-semibold text-slate-900 uppercase tracking-wide font-mono">
                     4. FOUR GOLDEN RULES TO SUCCEED IN SEMESTER 3
                   </h3>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                  <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1.5">
+                  <div class="p-3.5 rounded-none bg-white border border-slate-200 space-y-1.5">
                     <div class="flex items-center gap-2 font-bold text-xs sm:text-sm text-slate-900">
-                      <span class="w-6 h-6 rounded-full bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-black shrink-0">1</span>
+                      <span class="w-6 h-6 rounded-none bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-bold shrink-0">1</span>
                       <span>Skim Technical Texts Before Class</span>
                     </div>
                     <p class="text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
@@ -3520,9 +3257,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                     </p>
                   </div>
 
-                  <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1.5">
+                  <div class="p-3.5 rounded-none bg-white border border-slate-200 space-y-1.5">
                     <div class="flex items-center gap-2 font-bold text-xs sm:text-sm text-slate-900">
-                      <span class="w-6 h-6 rounded-full bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-black shrink-0">2</span>
+                      <span class="w-6 h-6 rounded-none bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-bold shrink-0">2</span>
                       <span>Speak Out Loud Early &amp; Often</span>
                     </div>
                     <p class="text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
@@ -3530,9 +3267,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                     </p>
                   </div>
 
-                  <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1.5">
+                  <div class="p-3.5 rounded-none bg-white border border-slate-200 space-y-1.5">
                     <div class="flex items-center gap-2 font-bold text-xs sm:text-sm text-slate-900">
-                      <span class="w-6 h-6 rounded-full bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-black shrink-0">3</span>
+                      <span class="w-6 h-6 rounded-none bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-bold shrink-0">3</span>
                       <span>Update Your Portfolio Every Week</span>
                     </div>
                     <p class="text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
@@ -3540,9 +3277,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                     </p>
                   </div>
 
-                  <div class="p-3.5 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1.5">
+                  <div class="p-3.5 rounded-none bg-white border border-slate-200 space-y-1.5">
                     <div class="flex items-center gap-2 font-bold text-xs sm:text-sm text-slate-900">
-                      <span class="w-6 h-6 rounded-full bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-black shrink-0">4</span>
+                      <span class="w-6 h-6 rounded-none bg-sky-100 text-sky-800 text-xs flex items-center justify-center font-bold shrink-0">4</span>
                       <span>Schedule Your 1-Hour Live Traffic Slot</span>
                     </div>
                     <p class="text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
@@ -3556,25 +3293,25 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               <div class="space-y-3 pt-2 border-t border-slate-100">
                 <div class="flex items-center gap-2">
                   <span class="text-base"></span>
-                  <h3 class="text-sm sm:text-base font-extrabold text-slate-900 uppercase tracking-wide">
+                  <h3 class="text-sm sm:text-base font-semibold text-slate-900 uppercase tracking-wide">
                     5. Key Assessment Milestones
                   </h3>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs pt-1">
-                  <div class="p-3.5 rounded-xl bg-white border border-slate-200/90 space-y-1 shadow-2xs">
+                  <div class="p-3.5 rounded-none bg-white border border-slate-200/90 space-y-1">
                     <div class="flex items-center justify-between">
-                      <span class="font-bold text-purple-950">Session 7: FE1 Team Teaching Workshop</span>
-                      <span class="text-[10px] font-mono font-bold bg-slate-900 text-amber-300 font-mono px-1.5 py-0.5 rounded">FORMATIVE EVAL</span>
+                      <span class="font-bold text-slate-800">Session 7: FE1 Team Teaching Workshop</span>
+                      <span class="text-[10px] font-mono font-bold bg-slate-800 text-amber-300 font-mono px-1.5 py-0.5 rounded-none">FORMATIVE EVAL</span>
                     </div>
                     <p class="text-[11.5px] text-slate-600 leading-relaxed">
                       You will collaborate in small peer groups to co-teach a 20-minute technical lesson on an assigned aerodrome safety topic, demonstrating clear spoken instruction and student interaction.
                     </p>
                   </div>
 
-                  <div class="p-3.5 rounded-xl bg-sky-50/70 border border-sky-200/80 space-y-1">
+                  <div class="p-3.5 rounded-none bg-sky-50/70 border border-sky-200/80 space-y-1">
                     <div class="flex items-center justify-between">
                       <span class="font-bold text-sky-950">Week 12: MTF Exam</span>
-                      <span class="text-[10px] font-mono font-bold bg-sky-200 text-sky-900 px-1.5 py-0.5 rounded">Final Assessment</span>
+                      <span class="text-[10px] font-mono font-bold bg-sky-200 text-sky-900 px-1.5 py-0.5 rounded-none">Final Assessment</span>
                     </div>
                     <p class="text-[11.5px] text-slate-600 leading-relaxed">
                       Comprehensive written and listening evaluation assessing your technical comprehension of aviation operations, regulations, and authentic radio transmissions at ICAO Level 4 standard.
@@ -3591,7 +3328,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                 <span>Have questions about the semester? Ask your teacher during class or consult the </span>
                 <button type="button" onclick="window.closeSemester3OverviewModal(); openModalDrawer('admin_calendar', 1, 8);" class="text-sky-600 hover:text-sky-800 font-bold underline cursor-pointer">Weekly Calendar</button>.
               </div>
-              <button type="button" onclick="window.closeSemester3OverviewModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 active:bg-slate-950 text-white font-bold text-xs transition-colors cursor-pointer shadow-xs text-center">
+              <button type="button" onclick="window.closeSemester3OverviewModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-none bg-slate-800 hover:bg-slate-800 active:bg-slate-950 text-white font-bold text-xs transition-colors cursor-pointer text-center">
                 Got it • Close Guide
               </button>
             </div>
@@ -3623,7 +3360,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       if (!modal) {
         modal = document.createElement('div');
         modal.id = 's3-homework-schedule-modal';
-        modal.className = 'fixed inset-0 z-[95] bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto hidden';
+        modal.className = 'fixed inset-0 z-[95] bg-slate-950/80  flex items-center justify-center p-3 sm:p-6 overflow-y-auto hidden';
         modal.setAttribute('role', 'dialog');
         modal.setAttribute('aria-modal', 'true');
         modal.setAttribute('aria-labelledby', 's3-homework-modal-title');
@@ -3635,22 +3372,22 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         const moodleUrl = S3_WEEKLY_LISTENING_CONFIG.moodleUrl;
 
         modal.innerHTML = `
-          <div class="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[90vh] my-auto">
+          <div class="relative w-full max-w-4xl bg-white rounded-none border border-slate-200 overflow-hidden flex flex-col max-h-[90vh] my-auto">
             <!-- Header -->
             <div class="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 text-white p-4 sm:p-6 border-b border-sky-900/60 flex items-start justify-between gap-4 shrink-0">
               <div>
-                <div class="inline-flex items-center gap-1.5 font-mono text-[10.5px] font-bold tracking-wider uppercase text-sky-400 bg-sky-950/90 border border-sky-800/80 px-2.5 py-0.5 rounded-full">
+                <div class="inline-flex items-center gap-1.5 font-mono text-[10.5px] font-bold tracking-wider uppercase text-sky-400 bg-sky-950/90 border border-sky-800/80 px-2.5 py-0.5 rounded-none">
                   <span>ENAC E-CAMPUS (COURSE ID 175) • HOMEWORK &amp; SELF-STUDY</span>
                 </div>
-                <h2 id="s3-homework-modal-title" class="text-lg sm:text-2xl font-black text-white mt-1.5 leading-tight">
+                <h2 id="s3-homework-modal-title" class="text-lg sm:text-2xl font-bold text-white mt-1.5 leading-tight">
                   Semester 3 Weekly Homework Schedule
                 </h2>
                 <p class="text-xs sm:text-sm text-slate-300 font-normal mt-1 leading-relaxed max-w-2xl">
                   Please complete the following exercises during the upcoming weeks (matched to the Semester 3 program). Each week includes 2 designated exercises.
                 </p>
               </div>
-              <button type="button" onclick="window.closeHomeworkScheduleModal()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/10 hover:bg-white/20 active:bg-white/30 text-white flex items-center justify-center transition-colors cursor-pointer shrink-0 text-base sm:text-lg font-bold" aria-label="Close modal">
-                ✕
+              <button type="button" onclick="window.closeHomeworkScheduleModal()" class="w-8 h-8 sm:w-9 sm:h-9 rounded-none bg-white/10 hover:bg-white/20 active:bg-white/30 text-white flex items-center justify-center transition-colors cursor-pointer shrink-0 text-base sm:text-lg font-bold" aria-label="Close modal">
+                
               </button>
             </div>
 
@@ -3658,7 +3395,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             <div class="p-4 sm:p-6 overflow-y-auto space-y-5 text-slate-800 text-xs sm:text-sm leading-relaxed">
               
               <!-- Top Banner with Moodle Action -->
-              <div class="p-4 rounded-xl bg-gradient-to-r from-sky-50 via-sky-50/60 to-indigo-50/60 border border-sky-200/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs">
+              <div class="p-4 rounded-none bg-gradient-to-r from-sky-50 via-sky-50/60 to-sky-50/60 border border-sky-200/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <div class="space-y-1">
                   <div class="flex items-center gap-2">
                     <span class="text-base leading-none"></span>
@@ -3668,7 +3405,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                     Log in with your ENAC credentials to access listening audio tracks, interactive quizzes, and automated scoring.
                   </p>
                 </div>
-                <a href="${moodleUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold shadow-xs hover:shadow transition-all shrink-0 no-underline cursor-pointer">
+                <a href="${moodleUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-none bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold transition-all shrink-0 no-underline cursor-pointer">
                   <span>Launch e-Campus (Course 175)</span>
                   <span class="text-xs">↗</span>
                 </a>
@@ -3676,30 +3413,30 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
               <!-- Exercise Series Progression Overview -->
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-[11px]">
-                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
+                <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                   <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                    <span class="w-2 h-2 rounded-none bg-sky-500"></span>
                     <span>PLT 1 – 8</span>
                   </div>
                   <div class="text-[10.5px] text-slate-500">Weeks 48–51 • 4 Weeks</div>
                 </div>
-                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
+                <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                   <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                    <span class="w-2 h-2 rounded-none bg-sky-600"></span>
                     <span>TLT 1 – 6</span>
                   </div>
                   <div class="text-[10.5px] text-slate-500">Weeks 01–03 • 3 Weeks</div>
                 </div>
-                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
+                <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                   <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-purple-500"></span>
+                    <span class="w-2 h-2 rounded-none bg-sky-600"></span>
                     <span>ELT 1 – 8</span>
                   </div>
                   <div class="text-[10.5px] text-slate-500">Weeks 04–08 • 4 Weeks</div>
                 </div>
-                <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
+                <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                   <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    
                     <span>ALT 1 – 8</span>
                   </div>
                   <div class="text-[10.5px] text-slate-500">Weeks 09–12 • 4 Weeks</div>
@@ -3713,7 +3450,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   <span class="text-[10.5px] font-mono text-slate-400">Total: 30 Exercises • 2 per week</span>
                 </div>
 
-                <div class="border border-slate-200 rounded-xl overflow-hidden shadow-2xs">
+                <div class="border border-slate-200 rounded-none overflow-hidden">
                   <div class="overflow-x-auto">
                     <table class="w-full text-left text-xs border-collapse">
                       <thead>
@@ -3739,8 +3476,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                           }
                           const isCurrent = item.isCurrent;
                           const seriesColor = item.series === 'PLT' ? 'bg-sky-100 text-sky-800 border-sky-200' :
-                                              item.series === 'TLT' ? 'bg-indigo-100 text-indigo-800 border-indigo-200' :
-                                              item.series === 'ELT' ? 'bg-purple-100 text-purple-800 border-purple-200' :
+                                              item.series === 'TLT' ? 'bg-sky-100 text-slate-800 border-sky-200' :
+                                              item.series === 'ELT' ? 'bg-sky-100 text-slate-800 border-sky-200' :
                                               'bg-emerald-100 text-emerald-800 border-emerald-200';
                           return `
                             <tr class="${isCurrent ? 'bg-sky-50/80 font-semibold' : 'hover:bg-slate-50/60'} transition-colors">
@@ -3751,7 +3488,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                                 ${item.date}
                               </td>
                               <td class="py-2.5 px-3">
-                                <span class="inline-block px-1.5 py-0.5 rounded text-[10px] font-bold font-mono border ${seriesColor}">
+                                <span class="inline-block px-1.5 py-0.5 rounded-none text-[10px] font-bold font-mono border ${seriesColor}">
                                   ${item.series}
                                 </span>
                               </td>
@@ -3763,7 +3500,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                               </td>
                               <td class="py-2.5 px-3 text-right">
                                 ${isCurrent ? `
-                                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-sky-600 text-white shadow-2xs">
+                                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-600 text-white">
                                     ● Current Week
                                   </span>
                                 ` : `
@@ -3780,7 +3517,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               </div>
 
               <!-- Study Tips Box -->
-              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5 text-[11.5px] text-slate-600">
+              <div class="p-4 rounded-none bg-slate-50 border border-slate-200/80 space-y-1.5 text-[11.5px] text-slate-600">
                 <div class="font-bold text-slate-900 flex items-center gap-1.5 text-xs">
                   <span class="font-mono uppercase tracking-wider text-slate-900">HOW TO APPROACH YOUR WEEKLY HOMEWORK</span>
                 </div>
@@ -3799,7 +3536,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                 <span>Access your online tasks directly on </span>
                 <a href="${moodleUrl}" target="_blank" rel="noopener noreferrer" class="text-sky-600 hover:text-sky-800 font-bold underline">ENAC e-Campus (Course 175) ↗</a>.
               </div>
-              <button type="button" onclick="window.closeHomeworkScheduleModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 active:bg-slate-950 text-white font-bold text-xs transition-colors cursor-pointer shadow-xs text-center">
+              <button type="button" onclick="window.closeHomeworkScheduleModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-none bg-slate-800 hover:bg-slate-800 active:bg-slate-950 text-white font-bold text-xs transition-colors cursor-pointer text-center">
                 Close Schedule
               </button>
             </div>
