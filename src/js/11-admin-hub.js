@@ -1864,7 +1864,7 @@
           num: "01",
           title: "Session 1 - EASA Rules & Modal Precision",
           topic: "Regulatory obligations under Part-ADR.OPS & obstacle management (crane limits under GM1 CS-ADR-DSN.H.415).",
-          file: "docs/GSEA_S3_M1_S1_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S1_Lesson_Worksheet.pdf"),
           pages: "10 pages",
           size: "930 KB"
         },
@@ -1873,7 +1873,7 @@
           num: "02",
           title: "Session 2 - Safety Alerts & Ramp Briefings",
           topic: "Operational safety briefings, turnaround hazard communication, and ground handling incident analysis.",
-          file: "docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S2_Lesson_Worksheet.pdf"),
           pages: "12 pages",
           size: "935 KB"
         },
@@ -1882,7 +1882,7 @@
           num: "03",
           title: "Session 3 - Special Requests & Runway Safety Cases",
           topic: "Evaluating airline exemption requests, non-standard ground procedures, and aerodrome hot spots.",
-          file: "docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S3_Lesson_Worksheet.pdf"),
           pages: "10 pages",
           size: "1.0 MB"
         },
@@ -1891,7 +1891,7 @@
           num: "04",
           title: "Session 4 - Ground Inspection & Audit Findings",
           topic: "On-site airfield inspections, non-conformance classification (Level 1 vs Level 2), and audit report writing.",
-          file: "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S4_Lesson_Worksheet.pdf"),
           pages: "12 pages",
           size: "1.1 MB"
         },
@@ -1900,7 +1900,7 @@
           num: "05",
           title: "Session 5 - Multi-Source Incident Investigation",
           topic: "Cross-referencing radar telemetry, flight recorder data, METAR reports, and ground incident logs.",
-          file: "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S5_Lesson_Worksheet.pdf"),
           pages: "14 pages",
           size: "1.2 MB"
         },
@@ -1909,7 +1909,7 @@
           num: "06",
           title: "Session 6 - The Corrective Action Plan & CAP Review",
           topic: "Formulating root-cause remediations, immediate containment, and long-term preventative action plans.",
-          file: "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S6_Lesson_Worksheet.pdf"),
           pages: "12 pages",
           size: "1.3 MB"
         },
@@ -1918,7 +1918,7 @@
           num: "07",
           title: "Session 7 - Formative Evaluation 1 (FE1) Delivery",
           topic: "Flipped lesson delivery pack: 30-minute team presentation, regulatory clause instruction, and class exercises.",
-          file: "docs/GSEA_S3_M1_S7_Lesson_Worksheet.pdf",
+          file: docUrl("GSEA_S3_M1_S7_Lesson_Worksheet.pdf"),
           pages: "3 pages",
           size: "935 KB"
         }
@@ -1930,7 +1930,7 @@
           ref: "Part-ADR.OPS.B.010",
           title: "EASA Part-ADR.OPS Regulatory Synthesis",
           scope: "Official European aerodrome operations rulebook extract: aerodrome manual obligations, safety reporting, and obstacle limitation surfaces.",
-          file: "docs/GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf",
+          file: docUrl("GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf"),
           size: "400 KB"
         },
         {
@@ -1938,7 +1938,7 @@
           ref: "EASA SIB 2024-09",
           title: "Safety Information Bulletin: Ground Handling & Turnaround",
           scope: "Official EASA safety bulletin covering pushback incidents, jet blast hazards, fueling safety zones, and mandatory ramp communications.",
-          file: "docs/GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
+          file: docUrl("GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf"),
           size: "356 KB"
         },
         {
@@ -1946,7 +1946,7 @@
           ref: "CS-ADR-DSN.B.035",
           title: "EASA Runway Safety Case: Hot Spots & Incursions",
           scope: "Authentic aerodrome safety dossier analyzing taxiway geometry, runway holding positions, line-of-sight constraints, and mitigation strategies.",
-          file: "docs/GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
+          file: docUrl("GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf"),
           size: "347 KB"
         },
         {
@@ -1954,7 +1954,7 @@
           ref: "ADR.OR.C.005",
           title: "EASA Airfield Audit Report & Non-Conformance Log",
           scope: "Standardized European aerodrome audit report detailing formal audit findings, regulatory non-compliances, and grading criteria.",
-          file: "docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
+          file: docUrl("GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf"),
           size: "706 KB"
         },
         {
@@ -1962,7 +1962,7 @@
           ref: "Multi-Source Dossier",
           title: "Runway Excursion & Ramp Incident Investigation Dossier",
           scope: "Comprehensive investigative file compiling synchronized radar traces, FDR readouts, aerodrome weather observations (METAR/SPECI), and witness logs.",
-          file: "docs/GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
+          file: docUrl("GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf"),
           size: "756 KB"
         },
         {
@@ -1970,7 +1970,7 @@
           ref: "Part-ADR.OR.D.005",
           title: "EASA Corrective Action Plan (CAP) Framework",
           scope: "Formal post-audit remediation dossier featuring root cause analysis templates (5 Whys), risk mitigation matrices, and compliance sign-off logs.",
-          file: "docs/GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
+          file: docUrl("GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf"),
           size: "522 KB"
         }
       ];
@@ -2032,12 +2032,12 @@
 
               <!-- Action Buttons & Quick Preview -->
               <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
-                <a href="docs/GSEA_S3_M1_Full_Student_Book.pdf" download="GSEA_S3_M1_Full_Student_Book.pdf" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-none text-xs font-bold text-slate-900 bg-amber-400 hover:bg-amber-300 transition-all cursor-pointer">
+                <a href="${docUrl('GSEA_S3_M1_Full_Student_Book.pdf')}" download="GSEA_S3_M1_Full_Student_Book.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-none text-xs font-bold text-slate-900 bg-amber-400 hover:bg-amber-300 transition-all cursor-pointer">
                   <svg class="w-4 h-4 text-slate-950" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
                   <span>Download Full Book (8.3 MB)</span>
                 </a>
 
-                <a href="docs/GSEA_S3_M1_Full_Student_Book.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-none text-xs font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all cursor-pointer">
+                <a href="${docUrl('GSEA_S3_M1_Full_Student_Book.pdf')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-none text-xs font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all cursor-pointer">
                   <svg class="w-4 h-4 opacity-80" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                   <span>Open in PDF Viewer ↗</span>
                 </a>
@@ -2136,11 +2136,11 @@
                 </div>
               </div>
               <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
-                <a href="docs/GSEA_S3_M1_Student_Notebook.pdf" download="GSEA_S3_M1_Student_Notebook.pdf" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-none text-xs font-bold text-white bg-slate-800 hover:bg-slate-800 transition-all cursor-pointer">
+                <a href="${docUrl('GSEA_S3_M1_Student_Notebook.pdf')}" download="GSEA_S3_M1_Student_Notebook.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-none text-xs font-bold text-white bg-slate-800 hover:bg-slate-800 transition-all cursor-pointer">
                   <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
                   <span>Download Notebook (710 KB)</span>
                 </a>
-                <a href="docs/GSEA_S3_M1_Student_Notebook.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-none text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition-all cursor-pointer">
+                <a href="${docUrl('GSEA_S3_M1_Student_Notebook.pdf')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-none text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition-all cursor-pointer">
                   <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                   <span>Open in PDF Viewer ↗</span>
                 </a>

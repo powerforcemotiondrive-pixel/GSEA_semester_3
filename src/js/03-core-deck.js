@@ -1354,7 +1354,7 @@
       if (doc) {
         const docTitle = doc.title || "Official EASA Document";
         const docSubtitle = doc.subtitle || doc.desc || "EASA Regulatory Publication";
-        const docPath = doc.path || doc.url || "#";
+        const docPath = docUrl(doc.path || doc.url || "#");
         const docNote = doc.moodleNote || "Also available in your ENAC Moodle course space under Regulatory Documentation";
         const docButtonText = doc.buttonText || (docTitle.includes("BEA") || docTitle.includes("Incident") ? "Open Incident Dossier (PDF)" : "Open EASA Extract (PDF)");
         documentBannerHTML = `

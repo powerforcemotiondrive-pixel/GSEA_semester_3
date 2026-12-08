@@ -42,7 +42,7 @@ function generateChecksums() {
     'output.css'
   ];
 
-  // Add fonts/, data/, images/, and docs/
+  // Add fonts/, data/, and images/
   if (fs.existsSync(path.join(rootDir, 'fonts'))) {
     scanFiles(path.join(rootDir, 'fonts'), 'fonts').forEach(f => targetFiles.push(f));
   }
@@ -51,9 +51,6 @@ function generateChecksums() {
   }
   if (fs.existsSync(path.join(rootDir, 'images'))) {
     scanFiles(path.join(rootDir, 'images'), 'images').forEach(f => targetFiles.push(f));
-  }
-  if (fs.existsSync(path.join(rootDir, 'docs'))) {
-    scanFiles(path.join(rootDir, 'docs'), 'docs').forEach(f => targetFiles.push(f));
   }
 
   const lines = [

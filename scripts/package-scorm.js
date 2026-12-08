@@ -78,7 +78,6 @@ const includeList = [
   'fonts',
   'data',
   'images',
-  'docs',
   'admin.html',
   'immersion.html',
   'portfolio.html',

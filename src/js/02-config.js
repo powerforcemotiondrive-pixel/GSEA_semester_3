@@ -1,3 +1,11 @@
+    const DOCS_BASE_URL = "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/gsea/s3/m1/";
+    const docUrl = (path) => {
+      if (!path || /^https?:\/\//i.test(path) || path === "#") return path || "#";
+      return `${DOCS_BASE_URL}${path.replace(/^docs\//, "")}`;
+    };
+    window.DOCS_BASE_URL = DOCS_BASE_URL;
+    window.docUrl = docUrl;
+
     const createModulePages = (modNumber) => {
       const feSessionNum = modNumber === 1 ? 7 : 8;
       const aasSessionTitles = {
