@@ -98,7 +98,8 @@ Course administration (student lists, teacher assignments, weekly schedules, and
 - **Universal B2 Understandability**: All instructions—both student-facing worksheets and teacher notes—must use clear, simple, plain English easily understood by any B2 learner worldwide.
 - **Strictly Forbidden Academic / Linguistic Jargon**:
   - Never use pedagogical meta-labels or academic jargon such as: `"scaffolding phrases"`, `"pedagogical scaffolding"`, `"discourse markers"`, `"syntactic complexity"`, `"prepositional dependency"`, `"distractor patterns"`, `"subject-auxiliary inversion"`, `"concessive signposts"`, or `"opinion signposts"`.
-  - Always replace with direct, human-friendly terms: `"Useful phrases"`, `"Useful storytelling words"`, `"Example story"`, `"Key phrases for expressing opinions"`, `"Connecting words"`, `"Sentence patterns"`.
+  - Never use training/medical buzzword labels such as: `"Language Clinic"`, `"Speaking Clinic"`, `"Grammar Clinic"`, `"Pronunciation Clinic"`, `"Clinic"`, `"Drill(s)"`, `"Bootcamp"`, or `"Lab"`.
+  - Always replace with direct, human-friendly terms: `"Useful phrases"`, `"Language Practice"`, `"Speaking Practice"`, `"Practice"`, `"Useful storytelling words"`, `"Example story"`, `"Key phrases for expressing opinions"`, `"Connecting words"`, `"Sentence patterns"`.
 - **Simple, Actionable Steps**: Keep all task instructions concise, direct, and focused on spoken communication, peer interaction, and listening.
 - **Strict Prohibition of the Term 'Faculty'**:
   - Never use the word `"faculty"` across any UI labels, headings, cards, badges, documentation, teacher portals, student worksheets, or prompt responses.

@@ -2,938 +2,1043 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 1 Lesson Worksheet - EASA Rules & Modal Precision</title>
+  <title>Session 1: EASA Rules &amp; Modal Precision — GSEA Semester 3</title>
   <style>
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+
     @page {
       size: A4 portrait;
-      margin: 10mm 12mm 12mm 12mm;
+      margin: 14mm 16mm 18mm 16mm;
+      @bottom-left {
+        content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E)";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+      @bottom-center {
+        content: "Session 1 — EASA Rules & Modal Precision";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
       @bottom-right {
         content: "Page " counter(page) " of " counter(pages);
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        font-size: 8pt;
-        color: #64748b;
-        font-weight: 700;
-      }
-      @bottom-left {
-        content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E) • Phil PARRIS";
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
-        color: #94a3b8;
+        font-weight: 600;
+        color: #475569;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
       }
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+      border-radius: 0;
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 9pt;
-      line-height: 1.4;
-      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.45;
+      color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
 
-    .page {
-      page-break-after: always;
-      position: relative;
-      height: 100%;
-      overflow: hidden;
-    }
-
-    .page:last-child {
-      page-break-after: avoid;
-    }
-
-    /* Running Header */
+    /* Page 1 Header */
     .doc-header {
-      border-bottom: 2px solid #1e3a8a;
-      padding-bottom: 4px;
-      margin-bottom: 10px;
       display: flex;
       justify-content: space-between;
-      align-items: center;
-    }
-
-    .doc-header .agency {
-      font-size: 7.5pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: #1e3a8a;
-    }
-
-    .doc-header .ref {
-      font-size: 7pt;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-weight: 700;
-      color: #64748b;
-      background: #f1f5f9;
-      padding: 1.5px 5px;
-      border-radius: 4px;
-      border: 1px solid #e2e8f0;
-    }
-
-    /* Titles */
-    h1 {
-      font-size: 16pt;
-      font-weight: 900;
-      color: #0f172a;
-      letter-spacing: -0.4px;
-      line-height: 1.15;
-      margin-bottom: 3px;
-    }
-
-    h2 {
-      font-size: 11pt;
-      font-weight: 800;
-      color: #1e3a8a;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    h3 {
-      font-size: 9pt;
-      font-weight: 750;
-      color: #0f172a;
-      margin-bottom: 3px;
-    }
-
-    p {
-      margin-bottom: 6px;
-      color: #334155;
-    }
-
-    /* Cards & Containers */
-    .card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 6px;
-      padding: 8px 10px;
-      margin-bottom: 8px;
-      page-break-inside: avoid;
-    }
-
-    .card-tint-blue {
-      background: #f8fafc;
-      border-color: #cbd5e1;
-    }
-
-    .card-tint-amber {
-      background: #fffbeb;
-      border-color: #fde68a;
-    }
-
-    .card-tint-purple {
-      background: #faf5ff;
-      border-color: #e9d5ff;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 7pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding: 2px 6px;
-      border-radius: 3px;
-      vertical-align: middle;
-    }
-
-    .badge-primary {
-      background: #1e3a8a;
-      color: #ffffff;
-    }
-
-    .badge-amber {
-      background: #d97706;
-      color: #ffffff;
-    }
-
-    .badge-emerald {
-      background: #059669;
-      color: #ffffff;
-    }
-
-    .badge-purple {
-      background: #7e22ce;
-      color: #ffffff;
-    }
-
-    .badge-slate {
-      background: #e2e8f0;
-      color: #334155;
-    }
-
-    /* Tables */
-    .index-table, .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 8pt;
-      margin-top: 4px;
-    }
-
-    .index-table th, .data-table th {
-      background: #f1f5f9;
-      color: #0f172a;
-      font-weight: 800;
-      text-align: left;
-      padding: 5px 7px;
-      border: 1px solid #cbd5e1;
-    }
-
-    .index-table td, .data-table td {
-      padding: 4.5px 7px;
-      border: 1px solid #e2e8f0;
-      vertical-align: top;
-    }
-
-    .index-table tr:nth-child(even), .data-table tr:nth-child(even) {
-      background: #f8fafc;
-    }
-
-    /* Instruction Box */
-    .instruction-box {
-      background: #f8fafc;
-      border-left: 3px solid #2563eb;
-      padding: 6px 9px;
-      margin-bottom: 8px;
-      border-radius: 0 5px 5px 0;
-      font-size: 8pt;
-    }
-
-    .instruction-box ol, .instruction-box ul {
-      padding-left: 14px;
-      margin-top: 3px;
-    }
-
-    .instruction-box li {
-      margin-bottom: 1.5px;
-      color: #334155;
-    }
-
-    /* Grid Layouts */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 6px;
-      margin-bottom: 8px;
-    }
-
-    .code-box {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 7.5pt;
-      background: #0f172a;
-      color: #f1f5f9;
-      padding: 8px 10px;
-      border-radius: 5px;
-      line-height: 1.35;
-      white-space: pre-wrap;
-      margin-bottom: 8px;
-    }
-
-    .checklist-item {
-      display: flex;
       align-items: flex-start;
-      gap: 5px;
-      padding: 4px 6px;
-      background: #ffffff;
-      border: 1px solid #fde68a;
-      border-radius: 4px;
-      margin-bottom: 3px;
-      font-size: 8pt;
+      gap: 16px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #009FE3;
     }
-
-    .checkbox {
-      width: 11px;
-      height: 11px;
-      border: 1.5px solid #d97706;
-      border-radius: 2px;
-      margin-top: 2px;
+    .header-left {
+      flex: 1;
+      min-width: 0;
+    }
+    .kicker {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #009FE3;
+      margin-bottom: 3px;
+    }
+    h1 {
+      margin: 0 0 3px;
+      font-size: 17pt;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 9.5pt;
+      color: #475569;
+    }
+    .header-logo {
+      height: 36px;
+      width: auto;
+      display: block;
       flex-shrink: 0;
     }
 
-    .writing-line {
-      border-bottom: 1px dashed #cbd5e1;
-      height: 20px;
+    /* Orientation & Scenario Notes */
+    .orientation-note {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #009FE3;
+      padding: 8px 11px;
+      margin-bottom: 12px;
+      font-size: 8.8pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .scenario-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid #009FE3;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+      break-inside: avoid;
+    }
+    .scenario-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0284c7;
       margin-bottom: 3px;
+    }
+
+    /* Headings */
+    h2 {
+      margin: 16px 0 7px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #cbd5e1;
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: #0284c7;
+      letter-spacing: -0.01em;
+      break-after: avoid;
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+    }
+    .part-num {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 9pt;
+      font-weight: 600;
+      color: #009FE3;
+    }
+    h3 {
+      margin: 10px 0 5px;
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      break-after: avoid;
+    }
+    p {
+      margin: 0 0 7px;
+      color: #334155;
+    }
+
+    /* Content Blocks */
+    .box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .box-tint {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .task-steps {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid #009FE3;
+      padding: 7px 11px;
+      margin-bottom: 10px;
+      font-size: 8.8pt;
+      break-inside: avoid;
+    }
+    .task-steps ul, .task-steps ol {
+      margin: 4px 0 0;
+      padding-left: 16px;
+    }
+    .task-steps li {
+      margin-bottom: 2px;
+      color: #334155;
+    }
+
+    /* Regulatory Extract Box (Light, Ink-Saving) */
+    .extract-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #009FE3;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.8pt;
+      line-height: 1.45;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .extract-title {
+      font-weight: 600;
+      color: #0284c7;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .extract-box p {
+      margin: 0 0 5px;
+      color: #1e293b;
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    }
+    .extract-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+      font-size: 8.5pt;
+      break-inside: avoid;
+    }
+    thead {
+      display: table-header-group;
+    }
+    th {
+      background: #f0f9ff;
+      color: #0f172a;
+      font-weight: 600;
+      text-align: left;
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+    }
+    td {
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+      color: #334155;
+    }
+    .mono-tag {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8pt;
+      font-weight: 600;
+      color: #0284c7;
+    }
+    .danger-tag {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8pt;
+      font-weight: 600;
+      color: #b91c1c;
+    }
+    .ok-tag {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8pt;
+      font-weight: 600;
+      color: #047857;
+    }
+
+    /* Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .role-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 2px solid #009FE3;
+      padding: 8px 9px;
+      font-size: 8.3pt;
+    }
+    .role-card ul {
+      margin: 4px 0 0;
+      padding-left: 14px;
+    }
+    .role-card li {
+      margin-bottom: 2px;
+      color: #334155;
+    }
+
+    /* Student Write-in Lines & Checkboxes */
+    .write-line {
+      border-bottom: 1px solid #cbd5e1;
+      height: 18px;
+      margin-bottom: 4px;
+    }
+    .write-line-sm {
+      border-bottom: 1px solid #94a3b8;
+      display: inline-block;
+      min-width: 85px;
+      height: 12px;
+      vertical-align: baseline;
+    }
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 8.5pt;
+      margin-bottom: 5px;
+    }
+    .check-box {
+      width: 11px;
+      height: 11px;
+      border: 1.5px solid #0284c7;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    .diagram-wrap {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .diagram-caption {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      color: #475569;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Reference Document / Additional Material Annex */
+    .annex-section {
+      break-before: page;
+    }
+    .annex-header {
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #009FE3;
+    }
+    .annex-header h2.annex-title {
+      margin: 0 0 2px;
+      padding: 0;
+      border: 0;
+      font-size: 14pt;
+      font-weight: 700;
+      color: #0f172a;
+      display: block;
+    }
+    .rule-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin: 8px 0 4px;
+      break-after: avoid;
+    }
+    .rule-title {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .rule-tag {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 1.5px 6px;
+      border: 1px solid;
+    }
+    .rule-tag-hard {
+      color: #b91c1c;
+      background: #fef2f2;
+      border-color: #fecaca;
+    }
+    .rule-tag-amc {
+      color: #0284c7;
+      background: #f0f9ff;
+      border-color: #bae6fd;
+    }
+    .rule-tag-gm {
+      color: #475569;
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+    .annex-list {
+      margin: 3px 0 7px;
+      padding-left: 16px;
+      font-size: 8.7pt;
+      color: #334155;
+    }
+    .annex-list li {
+      margin-bottom: 3px;
+    }
+    .annex-sublist {
+      margin: 3px 0 3px;
+      padding-left: 16px;
+    }
+    .callout-green {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 7px 10px;
+      margin: 7px 0 10px;
+      font-size: 8.5pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .annex-meta {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      color: #475569;
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      break-inside: avoid;
     }
   </style>
 </head>
 <body>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 1: COVER, SUMMARY, OBJECTIVES & WORKSHEET INDEX               -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">École Nationale de l'Aviation Civile • Département LH/LAN</span>
-      <span class="ref">GSEA S3 • AT LV125E • SESSION 1</span>
+  <!-- Page 1 Header -->
+  <header class="doc-header">
+    <div class="header-left">
+      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
+      <h1>Session 1: EASA Rules &amp; Modal Precision</h1>
+      <p class="subtitle">Navigating airport regulations, modal authority, and obstacle safeguarding in plain English</p>
+    </div>
+    <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
+  </header>
+
+  <div class="orientation-note">
+    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
+  </div>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Operational Context • Today's Focus</div>
+    <p style="margin-bottom: 4px;">
+      European aerodrome rules under <strong>Regulation (EU) No 139/2014</strong> and <strong>CS-ADR-DSN</strong> use exact modal verbs to separate hard law (<strong>shall / must</strong>), strict bans (<strong>shall not</strong>), strong advice (<strong>should</strong>), and permissions (<strong>may</strong>).
+    </p>
+    <p style="margin-bottom: 0;">
+      Today you'll scan real EASA obstacle rules, turn dense legal wording into plain English, catch safety bugs in a partner listening game, and negotiate a crane restriction with a building contractor near Runway 09.
+    </p>
+  </div>
+
+  <!-- PART 01 -->
+  <h2><span class="part-num">01</span> Warm-Up, Four Corners &amp; The Modal Ladder</h2>
+
+  <div class="task-steps">
+    <strong>Pair Warm-Up:</strong> Discuss these three questions with a partner before we start.
+    <ol>
+      <li>Why do official aviation manuals often run to 300–500 pages?</li>
+      <li>When you need to find one rule in a huge PDF, how do you track it down quickly?</li>
+      <li>Have you ever had to explain a complicated rule to someone who didn't understand why it mattered?</li>
+    </ol>
+  </div>
+
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">Stand-Up Activity: Four Corners (Modal Authority)</h3>
+    <p style="margin-bottom: 4px;">
+      Your teacher will mark four corners of the room: <strong>SHALL / MUST</strong> (Hard Law), <strong>SHALL NOT</strong> (Banned), <strong>SHOULD</strong> (Strong Advice), and <strong>MAY</strong> (Allowed / Optional).
+    </p>
+    <p style="margin-bottom: 0;">
+      Listen to each real airport rule read aloud, move to the corner that matches its legal strength, and explain your choice in one sentence to the person next to you.
+    </p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 18%;">Modal Verb</th>
+        <th style="width: 20%;">Legal Strength</th>
+        <th>What It Means on the Airfield</th>
+        <th style="width: 24%;">Spoken Tone</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="mono-tag">SHALL / MUST</span></td>
+        <td><strong>100% Mandatory</strong></td>
+        <td>Hard law. Breaking it is a safety breach and a legal violation.</td>
+        <td>Firm, direct requirement</td>
+      </tr>
+      <tr>
+        <td><span class="danger-tag">SHALL NOT</span></td>
+        <td><strong>Strict Ban</strong></td>
+        <td>Zero tolerance. Forbidden under EASA rules and local procedures.</td>
+        <td>Clear, absolute "no"</td>
+      </tr>
+      <tr>
+        <td><span class="mono-tag">SHOULD</span></td>
+        <td><strong>Strong Advice</strong></td>
+        <td>Recommended best practice (AMC). Any alternative needs formal approval.</td>
+        <td>Professional recommendation</td>
+      </tr>
+      <tr>
+        <td><span class="ok-tag">MAY / CAN</span></td>
+        <td><strong>Permitted</strong></td>
+        <td>Allowed option or discretion when safety conditions are met.</td>
+        <td>Helpful option / permission</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- PART 02 -->
+  <h2><span class="part-num">02</span> Reading the EASA Crane Rule &amp; Jargon Buster</h2>
+
+  <div class="extract-box">
+    <div class="extract-title">EASA CS-ADR-DSN • Subpart H — Obstacle Limitation Surfaces (Extract)</div>
+    <p><strong>CS-ADR-DSN.H.415 Approach Surface Specifications</strong><br>
+    (a) An approach surface SHALL be established for each runway direction intended for landing.<br>
+    (b) The limits shall comprise: (1) an inner edge located 60 m prior to the runway threshold; (2) two sides diverging uniformly at 10% (Code 3/4) from the extended runway centre line.<br>
+    (d) The slope of the approach surface SHALL NOT exceed 2.0% (1:50 gradient) for precision runways.<br>
+    (e) New objects or extensions of existing objects SHALL NOT be permitted above an approach surface except when shielded by an existing immovable object.</p>
+    <p><strong>GM1 CS-ADR-DSN.H.415 Construction Equipment &amp; Mobile Cranes</strong><br>
+    (b) Construction contractors intending to erect any crane exceeding 25 metres above ground level within 4 kilometres of the aerodrome reference point SHALL provide written notification to the aerodrome operator at least 28 calendar days prior to assembly.<br>
+    (c) Where a temporary obstacle penetrates an established surface, the aerodrome operator SHALL request a Notice to Airmen (NOTAM), mandate low- or medium-intensity red warning lights, and establish operational restrictions.</p>
+  </div>
+
+  <!-- Lightweight Vector SVG Diagram -->
+  <div class="diagram-wrap">
+    <div class="diagram-caption">Figure 1 • Runway 09 Approach Surface &amp; Crane Clearance Profile (Not to Scale)</div>
+    <svg viewBox="0 0 680 145" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Runway 09 approach slope and crane penetration profile">
+      <!-- Ground baseline -->
+      <line x1="20" y1="122" x2="660" y2="122" stroke="#334155" stroke-width="1.5" />
+      <!-- Runway 09 -->
+      <rect x="25" y="116" width="115" height="6" fill="#0f172a" />
+      <text x="82" y="136" font-family="IBM Plex Mono, monospace" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="600">RWY 09</text>
+      <!-- 60m inner edge marker -->
+      <line x1="140" y1="115" x2="140" y2="128" stroke="#009FE3" stroke-width="1.2" />
+      <line x1="175" y1="115" x2="175" y2="128" stroke="#009FE3" stroke-width="1.2" />
+      <text x="157" y="136" font-family="IBM Plex Mono, monospace" font-size="8" fill="#0284c7" text-anchor="middle">60 m</text>
+      <!-- 2.0% (1:50) Approach Slope -->
+      <line x1="175" y1="122" x2="645" y2="30" stroke="#009FE3" stroke-width="2" stroke-dasharray="5,3" />
+      <text x="330" y="72" font-family="IBM Plex Mono, monospace" font-size="9" fill="#0284c7" font-weight="600" transform="rotate(-11 330 72)">2.0% Approach Slope (1:50)</text>
+      <!-- Crane at 1,200 m (48 m penetrating vs 38 m lowered) -->
+      <line x1="510" y1="122" x2="510" y2="41" stroke="#b91c1c" stroke-width="2.5" />
+      <line x1="485" y1="41" x2="532" y2="41" stroke="#b91c1c" stroke-width="2" />
+      <circle cx="510" cy="41" r="3" fill="#b91c1c" />
+      <!-- Lowered boom 38m mark -->
+      <line x1="498" y1="62" x2="522" y2="62" stroke="#047857" stroke-width="2" />
+      <!-- Penetration callout -->
+      <text x="540" y="42" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#b91c1c" font-weight="600">48 m Crane (+6 m penetration!)</text>
+      <text x="540" y="65" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#047857" font-weight="600">38 m Lowered Boom (Clears slope)</text>
+      <text x="510" y="136" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#334155" text-anchor="middle">1,200 m from threshold</text>
+    </svg>
+  </div>
+
+  <div class="grid-2">
+    <div class="box" style="margin-bottom: 0;">
+      <h3 style="margin-top: 0;">Scan &amp; Check (Answer in Pairs)</h3>
+      <p style="font-size: 8.5pt; margin-bottom: 3px;"><strong>1. Where does the Approach Surface start?</strong></p>
+      <div class="write-line"></div>
+      <p style="font-size: 8.5pt; margin-bottom: 3px;"><strong>2. What is the steepest slope allowed for precision runways?</strong></p>
+      <div class="write-line"></div>
+      <p style="font-size: 8.5pt; margin-bottom: 3px;"><strong>3. When can a new object go above this slope?</strong></p>
+      <div class="write-line"></div>
+      <p style="font-size: 8.5pt; margin-bottom: 3px;"><strong>4. How much notice must builders give for a crane over 25 m?</strong></p>
+      <div class="write-line" style="margin-bottom: 0;"></div>
     </div>
 
-    <div style="background: linear-gradient(135deg, #1e3a8a, #0f172a); color: white; padding: 12px 16px; border-radius: 7px; margin-bottom: 10px;">
-      <div style="font-size: 8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: #fde68a; margin-bottom: 3px;">
-        Technical English • Module 1 (EASA Docs, Safety &amp; Audits)
-      </div>
-      <h1 style="color: white; margin-bottom: 2px;">Session 1: EASA Rules &amp; Modal Precision</h1>
-      <p style="color: #cbd5e1; font-size: 8.5pt; line-height: 1.35; margin-bottom: 0;">
-        Navigating Airport Regulations, Modal Authority &amp; Safeguarding in Plain English
-      </p>
-    </div>
-
-    <!-- Lesson Summary -->
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #1e3a8a; padding: 7px 10px; margin-bottom: 8px;">
-      <h3 style="color: #1e3a8a; font-size: 9pt; margin-bottom: 3px;">📌 Lesson Summary &amp; Operational Context</h3>
-      <p style="font-size: 8pt; margin-bottom: 3px; line-height: 1.35;">
-        In this opening session of Technical English, students learn how European aerodrome regulations are organized under <strong>Regulation (EU) No 139/2014</strong> and Certification Specifications (CS-ADR-DSN). We examine how modal verbs define legal obligations: <strong>mandatory hard law (shall/must)</strong>, <strong>prohibitions (shall not)</strong>, <strong>advisory recommendations (should)</strong>, and <strong>permissions (may)</strong>.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 0; line-height: 1.35;">
-        Students practice reading authentic CS-ADR-DSN Subpart H obstacle limitations, decode dense legal expressions into plain operational English, catch intentional errors in a partner listening game, and role-play a polite, professional negotiation with a construction contractor erecting a 48-metre crane near an active runway.
-      </p>
-    </div>
-
-    <!-- 5 Core Learning Objectives -->
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #059669; padding: 7px 10px; margin-bottom: 8px;">
-      <h3 style="color: #059669; font-size: 9pt; margin-bottom: 4px;">🎯 5 Core Spoken Learning Objectives (B2 Standards)</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <tr>
-          <td style="width: 24px; font-weight: 900; color: #059669; text-align: center;">01</td>
-          <td><strong>Navigating Technical Documents:</strong> Apply scanning techniques to locate safety-critical clauses in official manuals without getting bogged down in dense text.</td>
-        </tr>
-        <tr>
-          <td style="width: 24px; font-weight: 900; color: #059669; text-align: center;">02</td>
-          <td><strong>The Modal Authority Ladder:</strong> Differentiate between hard law obligation (<em>shall/must</em>), prohibitions (<em>shall not</em>), advisory guidance (<em>should</em>), and permissions (<em>may</em>).</td>
-        </tr>
-        <tr>
-          <td style="width: 24px; font-weight: 900; color: #059669; text-align: center;">03</td>
-          <td><strong>Plain English Jargon Busting:</strong> Translate dense bureaucratic boilerplate (e.g. <em>pursuant to, without prejudice to, derogation</em>) into clear, natural operational language.</td>
-        </tr>
-        <tr>
-          <td style="width: 24px; font-weight: 900; color: #059669; text-align: center;">04</td>
-          <td><strong>Active Listening &amp; Auditory Detection:</strong> Listen actively to partner speech and immediately interrupt with checking phrases upon hearing compliance errors.</td>
-        </tr>
-        <tr>
-          <td style="width: 24px; font-weight: 900; color: #059669; text-align: center;">05</td>
-          <td><strong>Diplomatic Negotiation Role-Play:</strong> Balance aviation safety priorities with commercial contractor deadlines, reaching an agreed safety compromise on crane restrictions.</td>
-        </tr>
-      </table>
-    </div>
-
-    <!-- Worksheet Index -->
-    <div class="card" style="margin-bottom: 0; padding: 7px 10px;">
-      <h3 style="color: #0f172a; font-size: 9pt; margin-bottom: 3px;">📑 Worksheet Index &amp; Table of Contents</h3>
-      <table class="index-table" style="font-size: 7.5pt;">
+    <div class="box" style="margin-bottom: 0;">
+      <h3 style="margin-top: 0; color: #0284c7;">Formal to Plain English</h3>
+      <table style="margin-bottom: 0; font-size: 8pt;">
         <thead>
           <tr>
-            <th style="width: 60px;">Part</th>
-            <th>Activity Title &amp; Pedagogical Focus</th>
-            <th style="width: 130px;">Student Mode</th>
-            <th style="width: 40px; text-align: center;">Page</th>
+            <th>Formal Legal Wording</th>
+            <th>Plain Spoken English</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>Part 1</strong></td>
-            <td><strong>Warm-up, Entry Diagnostic &amp; Rules &amp; Meaning Matrix</strong></td>
-            <td>Pairs • Discussion &amp; Diagnostic</td>
-            <td style="text-align: center; font-weight: 700;">2</td>
+            <td><em>"Pursuant to Article 4..."</em></td>
+            <td>Following / Under Article 4</td>
           </tr>
           <tr>
-            <td><strong>Part 2</strong></td>
-            <td><strong>Reading the EASA Crane Rule (CS-ADR-DSN.H.415) &amp; Jargon Buster</strong></td>
-            <td>Individual / Pairs • Reading &amp; Translation</td>
-            <td style="text-align: center; font-weight: 700;">3</td>
+            <td><em>"Without prejudice to Subpart C..."</em></td>
+            <td>Without changing Subpart C rules</td>
           </tr>
           <tr>
-            <td><strong>Part 3</strong></td>
-            <td><strong>Language Clinic: Words for Rules &amp; Direct Action Commands</strong></td>
-            <td>Pairs • Grammar Clinic &amp; Speaking</td>
-            <td style="text-align: center; font-weight: 700;">4</td>
+            <td><em>"Competent authority"</em></td>
+            <td>National regulator (DGAC / DSAC)</td>
           </tr>
           <tr>
-            <td><strong>Part 4A</strong></td>
-            <td><strong>Spot the Safety Bug (Partner Listening Barrier Game)</strong></td>
-            <td>Pairs (Reader &amp; Detector) • Spoken Interaction</td>
-            <td style="text-align: center; font-weight: 700;">5</td>
+            <td><em>"Derogation from the rule"</em></td>
+            <td><div class="write-line" style="height: 13px; margin: 0;"></div></td>
           </tr>
           <tr>
-            <td><strong>Part 4B</strong></td>
-            <td><strong>Speaking Role-Play: Talking to the Builder &amp; Peer Checklist</strong></td>
-            <td>Groups of 3 • Negotiation &amp; Peer Evaluation</td>
-            <td style="text-align: center; font-weight: 700;">6</td>
-          </tr>
-          <tr>
-            <td><strong>Part 5 &amp; 6</strong></td>
-            <td><strong>Safety Check Table, Rules to Reality &amp; Operational Notes</strong></td>
-            <td>Class / Pairs • Decision &amp; Written Records</td>
-            <td style="text-align: center; font-weight: 700;">7</td>
+            <td><em>"Shall enter into force on..."</em></td>
+            <td><div class="write-line" style="height: 13px; margin: 0;"></div></td>
           </tr>
         </tbody>
       </table>
     </div>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 2: PART 1 — WARM-UP & RULES MATRIX                            -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">Part 1 • Warm-up &amp; The Rules &amp; Meaning Matrix</span>
-      <span class="ref">Page 2</span>
-    </div>
+  <!-- PART 03 -->
+  <h2><span class="part-num">03</span> Language Practice: Modal Precision &amp; Direct Ramp Commands</h2>
 
-    <h2><span class="badge badge-primary">Part 1</span> Activity 1: Warm-up &amp; Entry Spot-Check</h2>
-    
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li>In pairs, discuss the 3 opening questions about reading official technical manuals in English.</li>
-        <li>Answer the 4 Entry Spot-Check diagnostic questions together and check your reasoning.</li>
-        <li>Review the Rules &amp; Meaning Reference Table to master the difference between hard law and guidance.</li>
-      </ol>
-    </div>
+  <p>Choose the right modal word (<strong>shall</strong>, <strong>shall not</strong>, <strong>should</strong>, <strong>may</strong>, or <strong>must</strong>) and note the reason why.</p>
 
-    <div class="card card-tint-amber" style="padding: 7px 9px; margin-bottom: 7px;">
-      <h3 style="color: #92400e; font-size: 8.5pt;">💬 Pair Discussion: Opening Questions</h3>
-      <div style="font-size: 7.5pt; margin-top: 3px;">
-        <div style="margin-bottom: 4px;">
-          <strong>1. Why are official aviation manuals often 300 to 500 pages long?</strong><br>
-          <span style="color: #64748b; font-style: italic;">Talking point: Aviation safety leaves zero room for guesswork. Rules cover every weather condition, aircraft type, and accident recommendation.</span>
-        </div>
-        <div style="margin-bottom: 4px;">
-          <strong>2. When you need to find one specific rule in a huge PDF, what is your personal strategy?</strong><br>
-          <span style="color: #64748b; font-style: italic;">Talking point: Using targeted search terms (Ctrl+F) for keywords like "gradient", "28 days", or scanning the Table of Contents by Subpart.</span>
-        </div>
-        <div>
-          <strong>3. Have you ever had to explain a complicated rule to someone who didn't understand it?</strong><br>
-          <span style="color: #64748b; font-style: italic;">Talking point: Explaining the safety reason behind the rule ("protects approaching planes from obstacles") rather than just saying "it's forbidden".</span>
-        </div>
-      </div>
-    </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 24px;">#</th>
+        <th>Rule Sentence</th>
+        <th style="width: 110px;">Your Modal</th>
+        <th style="width: 28%;">Why? (Law / Ban / Advice / Option)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1</strong></td>
+        <td>Contractors <span class="write-line-sm"></span> notify the airport 28 days before putting up a tall crane.</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><strong>2</strong></td>
+        <td>Unshielded obstacles <span class="write-line-sm"></span> be allowed above the approach slope.</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><strong>3</strong></td>
+        <td>To stay safe in high winds, crews <span class="write-line-sm"></span> lower the boom above 30 knots.</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><strong>4</strong></td>
+        <td>The airport operator <span class="write-line-sm"></span> grant a temporary permit if all checks pass.</td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><strong>5</strong></td>
+        <td>All airside workers <span class="write-line-sm"></span> wear high-visibility vests at all times.</td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
 
-    <div class="card" style="padding: 7px 9px; margin-bottom: 7px;">
-      <h3 style="font-size: 8.5pt;">🔍 Airport Rules Entry Spot-Check (Diagnostic)</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 22px;">#</th>
-            <th style="width: 44%;">Diagnostic Question</th>
-            <th>Plain English Answer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>01</strong></td>
-            <td>What is the difference between a Law (Regulation) and a Guide (Guidance Material)?</td>
-            <td>A <strong>Law</strong> is 100% mandatory (legal penalties for breach). A <strong>Guide</strong> provides practical advice and examples to help you comply.</td>
-          </tr>
-          <tr>
-            <td><strong>02</strong></td>
-            <td>In European aviation documents, what does the word <strong>"SHALL"</strong> mean?</td>
-            <td><strong>Shall</strong> means a compulsory legal requirement. You have no choice: it is required by law.</td>
-          </tr>
-          <tr>
-            <td><strong>03</strong></td>
-            <td>What is an <strong>Obstacle Limitation Surface (OLS)</strong> in simple words?</td>
-            <td>An invisible safety slope in the sky around runways where tall objects (cranes, trees, masts) are forbidden or restricted.</td>
-          </tr>
-          <tr>
-            <td><strong>04</strong></td>
-            <td>What is a <strong>NOTAM (Notice to Airmen)</strong>?</td>
-            <td>An urgent official alert sent to pilots informing them about temporary hazards (closed runways, crane works, unserviceable lights).</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #1e3a8a; padding: 7px 9px; margin-bottom: 0;">
-      <h3 style="color: #1e3a8a; font-size: 8.5pt;">📊 Rules &amp; Meaning: From Strict Law to Advice</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 20%;">Modal Verb</th>
-            <th style="width: 20%;">Legal Commitment</th>
-            <th>Regulatory Meaning</th>
-            <th style="width: 24%;">Spoken Tone</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="badge badge-primary">SHALL / MUST</span></td>
-            <td><strong>100% Mandatory</strong></td>
-            <td>Hard law. Non-compliance constitutes a safety breach or legal violation.</td>
-            <td>Direct order / firm command</td>
-          </tr>
-          <tr>
-            <td><span class="badge" style="background: #dc2626; color: white;">SHALL NOT</span></td>
-            <td><strong>Prohibition</strong></td>
-            <td>Zero tolerance. Strictly forbidden under law and operational directives.</td>
-            <td>Absolute restriction</td>
-          </tr>
-          <tr>
-            <td><span class="badge badge-amber">SHOULD</span></td>
-            <td><strong>Strong Advice</strong></td>
-            <td>Advisable best practice under AMC; alternative methods require approval.</td>
-            <td>Professional recommendation</td>
-          </tr>
-          <tr>
-            <td><span class="badge badge-emerald">MAY / CAN</span></td>
-            <td><strong>Permitted / Optional</strong></td>
-            <td>Authorized discretion or optional flexibility permitted under conditions.</td>
-            <td>Helpful guidance / option</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">Speaking Practice: Turn Heavy Writing into Clear Ramp Orders</h3>
+    <p style="font-size: 8.5pt; margin-bottom: 6px;">Say each heavy rule out loud as a short, clear instruction for a ground team, then jot down your spoken version:</p>
+    <p style="font-size: 8.3pt; margin-bottom: 2px;"><strong>1.</strong> <em>"Implementation of immediate containment measures shall be conducted by the operator upon the identification of a hydraulic fluid spill exceeding 5 m²."</em></p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.3pt; margin-bottom: 2px;"><strong>2.</strong> <em>"Notification of the competent authority regarding runway incursions should be executed by the safety manager within a timeframe not exceeding 72 hours."</em></p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.3pt; margin-bottom: 2px;"><strong>3.</strong> <em>"Placement of rubber chocks against the main landing gear tyres shall be performed immediately upon the complete cessation of aircraft movement."</em></p>
+    <div class="write-line" style="margin-bottom: 0;"></div>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 3: PART 2 — READING THE CRANE RULE & JARGON BUSTER            -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">Part 2 • Reading the EASA Crane Rule &amp; Jargon Buster</span>
-      <span class="ref">Page 3</span>
-    </div>
+  <!-- PART 04A -->
+  <h2><span class="part-num">04A</span> Partner Listening Game: Spot the Safety Bug</h2>
 
-    <h2><span class="badge badge-primary">Part 2</span> Activity 2: Reading the EASA Crane Rule</h2>
-    
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li>Scan the authentic EASA CS-ADR-DSN extract below to answer the 4 comprehension checks.</li>
-        <li>Review the Jargon Buster table and practice replacing formal legal expressions with natural plain English.</li>
-      </ol>
-    </div>
+  <div class="task-steps">
+    <strong>How to Play:</strong>
+    <ul>
+      <li><strong>Student A (Reader)</strong> reads the official rule aloud at normal speaking speed.</li>
+      <li><strong>Student B (Detector)</strong> reads the bugged copy silently and <strong>interrupts right away</strong> when something sounds wrong.</li>
+      <li>Use checking phrases like: <em>"Hold on — did you say SHALL or SHOULD?"</em> / <em>"Wait, let's check that number — 25 or 40?"</em> / <em>"Hang on, isn't that mandatory?"</em></li>
+    </ul>
+  </div>
 
-    <!-- Official Text Extract -->
-    <div class="code-box"><strong>EASA CS-ADR-DSN • Subpart H — Obstacle Limitation Surfaces (Extract)</strong>
-
-<strong>CS-ADR-DSN.H.405 Applicability</strong>
-The specifications contained in this Subpart are designed to define the airspace around aerodromes to be maintained free from obstacles so as to permit the intended aeroplane operations to be conducted safely and to prevent the aerodromes from becoming unusable by the growth of obstacles.
-
-<strong>CS-ADR-DSN.H.415 Approach Surface Specifications</strong>
-(a) Applicability: An approach surface SHALL be established for each runway direction intended for landing.
-(b) Characteristics: The limits shall comprise:
-    (1) An inner edge located at a distance of 60 m prior to the runway threshold.
-    (2) Two sides diverging uniformly at a rate of 10% (Code 3/4) from the extended runway centre line.
-(d) Slope: The slope of the approach surface SHALL NOT exceed 2.0% (1:50 gradient) for precision runways.
-(e) Prohibition: New objects or extensions of existing objects SHALL NOT be permitted above an approach surface except when shielded by an existing immovable object.
-
-<strong>GM1 CS-ADR-DSN.H.415 Construction Equipment & Mobile Cranes</strong>
-(b) Construction contractors intending to erect any crane exceeding 25 metres above ground level within 4 kilometres of the aerodrome reference point SHALL provide written notification to the aerodrome operator at least 28 calendar days prior to assembly.
-(c) Where a temporary obstacle penetrates an established surface, the aerodrome operator SHALL request a Notice to Airmen (NOTAM), mandate low- or medium-intensity red warning lights, and establish operational restrictions.</div>
-
+  <div class="box">
+    <h3 style="margin-top: 0;">Scenario 1: Apron Speed Limits (ADR.OPS.B.028)</h3>
     <div class="grid-2" style="margin-bottom: 0;">
-      <div class="card" style="padding: 7px 9px;">
-        <h3 style="font-size: 8.5pt;">🔍 Reading Comprehension Checks</h3>
-        <div style="font-size: 7.5pt;">
-          <p style="margin-bottom: 3px;"><strong>Q1: Where does the Approach Surface start?</strong><br>
-          <span style="color: #047857;">&check; Inner edge located 60m prior to runway threshold (H.415(b)(1)).</span></p>
-          <p style="margin-bottom: 3px;"><strong>Q2: Maximum allowed upward slope?</strong><br>
-          <span style="color: #047857;">&check; Shall not exceed 2.0% (1:50 gradient) for precision runways.</span></p>
-          <p style="margin-bottom: 3px;"><strong>Q3: Are builders allowed to build above this slope?</strong><br>
-          <span style="color: #047857;">&check; No. New objects are forbidden unless shielded by immovable structures.</span></p>
-          <p style="margin-bottom: 0;"><strong>Q4: How many days notice for cranes over 25m?</strong><br>
-          <span style="color: #047857;">&check; Written notice at least 28 calendar days prior to assembly.</span></p>
-        </div>
+      <div style="border: 1px solid #cbd5e1; padding: 7px 9px; font-size: 8.2pt;">
+        <strong style="color: #0284c7;">Student A — Official Text (Read aloud)</strong><br>
+        "Drivers operating on movement areas SHALL give way to aircraft. Vehicles SHALL NOT be driven inside the aircraft safety envelope. Operators SHOULD set maximum apron speeds of 25 km/h on roadways and 10 km/h near stands."
       </div>
-
-      <div class="card card-tint-blue" style="padding: 7px 9px;">
-        <h3 style="color: #1e3a8a; font-size: 8.5pt;">🗣️ Jargon Buster (Formal to Plain English)</h3>
-        <table class="data-table" style="font-size: 7pt;">
-          <thead>
-            <tr>
-              <th>Formal Bureaucratic English</th>
-              <th>Plain Operational English</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><em>"Pursuant to Article 4..."</em></td>
-              <td><strong>According to / Following Article 4</strong></td>
-            </tr>
-            <tr>
-              <td><em>"Without prejudice to Subpart C..."</em></td>
-              <td><strong>Without affecting existing rules in Subpart C</strong></td>
-            </tr>
-            <tr>
-              <td><em>"Shall enter into force on..."</em></td>
-              <td><strong>Becomes legally active on [date]</strong></td>
-            </tr>
-            <tr>
-              <td><em>"Competent authority"</em></td>
-              <td><strong>Official oversight body (DGAC/DSAC)</strong></td>
-            </tr>
-            <tr>
-              <td><em>"Derogation from the rule"</em></td>
-              <td><strong>An official authorized exemption</strong></td>
-            </tr>
-            <tr>
-              <td><em>"Repealed with effect from..."</em></td>
-              <td><strong>Officially cancelled &amp; replaced on [date]</strong></td>
-            </tr>
-          </tbody>
-        </table>
+      <div style="border: 1px solid #cbd5e1; background: #f8fafc; padding: 7px 9px; font-size: 8.2pt;">
+        <strong style="color: #0f172a;">Student B — Bugged Copy (Listen &amp; Catch)</strong><br>
+        "Drivers operating on movement areas MAY give way to aircraft. Vehicles SHALL be driven inside the aircraft safety envelope. Operators SHOULD set maximum apron speeds of 40 km/h on roadways and 10 km/h near stands."
       </div>
     </div>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 4: PART 3 — LANGUAGE CLINIC & ACTION PHRASING                 -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">Part 3 • Language Clinic &amp; Direct Action Phrasing</span>
-      <span class="ref">Page 4</span>
-    </div>
-
-    <h2><span class="badge badge-primary">Part 3</span> Activity 3: Language Clinic: Words for Rules</h2>
-    
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li>Complete the 5 practice sentences below by choosing the correct modal rule word.</li>
-        <li>In the Speaking Clinic, practice transforming heavy bureaucratic text into direct spoken commands for ground teams.</li>
-      </ol>
-    </div>
-
-    <div class="card" style="padding: 7px 9px; margin-bottom: 7px;">
-      <h3 style="font-size: 8.5pt;">✏️ Modal Precision Drills (Choose: shall, shall not, should, may, must)</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 20px;">#</th>
-            <th>Rule Sentence</th>
-            <th style="width: 85px;">Correct Modal</th>
-            <th>Operational Reason</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>1</strong></td>
-            <td>Contractors ________ notify the airport operator 28 days before erecting a tall crane.</td>
-            <td><strong style="color: #1e3a8a;">shall</strong></td>
-            <td>Mandatory hard law under GM1 CS-ADR-DSN.H.415(b).</td>
-          </tr>
-          <tr>
-            <td><strong>2</strong></td>
-            <td>Unshielded obstacles ________ be permitted above the approach slope.</td>
-            <td><strong style="color: #dc2626;">shall not</strong></td>
-            <td>Absolute safety prohibition under clause H.415(e).</td>
-          </tr>
-          <tr>
-            <td><strong>3</strong></td>
-            <td>To reduce danger, builders ________ lower the crane boom whenever winds exceed 30 knots.</td>
-            <td><strong style="color: #d97706;">should</strong></td>
-            <td>Recommended precautionary best practice (AMC).</td>
-          </tr>
-          <tr>
-            <td><strong>4</strong></td>
-            <td>The airport operator ________ issue a temporary permit if all safety conditions are met.</td>
-            <td><strong style="color: #059669;">may</strong></td>
-            <td>Authorized permission and discretionary authority.</td>
-          </tr>
-          <tr>
-            <td><strong>5</strong></td>
-            <td>All airside construction workers ________ wear high-visibility vests at all times.</td>
-            <td><strong style="color: #1e3a8a;">must</strong></td>
-            <td>Mandatory basic airside safety requirement.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #4f46e5; padding: 7px 9px; margin-bottom: 0;">
-      <h3 style="color: #4f46e5; font-size: 8.5pt;">⚡ Speaking Clinic: Turning Heavy Words into Direct Action Commands</h3>
-      <p style="font-size: 7.5pt; color: #4338ca; margin-bottom: 5px;">
-        Written regulations use heavy abstract nouns (<em>implementation, notification, cessation</em>). On the ramp, multinational teams need clear, active verbs. Practice transforming these extracts into direct spoken instructions:
-      </p>
-
-      <div style="font-size: 7.5pt; margin-bottom: 5px; background: white; padding: 5px 7px; border-radius: 5px; border: 1px solid #c7d2fe;">
-        <strong>Case 1 (Heavy Written Regulation):</strong><br>
-        <span style="font-family: monospace; color: #334155;">"Implementation of immediate containment measures shall be conducted by the operator upon the identification of a hydraulic fluid spill exceeding 5 square metres."</span><br>
-        <span style="color: #047857; font-weight: bold;">&rarr; Direct Spoken Ramp Command: "Ground staff must contain hydraulic spills over 5 m² immediately."</span>
+  <div class="box">
+    <h3 style="margin-top: 0;">Scenario 2: Refuelling &amp; Lightning (ADR.OPS.B.055) — Switch Roles</h3>
+    <div class="grid-2" style="margin-bottom: 0;">
+      <div style="border: 1px solid #cbd5e1; padding: 7px 9px; font-size: 8.2pt;">
+        <strong style="color: #0284c7;">Student A — Official Text (Read aloud)</strong><br>
+        "Refuelling with passengers on board SHALL only take place when ground staff keep a clear exit path. All refuelling SHALL stop immediately if lightning is detected within 5 km. Staff SHOULD check fire equipment within 30 m."
       </div>
-
-      <div style="font-size: 7.5pt; margin-bottom: 5px; background: white; padding: 5px 7px; border-radius: 5px; border: 1px solid #c7d2fe;">
-        <strong>Case 2 (Heavy Written Regulation):</strong><br>
-        <span style="font-family: monospace; color: #334155;">"Notification of the competent authority regarding runway incursions should be executed by the safety manager within a timeframe not exceeding 72 hours."</span><br>
-        <span style="color: #047857; font-weight: bold;">&rarr; Direct Spoken Ramp Command: "The safety manager should notify DSAC of runway incursions within 72 hours."</span>
-      </div>
-
-      <div style="font-size: 7.5pt; margin-bottom: 0; background: white; padding: 5px 7px; border-radius: 5px; border: 1px solid #c7d2fe;">
-        <strong>Case 3 (Heavy Written Regulation):</strong><br>
-        <span style="font-family: monospace; color: #334155;">"Placement of rubber chocks against the main landing gear tyres shall be performed immediately upon the complete cessation of aircraft movement."</span><br>
-        <span style="color: #047857; font-weight: bold;">&rarr; Direct Spoken Ramp Command: "Handlers must chock the main wheels as soon as the plane stops."</span>
+      <div style="border: 1px solid #cbd5e1; background: #f8fafc; padding: 7px 9px; font-size: 8.2pt;">
+        <strong style="color: #0f172a;">Student B — Bugged Copy (Listen &amp; Catch)</strong><br>
+        "Refuelling with passengers on board SHOULD only take place when ground staff keep a clear exit path. All refuelling SHALL stop immediately if lightning is detected within 15 km. Staff MAY check fire equipment within 30 m."
       </div>
     </div>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 5: PART 4A — PARTNER LISTENING GAME: SPOT THE SAFETY BUG       -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">Part 4A • Partner Listening Game: Spot the Safety Bug</span>
-      <span class="ref">Page 5</span>
-    </div>
-
-    <h2><span class="badge badge-purple">Part 4A</span> Activity 4A: Spot the Safety Bug (Barrier Game)</h2>
-    
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li>Work in pairs: <strong>Student A (Reader)</strong> reads their official text aloud at normal speaking pace.</li>
-        <li><strong>Student B (Detector)</strong> follows their bugged copy and must interrupt immediately using checking phrases when they hear an error.</li>
-        <li>Check the revealed bugs box to verify how many discrepancies were caught, then switch roles for Scenario 2.</li>
-      </ol>
-    </div>
-
-    <!-- Interruption Phrases -->
-    <div class="card card-tint-purple" style="padding: 6px 8px; margin-bottom: 6px;">
-      <h3 style="color: #7e22ce; font-size: 8.5pt; margin-bottom: 3px;">🚨 Target Spoken Interruption Phrases (Use as soon as you hear a bug):</h3>
-      <div class="grid-2" style="font-size: 7.5pt; font-weight: 600; color: #581c87; margin-bottom: 0;">
-        <div>&bull; "Hold on a second, did you say SHALL or SHOULD?"</div>
-        <div>&bull; "Wait, let me double-check that number—did you say 25 or 40?"</div>
-        <div>&bull; "Stop there—that sounds optional, but isn't it mandatory?"</div>
-        <div>&bull; "Wait, did you say 24 hours or 72 hours?"</div>
+  <div class="box">
+    <h3 style="margin-top: 0;">Scenario 3: Occurrence Reporting (ADR.OPS.B.080)</h3>
+    <div class="grid-2" style="margin-bottom: 0;">
+      <div style="border: 1px solid #cbd5e1; padding: 7px 9px; font-size: 8.2pt;">
+        <strong style="color: #0284c7;">Student A — Official Text (Read aloud)</strong><br>
+        "Aerodrome operators SHALL report any runway incursion or aircraft damage to the competent authority within 72 hours of finding out about the event. Reports SHALL include factual weather and staff details."
       </div>
-    </div>
-
-    <!-- Scenario 1: Apron Speeds -->
-    <div class="card" style="padding: 6px 8px; margin-bottom: 6px;">
-      <h3 style="color: #0f172a; font-size: 8.5pt;">Scenario 1: Apron Vehicle Movement &amp; Speed Limits (ADR.OPS.B.028)</h3>
-      <div class="grid-2" style="font-size: 7pt; margin-top: 3px; margin-bottom: 3px;">
-        <div style="background: #f0fdf4; border: 1px solid #bbf7d0; padding: 5px; border-radius: 4px;">
-          <strong style="color: #166534;">Student A • Official Text (Read aloud):</strong><br>
-          "Drivers operating on movement areas SHALL give way to aircraft. Vehicles SHALL NOT be driven inside the aircraft safety envelope. Operators SHOULD establish maximum apron speeds not exceeding 25 km/h on roadways and 10 km/h near stands."
-        </div>
-        <div style="background: #fff1f2; border: 1px solid #fecdd3; padding: 5px; border-radius: 4px;">
-          <strong style="color: #9f1239;">Student B • Bugged Copy (Listen &amp; Catch Bugs):</strong><br>
-          "Drivers operating on movement areas MAY give way to aircraft. Vehicles SHALL be driven inside the aircraft safety envelope. Operators SHOULD establish maximum apron speeds not exceeding 40 km/h on roadways and 10 km/h near stands."
-        </div>
-      </div>
-      <div style="font-size: 7pt; color: #7e22ce; font-weight: 600;">
-        &check; Bugs to catch: 1) "may" instead of "shall"; 2) "shall be driven" instead of "shall not"; 3) "40 km/h" instead of "25 km/h".
-      </div>
-    </div>
-
-    <!-- Scenario 2: Fuelling in Lightning -->
-    <div class="card" style="padding: 6px 8px; margin-bottom: 6px;">
-      <h3 style="color: #0f172a; font-size: 8.5pt;">Scenario 2: Aircraft Refuelling &amp; Lightning (ADR.OPS.B.055)</h3>
-      <div class="grid-2" style="font-size: 7pt; margin-top: 3px; margin-bottom: 3px;">
-        <div style="background: #f0fdf4; border: 1px solid #bbf7d0; padding: 5px; border-radius: 4px;">
-          <strong style="color: #166534;">Student A • Official Text (Read aloud):</strong><br>
-          "Refuelling with passengers on board SHALL only take place when ground staff maintain a clear exit path. All refuelling SHALL cease immediately if lightning is detected within 5 kilometres. Personnel SHOULD verify fire equipment within 30 metres."
-        </div>
-        <div style="background: #fff1f2; border: 1px solid #fecdd3; padding: 5px; border-radius: 4px;">
-          <strong style="color: #9f1239;">Student B • Bugged Copy (Listen &amp; Catch Bugs):</strong><br>
-          "Refuelling with passengers on board SHOULD only take place when ground staff maintain a clear exit path. All refuelling SHALL cease immediately if lightning is detected within 15 kilometres. Personnel MAY verify fire equipment within 30 metres."
-        </div>
-      </div>
-      <div style="font-size: 7pt; color: #7e22ce; font-weight: 600;">
-        &check; Bugs to catch: 1) "should" instead of "shall"; 2) "15 kilometres" instead of "5 km"; 3) "may verify" instead of "should verify".
-      </div>
-    </div>
-
-    <!-- Scenario 3: Occurrence Reporting -->
-    <div class="card" style="padding: 6px 8px; margin-bottom: 0;">
-      <h3 style="color: #0f172a; font-size: 8.5pt;">Scenario 3: Occurrence Reporting Timelines (ADR.OPS.B.080)</h3>
-      <div class="grid-2" style="font-size: 7pt; margin-top: 3px; margin-bottom: 3px;">
-        <div style="background: #f0fdf4; border: 1px solid #bbf7d0; padding: 5px; border-radius: 4px;">
-          <strong style="color: #166534;">Student A • Official Text (Read aloud):</strong><br>
-          "Aerodrome operators SHALL report any runway incursion or aircraft damage to the competent authority within 72 hours of becoming aware of the event. Reports SHALL contain factual environmental and personnel details."
-        </div>
-        <div style="background: #fff1f2; border: 1px solid #fecdd3; padding: 5px; border-radius: 4px;">
-          <strong style="color: #9f1239;">Student B • Bugged Copy (Listen &amp; Catch Bugs):</strong><br>
-          "Aerodrome operators SHALL report any runway incursion or aircraft damage to the competent authority within 24 hours of becoming aware of the event. Reports MAY contain factual environmental and personnel details."
-        </div>
-      </div>
-      <div style="font-size: 7pt; color: #7e22ce; font-weight: 600;">
-        &check; Bugs to catch: 1) "24 hours" instead of "72 hours"; 2) "may contain" instead of "shall contain".
+      <div style="border: 1px solid #cbd5e1; background: #f8fafc; padding: 7px 9px; font-size: 8.2pt;">
+        <strong style="color: #0f172a;">Student B — Bugged Copy (Listen &amp; Catch)</strong><br>
+        "Aerodrome operators SHALL report any runway incursion or aircraft damage to the competent authority within 24 hours of finding out about the event. Reports MAY include factual weather and staff details."
       </div>
     </div>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 6: PART 4B — SPEAKING ROLE-PLAY: TALKING TO THE BUILDER       -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">Part 4B • Speaking Role-Play: Talking to the Builder</span>
-      <span class="ref">Page 6</span>
-    </div>
+  <!-- PART 04B -->
+  <h2><span class="part-num">04B</span> Speaking Role-Play: Talking to the Builder</h2>
 
-    <h2><span class="badge badge-primary">Part 4B</span> Activity 4B: Speaking Role-Play: Talking to the Builder</h2>
-    
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li>Form groups of 3 students: <strong>Student A (Safety Lead)</strong>, <strong>Student B (Contractor)</strong>, <strong>Student C (Observer / Coach)</strong>.</li>
-        <li>Read the scenario carefully. You have <strong>5 minutes to prepare your arguments</strong>.</li>
-        <li>Conduct the <strong>6-minute spoken role-play</strong> using the Useful Phrases box below.</li>
-        <li>Student C provides <strong>2 minutes of feedback</strong> using the Peer Feedback Checklist, then switch roles.</li>
-      </ol>
-    </div>
+  <div class="scenario-box">
+    <div class="scenario-label">Negotiation Brief • Runway 09 Crane Dispute</div>
+    <p style="margin-bottom: 0;">
+      A construction firm wants to put up a <strong>48-metre mobile crane</strong> 1,200 metres from the Runway 09 threshold to build a new airport hotel. The crane sticks <strong>6 metres</strong> into the approach slope. The contractor wants to start tomorrow because rented equipment costs <strong>€15,000/day</strong>, but they only sent the request yesterday.
+    </p>
+  </div>
 
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #0284c7; padding: 6px 8px; margin-bottom: 6px;">
-      <h3 style="color: #0369a1; font-size: 8.5pt;">🏗️ Operational Scenario: Runway 09 Crane Safeguarding Dispute</h3>
-      <p style="font-size: 8pt; margin-bottom: 0; line-height: 1.35;">
-        A construction company wants to put up a <strong>48-metre mobile crane</strong> 1,200 metres from the Runway 09 threshold to build a new airport hotel. The crane penetrates the approach slope by <strong>6 metres</strong>. The contractor needs to start tomorrow because rented equipment costs €15,000/day, but they only submitted the request yesterday!
+  <div class="grid-3">
+    <div class="role-card">
+      <strong style="color: #0284c7;">Student A: Safety Lead</strong>
+      <ul>
+        <li>Point out the 28-day notice rule was missed.</li>
+        <li>Explain the 48 m crane breaks the slope by 6 m.</li>
+        <li>Offer a safe workaround: lower boom to 38 m, night work (23:00–05:00), red lights, and wait for NOTAM.</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <strong style="color: #0284c7;">Student B: Contractor</strong>
+      <ul>
+        <li>Explain every day of delay costs €15,000.</li>
+        <li>Argue the crane sits off to the side, not on the centreline.</li>
+        <li>Push to start right away, but accept lights and night hours if needed.</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <strong style="color: #0284c7;">Student C: Observer &amp; Coach</strong>
+      <ul>
+        <li>Listen without interrupting.</li>
+        <li>Track modal accuracy (<em>shall, must, should, may</em>).</li>
+        <li>Note polite tone and practical compromise.</li>
+        <li>Share two strengths and one tip at the end.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">Useful Phrases for Diplomatic Negotiation</h3>
+    <div class="grid-2" style="margin-bottom: 0; font-size: 8.3pt; color: #334155;">
+      <div>
+        &bull; <em>"Under EASA rules, we can't allow..."</em><br>
+        &bull; <em>"I understand your deadline, but flight safety comes first."</em><br>
+        &bull; <em>"The problem is the crane breaks the slope by 6 metres."</em>
+      </div>
+      <div>
+        &bull; <em>"What we can offer instead is working during night closure."</em><br>
+        &bull; <em>"If you lower the boom to 38 m, we may approve a permit."</em><br>
+        &bull; <em>"Let's put these agreed conditions in writing."</em>
+      </div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3 style="margin-top: 0;">Student C: Peer Feedback Checklist</h3>
+    <div class="grid-2" style="margin-bottom: 0;">
+      <div>
+        <div class="check-row"><div class="check-box"></div><span><strong>Modal Accuracy:</strong> Used <em>shall/must</em> vs. <em>should/may</em> clearly.</span></div>
+        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span><strong>Commercial Case:</strong> Explained cost and schedule pressure well.</span></div>
+      </div>
+      <div>
+        <div class="check-row"><div class="check-box"></div><span><strong>Polite Tone:</strong> Kept the discussion calm and professional.</span></div>
+        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span><strong>Safety Compromise:</strong> Agreed on realistic conditions.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PART 05 -->
+  <h2><span class="part-num">05</span> Safety Check, 60-Second Wrap-Up &amp; Safeguarding Notes</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 30%;">Safety Check Question</th>
+        <th>Your Team's Agreed Answer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. What is the problem?</strong></td>
+        <td style="height: 28px;"></td>
+      </tr>
+      <tr>
+        <td><strong>2. What could go wrong?</strong></td>
+        <td style="height: 28px;"></td>
+      </tr>
+      <tr>
+        <td><strong>3. How do we fix it?</strong></td>
+        <td style="height: 36px;"></td>
+      </tr>
+      <tr>
+        <td><strong>4. Final Decision:</strong></td>
+        <td style="height: 28px;"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="orientation-note" style="margin-bottom: 10px;">
+    <strong>60-Second Pair Wrap-Up:</strong> Pick one rule from today (crane height, apron speed, refuelling in lightning, or occurrence reporting). Tell your partner in 60 seconds: <strong>1)</strong> the exact rule, <strong>2)</strong> why teams sometimes cut corners, and <strong>3)</strong> what could happen on the ramp.
+  </div>
+
+  <div class="box" style="margin-bottom: 0;">
+    <h3 style="margin-top: 0;">Safeguarding &amp; NOTAM Record (Your Team's Notes)</h3>
+    <p style="font-size: 8.3pt; margin-bottom: 4px;"><strong>Agreed conditions with the contractor &amp; NOTAM action:</strong></p>
+    <div class="write-line"></div>
+    <div class="write-line"></div>
+    <div class="write-line" style="margin-bottom: 0;"></div>
+  </div>
+
+  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
+  <section class="annex-section">
+    <header class="annex-header">
+      <div class="kicker">Reference Document • Additional Material • EASA/ADR.OPS/SYNTH-2024-01</div>
+      <h2 class="annex-title">EASA Part-ADR.OPS Regulatory Synthesis: Obstacle Safeguarding &amp; Aerodrome Works Safety</h2>
+      <p class="subtitle">Regulation (EU) No 139/2014 Annex IV • Hard Law (Implementing Rules) vs. Soft Law (AMC &amp; GM)</p>
+    </header>
+
+    <div class="scenario-box" style="margin-bottom: 10px;">
+      <div class="scenario-label">Statutory Jurisdiction &amp; Reference Publications</div>
+      <ul class="annex-list" style="margin-bottom: 5px;">
+        <li><strong>Regulation (EU) No 139/2014 (Aerodromes Regulation):</strong> Annex IV (Part-ADR.OPS: Points ADR.OPS.B.070, B.075 &amp; B.080).</li>
+        <li><strong>ED Decision 2014/012/R:</strong> CS and AMC/GM for Aerodromes Design and Operations, amended by ED Decision 2024/004/R.</li>
+        <li><strong>Target Audience:</strong> Aerodrome Inspectors, Civil Aviation Technical Officers (TSEEAC), Airside Operations Managers &amp; ATS.</li>
+      </ul>
+      <p style="font-size: 8.6pt; margin-bottom: 0;">
+        <strong>Executive Summary:</strong> The core provisions from Annex IV (Part-ADR.OPS) of the EASA Easy Access Rules for Aerodromes covering Obstacle Control, Safeguarding, and Aerodrome Works Safety are set out below. Mandatory Implementing Rules (Hard Law) are paired with Acceptable Means of Compliance (AMC) and Guidance Material (GM) (Soft Law) to guide technical officers during safety surveillance, site inspections, and compliance reviews.
       </p>
     </div>
 
-    <div class="grid-3" style="font-size: 7.5pt; margin-bottom: 6px;">
-      <div class="card" style="border-top: 3px solid #1e3a8a; padding: 6px 8px;">
-        <strong style="color: #1e3a8a;">Student A: Safety Lead</strong>
-        <ul style="padding-left: 10px; margin-top: 3px;">
-          <li>Explain 28-day notice rule was ignored.</li>
-          <li>Explain 48m crane penetrates approach surface by 6m.</li>
-          <li>Propose safety conditions: lower boom to 38m, night work (23h–05h), red lights, wait for NOTAM.</li>
+    <h2><span class="part-num">SEC 1</span> Obstacle Control, Safeguarding &amp; Vehicle Lighting</h2>
+
+    <div class="rule-head">
+      <span class="rule-title">Point ADR.OPS.B.075 — Safeguarding of Aerodromes</span>
+      <span class="rule-tag rule-tag-hard">Implementing Rule • Hard Law</span>
+    </div>
+    <p style="font-size: 8.2pt; color: #475569; margin-bottom: 4px;">Commission Regulation (EU) No 139/2014, Annex IV</p>
+    <ol class="annex-list">
+      <li><strong>Continuous Surveillance:</strong> The aerodrome operator is legally required to monitor the aerodrome movement area and its immediate surroundings:
+        <ul class="annex-sublist">
+          <li>Obstacle limitation and protection surfaces (OLS / OPS) established in accordance with the aerodrome's certified design basis.</li>
+          <li>The physical marking and lighting of certified obstacles to initiate appropriate corrective and enforcement action within its remit.</li>
+          <li>Hazards arising from human activities and land use (e.g., urban developments, building cranes, reflective solar glare, sources of turbulence, smoke emissions, or wildlife attractants).</li>
         </ul>
-      </div>
+      </li>
+      <li><strong>Risk Mitigation Procedures:</strong> The operator must establish, publish, and maintain robust procedures to mitigate operational risks stemming from obstacles, tall construction equipment, or land use changes within the monitored areas that could compromise aircraft safety during approach, takeoff, or visual circling.</li>
+    </ol>
 
-      <div class="card" style="border-top: 3px solid #d97706; padding: 6px 8px;">
-        <strong style="color: #d97706;">Student B: Contractor</strong>
-        <ul style="padding-left: 10px; margin-top: 3px;">
-          <li>Explain delays cost €15,000 per day in rented equipment.</li>
-          <li>Argue crane is off to the side, not on the centreline.</li>
-          <li>Push to start immediately, but agree to safety lights &amp; night work if forced.</li>
+    <div class="callout-green">
+      <strong style="color: #15803d;">Operational Directive — Mandatory vs. Advisory Language:</strong> In EASA statutory texts, <strong>"shall"</strong> or <strong>"must"</strong> denotes an unconditional legal obligation (Hard Law). Failure to comply constitutes a formal Level 1 or Level 2 audit non-compliance. In contrast, <strong>"should"</strong> introduces Acceptable Means of Compliance (AMC), requiring an approved Equivalent Level of Safety (ELOS) if deviated from.
+    </div>
+
+    <div class="rule-head">
+      <span class="rule-title">AMC1 ADR.OPS.B.075 — Monitoring &amp; Operational Coordination</span>
+      <span class="rule-tag rule-tag-amc">AMC • Soft Law</span>
+    </div>
+    <ol class="annex-list">
+      <li><strong>Scope &amp; Protocol Definition:</strong> The aerodrome operator, in formal coordination with the National Competent Authority (e.g., DSAC) and the Air Traffic Services (ATS) provider, must clearly define the geographic boundaries, surveillance frequencies, and specific operational tasks governing the aerodrome safeguarding process.</li>
+      <li><strong>Visual &amp; Instrumental Surveillance:</strong> Daily surveillance routines must ensure that all sectors visible during regular movement area safety inspections are checked for unauthorized structures, temporary cranes, or mobile contractor machinery penetrating Obstacle Limitation Surfaces (OLS).</li>
+      <li><strong>Visual Line-of-Sight Protection:</strong> Safeguarding arrangements must preserve direct, unobstructed visual lines of sight required from:
+        <ul class="annex-sublist">
+          <li>The Air Traffic Control Tower Visual Control Room (VCR) to all runway thresholds, taxiways, and movement surfaces.</li>
+          <li>Dedicated Apron Management Service (AMS) observation posts and marshalling checkpoints.</li>
+          <li>The Rescue and Firefighting Service (RFFS) watch room to primary response departure routes and runway approaches.</li>
         </ul>
-      </div>
+      </li>
+    </ol>
 
-      <div class="card" style="border-top: 3px solid #059669; padding: 6px 8px;">
-        <strong style="color: #059669;">Student C: Observer &amp; Coach</strong>
-        <ul style="padding-left: 10px; margin-top: 3px;">
-          <li>Listen to both speakers without interrupting.</li>
-          <li>Check modal rule words: shall, must, should, may.</li>
-          <li>Evaluate diplomatic tone and compromise.</li>
-          <li>Give 2 positive points and 1 improvement.</li>
+    <div class="rule-head">
+      <span class="rule-title">GM1 ADR.OPS.B.075 — Risk Assessment &amp; Local Authority Interface</span>
+      <span class="rule-tag rule-tag-gm">Guidance Material</span>
+    </div>
+    <p style="font-size: 8.7pt;">
+      Where obstacles, construction cranes, or industrial activities fall outside the aerodrome boundary (beyond the direct legal jurisdiction of the aerodrome operator), the operator must establish formal liaison with municipal urban planning bodies, regional authorities, and the civil aviation directorate so building permits, temporary crane operations, and zoning plans are reviewed prior to construction.
+    </p>
+
+    <div class="rule-head">
+      <span class="rule-title">Point ADR.OPS.B.080 — Marking &amp; Lighting of Vehicles and Mobile Objects</span>
+      <span class="rule-tag rule-tag-hard">Implementing Rule • Hard Law</span>
+    </div>
+    <ul class="annex-list">
+      <li><strong>Conspicuous Marking:</strong> All vehicles and mobile equipment (excluding operating aircraft) deployed on the movement area must be conspicuously marked with high-visibility paint schemes, reflective chevrons, or approved conspicuity tape.</li>
+      <li><strong>Obstacle Service Lighting:</strong> When operated at night or in low-visibility operations (LVP), vehicles must display activated service lights, including 360-degree flashing yellow/amber obstacle beacons visible from any airside viewing angle.</li>
+      <li><strong>Exemption Criteria:</strong> Dedicated apron-only servicing equipment (such as non-motorized baggage dollies or passenger stairs) may be exempted from specific lighting rules only under conditions strictly documented and justified in the approved Aerodrome Manual.</li>
+    </ul>
+
+    <h2><span class="part-num">SEC 2</span> Runway Safety, Aerodrome Works &amp; Return to Service</h2>
+
+    <div class="rule-head">
+      <span class="rule-title">Point ADR.OPS.B.070 — Aerodrome Works Safety</span>
+      <span class="rule-tag rule-tag-hard">Implementing Rule • Hard Law</span>
+    </div>
+    <p style="font-size: 8.2pt; color: #475569; margin-bottom: 4px;">Amended by Commission Regulation (EU) 2020/2148 and ED Decision 2024/004/R</p>
+    <ol class="annex-list">
+      <li><strong>Mandatory Safety Procedures:</strong> The aerodrome operator must establish, document, and enforce procedures ensuring that:
+        <ul class="annex-sublist">
+          <li>Aircraft operational safety is never compromised by aerodrome construction, maintenance, or resurfacing works.</li>
+          <li>Construction crews, equipment operators, and maintenance sites are safeguarded against hazards created by live aircraft operations (e.g., jet engine blast, prop wash, and foreign object ingestion).</li>
         </ul>
-      </div>
+      </li>
+      <li><strong>Prohibition of Unplanned Interventions:</strong> Unannounced, spontaneous, or unplanned maintenance activities on or near active runways and taxiways are strictly prohibited. All works must follow formal safety coordination, risk assessment, and defined hand-back criteria.</li>
+    </ol>
+
+    <div class="rule-head">
+      <span class="rule-title">AMC1 ADR.OPS.B.070 — Worksite Management &amp; Runway Safety Zones</span>
+      <span class="rule-tag rule-tag-amc">AMC • Soft Law</span>
+    </div>
+    <ul class="annex-list">
+      <li><strong>Safety Assessment Mandate:</strong> Any planned works on the manoeuvring area require a comprehensive safety risk assessment evaluating runway incursion hazards, pavement contamination from debris/FOD, and temporary taxiway routing restrictions.</li>
+      <li><strong>Temporary Obstacle Buffers:</strong> Contractor machinery, excavated earth mounds, and temporary construction scaffolding must remain strictly outside the cleared runway strip (150 m from centreline on Code 4 runways) and approach/take-off climb surfaces while the runway is active.</li>
+      <li><strong>Reduced Runway Length Operations:</strong> When works necessitate displaced thresholds or shortened declared distances (TORA, TODA, ASDA, LDA): physical safety buffer zones (including temporary RESA) must be demarcated on the pavement; aeronautical ground lighting, approach visual aids, and painted runway markings must be adapted or masked; and official safety notifications must be published via NOTAM and AIP Supplement without delay.</li>
+    </ul>
+
+    <div class="callout-green">
+      <strong style="color: #15803d;">Safety Invariant — Declared Distances Under Works:</strong> When a runway threshold is temporarily displaced forward, <strong>LDA</strong> (Landing Distance Available) and <strong>TORA</strong> (Take-Off Run Available) must be recalculated and verified by technical officers before issuing NOTAMs. Flight crews must never be required to calculate temporary margins in flight.
     </div>
 
-    <!-- Useful Phrases Box -->
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #059669; padding: 6px 8px; margin-bottom: 6px;">
-      <strong style="color: #059669; font-size: 8pt;">💬 Useful Conversational Phrases for Diplomatic Negotiation:</strong>
-      <div class="grid-2" style="font-size: 7pt; font-style: italic; color: #065f46; margin-top: 2px; margin-bottom: 0;">
-        <div>&bull; "According to EASA safety rules, we cannot allow..."</div>
-        <div>&bull; "I completely understand your deadline, but flight safety is our priority."</div>
-        <div>&bull; "The issue is that the crane penetrates the approach slope by 6m."</div>
-        <div>&bull; "What we can propose instead is working during night runway closure."</div>
-        <div>&bull; "If you agree to lower the boom to 38m, we can approve a permit."</div>
-        <div>&bull; "Let's record these agreed conditions in writing so both sides are covered."</div>
-      </div>
+    <div class="rule-head">
+      <span class="rule-title">GM1 ADR.OPS.B.070(d) — Worksite Demarcation &amp; Pavement Hand-Back</span>
+      <span class="rule-tag rule-tag-gm">Guidance Material</span>
     </div>
+    <p style="font-size: 8.7pt; margin-bottom: 4px;">
+      <strong>Worksite Demarcation &amp; Physical Protection:</strong> Worksites on or adjacent to active paved movement areas must be continuously demarcated with high-visibility frangible barriers, retroreflective hazard cones, and amber unserviceability warning lights. Barriers must withstand localized aircraft jet blast while remaining frangible upon vehicle impact.
+    </p>
+    <p style="font-size: 8.7pt; margin-bottom: 3px;">
+      <strong>Mandatory Return to Service (Hand-Back) Protocols:</strong> Before an affected runway or taxiway segment is certified for return to service and handed back to live air traffic, a joint physical inspection must be conducted by airside safety officers and air traffic control to verify that:
+    </p>
+    <ul class="annex-list">
+      <li>The active pavement is certified <strong>broom-clean</strong> (completely swept, vacuumed, and free of foreign object debris / FOD).</li>
+      <li>All temporary construction vehicles, barriers, and temporary lighting installations have been evacuated beyond safety clearances.</li>
+      <li>Visual aids, aeronautical ground lighting (AGL), and pavement markings fully match the published NOTAM conditions.</li>
+    </ul>
 
-    <!-- Student C Peer Checklist -->
-    <div class="card card-tint-amber" style="margin-bottom: 0; padding: 6px 8px;">
-      <strong style="color: #92400e; font-size: 8pt;">📋 Student C: Peer Feedback Checklist (Evaluate both partners):</strong>
-      <div class="grid-2" style="margin-top: 3px; margin-bottom: 0;">
-        <div class="checklist-item">
-          <div class="checkbox"></div>
-          <span><strong>1. Modal Accuracy:</strong> Did Student A use mandatory vs advisory words correctly (shall vs should)?</span>
-        </div>
-        <div class="checklist-item">
-          <div class="checkbox"></div>
-          <span><strong>2. Commercial Arguments:</strong> Did Student B clearly present deadline and equipment costs?</span>
-        </div>
-        <div class="checklist-item">
-          <div class="checkbox"></div>
-          <span><strong>3. Diplomatic Tone:</strong> Was the conversation polite, professional, and non-aggressive?</span>
-        </div>
-        <div class="checklist-item">
-          <div class="checkbox"></div>
-          <span><strong>4. Safety Compromise:</strong> Did both sides reach a realistic compromise (night work, lower boom)?</span>
-        </div>
-      </div>
-    </div>
-  </div>
+    <h3>Surveillance &amp; Inspection Cross-Reference Matrix</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">Operational Topic</th>
+          <th style="width: 20%;">Implementing Rule</th>
+          <th style="width: 20%;">Soft Law Reference</th>
+          <th>Inspector Surveillance Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Runway Strips &amp; Clearances</strong></td>
+          <td>Part-ADR.OPS.B.015<br>Part-ADR.OPS.B.070</td>
+          <td>AMC1 ADR.OPS.B.015</td>
+          <td>Surface grading, drainage stability, frangibility of fixtures, and zero temporary obstructions inside strip margins.</td>
+        </tr>
+        <tr>
+          <td><strong>FOD Control Programme</strong></td>
+          <td>Part-ADR.OPS.B.016</td>
+          <td>AMC1 ADR.OPS.B.016</td>
+          <td>Runway sweeping logs, automated FOD detection protocols, and post-maintenance clean-up hand-back records.</td>
+        </tr>
+        <tr>
+          <td><strong>Surface Movement Guidance &amp; Control</strong></td>
+          <td>Part-ADR.OPS.B.025<br>Part-ADR.OPS.B.030</td>
+          <td>AMC1 ADR.OPS.B.030</td>
+          <td>Airside driver permits (ADA), runway-holding position stopbars, mandatory ATS read-backs, and low-visibility rules.</td>
+        </tr>
+        <tr>
+          <td><strong>Obstacle Surface Safeguarding</strong></td>
+          <td>Part-ADR.OPS.B.075</td>
+          <td>AMC1 ADR.OPS.B.075<br>GM1 ADR.OPS.B.075</td>
+          <td>OLS daily surveillance routines, crane notification permits, and urban planning liaison with municipal authorities.</td>
+        </tr>
+      </tbody>
+    </table>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 7: PART 5 & 6 — SAFETY DECISION & OPERATIONAL NOTES           -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">Part 5 &amp; 6 • Safety Decision &amp; Operational Notes</span>
-      <span class="ref">Page 7</span>
+    <div class="annex-meta">
+      <span>EASA Airfield Standards &amp; Oversight Division • Cologne, Germany</span>
+      <span>Doc Ref: EASA/ADR.OPS/SYNTH-2024-01 • Technical English Dataset</span>
     </div>
-
-    <h2><span class="badge badge-primary">Part 5</span> Activity 5: Safety Check: What Could Go Wrong?</h2>
-    
-    <div class="card" style="padding: 6px 8px; margin-bottom: 6px;">
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 30%;">Simple Safety Question</th>
-            <th>Agreed Class Evaluation &amp; Operational Answer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>1. What is the problem?</strong></td>
-            <td>A contractor wants to place a 48m crane near Runway 09 with 24 hours notice, penetrating the approach surface by 6m.</td>
-          </tr>
-          <tr>
-            <td><strong>2. What could happen?</strong></td>
-            <td>An approaching aircraft in low visibility or windshear could collide with the crane, or pilots could get distracted.</td>
-          </tr>
-          <tr>
-            <td><strong>3. How do we fix it?</strong></td>
-            <td>1) Reduce crane height to 38m maximum; 2) Mandate medium-intensity flashing red lights; 3) Restrict works to night runway closure (23h00–05h00); 4) Issue official NOTAM.</td>
-          </tr>
-          <tr>
-            <td><strong>4. Final Decision:</strong></td>
-            <td><strong>APPROVED WITH CONDITIONS:</strong> Contractor may proceed once the 4 protective steps are verified on site.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="card card-tint-amber" style="border-left: 3.5px solid #d97706; padding: 6px 8px; margin-bottom: 8px;">
-      <h3 style="color: #92400e; font-size: 8.5pt;">⏱️ Rules to Reality: 60-Second Pair Spoken Wrap-Up</h3>
-      <p style="font-size: 8pt; margin-bottom: 0;">
-        Pick one operational rule from today (crane height, apron speed, refuelling in lightning, or glycol runoff). In pairs, deliver an unscripted 60-second operational summary explaining: 1) What is the exact rule? 2) Why do ground teams sometimes ignore it? 3) What is the real-world safety consequence on the ramp?
-      </p>
-    </div>
-
-    <h2><span class="badge badge-primary">Part 6</span> Activity 6: Operational Notes &amp; Safeguarding Decision</h2>
-    <div class="instruction-box" style="margin-bottom: 6px;">
-      <strong>Student Written Record:</strong> Use the lines below to record your team's role-play conclusions and safeguarding decisions.
-    </div>
-
-    <div class="card" style="margin-bottom: 6px; padding: 6px 8px;">
-      <strong style="font-size: 8pt; color: #1e3a8a;">1. Negotiation Outcome with Building Contractor:</strong>
-      <div style="margin-top: 5px;">
-        <div class="writing-line"></div>
-        <div class="writing-line"></div>
-        <div class="writing-line"></div>
-      </div>
-    </div>
-
-    <div class="card" style="margin-bottom: 0; padding: 6px 8px;">
-      <strong style="font-size: 8pt; color: #1e3a8a;">2. Safeguarding Record &amp; NOTAM Alert Decision:</strong>
-      <div style="margin-top: 5px;">
-        <div class="writing-line"></div>
-        <div class="writing-line"></div>
-        <div class="writing-line"></div>
-      </div>
-    </div>
-  </div>
+  </section>
 
 </body>
 </html>

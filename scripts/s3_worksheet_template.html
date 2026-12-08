@@ -2,970 +2,785 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 3 Lesson Worksheet - Special Requests & Runway Safety Cases</title>
+  <title>Session 3: Special Requests &amp; Runway Safety Cases — GSEA Semester 3</title>
   <style>
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+
     @page {
       size: A4 portrait;
-      margin: 10mm 12mm 12mm 12mm;
+      margin: 14mm 16mm 18mm 16mm;
+      @bottom-left {
+        content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E)";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+      @bottom-center {
+        content: "Session 3 — Special Requests & Runway Safety Cases";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
       @bottom-right {
         content: "Page " counter(page) " of " counter(pages);
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        font-size: 8pt;
-        color: #64748b;
-        font-weight: 700;
-      }
-      @bottom-left {
-        content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E) • Phil PARRIS";
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
-        color: #94a3b8;
+        font-weight: 600;
+        color: #475569;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
       }
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+      border-radius: 0;
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 9pt;
-      line-height: 1.4;
-      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.45;
+      color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
 
-    .page {
-      page-break-after: always;
-      position: relative;
-      height: 100%;
-      overflow: hidden;
-    }
-
-    .page:last-child {
-      page-break-after: avoid;
-    }
-
-    /* Running Header */
     .doc-header {
-      border-bottom: 2px solid #1e3a8a;
-      padding-bottom: 4px;
-      margin-bottom: 10px;
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #009FE3;
     }
-
-    .doc-header .agency {
+    .header-left { flex: 1; min-width: 0; }
+    .kicker {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
       font-size: 7.5pt;
-      font-weight: 800;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
-      color: #1e3a8a;
+      letter-spacing: 0.06em;
+      color: #009FE3;
+      margin-bottom: 3px;
     }
-
-    .doc-header .ref {
-      font-size: 7pt;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-weight: 700;
-      color: #64748b;
-      background: #f1f5f9;
-      padding: 1.5px 5px;
-      border-radius: 4px;
-      border: 1px solid #e2e8f0;
-    }
-
-    /* Titles */
     h1 {
-      font-size: 16pt;
-      font-weight: 900;
+      margin: 0 0 3px;
+      font-size: 17pt;
+      font-weight: 700;
       color: #0f172a;
-      letter-spacing: -0.4px;
+      letter-spacing: -0.02em;
       line-height: 1.15;
+    }
+    .subtitle { margin: 0; font-size: 9.5pt; color: #475569; }
+    .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
+
+    .orientation-note {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #009FE3;
+      padding: 8px 11px;
+      margin-bottom: 12px;
+      font-size: 8.8pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .scenario-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid #009FE3;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+      break-inside: avoid;
+    }
+    .scenario-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0284c7;
       margin-bottom: 3px;
     }
 
     h2 {
-      font-size: 11pt;
-      font-weight: 800;
-      color: #1e3a8a;
-      margin-bottom: 6px;
+      margin: 16px 0 7px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #cbd5e1;
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: #0284c7;
+      letter-spacing: -0.01em;
+      break-after: avoid;
       display: flex;
-      align-items: center;
-      gap: 5px;
+      align-items: baseline;
+      gap: 7px;
     }
-
-    h3 {
+    .part-num {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
       font-size: 9pt;
-      font-weight: 750;
+      font-weight: 600;
+      color: #009FE3;
+    }
+    h3 {
+      margin: 10px 0 5px;
+      font-size: 9.5pt;
+      font-weight: 700;
       color: #0f172a;
-      margin-bottom: 3px;
+      break-after: avoid;
     }
+    p { margin: 0 0 7px; color: #334155; }
 
-    p {
-      margin-bottom: 6px;
-      color: #334155;
-    }
-
-    /* Cards & Containers */
-    .card {
+    .box {
       background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 6px;
-      padding: 8px 10px;
-      margin-bottom: 8px;
-      page-break-inside: avoid;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
     }
-
-    .card-tint-blue {
+    .box-tint {
       background: #f8fafc;
-      border-color: #cbd5e1;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
     }
-
-    .card-tint-amber {
-      background: #fffbeb;
-      border-color: #fde68a;
+    .task-steps {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid #009FE3;
+      padding: 7px 11px;
+      margin-bottom: 10px;
+      font-size: 8.8pt;
+      break-inside: avoid;
     }
+    .task-steps ul, .task-steps ol { margin: 4px 0 0; padding-left: 16px; }
+    .task-steps li { margin-bottom: 2px; color: #334155; }
 
-    .card-tint-purple {
-      background: #faf5ff;
-      border-color: #e9d5ff;
+    .extract-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #009FE3;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.7pt;
+      line-height: 1.45;
+      color: #1e293b;
+      break-inside: avoid;
     }
-
-    .card-tint-emerald {
-      background: #f0fdf4;
-      border-color: #bbf7d0;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 7pt;
-      font-weight: 800;
+    .extract-title {
+      font-weight: 600;
+      color: #0284c7;
+      margin-bottom: 5px;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding: 2px 6px;
-      border-radius: 3px;
-      vertical-align: middle;
+      letter-spacing: 0.04em;
     }
-
-    .badge-primary {
-      background: #1e3a8a;
-      color: #ffffff;
+    .extract-box p {
+      margin: 0 0 5px;
+      color: #1e293b;
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
     }
+    .extract-box p:last-child { margin-bottom: 0; }
 
-    .badge-amber {
-      background: #d97706;
-      color: #ffffff;
-    }
-
-    .badge-emerald {
-      background: #059669;
-      color: #ffffff;
-    }
-
-    .badge-purple {
-      background: #7e22ce;
-      color: #ffffff;
-    }
-
-    .badge-rose {
-      background: #e11d48;
-      color: #ffffff;
-    }
-
-    .badge-slate {
-      background: #e2e8f0;
-      color: #334155;
-    }
-
-    /* Tables */
-    .index-table, .data-table {
+    table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 8pt;
-      margin-top: 4px;
+      margin-bottom: 10px;
+      font-size: 8.4pt;
+      break-inside: avoid;
     }
-
-    .index-table th, .data-table th {
-      background: #f1f5f9;
+    thead { display: table-header-group; }
+    th {
+      background: #f0f9ff;
       color: #0f172a;
-      font-weight: 800;
+      font-weight: 600;
       text-align: left;
-      padding: 5px 7px;
+      padding: 5px 8px;
       border: 1px solid #cbd5e1;
     }
-
-    .index-table td, .data-table td {
-      padding: 4.5px 7px;
-      border: 1px solid #e2e8f0;
+    td {
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
       vertical-align: top;
-    }
-
-    .index-table tr:nth-child(even), .data-table tr:nth-child(even) {
-      background: #f8fafc;
-    }
-
-    /* Instruction Box */
-    .instruction-box {
-      background: #f8fafc;
-      border-left: 3px solid #2563eb;
-      padding: 6px 9px;
-      margin-bottom: 8px;
-      border-radius: 0 5px 5px 0;
-      font-size: 8pt;
-    }
-
-    .instruction-box ol, .instruction-box ul {
-      padding-left: 14px;
-      margin-top: 3px;
-    }
-
-    .instruction-box li {
-      margin-bottom: 1.5px;
       color: #334155;
     }
 
-    /* Grid Layouts */
     .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 8px;
+      gap: 9px;
+      margin-bottom: 10px;
+      break-inside: avoid;
     }
-
     .grid-3 {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr;
-      gap: 6px;
-      margin-bottom: 8px;
+      gap: 8px;
+      margin-bottom: 10px;
+      break-inside: avoid;
     }
-
-    .code-box {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 7.2pt;
-      background: #0f172a;
-      color: #f1f5f9;
-      padding: 8px 10px;
-      border-radius: 5px;
-      line-height: 1.35;
-      white-space: pre-wrap;
-      margin-bottom: 8px;
+    .role-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 2px solid #009FE3;
+      padding: 8px 9px;
+      font-size: 8.3pt;
     }
+    .role-card ul { margin: 4px 0 0; padding-left: 14px; }
+    .role-card li { margin-bottom: 2px; color: #334155; }
 
-    .checklist-item {
+    .write-line {
+      border-bottom: 1px solid #cbd5e1;
+      height: 18px;
+      margin-bottom: 4px;
+    }
+    .write-line-sm {
+      border-bottom: 1px solid #94a3b8;
+      display: inline-block;
+      min-width: 90px;
+      height: 12px;
+      vertical-align: baseline;
+    }
+    .check-row {
       display: flex;
       align-items: flex-start;
-      gap: 5px;
-      padding: 4px 6px;
-      background: #ffffff;
-      border: 1px solid #fde68a;
-      border-radius: 4px;
-      margin-bottom: 3px;
-      font-size: 8pt;
+      gap: 7px;
+      font-size: 8.5pt;
+      margin-bottom: 5px;
     }
-
-    .checkbox {
+    .check-box {
       width: 11px;
       height: 11px;
-      border: 1.5px solid #d97706;
-      border-radius: 2px;
+      border: 1.5px solid #0284c7;
       margin-top: 2px;
       flex-shrink: 0;
     }
+    .diagram-wrap {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .diagram-caption {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      color: #475569;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
 
-    .writing-line {
-      border-bottom: 1px dashed #cbd5e1;
-      height: 20px;
-      margin-bottom: 3px;
+    /* Reference Document / Additional Material Annex */
+    .annex-section { break-before: page; }
+    .annex-header {
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #009FE3;
+    }
+    .annex-header h2.annex-title {
+      margin: 0 0 2px;
+      padding: 0;
+      border: 0;
+      font-size: 13.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      display: block;
+    }
+    .rule-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin: 8px 0 4px;
+      break-after: avoid;
+    }
+    .rule-title { font-size: 9.2pt; font-weight: 700; color: #0f172a; }
+    .rule-tag {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 1.5px 6px;
+      border: 1px solid;
+    }
+    .rule-tag-hard { color: #b91c1c; background: #fef2f2; border-color: #fecaca; }
+    .rule-tag-amc { color: #0284c7; background: #f0f9ff; border-color: #bae6fd; }
+    .rule-tag-gm { color: #475569; background: #f8fafc; border-color: #cbd5e1; }
+    .annex-list { margin: 3px 0 7px; padding-left: 16px; font-size: 8.6pt; color: #334155; }
+    .annex-list li { margin-bottom: 3px; }
+    .callout-green {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 7px 10px;
+      margin: 6px 0 8px;
+      font-size: 8.4pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .annex-meta {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      color: #475569;
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      break-inside: avoid;
     }
   </style>
 </head>
 <body>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 1: COVER, SUMMARY, OBJECTIVES & WORKSHEET INDEX               -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">École Nationale de l'Aviation Civile • Département LH/LAN</span>
-      <span class="ref">GSEA S3 • AT LV125E • SESSION 3</span>
+  <!-- Page 1 Header -->
+  <header class="doc-header">
+    <div class="header-left">
+      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
+      <h1>Session 3: Special Requests &amp; Runway Safety Cases</h1>
+      <p class="subtitle">Article 71 exemption cases, displaced thresholds, and airline operational briefings</p>
     </div>
+    <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
+  </header>
 
-    <div style="background: linear-gradient(135deg, #1e3a8a, #0f172a); color: white; padding: 12px 16px; border-radius: 7px; margin-bottom: 10px;">
-      <div style="font-size: 8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: #fde68a; margin-bottom: 3px;">
-        Technical English • Module 1 (EASA Docs, Safety &amp; Audits)
-      </div>
-      <h1 style="color: white; margin-bottom: 2px;">Session 3: Special Requests &amp; Runway Safety Cases</h1>
-      <p style="color: #cbd5e1; font-size: 8.5pt; line-height: 1.35; margin-bottom: 0;">
-        Article 71 Exemption Cases, Displaced Thresholds &amp; Airline Operational Briefings
-      </p>
-    </div>
-
-    <!-- Lesson Summary -->
-    <div class="card card-tint-blue" style="border-left: 3.5px solid #1e3a8a; padding: 7px 10px; margin-bottom: 8px;">
-      <h3 style="color: #1e3a8a; font-size: 9pt; margin-bottom: 3px;">📌 Lesson Summary &amp; Operational Context</h3>
-      <p style="font-size: 8pt; margin-bottom: 3px; line-height: 1.35;">
-        Unplanned structural defects beneath active runways—such as stormwater culvert subsidence—cannot be repaired without altering certified runway dimensions. Completely shutting down an international runway disrupts global flight networks and costs airlines millions of euros. Instead, airside managers use Article 71 flexibility exemptions under Regulation (EU) 2018/1139 to maintain safe flight operations by establishing temporary displaced thresholds, reduced Runway End Safety Areas (RESA), and strict compensatory limits (dry-runway only, 15-knot crosswind caps, and dedicated RFFS forward standby). In this session, GSEA students examine an authentic runway exemption dossier (EASA/ADR-EXEMP/2024-009), master 5 professional connecting words (provided that, due to, in order to, in lieu of, unless), and deliver a structured 3-minute spoken briefing to airline flight operations managers with peer feedback.
-      </p>
-      <div style="font-size: 7.5pt; color: #475569; display: flex; gap: 12px; margin-top: 4px;">
-        <span><strong>Target Level:</strong> CEFR B1–B2</span>
-        <span><strong>Audience:</strong> GSEA Student Training (TSEEAC Airside &amp; Airport Ops)</span>
-        <span><strong>Total Duration:</strong> 120 Minutes</span>
-      </div>
-    </div>
-
-    <!-- Core Spoken Learning Objectives -->
-    <div class="card" style="padding: 7px 10px; margin-bottom: 8px;">
-      <h3 style="color: #0f172a; font-size: 8.5pt; margin-bottom: 4px;">🎯 Core Spoken Learning Objectives (5 Key Competencies)</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 28px;">#</th>
-            <th style="width: 140px;">Learning Objective</th>
-            <th>Operational Spoken Competency</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td style="font-weight: 800; color: #1e3a8a;">1</td>
-            <td style="font-weight: 700;">Article 71 Exemption Framework</td>
-            <td>Explain why aerodromes require temporary exemptions under Article 71 of Regulation (EU) 2018/1139 during urgent airside civil engineering works.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 800; color: #1e3a8a;">2</td>
-            <td style="font-weight: 700;">Declared Distances &amp; Thresholds</td>
-            <td>Articulate the physical impact of a 180m displaced threshold on LDA (2,820m) vs TORA (3,000m), and justify temporary 55m RESA buffers in plain English.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 800; color: #1e3a8a;">3</td>
-            <td style="font-weight: 700;">Condition Words for Rules</td>
-            <td>Master 5 professional linking words (provided that, due to, in order to, in lieu of, unless) to explain complex safety rules and dependencies clearly.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 800; color: #1e3a8a;">4</td>
-            <td style="font-weight: 700;">3-Minute Airline Spoken Briefing</td>
-            <td>Deliver a structured, reassuring spoken briefing to airline flight operations managers, defending 4 mandatory safety rules without hesitation.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 800; color: #1e3a8a;">5</td>
-            <td style="font-weight: 700;">Practical 4-Step Safety Decision</td>
-            <td>Evaluate operational runway hazards and confirm compensatory risk controls (dry-only, 15kt crosswind cap, RFFS standby) using a plain-English safety check.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <!-- Worksheet Index / Table of Contents -->
-    <div class="card card-tint-amber" style="padding: 7px 10px; margin-bottom: 0;">
-      <h3 style="color: #92400e; font-size: 8.5pt; margin-bottom: 3px;">📑 Worksheet Table of Contents &amp; Activity Guide</h3>
-      <table class="index-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 60px;">Section</th>
-            <th style="width: 170px;">Activity Title</th>
-            <th>Pedagogical Focus &amp; Student Spoken Deliverable</th>
-            <th style="width: 45px; text-align: center;">Page</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Part 1</td>
-            <td>Warm-up: Keeping Runways Safe During Repairs</td>
-            <td>Pair discussion on runway shutdown costs, compensatory buffers, and diagnostic spot-check.</td>
-            <td style="text-align: center; font-weight: 700;">Page 2</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Part 2</td>
-            <td>Reading Runway Work Request (EASA/ADR-EXEMP)</td>
-            <td>Scanning authentic exemption dossier for culvert subsidence, displaced threshold, and 4 rules.</td>
-            <td style="text-align: center; font-weight: 700;">Page 3</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Part 3</td>
-            <td>Language Focus: Words for Rules &amp; Conditions</td>
-            <td>Mastering 5 condition words (provided that, due to, in lieu of, etc.) through practical drills.</td>
-            <td style="text-align: center; font-weight: 700;">Page 4</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Part 4</td>
-            <td>Spoken Simulation: Airline Operational Briefing</td>
-            <td>Delivering a 3-minute oral briefing as GSEA Operations Officer across 3 structured roles.</td>
-            <td style="text-align: center; font-weight: 700;">Page 5</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Part 4 (cont)</td>
-            <td>Student C: Observer &amp; Peer Feedback Checklist</td>
-            <td>Evaluating spoken briefing on 4 criteria with structured 1-minute peer coaching protocol.</td>
-            <td style="text-align: center; font-weight: 700;">Page 6</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Part 5 &amp; 6</td>
-            <td>Safety Check Table &amp; Operational Works Decision</td>
-            <td>4-step decision check table, 60-second pair wrap-up, and written compensatory plan.</td>
-            <td style="text-align: center; font-weight: 700;">Page 7</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+  <div class="orientation-note">
+    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 2: PART 1 — WARM-UP & ENTRY SPOT-CHECK                        -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">ENAC • GSEA Semester 3 • Technical English (AT • LV125E)</span>
-      <span class="ref">PART 1: WARM-UP &amp; ENTRY SPOT-CHECK</span>
-    </div>
-
-    <h2><span class="badge badge-primary">Part 1</span> Activity 1: Warm-up: Keeping Airports Open During Repairs</h2>
-
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li><strong>Step 1: Pair Discussion:</strong> In pairs, discuss the 3 operational questions below. Consider the massive economic and logistical impact of closing a major international runway.</li>
-        <li><strong>Step 2: Compensatory Safeguards:</strong> Brainstorm what extra safety cushions (speed limits, weather restrictions, fire cover) can compensate for reduced runway safety buffers.</li>
-        <li><strong>Step 3: Diagnostic Check:</strong> Test your baseline knowledge with the 4 spot-check questions covering Article 71, displaced thresholds, and RESA definitions.</li>
-      </ol>
-    </div>
-
-    <!-- Pair Discussion Prompts -->
-    <div class="card card-tint-amber" style="margin-bottom: 8px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-        <h3 style="color: #92400e; font-size: 8.5pt;">💬 Pair Discussion: Operational Questions &amp; Talking Points</h3>
-        <span class="badge badge-amber">Speaking Warm-Up</span>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 6px;">
-        <div style="background: white; border: 1px solid #fde68a; border-radius: 5px; padding: 6px 8px;">
-          <p style="font-weight: 700; color: #0f172a; font-size: 8pt; margin-bottom: 2px;">
-            01. Why can't an airport simply close a runway for 6 weeks to repair a drainage ditch?
-          </p>
-          <p style="font-size: 7.5pt; color: #475569; margin-bottom: 0; font-style: italic;">
-            💡 <strong>Talking Points:</strong> A total shutdown would divert hundreds of international flights, disrupt airline networks, cause severe passenger delays, and cost millions of euros. Major airports must find safe ways to carry out essential repairs while keeping runways open.
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #fde68a; border-radius: 5px; padding: 6px 8px;">
-          <p style="font-weight: 700; color: #0f172a; font-size: 8pt; margin-bottom: 2px;">
-            02. If the runway end safety area (RESA) is reduced from 90m to 55m, what extra rules can keep aircraft safe?
-          </p>
-          <p style="font-size: 7.5pt; color: #475569; margin-bottom: 0; font-style: italic;">
-            💡 <strong>Talking Points:</strong> When a physical safety buffer is reduced, we introduce strict operational restrictions: allowing landings only when the runway is completely dry, capping crosswinds at 15 knots, displacing the landing threshold forward, and stationing a fire engine nearby.
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #fde68a; border-radius: 5px; padding: 6px 8px;">
-          <p style="font-weight: 700; color: #0f172a; font-size: 8pt; margin-bottom: 2px;">
-            03. How would you explain a temporary runway modification to an anxious airline pilot?
-          </p>
-          <p style="font-size: 7.5pt; color: #475569; margin-bottom: 0; font-style: italic;">
-            💡 <strong>Talking Points:</strong> Be clear, direct, and reassuring. State the exact available landing distance (LDA), explain the extra safety measures in place, and use clear connecting words like "Operations are authorized provided that the runway is dry."
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Diagnostic Entry Spot-Check -->
-    <div class="card card-tint-blue" style="margin-bottom: 0;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-        <h3 style="color: #1e3a8a; font-size: 8.5pt;">🎯 Aerodrome Rules Entry Spot-Check (Baseline Verification)</h3>
-        <span class="badge badge-primary">Knowledge Check</span>
-      </div>
-      <div class="grid-2" style="margin-bottom: 0;">
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px 8px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Question 01</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 2px 0;">What is an Article 71 exemption under EASA rules?</p>
-          <p style="font-size: 7.2pt; color: #334155; margin-bottom: 0; background: #f8fafc; padding: 3px 5px; border-radius: 3px; border-left: 2px solid #2563eb;">
-            <strong>Plain English:</strong> A legal safety rule in European aviation law that allows an airport to temporarily adapt certain standards during urgent repairs, provided that compensatory safety measures maintain equivalent safety.
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px 8px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Question 02</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 2px 0;">What happens when a runway threshold is temporarily displaced?</p>
-          <p style="font-size: 7.2pt; color: #334155; margin-bottom: 0; background: #f8fafc; padding: 3px 5px; border-radius: 3px; border-left: 2px solid #2563eb;">
-            <strong>Plain English:</strong> The designated landing point is moved further down the runway, reducing Landing Distance Available (LDA). The full runway length remains available for departures (TORA) in the opposite direction.
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px 8px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Question 03</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 2px 0;">What does RESA stand for, and what is its purpose?</p>
-          <p style="font-size: 7.2pt; color: #334155; margin-bottom: 0; background: #f8fafc; padding: 3px 5px; border-radius: 3px; border-left: 2px solid #2563eb;">
-            <strong>Plain English:</strong> Runway End Safety Area: a cleared, flat buffer zone beyond the runway end designed to protect aircraft from damage in case they land short (undershoot) or overrun the end.
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px 8px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Question 04</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 2px 0;">Who must receive advance notification before temporary runway works commence?</p>
-          <p style="font-size: 7.2pt; color: #334155; margin-bottom: 0; background: #f8fafc; padding: 3px 5px; border-radius: 3px; border-left: 2px solid #2563eb;">
-            <strong>Plain English:</strong> Airlines, flight operations dispatchers, air traffic controllers, and pilots must receive advance notice via official NOTAMs and AIP Supplements before any runway changes take effect.
-          </p>
-        </div>
-      </div>
-    </div>
+  <div class="scenario-box">
+    <div class="scenario-label">Operational Context • Today's Focus</div>
+    <p style="margin-bottom: 4px;">
+      When urgent repairs hit an active runway—such as a sinking stormwater culvert—shutting the whole runway for six weeks disrupts airline networks and costs millions. Instead, airports apply for a temporary <strong>Article 71 exemption</strong> under Regulation (EU) 2018/1139, using a displaced threshold, a reduced RESA, and strict compensatory safety rules.
+    </p>
+    <p style="margin-bottom: 0;">
+      Today you'll sketch a runway work zone on the board, read the <strong>LFBO Runway 26 exemption dossier</strong>, practise 5 essential condition words, and brief airline flight ops managers with calm authority.
+    </p>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 3: PART 2 — AUTHENTIC DOCUMENT & COMPREHENSION CHECK          -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">ENAC • GSEA Semester 3 • Technical English (AT • LV125E)</span>
-      <span class="ref">PART 2: AUTHENTIC EASA DOCUMENT SCAN</span>
-    </div>
+  <!-- PART 01 -->
+  <h2><span class="part-num">01</span> Warm-Up &amp; Whiteboard Hot-Spot Sketch Relay</h2>
 
-    <h2><span class="badge badge-primary">Part 2</span> Activity 2: Reading Authentic Runway Work Request &amp; Comprehension Check</h2>
-
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li><strong>Step 1: Document Scan:</strong> Scan the authentic EASA Article 71 exemption dossier below for Toulouse-Blagnac Airport (LFBO).</li>
-        <li><strong>Step 2: Geometry &amp; Distances:</strong> Identify the physical changes: displaced threshold distance, revised LDA, preserved TORA, and temporary RESA.</li>
-        <li><strong>Step 3: Compensatory Measures:</strong> Note the 4 mandatory safety rules required to maintain equivalent safety during the 45-day works period.</li>
-        <li><strong>Step 4: Comprehension Checks:</strong> Verify your understanding with the 4 reading checks at the bottom of the page.</li>
-      </ol>
-    </div>
-
-    <!-- Authentic Document Box -->
-    <div style="margin-bottom: 8px;">
-      <div style="background: #1e3a8a; color: white; padding: 4px 8px; border-radius: 5px 5px 0 0; font-size: 7.5pt; font-weight: 700; display: flex; justify-content: space-between;">
-        <span>AUTHENTIC REGULATORY DOSSIER • EASA CS-ADR-DSN / REGULATION (EU) 2018/1139</span>
-        <span style="font-family: monospace;">File Ref: EASA/ADR-EXEMP/2024-009</span>
-      </div>
-      <div class="code-box" style="border-radius: 0 0 5px 5px; margin-bottom: 0;">AERODROME SAFETY DIRECTIVE • TEMPORARY EXEMPTION DOSSIER
-File Ref: EASA/ADR-EXEMP/2024-009
-Aerodrome: Toulouse-Blagnac (LFBO) • Runway 26
-Subject: Article 71 Flexibility Provision — Stormwater Culvert Subsidence Remediation
-
-1. OPERATIONAL CONTEXT:
-Heavy winter runoff caused acute soil erosion and structural subsidence around the reinforced concrete stormwater culvert located beneath the Runway 26 threshold safety strip. Structural integrity analysis mandates immediate excavation and concrete relining.
-
-2. REVISED RUNWAY GEOMETRY:
-- Certified Total Runway Length: 3,000 metres.
-- Threshold 26 Displaced: Temporarily displaced forward by 180 metres.
-- Landing Distance Available (LDA): Reduced to 2,820 metres (sufficient for Code C/D commercial transports).
-- Take-Off Run Available (TORA): Preserved at 3,000 metres for Runway 26 departures.
-- Runway End Safety Area (RESA): Temporarily reduced from certified 90m to 55m adjacent to the excavation zone.
-
-3. MANDATORY COMPENSATORY SAFETY MEASURES:
-In accordance with Regulation (EU) 2018/1139 Article 71, continuous flight operations are conditionally approved subject to strict compensatory risk mitigation:
-(a) Dry Runway Constraint: Runway 26 landing operations are strictly restricted to completely dry surface conditions. In the event of dampness, wet pavement, or standing water, landings must immediately divert to Runway 14/32.
-(b) Maximum Crosswind Limitation: The maximum allowable crosswind component for landing aircraft is capped at 15 knots.
-(c) Frangible Delineation &amp; Lighting: The worksite perimeter is enclosed with low-mass frangible barriers and continuous flashing red warning beacons.
-(d) Dedicated RFFS Standby: One Major Foam Tender (RFFS Category 7) shall maintain a 60-second forward standby position at Taxiway B holding point during all landing windows.</div>
-    </div>
-
-    <!-- Reading Comprehension Checks Grid -->
-    <div class="card card-tint-blue" style="margin-bottom: 0;">
-      <h3 style="color: #1e3a8a; font-size: 8.5pt; margin-bottom: 4px;">🔍 Reading Comprehension Check (Scan the text above)</h3>
-      <div class="grid-2" style="margin-bottom: 0;">
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 5px 7px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Check 01</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 1px 0;">Why does the Runway 26 threshold need to be displaced by 180 metres?</p>
-          <p style="font-size: 7.2pt; color: #059669; font-weight: 600; margin-bottom: 0;">
-            <strong>Answer:</strong> To keep landing aircraft safely away from the stormwater drainage culvert excavation work, while preserving 2,820m of safe landing distance (LDA).
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 5px 7px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Check 02</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 1px 0;">What are the two certified runway distance parameters (LDA &amp; TORA)?</p>
-          <p style="font-size: 7.2pt; color: #059669; font-weight: 600; margin-bottom: 0;">
-            <strong>Answer:</strong> LDA is reduced to 2,820 metres (for landings), while TORA remains at the full 3,000 metres (for departures from Holding Point B2).
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 5px 7px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Check 03</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 1px 0;">What weather restrictions apply during the temporary exemption period?</p>
-          <p style="font-size: 7.2pt; color: #059669; font-weight: 600; margin-bottom: 0;">
-            <strong>Answer:</strong> Aircraft may only land when the runway is completely dry; operations are prohibited in rain, and crosswinds must not exceed 15 knots.
-          </p>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 5px 7px;">
-          <div style="font-size: 7pt; font-weight: 800; color: #2563eb; text-transform: uppercase;">Check 04</div>
-          <p style="font-weight: 700; font-size: 7.5pt; color: #0f172a; margin: 1px 0;">What dedicated emergency rescue measure is required on site?</p>
-          <p style="font-size: 7.2pt; color: #059669; font-weight: 600; margin-bottom: 0;">
-            <strong>Answer:</strong> One dedicated airport fire rescue tender (RFFS Category 7) must maintain 60-second forward standby at Taxiway B holding point during landing windows.
-          </p>
-        </div>
-      </div>
-    </div>
+  <div class="task-steps">
+    <strong>Pair Warm-Up:</strong> Discuss these three questions together before we look at the dossier.
+    <ol>
+      <li>Why can't an international airport simply close its main runway for 6 weeks to fix a drainage culvert?</li>
+      <li>If the Runway End Safety Area (RESA) is shortened during works, what extra rules keep landings safe?</li>
+      <li>How should you sound when explaining a temporary runway change to an anxious airline dispatcher or pilot?</li>
+    </ol>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 4: PART 3 — LANGUAGE CLINIC & CONNECTING WORDS                -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">ENAC • GSEA Semester 3 • Technical English (AT • LV125E)</span>
-      <span class="ref">PART 3: LANGUAGE CLINIC &amp; CONNECTING WORDS</span>
-    </div>
-
-    <h2><span class="badge badge-primary">Part 3</span> Activity 3: Language Focus: Connecting Words for Explaining Rules &amp; Conditions</h2>
-
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li><strong>Step 1: Connecting Words Table:</strong> Review the 5 connecting words below. Notice how phrases like <em>'provided that'</em>, <em>'due to'</em>, and <em>'in lieu of'</em> make spoken briefings clear, logical, and professional.</li>
-        <li><strong>Step 2: Practice Gap-Fill Drills:</strong> Complete the 5 gap-fill sentences below. Verify the correct option and read the grammatical rationale aloud with your partner.</li>
-        <li><strong>Step 3: Spoken Formulation:</strong> Practice delivering 1-sentence conditional summaries aloud using the formula: <em>"Condition + Main Rule + Safety Benefit"</em>.</li>
-      </ol>
-    </div>
-
-    <!-- Connecting Words Table -->
-    <div class="card" style="padding: 6px 8px; margin-bottom: 8px;">
-      <h3 style="color: #0f172a; font-size: 8.5pt; margin-bottom: 3px;">📘 Key Connecting Words for Safety Cases &amp; Conditional Rules</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 130px;">Connecting Word</th>
-            <th style="width: 120px;">Plain English Meaning</th>
-            <th>Real Airport Example</th>
-            <th style="width: 140px;">Memory &amp; Spoken Tip</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Provided that / As long as</td>
-            <td>On the condition that</td>
-            <td>"Aircraft may land <strong>provided that</strong> the runway surface is dry."</td>
-            <td>Introduces a strict mandatory safety condition.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Due to / Because of</td>
-            <td>For the reason that</td>
-            <td>"The safety area is reduced <strong>due to</strong> urgent culvert repairs."</td>
-            <td>Followed by a noun phrase explaining the cause.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">In order to</td>
-            <td>For the purpose of</td>
-            <td>"We displaced Threshold 26 <strong>in order to</strong> protect stopping distance."</td>
-            <td>Followed by an infinitive verb (<em>'in order to protect'</em>).</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">In lieu of</td>
-            <td>In place of / Instead of</td>
-            <td>"We positioned temporary markers <strong>in lieu of</strong> standard paint."</td>
-            <td>Useful when one safety measure replaces another.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a;">Unless</td>
-            <td>Except if</td>
-            <td>"No aircraft may land <strong>unless</strong> the crosswind is under 15 knots."</td>
-            <td>Sets a clear boundary condition or operational cutoff.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <!-- 5 Practice Drills -->
-    <div class="card card-tint-blue" style="padding: 6px 8px; margin-bottom: 8px;">
-      <h3 style="color: #1e3a8a; font-size: 8.5pt; margin-bottom: 3px;">✏️ Practice Drills: Choose the Correct Connecting Word</h3>
-      <div style="display: flex; flex-direction: column; gap: 4.5px;">
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6px; font-size: 7.5pt;">
-          <strong>1.</strong> Aircraft may land on Runway 26 <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> the runway surface is completely dry.<br>
-          <span style="color: #475569;">Options: [provided that | in lieu of | due to]</span> &rarr;
-          <strong style="color: #059669;">provided that</strong> <em>('Provided that' introduces the mandatory safety condition: dry runway).</em>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6px; font-size: 7.5pt;">
-          <strong>2.</strong> The available safety area was temporarily reduced <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> urgent culvert reconstruction.<br>
-          <span style="color: #475569;">Options: [due to | in order to | unless]</span> &rarr;
-          <strong style="color: #059669;">due to</strong> <em>('Due to' is followed by the noun phrase 'urgent culvert reconstruction', explaining the cause).</em>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6px; font-size: 7.5pt;">
-          <strong>3.</strong> The threshold was displaced by 180 metres <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> give pilots full stopping distance.<br>
-          <span style="color: #475569;">Options: [in order to | provided that | in lieu of]</span> &rarr;
-          <strong style="color: #059669;">in order to</strong> <em>('In order to' expresses purpose and is followed by the base verb 'give').</em>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6px; font-size: 7.5pt;">
-          <strong>4.</strong> High-intensity flashing guard lights were installed <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> standard painted markings.<br>
-          <span style="color: #475569;">Options: [in lieu of | unless | due to]</span> &rarr;
-          <strong style="color: #059669;">in lieu of</strong> <em>('In lieu of' means 'instead of' or 'replacing').</em>
-        </div>
-        <div style="background: white; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6px; font-size: 7.5pt;">
-          <strong>5.</strong> Approaching aircraft must divert to Runway 14/32 <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> the crosswind component is 15 knots or less.<br>
-          <span style="color: #475569;">Options: [unless | in order to | because of]</span> &rarr;
-          <strong style="color: #059669;">unless</strong> <em>('Unless' means 'except if the crosswind is 15 knots or less').</em>
-        </div>
-      </div>
-    </div>
-
-    <!-- Spoken Clinic Callout -->
-    <div class="card card-tint-emerald" style="padding: 6px 8px; margin-bottom: 0;">
-      <h3 style="color: #065f46; font-size: 8pt; margin-bottom: 2px;">💡 Executive Speaking Clinic: Linking Complex Rules Aloud</h3>
-      <p style="font-size: 7.5pt; color: #065f46; margin-bottom: 0; line-height: 1.35;">
-        In operational safety meetings, avoid trailing, disorganized sentences. Use the professional pattern: <strong>"Due to [cause], we have [action taken] in order to [safety objective], provided that [strict condition] is respected."</strong> Practice saying: <em>"Due to culvert subsidence, we displaced Threshold 26 by 180 metres in order to protect stopping distance, provided that the runway is dry."</em>
-      </p>
-    </div>
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">Board Activity: Whiteboard Hot-Spot Sketch &amp; Labelling Relay</h3>
+    <p style="margin-bottom: 4px;">
+      In teams of 3–4, step up to the whiteboard and run a quick relay: <strong>1)</strong> Draw Runway 08/26, <strong>2)</strong> mark the culvert excavation zone and frangible barrier line, <strong>3)</strong> place the temporary displaced threshold, and <strong>4)</strong> label <strong>LDA</strong>, <strong>TORA</strong>, <strong>RESA</strong>, and the <strong>RFFS Cat 7</strong> standby position.
+    </p>
+    <p style="margin-bottom: 0;">
+      Once your team's sketch is up, explain each label out loud in one plain-English sentence to the class.
+    </p>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 5: PART 4 — SPOKEN SIMULATION: AIRLINE BRIEFING               -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">ENAC • GSEA Semester 3 • Technical English (AT • LV125E)</span>
-      <span class="ref">PART 4: SPOKEN SIMULATION — AIRLINE BRIEFING</span>
-    </div>
+  <!-- PART 02 -->
+  <h2><span class="part-num">02</span> Reading the Runway Work Request (EASA/ADR-EXEMP/2024-009)</h2>
 
-    <h2><span class="badge badge-primary">Part 4</span> Activity 4: Spoken Briefing: Explaining the Plan to Airline Pilots</h2>
-
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li><strong>Step 1: Role Allocation:</strong> Form groups of 3 students: Student A (GSEA Operations Officer / Presenter), Student B (Airline Flight Ops Manager), and Student C (Observer / Peer Coach).</li>
-        <li><strong>Step 2: Preparation (6 Mins):</strong> Review the operational scenario and role cards below. Student A prepares a structured 3-minute spoken presentation covering the 4 mandatory safety rules.</li>
-        <li><strong>Step 3: Spoken Briefing (3 Mins):</strong> Student A delivers the briefing aloud without reading verbatim from notes. Speak calmly, make eye contact, and use the provided briefing phrases.</li>
-        <li><strong>Step 4: Airline Challenge (2 Mins):</strong> Student B asks 2 realistic challenge questions regarding wet runway diversions and crosswind limits. Student A responds with authority.</li>
-      </ol>
-    </div>
-
-    <!-- Scenario Box -->
-    <div class="card card-tint-blue" style="border-left: 3px solid #2563eb; padding: 6px 8px; margin-bottom: 8px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-        <h3 style="color: #1e3a8a; font-size: 8.5pt;">📋 Operational Scenario: Runway 26 Airline Briefing</h3>
-        <span class="badge badge-primary">Briefing Context</span>
-      </div>
-      <p style="font-size: 7.5pt; line-height: 1.35; color: #1e293b; margin-bottom: 0;">
-        You are the GSEA Aerodrome Operations Officer briefing the Airline Flight Operations Committee two weeks before the Runway 26 culvert repairs begin. The airline managers are worried about flight delays, diversions, fuel burn, and passenger disruption. Your objective is to explain the civil engineering necessity and prove that the 4 compensatory safety rules guarantee 100% safety.
-      </p>
-    </div>
-
-    <!-- 3 Role Cards -->
-    <div class="grid-3" style="margin-bottom: 8px;">
-      <!-- Role A -->
-      <div class="card" style="border-top: 3px solid #2563eb; padding: 6px 8px; margin-bottom: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-          <h3 style="color: #1e3a8a; font-size: 8pt;">Role A: GSEA Ops Officer</h3>
-          <span class="badge badge-primary" style="font-size: 6.5pt;">Presenter</span>
-        </div>
-        <ul style="font-size: 7.2pt; padding-left: 12px; color: #334155; line-height: 1.35;">
-          <li>Welcome airline managers &amp; state purpose clearly.</li>
-          <li>Explain cause: damaged stormwater culverts.</li>
-          <li>Detail 4 rules: 180m displaced threshold (2,820m LDA), dry ban, 15kt crosswind cap, fire tender.</li>
-          <li>Reassure pilots that flight safety is 100% protected.</li>
-        </ul>
-      </div>
-
-      <!-- Role B -->
-      <div class="card" style="border-top: 3px solid #d97706; padding: 6px 8px; margin-bottom: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-          <h3 style="color: #92400e; font-size: 8pt;">Role B: Airline Flight Ops</h3>
-          <span class="badge badge-amber" style="font-size: 6.5pt;">Challenger</span>
-        </div>
-        <ul style="font-size: 7.2pt; padding-left: 12px; color: #334155; line-height: 1.35;">
-          <li>Listen carefully and note operational constraints.</li>
-          <li>Challenge 1: "What happens if sudden rain starts while our A320 is on short final?"</li>
-          <li>Challenge 2: "Why is crosswind capped at 15 knots, and will this force expensive diversions?"</li>
-        </ul>
-      </div>
-
-      <!-- Role C -->
-      <div class="card" style="border-top: 3px solid #7e22ce; padding: 6px 8px; margin-bottom: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-          <h3 style="color: #6b21a8; font-size: 8pt;">Role C: Observer / Coach</h3>
-          <span class="badge badge-purple" style="font-size: 6.5pt;">Evaluator</span>
-        </div>
-        <ul style="font-size: 7.2pt; padding-left: 12px; color: #334155; line-height: 1.35;">
-          <li>Time the briefing strictly (target: 3 minutes).</li>
-          <li>Check: Did Student A explain all 4 safety rules?</li>
-          <li>Check: Were condition words used correctly?</li>
-          <li>Fill out Student C Peer Checklist on Page 6.</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Useful Phrases Box -->
-    <div class="card card-tint-emerald" style="padding: 6px 8px; margin-bottom: 0;">
-      <h3 style="color: #065f46; font-size: 8pt; margin-bottom: 3px;">🗣️ Useful Spoken Briefing Phrases (Clear &amp; Reassuring)</h3>
-      <div class="grid-2" style="font-size: 7.2pt; color: #065f46; margin-bottom: 0;">
-        <div>
-          <p style="margin-bottom: 2px;">&bull; "Good morning everyone. Today I will brief you on the upcoming Runway 26 works..."</p>
-          <p style="margin-bottom: 2px;">&bull; "The repairs are necessary due to damaged stormwater drainage culverts."</p>
-          <p style="margin-bottom: 2px;">&bull; "To ensure all flights remain completely safe, we have put in place 4 mandatory safety rules."</p>
-          <p style="margin-bottom: 0;">&bull; "First, the threshold has been displaced by 180 metres in order to give aircraft full landing distance."</p>
-        </div>
-        <div>
-          <p style="margin-bottom: 2px;">&bull; "Second, landings are strictly prohibited when the runway is wet; flights will divert to Runway 14/32."</p>
-          <p style="margin-bottom: 2px;">&bull; "Third, crosswinds are capped at 15 knots, and fourth, a dedicated fire truck is on 60-second standby."</p>
-          <p style="margin-bottom: 0;">&bull; "Are there any questions regarding our operational safety plan?"</p>
-        </div>
-      </div>
-    </div>
+  <div class="extract-box">
+    <div class="extract-title">Aerodrome Safety Directive • Temporary Exemption Dossier (Extract)</div>
+    <p><strong>File Ref:</strong> EASA/ADR-EXEMP/2024-009 • <strong>Aerodrome:</strong> Toulouse-Blagnac (LFBO) Runway 26 • <strong>Subject:</strong> Article 71 Flexibility — Stormwater Culvert Subsidence</p>
+    <p><strong>1. Context:</strong> Heavy winter runoff caused soil erosion and structural subsidence around the concrete stormwater culvert beneath the Runway 26 threshold strip. Immediate excavation and relining are required.</p>
+    <p><strong>2. Revised Geometry:</strong> Certified total length: 3,000 m. Threshold 26 temporarily displaced forward (LDA reduced to 2,820 m in the 180 m operational brief / 2,680 m in the full 320 m engineering safety case; TORA preserved at 3,000 m from Holding Point B2). Temporary RESA reduced from standard buffer adjacent to the worksite.</p>
+    <p><strong>3. Compensatory Measures:</strong> (a) Dry runway only (if damp or wet, divert to RWY 14/32); (b) Max crosswind capped at 15 knots; (c) Frangible barriers and flashing red/yellow beacons around worksite; (d) One RFFS Category 7 fire tender on 60-second standby at Taxiway B.</p>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 6: PART 4 (CONT) — OBSERVER CHECKLIST & PEER COACHING         -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">ENAC • GSEA Semester 3 • Technical English (AT • LV125E)</span>
-      <span class="ref">PART 4 (CONT): OBSERVER CHECKLIST &amp; COACHING</span>
-    </div>
+  <!-- Lightweight Vector SVG Diagram -->
+  <div class="diagram-wrap">
+    <div class="diagram-caption">Figure 1 • Runway 26 Works Zone, Displaced Threshold &amp; Standby Layout (Not to Scale)</div>
+    <svg viewBox="0 0 680 128" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Runway 26 displaced threshold, culvert excavation zone, temporary RESA, and RFFS standby">
+      <!-- Runway Strip -->
+      <rect x="20" y="34" width="640" height="44" fill="#f8fafc" stroke="#334155" stroke-width="1.2" />
+      <!-- Active Runway Pavement -->
+      <rect x="20" y="42" width="470" height="28" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" />
+      <text x="255" y="60" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#0f172a" text-anchor="middle" font-weight="600">ACTIVE LANDING SURFACE (REDUCED LDA)</text>
 
-    <h2><span class="badge badge-primary">Part 4 (cont)</span> Activity 4: Student C: Observer &amp; Peer Feedback Checklist</h2>
+      <!-- Displaced Threshold Line -->
+      <line x1="490" y1="34" x2="490" y2="78" stroke="#047857" stroke-width="2.5" />
+      <text x="490" y="24" font-family="IBM Plex Mono, monospace" font-size="8" fill="#047857" text-anchor="middle" font-weight="600">DISPLACED THR 26</text>
 
-    <div class="instruction-box">
-      <strong>Student C Instructions (Observer &amp; Peer Coach):</strong>
-      <ol>
-        <li><strong>Step 1: Active Listening:</strong> Listen attentively during Student A's 3-minute oral briefing and the subsequent Q&amp;A session with Student B.</li>
-        <li><strong>Step 2: Complete Checklist:</strong> Check off the 4 evaluation criteria below. Note specific phrases used or missed.</li>
-        <li><strong>Step 3: 1-Minute Peer Coaching:</strong> Deliver oral feedback following the 3-step coaching protocol: Praise &rarr; Growth Point &rarr; Practice.</li>
-      </ol>
-    </div>
+      <!-- Closed / Culvert Excavation Zone -->
+      <rect x="490" y="42" width="170" height="28" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3" />
+      <text x="575" y="55" font-family="IBM Plex Mono, monospace" font-size="8" fill="#b91c1c" text-anchor="middle" font-weight="600">CHEVRONS + X + CULVERT</text>
+      <text x="575" y="66" font-family="IBM Plex Sans, sans-serif" font-size="7.5" fill="#7f1d1d" text-anchor="middle">Frangible Barrier &amp; Beacons</text>
 
-    <!-- Student C Peer Checklist -->
-    <div class="card card-tint-amber" style="padding: 8px 10px; margin-bottom: 8px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-        <h3 style="color: #92400e; font-size: 8.5pt;">📋 Student C Interactive Peer Evaluation Checklist</h3>
-        <span class="badge badge-amber">Observer Form</span>
-      </div>
-      <p style="font-size: 7.5pt; color: #78350f; margin-bottom: 6px;">Check off each criterion during the spoken simulation:</p>
-      
-      <div class="checklist-item">
-        <div class="checkbox"></div>
-        <div>
-          <strong style="color: #0f172a;">1. Explanation of 4 Mandatory Safety Rules:</strong><br>
-          <span style="color: #475569; font-size: 7.2pt;">Did Student A clearly explain the 180m displaced threshold (LDA 2,820m), the dry-runway constraint, the 15-knot crosswind cap, and the dedicated Category 7 fire engine forward standby?</span>
-        </div>
-      </div>
+      <!-- RFFS Standby at TWY B -->
+      <rect x="330" y="90" width="170" height="26" fill="#f0f9ff" stroke="#009FE3" stroke-width="1.2" />
+      <text x="415" y="106" font-family="IBM Plex Mono, monospace" font-size="8" fill="#0284c7" text-anchor="middle" font-weight="600">TWY B: RFFS CAT 7 (60s STANDBY)</text>
 
-      <div class="checklist-item">
-        <div class="checkbox"></div>
-        <div>
-          <strong style="color: #0f172a;">2. Use of Professional Condition Words:</strong><br>
-          <span style="color: #475569; font-size: 7.2pt;">Did both speakers use condition linkers accurately (<em>'provided that'</em>, <em>'due to'</em>, <em>'in order to'</em>, <em>'in lieu of'</em>, <em>'unless'</em>) to explain the operational justification without confusion?</span>
-        </div>
-      </div>
-
-      <div class="checklist-item">
-        <div class="checkbox"></div>
-        <div>
-          <strong style="color: #0f172a;">3. Time Management &amp; Spoken Delivery:</strong><br>
-          <span style="color: #475569; font-size: 7.2pt;">Was the briefing delivered within the 3-minute limit? Was the tone confident, reassuring, and professional, maintaining eye contact without verbatim reading?</span>
-        </div>
-      </div>
-
-      <div class="checklist-item">
-        <div class="checkbox"></div>
-        <div>
-          <strong style="color: #0f172a;">4. Airline Challenge Handling (Q&amp;A Authority):</strong><br>
-          <span style="color: #475569; font-size: 7.2pt;">Did Student A respond to Student B's questions on sudden weather changes and flight diversions with calm authority, defending flight safety as the absolute priority?</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 1-Minute Peer Coaching Protocol -->
-    <div class="card card-tint-purple" style="padding: 8px 10px; margin-bottom: 8px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px;">
-        <h3 style="color: #6b21a8; font-size: 8.5pt;">⏱️ 1-Minute Spoken Peer Coaching Protocol</h3>
-        <span class="badge badge-purple">Feedback Structure</span>
-      </div>
-      <div class="grid-3" style="font-size: 7.2pt; color: #3b0764; margin-bottom: 0;">
-        <div style="background: white; border: 1px solid #e9d5ff; border-radius: 4px; padding: 4px 6px;">
-          <strong style="color: #7e22ce;">Step 1: Praise (15s)</strong><br>
-          "Your opening was very clear, and you explained the 180m threshold displacement and 2,820m LDA with great confidence."
-        </div>
-        <div style="background: white; border: 1px solid #e9d5ff; border-radius: 4px; padding: 4px 6px;">
-          <strong style="color: #7e22ce;">Step 2: Growth (25s)</strong><br>
-          "When explaining the crosswind rule, you hesitated slightly. Make sure to pause before stating the 15-knot limit."
-        </div>
-        <div style="background: white; border: 1px solid #e9d5ff; border-radius: 4px; padding: 4px 6px;">
-          <strong style="color: #7e22ce;">Step 3: Action Tip (20s)</strong><br>
-          "Practice saying: 'For crosswinds | our limit is strictly 15 knots | due to the narrower safety margin.'"
-        </div>
-      </div>
-    </div>
-
-    <!-- Scripted Model Dialogue -->
-    <div class="card" style="padding: 6px 8px; margin-bottom: 0;">
-      <h3 style="color: #0f172a; font-size: 8pt; margin-bottom: 2px;">💬 Scripted Model Dialogue: Authentic Peer Feedback</h3>
-      <div style="font-size: 7.2pt; color: #334155; line-height: 1.35;">
-        <p style="margin-bottom: 2px;"><strong>Student C (Coach):</strong> "Great briefing! You covered all 4 rules and answered the question about sudden rain immediately: 'If rain begins on short final, aircraft must execute a missed approach and divert to Runway 14/32.' That sounded very professional."</p>
-        <p style="margin-bottom: 2px;"><strong>Student A (Presenter):</strong> "Thanks! Was my pace okay when explaining the declared distances?"</p>
-        <p style="margin-bottom: 0;"><strong>Student C (Coach):</strong> "The numbers were accurate, but remember to emphasize <em>'provided that'</em> to make the dry runway requirement stand out clearly to the airline managers."</p>
-      </div>
-    </div>
+      <!-- TORA / RESA Labels -->
+      <text x="110" y="106" font-family="IBM Plex Mono, monospace" font-size="8" fill="#334155" font-weight="600">← RWY 08 TORA: 3,000 m FULL LENGTH →</text>
+    </svg>
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PAGE 7: PART 5 & 6 — SAFETY CHECK & OPERATIONAL DECISION           -->
-  <!-- =================================================================== -->
-  <div class="page">
-    <div class="doc-header">
-      <span class="agency">ENAC • GSEA Semester 3 • Technical English (AT • LV125E)</span>
-      <span class="ref">PART 5 &amp; 6: SAFETY CHECK &amp; OPERATIONAL NOTES</span>
-    </div>
-
-    <h2><span class="badge badge-primary">Part 5</span> Activity 5: Safety Check: Is it Safe to Land?</h2>
-
-    <div class="instruction-box">
-      <strong>Student Instructions:</strong>
-      <ol>
-        <li><strong>Step 1: Evaluate the Hazard:</strong> Review the 4 simple questions in the Safety Check table below.</li>
-        <li><strong>Step 2: Spoken Defense:</strong> In pairs, practice explaining each row aloud in your own words. Why do compensatory rules ensure total safety?</li>
-        <li><strong>Step 3: Confirm Decision:</strong> Confirm the agreed operational decision as a team.</li>
-      </ol>
-    </div>
-
-    <!-- Safety Check Table -->
-    <div class="card" style="padding: 6px 8px; margin-bottom: 8px;">
-      <h3 style="color: #0f172a; font-size: 8.5pt; margin-bottom: 3px;">🛡️ Decision Check Table: Reduced RESA &amp; Compensatory Rules</h3>
-      <table class="data-table" style="font-size: 7.5pt;">
-        <thead>
-          <tr>
-            <th style="width: 130px;">Simple Safety Question</th>
-            <th>Agreed Class Operational Answer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a; background: #f8fafc;">1. What is the problem?</td>
-            <td>The Runway End Safety Area (RESA) on Runway 26 is temporarily reduced from certified 90m to 55m for 45 days during urgent stormwater culvert subsidence repairs.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a; background: #f8fafc;">2. What could happen?</td>
-            <td>If an approaching aircraft lands long or suffers degraded braking, it could overrun the runway into the excavation ditch, risking landing gear collapse.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 700; color: #1e3a8a; background: #f8fafc;">3. Why is it safe anyway?</td>
-            <td>Four strict compensatory rules protect operations: 1) 180m displaced threshold gives full stopping distance (2,820m LDA); 2) Landings banned on wet pavement; 3) Crosswinds capped at 15 knots; 4) Fire tender on 60-second forward standby at Holding Point B2.</td>
-          </tr>
-          <tr>
-            <td style="font-weight: 800; color: #059669; background: #f0fdf4;">4. Our Decision</td>
-            <td><strong>APPROVED:</strong> The 4 compensatory safety rules fully protect flight operations; temporary exemption granted for 45 days under Article 71 of Regulation (EU) 2018/1139.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <!-- Rules to Reality Wrap-Up Prompt -->
-    <div class="card card-tint-amber" style="padding: 5px 8px; margin-bottom: 8px;">
-      <h3 style="color: #92400e; font-size: 8pt; margin-bottom: 2px;">⚡ Rules to Reality: 60-Second Pair Spoken Wrap-Up</h3>
-      <p style="font-size: 7.5pt; color: #78350f; margin-bottom: 0; line-height: 1.35;">
-        In pairs, deliver an unscripted 60-second summary to an incoming safety inspector: <strong>1) Why is Article 71 needed?</strong> <strong>2) How does displacing the threshold protect aircraft?</strong> <strong>3) What happens if the weather deteriorates?</strong>
-      </p>
-    </div>
-
-    <!-- Part 6: Operational Notes & Action Plan -->
-    <h2><span class="badge badge-slate">Part 6</span> Activity 6: Operational Notes &amp; Runway Works Decision</h2>
-
-    <div class="card card-tint-blue" style="padding: 6px 8px; margin-bottom: 0;">
-      <div style="margin-bottom: 6px;">
-        <h3 style="color: #1e3a8a; font-size: 8pt; margin-bottom: 1px;">1. Flight Operations &amp; Airline Briefing Talking Points:</h3>
-        <p style="font-size: 7pt; color: #64748b; margin-bottom: 3px;">Record key speaking points: declared distances (LDA 2,820m, TORA 3,000m), NOTAM publication, and pilot communication:</p>
-        <div class="writing-line"></div>
-        <div class="writing-line"></div>
-      </div>
-
+  <div class="box">
+    <h3 style="margin-top: 0;">Scan &amp; Check (Answer in Pairs)</h3>
+    <div class="grid-2" style="margin-bottom: 0;">
       <div>
-        <h3 style="color: #1e3a8a; font-size: 8pt; margin-bottom: 1px;">2. Article 71 Exemption &amp; Compensatory Measures Decision:</h3>
-        <p style="font-size: 7pt; color: #64748b; margin-bottom: 3px;">Record the 4 agreed compensatory safeguards and airport monitoring actions:</p>
-        <div class="writing-line"></div>
-        <div class="writing-line"></div>
+        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>1. Why does Threshold 26 have to move forward?</strong></p>
+        <div class="write-line"></div>
+        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>2. How do LDA and TORA differ during the works?</strong></p>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+      <div>
+        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>3. What two weather limits apply to landings?</strong></p>
+        <div class="write-line"></div>
+        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>4. What emergency cover is stationed at Taxiway B?</strong></p>
+        <div class="write-line" style="margin-bottom: 0;"></div>
       </div>
     </div>
   </div>
+
+  <!-- PART 03 -->
+  <h2><span class="part-num">03</span> Language Practice: Connecting Words for Rules &amp; Conditions</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 22%;">Connecting Word</th>
+        <th style="width: 20%;">Plain Meaning</th>
+        <th>Airfield Example</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Provided that</strong></td>
+        <td>On the condition that</td>
+        <td>"Aircraft may land <strong>provided that</strong> the runway is dry."</td>
+      </tr>
+      <tr>
+        <td><strong>Due to</strong></td>
+        <td>Because of (+ noun)</td>
+        <td>"The safety area is shorter <strong>due to</strong> culvert repairs."</td>
+      </tr>
+      <tr>
+        <td><strong>In order to</strong></td>
+        <td>For the purpose of (+ verb)</td>
+        <td>"We moved Threshold 26 <strong>in order to</strong> protect stopping distance."</td>
+      </tr>
+      <tr>
+        <td><strong>In lieu of</strong></td>
+        <td>Instead of / In place of</td>
+        <td>"We placed portable lights <strong>in lieu of</strong> permanent edge lights."</td>
+      </tr>
+      <tr>
+        <td><strong>Unless</strong></td>
+        <td>Except if</td>
+        <td>"Flights must divert <strong>unless</strong> the crosswind is 15 knots or less."</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">Complete the Rules (Choose: provided that, due to, in order to, in lieu of, unless)</h3>
+    <p style="font-size: 8.4pt; margin-bottom: 4px;"><strong>1.</strong> Aircraft may land on Runway 26 <span class="write-line-sm"></span> the runway surface is completely dry.</p>
+    <p style="font-size: 8.4pt; margin-bottom: 4px;"><strong>2.</strong> The safety buffer was temporarily reduced <span class="write-line-sm"></span> urgent culvert repairs.</p>
+    <p style="font-size: 8.4pt; margin-bottom: 4px;"><strong>3.</strong> The threshold was displaced <span class="write-line-sm"></span> give landing aircraft full stopping protection.</p>
+    <p style="font-size: 8.4pt; margin-bottom: 4px;"><strong>4.</strong> Flashing guard lights were installed <span class="write-line-sm"></span> standard painted markings.</p>
+    <p style="font-size: 8.4pt; margin-bottom: 0;"><strong>5.</strong> Arriving flights must divert to Runway 14/32 <span class="write-line-sm"></span> the crosswind is 15 knots or less.</p>
+  </div>
+
+  <!-- PART 04 -->
+  <h2><span class="part-num">04</span> Speaking Simulation: Airline Operational Briefing</h2>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Briefing Context • Runway 26 Airline Committee</div>
+    <p style="margin-bottom: 0;">
+      You're the GSEA Aerodrome Operations Officer briefing airline flight ops managers two weeks before the Runway 26 culvert works begin. They're worried about delays, diversions, and extra fuel burn. Explain why the repairs can't wait and prove that your 4 compensatory rules keep operations 100% safe.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    <div class="role-card">
+      <strong style="color: #0284c7;">Role A: GSEA Ops Officer</strong>
+      <ul>
+        <li>Welcome managers and state the purpose clearly.</li>
+        <li>Explain the cause (culvert subsidence).</li>
+        <li>Present all 4 rules: displaced threshold, dry-only ban, 15 kt crosswind cap, Cat 7 fire tender.</li>
+        <li>Reassure crews that safety is fully protected.</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <strong style="color: #0284c7;">Role B: Airline Flight Ops</strong>
+      <ul>
+        <li>Listen closely and note operational limits.</li>
+        <li>Ask Q1: "What happens if rain starts while our A320 is on short final?"</li>
+        <li>Ask Q2: "Why cap crosswind at 15 knots—won't that force costly diversions?"</li>
+      </ul>
+    </div>
+    <div class="role-card">
+      <strong style="color: #0284c7;">Role C: Observer &amp; Coach</strong>
+      <ul>
+        <li>Check all 4 safety rules were explained clearly.</li>
+        <li>Track condition words (<em>provided that, due to, unless</em>).</li>
+        <li>Give 1-minute feedback: 2 strengths + 1 tip.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3 style="margin-top: 0;">Student C: Peer Feedback Checklist</h3>
+    <div class="grid-2" style="margin-bottom: 0;">
+      <div>
+        <div class="check-row"><div class="check-box"></div><span><strong>All 4 Rules Covered:</strong> Threshold, dry-only, 15 kt wind, RFFS standby.</span></div>
+        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span><strong>Condition Words:</strong> Linked cause, purpose, and limits smoothly.</span></div>
+      </div>
+      <div>
+        <div class="check-row"><div class="check-box"></div><span><strong>Calm Delivery:</strong> Spoke without reading word-for-word.</span></div>
+        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span><strong>Q&amp;A Authority:</strong> Handled diversion &amp; weather pushback firmly.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PART 05 -->
+  <h2><span class="part-num">05</span> Safety Check, 60-Second Wrap-Up &amp; Exemption Notes</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Safety Check Question</th>
+        <th>Your Team's Agreed Answer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. What is the runway defect?</strong></td>
+        <td style="height: 24px;"></td>
+      </tr>
+      <tr>
+        <td><strong>2. What could go wrong?</strong></td>
+        <td style="height: 24px;"></td>
+      </tr>
+      <tr>
+        <td><strong>3. What compensatory rules apply?</strong></td>
+        <td style="height: 30px;"></td>
+      </tr>
+      <tr>
+        <td><strong>4. Final Operational Decision:</strong></td>
+        <td style="height: 24px;"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="orientation-note" style="margin-bottom: 10px;">
+    <strong>60-Second Pair Wrap-Up:</strong> Summarise out loud in 60 seconds: <strong>1)</strong> why Article 71 exemptions exist, <strong>2)</strong> how a displaced threshold changes LDA vs. TORA, and <strong>3)</strong> which compensatory rule is hardest for airlines to accept.
+  </div>
+
+  <div class="box" style="margin-bottom: 0;">
+    <h3 style="margin-top: 0;">Compensatory Safety Plan &amp; NOTAM Notes</h3>
+    <div class="write-line"></div>
+    <div class="write-line" style="margin-bottom: 0;"></div>
+  </div>
+
+  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
+  <section class="annex-section">
+    <header class="annex-header">
+      <div class="kicker">Reference Document • Additional Material • EASA/ADR-EXEMP/2024-009</div>
+      <h2 class="annex-title">Operational Exemption &amp; Safety Case: Urgent Runway Rehabilitation with Displaced Threshold &amp; Reduced RESA</h2>
+      <p class="subtitle">Issued 04 November 2024 • Regulation (EU) 2018/1139 Article 71(1) • Toulouse-Blagnac (LFBO) Runway 08/26</p>
+    </header>
+
+    <div class="scenario-box" style="margin-bottom: 8px;">
+      <div class="scenario-label">Statutory Jurisdiction, Reference Publications &amp; Applicability</div>
+      <ul class="annex-list" style="margin-bottom: 4px;">
+        <li><strong>Regulation (EU) 2018/1139 (Basic Regulation):</strong> Article 71(1) (Flexibility Provisions &amp; Urgent Operational Exemptions).</li>
+        <li><strong>Regulation (EU) No 139/2014:</strong> Annex III Point ADR.OR.B.040 (Changes requiring prior approval) &amp; Annex IV Point ADR.OPS.B.070 (Aerodrome Works Safety).</li>
+        <li><strong>CS-ADR-DSN &amp; ICAO Doc 9981:</strong> CS-ADR-DSN.B.035 (RESA), CS-ADR-DSN.B.075 (Threshold Displacement &amp; Markings), and PANS-Aerodromes Part II, Ch. 3.</li>
+        <li><strong>Applicability:</strong> National Competent Authorities (DSAC), Certified Aerodrome Operators, ANSPs / Control Towers, and Airline Flight Operations.</li>
+      </ul>
+    </div>
+
+    <h2><span class="part-num">SEC 1–3</span> Purpose, Article 71 Basis &amp; Infrastructure Defect</h2>
+    <ul class="annex-list">
+      <li><strong>1. Operational Purpose:</strong> Establishes mandatory regulatory conditions, recalculated declared distances, and compensatory safety controls demonstrating an <strong>Equivalent Level of Safety (ELOS)</strong> during urgent subterranean drainage rehabilitation beneath the Runway 26 strip.</li>
+      <li><strong>2. Article 71(1) Statutory Conditions:</strong> Temporary exemptions are permitted for unforeseen urgent operational needs provided that: (a) ELOS is achieved via validated compensatory measures; (b) duration does not exceed <strong>60 calendar days (2 months)</strong> without Commission review; (c) commercial discrimination between operators is prevented; and (d) an AIP Supplement and trigger NOTAM are promulgated internationally.</li>
+      <li><strong>3. Infrastructure Defect:</strong> Ground-penetrating radar (GPR) and visual inspections revealed subterranean subsidence affecting a reinforced concrete stormwater culvert at chainage 2,240 m from Threshold 08, compromising PCN load-bearing capacity in the western overrun zone.</li>
+    </ul>
+
+    <h2><span class="part-num">SEC 4</span> Physical Geometry &amp; Recalculated Declared Distances</h2>
+    <ul class="annex-list">
+      <li><strong>Displaced Landing Threshold (RWY 26):</strong> Moved forward by <strong>320 metres</strong> so arriving aircraft touch down beyond the excavation zone.</li>
+      <li><strong>Temporary RESA:</strong> In lieu of the 240 m recommended RESA, a temporary certified RESA of <strong>120 m length × 90 m width</strong> is established (compliant with ICAO Code 4 minimum 90 m).</li>
+      <li><strong>Excavation Buffer:</strong> Enclosed by a continuous frangible barrier line located 60 m west of the temporary threshold.</li>
+    </ul>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Runway Designator</th>
+          <th>TORA</th>
+          <th>TODA</th>
+          <th>ASDA</th>
+          <th>LDA</th>
+          <th>Operational Remarks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>RWY 26 (Standard)</strong></td>
+          <td>3,000 m</td>
+          <td>3,150 m</td>
+          <td>3,000 m</td>
+          <td>3,000 m</td>
+          <td>Normal unrestricted operations</td>
+        </tr>
+        <tr>
+          <td><strong>RWY 26 (Temporary)</strong></td>
+          <td>2,680 m</td>
+          <td>2,830 m</td>
+          <td>2,680 m</td>
+          <td>2,680 m</td>
+          <td>Displaced by 320 m; reduced LDA</td>
+        </tr>
+        <tr>
+          <td><strong>RWY 08 (Standard)</strong></td>
+          <td>3,000 m</td>
+          <td>3,150 m</td>
+          <td>3,000 m</td>
+          <td>3,000 m</td>
+          <td>Normal unrestricted operations</td>
+        </tr>
+        <tr>
+          <td><strong>RWY 08 (Temporary)</strong></td>
+          <td>3,000 m</td>
+          <td>3,000 m</td>
+          <td>2,680 m</td>
+          <td>2,680 m</td>
+          <td>Overrun protection; reduced ASDA</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2><span class="part-num">SEC 5</span> Hazard Identification &amp; Risk Assessment (HIRA)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 18%;">Identified Hazard</th>
+          <th style="width: 24%;">Potential Consequence</th>
+          <th style="width: 12%;">Initial Risk</th>
+          <th>Mandated Mitigation</th>
+          <th style="width: 11%;">Residual</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Landing Overrun (RWY 26)</strong></td>
+          <td>Aircraft exits reduced LDA into excavation zone.</td>
+          <td>High (4A)</td>
+          <td>Dry runway only; max 15 kt crosswind; 120 m certified RESA.</td>
+          <td>Low (1B)</td>
+        </tr>
+        <tr>
+          <td><strong>Landing Undershoot (RWY 26)</strong></td>
+          <td>Aircraft touches down short of displaced threshold.</td>
+          <td>High (4B)</td>
+          <td>PAPI realigned to 3.0°; visual chevrons &amp; green threshold lights.</td>
+          <td>Low (1A)</td>
+        </tr>
+        <tr>
+          <td><strong>Foreign Object Debris (FOD)</strong></td>
+          <td>Construction debris ingested by jet engines.</td>
+          <td>Medium (3B)</td>
+          <td>Broom-clean standard; suction sweeper patrols every 3 h; sealed barriers.</td>
+          <td>Low (1A)</td>
+        </tr>
+        <tr>
+          <td><strong>Visual Confusion at Night</strong></td>
+          <td>Crew mistakes closed pavement for active runway.</td>
+          <td>Medium (3C)</td>
+          <td>Unserviceability crosses (X); yellow flashing beacons; centreline lights off.</td>
+          <td>Low (1A)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2><span class="part-num">SEC 6–7</span> Mandatory Compensatory Measures &amp; Legal Connectors</h2>
+    <div class="callout-green">
+      <ul class="annex-list" style="margin: 0;">
+        <li><strong>Condition 1 — Dry Runway Only:</strong> Landings on RWY 26 permitted <em>provided that</em> surface is certified DRY (nil standing water, slush, or ice). If wet or braking action drops below 'Good', suspend landings immediately.</li>
+        <li><strong>Condition 2 — Max Crosswind 15 Knots:</strong> Capped at <strong>15 knots (including gusts)</strong> regardless of higher aircraft manufacturer limits.</li>
+        <li><strong>Condition 3 — RFFS Standby:</strong> One heavy RFFS Category 7 Rapid Intervention Vehicle (RIV) on standby at Taxiway Bravo Holding Point (&lt; 60 s response to both runway ends).</li>
+        <li><strong>Condition 4 — PAPI &amp; Visual Aids:</strong> 4-unit PAPI flight-checked and recalibrated to 3.0° for the displaced threshold; closed 320 m section marked with yellow chevrons and unserviceability crosses.</li>
+        <li><strong>Condition 5 — Frangibility &amp; Sweeper Patrols:</strong> Dry-sand-ballasted frangible barriers with red/white flags and 40-candela omnidirectional yellow beacons; motorized suction sweeper inspection every 3 hours (100% broom-clean).</li>
+      </ul>
+    </div>
+    <p style="font-size: 8.5pt;">
+      <strong>Linguistic Protocol:</strong> <em>Provided that</em> (inescapable prerequisite) • <em>Subject to</em> (subordinate to regulatory oversight) • <em>In lieu of</em> (approved substitute) • <em>Notwithstanding</em> (overrides general rules in exceptional cases).
+    </p>
+
+    <h2><span class="part-num">SEC 8–9</span> Aeronautical Notification, Audit Schedule &amp; Expiry</h2>
+    <ul class="annex-list">
+      <li><strong>AIP Supplement &amp; Trigger NOTAM:</strong> Temporary AIP SUP 014/24 published 28 days prior, paired with Class 1 trigger NOTAM <code>A1482/24</code> (<code>LFBO</code>, <code>2411040600–2412191800</code>, <code>RWY 26 THR DISPLACED BY 320M</code>, <code>TORA 2680M / TODA 2830M / ASDA 2680M / LDA 2680M</code>, <code>TEMPORARY RESA 120M</code>, <code>PAPI 26 REALIGNED TO 3.0 DEG</code>, <code>DRY RWY ONLY, MAX XWIND 15KT</code>).</li>
+      <li><strong>Airline Dispatch Briefing:</strong> Dispatchers must issue the Runway 26 Works Safety Briefing Package prior to flight release.</li>
+      <li><strong>Validity &amp; Enforcement:</strong> Valid strictly <strong>04 Nov 2024 (06:00 UTC) – 19 Dec 2024 (18:00 UTC)</strong> (45 calendar days). Joint inspections by Ops Supervisor, ATC Watch Manager, and Resident Civil Engineer at <strong>05:00 UTC and 17:00 UTC daily</strong>. Zero-tolerance revocation on any excursion, surface breach, or lighting failure.</li>
+    </ul>
+
+    <div class="annex-meta">
+      <span>Validation Ref: EASA.ADR.2024-EXEMP-009-S3 • Approved &amp; Signed 04 Nov 2024</span>
+      <span>Doc Ref: EASA/ADR-EXEMP/2024-009 • Technical English Dataset</span>
+    </div>
+  </section>
 
 </body>
 </html>

@@ -1930,7 +1930,7 @@
           ref: "Part-ADR.OPS.B.010",
           title: "EASA Part-ADR.OPS Regulatory Synthesis",
           scope: "Official European aerodrome operations rulebook extract: aerodrome manual obligations, safety reporting, and obstacle limitation surfaces.",
-          file: docUrl("GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf"),
+          file: docUrl("GSEA_S3_M1_S1_Lesson_Worksheet.pdf"),
           size: "400 KB"
         },
         {
@@ -1938,7 +1938,7 @@
           ref: "EASA SIB 2024-09",
           title: "Safety Information Bulletin: Ground Handling & Turnaround",
           scope: "Official EASA safety bulletin covering pushback incidents, jet blast hazards, fueling safety zones, and mandatory ramp communications.",
-          file: docUrl("GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf"),
+          file: docUrl("GSEA_S3_M1_S2_Lesson_Worksheet.pdf"),
           size: "356 KB"
         },
         {
@@ -1946,7 +1946,7 @@
           ref: "CS-ADR-DSN.B.035",
           title: "EASA Runway Safety Case: Hot Spots & Incursions",
           scope: "Authentic aerodrome safety dossier analyzing taxiway geometry, runway holding positions, line-of-sight constraints, and mitigation strategies.",
-          file: docUrl("GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf"),
+          file: docUrl("GSEA_S3_M1_S3_Lesson_Worksheet.pdf"),
           size: "347 KB"
         },
         {
@@ -1954,7 +1954,7 @@
           ref: "ADR.OR.C.005",
           title: "EASA Airfield Audit Report & Non-Conformance Log",
           scope: "Standardized European aerodrome audit report detailing formal audit findings, regulatory non-compliances, and grading criteria.",
-          file: docUrl("GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf"),
+          file: docUrl("GSEA_S3_M1_S4_Lesson_Worksheet.pdf"),
           size: "706 KB"
         },
         {
@@ -1962,7 +1962,7 @@
           ref: "Multi-Source Dossier",
           title: "Runway Excursion & Ramp Incident Investigation Dossier",
           scope: "Comprehensive investigative file compiling synchronized radar traces, FDR readouts, aerodrome weather observations (METAR/SPECI), and witness logs.",
-          file: docUrl("GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf"),
+          file: docUrl("GSEA_S3_M1_S5_Lesson_Worksheet.pdf"),
           size: "756 KB"
         },
         {
@@ -1970,7 +1970,7 @@
           ref: "Part-ADR.OR.D.005",
           title: "EASA Corrective Action Plan (CAP) Framework",
           scope: "Formal post-audit remediation dossier featuring root cause analysis templates (5 Whys), risk mitigation matrices, and compliance sign-off logs.",
-          file: docUrl("GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf"),
+          file: docUrl("GSEA_S3_M1_S6_Lesson_Worksheet.pdf"),
           size: "522 KB"
         }
       ];

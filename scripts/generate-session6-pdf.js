@@ -7,7 +7,9 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const rootDir = path.resolve(__dirname, '..');
-const outputPath = path.join(rootDir, 'docs', 'GSEA_S3_M1_S6_Lesson_Worksheet.pdf');
+const docsOutDir = path.resolve(rootDir, '..', 'ENAC_docs', 'gsea', 's3', 'm1');
+fs.mkdirSync(docsOutDir, { recursive: true });
+const outputPath = path.join(docsOutDir, 'GSEA_S3_M1_S6_Lesson_Worksheet.pdf');
 const htmlTemplatePath = path.join(__dirname, 's6_worksheet_template.html');
 
 if (!fs.existsSync(htmlTemplatePath)) {

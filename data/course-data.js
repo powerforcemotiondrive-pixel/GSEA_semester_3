@@ -202,8 +202,8 @@
             "document": {
               "title": "EASA Part-ADR.OPS Synthesis: Obstacle Safeguarding & Aerodrome Works Safety",
               "subtitle": "Regulation (EU) No 139/2014 Extract • Points ADR.OPS.B.070, B.075 & B.080",
-              "filename": "GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf",
-              "path": "docs/GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf",
+              "filename": "GSEA_S3_M1_S1_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S1_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "requirements": [
@@ -1515,8 +1515,8 @@
             "document": {
               "title": "EASA SIB No. 2024-09: Mitigation of Ramp Collision Risks & Speed Management",
               "subtitle": "EASA Safety Information Bulletin • Issued 14 October 2024 (4 Pages)",
-              "filename": "GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
-              "path": "docs/GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
+              "filename": "GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "requirements": [
@@ -1540,8 +1540,8 @@
           "document": {
             "title": "EASA SIB No. 2024-09: Mitigation of Ramp Collision Risks & Speed Management",
             "subtitle": "EASA Safety Information Bulletin • Issued 14 October 2024 (4 Pages)",
-            "filename": "GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
-            "path": "docs/GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
+            "filename": "GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
+            "path": "docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
             "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
           }
         },
@@ -2808,8 +2808,8 @@
             "document": {
               "title": "EASA Exemption File & Safety Case: Runway 26 Culvert Rehabilitation",
               "subtitle": "Regulation (EU) 2018/1139 Article 71 Synthesis • Displaced Threshold & Reduced RESA",
-              "filename": "GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
-              "path": "docs/GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
+              "filename": "GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "requirements": [
@@ -2833,8 +2833,8 @@
           "document": {
             "title": "EASA Exemption File & Safety Case: Runway 26 Culvert Rehabilitation",
             "subtitle": "Regulation (EU) 2018/1139 Article 71 Synthesis • Displaced Threshold & Reduced RESA",
-            "filename": "GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
-            "path": "docs/GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
+            "filename": "GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
+            "path": "docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
             "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
           }
         },
@@ -3936,8 +3936,8 @@
             "document": {
               "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
               "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-              "filename": "GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
-              "path": "docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
+              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "requirements": [
@@ -3961,8 +3961,8 @@
           "document": {
             "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
             "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-            "filename": "GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
-            "path": "docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
+            "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+            "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
             "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
           }
         },
@@ -4862,8 +4862,8 @@
               "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
               "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
               "buttonText": "Open Incident Dossier (PDF)",
-              "filename": "GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
-              "path": "docs/GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
+              "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "teamRoles": {
@@ -4883,8 +4883,8 @@
             "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
             "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
             "buttonText": "Open Incident Dossier (PDF)",
-            "filename": "GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
-            "path": "docs/GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
+            "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
+            "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
             "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
           }
         },
@@ -5645,8 +5645,8 @@
               "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
               "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
               "buttonText": "Open EASA Extract (PDF)",
-              "filename": "GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
-              "path": "docs/GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
+              "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "teamRoles": {
@@ -5668,8 +5668,8 @@
             "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
             "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
             "buttonText": "Open EASA Extract (PDF)",
-            "filename": "GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
-            "path": "docs/GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
+            "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
+            "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
             "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
           }
         },
@@ -7577,8 +7577,8 @@
               "document": {
                 "title": "EASA Part-ADR.OPS Synthesis: Obstacle Safeguarding & Aerodrome Works Safety",
                 "subtitle": "Regulation (EU) No 139/2014 Extract • Points ADR.OPS.B.070, B.075 & B.080",
-                "filename": "GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf",
-                "path": "docs/GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf",
+                "filename": "GSEA_S3_M1_S1_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S1_Lesson_Worksheet.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "requirements": [
@@ -8890,8 +8890,8 @@
               "document": {
                 "title": "EASA SIB No. 2024-09: Mitigation of Ramp Collision Risks & Speed Management",
                 "subtitle": "EASA Safety Information Bulletin • Issued 14 October 2024 (4 Pages)",
-                "filename": "GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
-                "path": "docs/GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
+                "filename": "GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "requirements": [
@@ -8915,8 +8915,8 @@
             "document": {
               "title": "EASA SIB No. 2024-09: Mitigation of Ramp Collision Risks & Speed Management",
               "subtitle": "EASA Safety Information Bulletin • Issued 14 October 2024 (4 Pages)",
-              "filename": "GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
-              "path": "docs/GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf",
+              "filename": "GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             }
           },
@@ -10183,8 +10183,8 @@
               "document": {
                 "title": "EASA Exemption File & Safety Case: Runway 26 Culvert Rehabilitation",
                 "subtitle": "Regulation (EU) 2018/1139 Article 71 Synthesis • Displaced Threshold & Reduced RESA",
-                "filename": "GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
-                "path": "docs/GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
+                "filename": "GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "requirements": [
@@ -10208,8 +10208,8 @@
             "document": {
               "title": "EASA Exemption File & Safety Case: Runway 26 Culvert Rehabilitation",
               "subtitle": "Regulation (EU) 2018/1139 Article 71 Synthesis • Displaced Threshold & Reduced RESA",
-              "filename": "GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
-              "path": "docs/GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf",
+              "filename": "GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             }
           },
@@ -11311,8 +11311,8 @@
               "document": {
                 "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
                 "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-                "filename": "GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
-                "path": "docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
+                "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "requirements": [
@@ -11336,8 +11336,8 @@
             "document": {
               "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
               "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-              "filename": "GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
-              "path": "docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf",
+              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             }
           },
@@ -12237,8 +12237,8 @@
                 "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
                 "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
                 "buttonText": "Open Incident Dossier (PDF)",
-                "filename": "GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
-                "path": "docs/GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
+                "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "teamRoles": {
@@ -12258,8 +12258,8 @@
               "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
               "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
               "buttonText": "Open Incident Dossier (PDF)",
-              "filename": "GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
-              "path": "docs/GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf",
+              "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             }
           },
@@ -13020,8 +13020,8 @@
                 "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
                 "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
                 "buttonText": "Open EASA Extract (PDF)",
-                "filename": "GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
-                "path": "docs/GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
+                "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "teamRoles": {
@@ -13043,8 +13043,8 @@
               "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
               "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
               "buttonText": "Open EASA Extract (PDF)",
-              "filename": "GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
-              "path": "docs/GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf",
+              "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             }
           },
