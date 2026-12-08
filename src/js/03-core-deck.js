@@ -2055,35 +2055,46 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
     function renderAssessmentCriteriaTab(theme) {
       const bodyEl = document.getElementById('modal-body');
       if (!bodyEl) return;
-      const entries = Object.values(CRITERIA_DATA || {});
+      const items = Object.values(CRITERIA_DATA || {});
       bodyEl.innerHTML = `
-        <div class="space-y-4">
-          <div class="bg-white border border-slate-200 p-4 sm:p-5 rounded-none">
-            <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#009FE3] block">Continuous Spoken Assessment</span>
-            <h3 class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">10 Assessment Criteria &amp; ICAO Rating Dimensions</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">Expand any criterion below to review its definition, aviation safety relevance, operational standard, and practical speaking strategy. Click Listen to hear pronunciation.</p>
+        <div class="space-y-5">
+          <div class="bg-white border border-slate-200 border-t-2 border-t-[#009FE3] rounded-none px-3 py-4 sm:p-5 space-y-1">
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#009FE3]">Continuous Assessment Criteria &bull; 10 Core Dimensions</span>
+            <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">How Your Spoken English Is Assessed</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Click any criterion below to expand its plain-English definition, aviation context, and practical speaking strategy, or listen to the pronunciation.</p>
           </div>
-          <div class="space-y-2">
-            ${entries.map((item, idx) => `
-              <details class="group bg-white border border-slate-200 rounded-none" ${idx === 0 ? 'open' : ''}>
-                <summary class="flex items-center justify-between gap-3 px-4 py-3 cursor-pointer select-none hover:bg-slate-50 transition-colors">
-                  <div class="flex items-center gap-3 min-w-0">
-                    <span class="font-mono text-[11px] font-semibold text-[#009FE3] shrink-0">${String(idx + 1).padStart(2, '0')}</span>
-                    <span class="text-sm font-bold text-slate-900">${item.word}</span>
-                    <span class="font-mono text-xs text-slate-500 hidden sm:inline">${item.ipa}</span>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${items.map((c, idx) => `
+              <details class="group bg-white border border-slate-200 rounded-none overflow-hidden">
+                <summary class="p-3.5 sm:p-4 cursor-pointer select-none flex items-center justify-between gap-3 hover:bg-slate-50 transition-colors list-none">
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-2 flex-wrap">
+                      <span class="font-mono text-[11px] font-semibold text-[#009FE3] tabular-nums">${String(idx + 1).padStart(2, '0')}</span>
+                      <span class="text-sm font-bold uppercase tracking-wide text-slate-900">${c.word}</span>
+                      <span class="font-mono text-xs text-slate-500">${c.ipa}</span>
+                    </div>
+                    <p class="text-[11px] text-slate-500 mt-0.5 truncate">${c.category}</p>
                   </div>
                   <div class="flex items-center gap-2 shrink-0">
-                    <button type="button" onclick="event.preventDefault(); event.stopPropagation(); speakWord('${item.word}')" class="px-2 py-0.5 text-[11px] font-mono font-semibold text-[#0284c7] bg-sky-50 border border-sky-200 hover:bg-sky-100 rounded-none cursor-pointer transition-colors">Listen</button>
-                    <span class="text-xs text-slate-400 group-open:rotate-180 transition-transform">&#9662;</span>
+                    <button type="button" onclick="event.preventDefault(); event.stopPropagation(); speakWord('${c.word}')" class="px-2 py-1 rounded-none text-[11px] font-mono font-semibold text-[#0284c7] bg-sky-50 hover:bg-sky-100 border border-sky-200 transition-colors cursor-pointer" title="Listen to pronunciation">
+                      Listen
+                    </button>
+                    <svg class="w-4 h-4 text-slate-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
                   </div>
                 </summary>
-                <div class="px-4 pb-4 pt-3 border-t border-slate-200 bg-slate-50/50 space-y-2.5 text-xs sm:text-[13px] text-slate-700">
-                  <div class="font-mono text-[10.5px] uppercase tracking-wider text-[#0284c7]">${item.category} &bull; ${item.ipa}</div>
-                  <p><strong class="text-slate-900">Definition:</strong> ${item.definition}</p>
-                  <p><strong class="text-slate-900">Aviation Context:</strong> ${item.aviation}</p>
-                  <p><strong class="text-slate-900">Operational Standard:</strong> ${item.operational}</p>
-                  <div class="p-2.5 bg-sky-50 border border-sky-200 border-l-2 border-l-[#009FE3] text-slate-800">
-                    <strong class="text-slate-900">Speaking Strategy:</strong> ${item.strategy}
+                <div class="px-3.5 sm:px-4 pb-4 pt-3 border-t border-slate-100 bg-slate-50/50 space-y-2.5 text-xs text-slate-700 leading-relaxed">
+                  <div>
+                    <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500 block mb-0.5">What It Means</span>
+                    <p>${c.definition}</p>
+                  </div>
+                  <div>
+                    <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500 block mb-0.5">Aviation Context</span>
+                    <p>${c.aviation}</p>
+                  </div>
+                  <div class="p-2.5 bg-sky-50 border border-sky-200 border-l-2 border-l-[#009FE3] rounded-none text-slate-800">
+                    <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7] block mb-0.5">Speaking Tip</span>
+                    <p>${c.strategy}</p>
                   </div>
                 </div>
               </details>
