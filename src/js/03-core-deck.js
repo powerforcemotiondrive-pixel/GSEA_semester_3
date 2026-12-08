@@ -2702,6 +2702,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         <div class="relative overflow-hidden rounded-none border border-slate-200 bg-slate-800">
           <div class="relative w-full h-36 sm:h-44 md:h-48">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="w-full h-full object-cover object-center select-none" />
+            <img src="images/enac_logo_white.png" alt="ENAC" class="absolute top-3.5 left-4 sm:top-4 sm:left-5 h-7 sm:h-8 w-auto opacity-90 select-none pointer-events-none z-10" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent flex flex-col justify-end p-4 sm:p-5 space-y-1">
               <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
                 ${heroBadge}
