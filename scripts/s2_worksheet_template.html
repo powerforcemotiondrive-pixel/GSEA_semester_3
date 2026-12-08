@@ -494,13 +494,155 @@
 
   <div class="scenario-box">
     <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 4px;">
-      On European airport aprons, ground support equipment (GSE) works inches from aircraft under tight 25- to 30-minute turnarounds. High-speed vehicle impacts with fuselages, radomes, and engine cowlings have sometimes gone unreported out of fear of punishment—leaving aircraft to depart with hidden structural damage.
-    </p>
     <p style="margin-bottom: 0;">
-      Today you'll scan <strong>EASA Safety Information Bulletin (SIB) No. 2024-09</strong>, turn dense written rules into punchy spoken commands, apply the <strong>3-Bullet Rule</strong>, and run a <strong>crisp stand-up ramp briefing</strong> with real operational pushback.
+      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, resolve legal definitions in <strong>Annex I</strong> and trace internal cross-references in <code>ADR.AR</code> / <code>ADR.OR</code> without losing context. In <strong>Part 2 (Hour 2)</strong>, apply EASA SIB 2024-09 to apron speed zones and stand-up ramp safety briefings.
     </p>
   </div>
+
+  <!-- PART 1 (HOUR 1) -->
+  <h2><span class="part-num">PART 1</span> Hour 1 — Definitions, Boundaries &amp; Cross-Referencing</h2>
+
+  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: Annex I Airfield Boundaries <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(Reg. (EU) 139/2014 Annex I — context only)</span></h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 24%;">Defined Area</th>
+        <th style="width: 38%;">What It Includes</th>
+        <th style="width: 38%;">Control &amp; Rule Impact</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong style="color: #0284c7;">Movement Area</strong></td>
+        <td><strong>Maneuvering Area + Apron(s)</strong> — the entire operational airside surface.</td>
+        <td>All surface operations, FOD checks, and vehicle permits apply here.</td>
+      </tr>
+      <tr>
+        <td><strong style="color: #b91c1c;">Maneuvering Area</strong></td>
+        <td><strong>Runways + Taxiways</strong> (excludes aprons).</td>
+        <td>Strictly controlled by <strong>ATC</strong>; requires runway/taxiway clearance.</td>
+      </tr>
+      <tr>
+        <td><strong style="color: #0f172a;">Apron</strong></td>
+        <td>Defined area for loading, unloading, fuelling, parking, or maintenance.</td>
+        <td>Managed under apron safety &amp; GSE speed rules (typically outside ATC control).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">B2 Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
+    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
+      <div style="font-size: 8.1pt; line-height: 1.4;">
+        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">The "Split-Screen" Cross-Reference Method</div>
+        <div><strong>1. Keep Annex I open:</strong> Open <em>Annex I (Definitions)</em> in a second PDF tab whenever reading <code>ADR.OR</code> or <code>ADR.OPS</code>.</div>
+        <div><strong>2. Spot hidden traps:</strong> Underline repeated noun phrases (like <em>manoeuvring area</em> or <em>change</em>) to check their strict legal meaning.</div>
+        <div><strong>3. Follow the chain:</strong> Trace cited article numbers step by step instead of guessing.</div>
+      </div>
+      <div style="font-size: 8pt;">
+        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Annex I &amp; ADR.OR Mini-Glossary</div>
+        <table style="margin-bottom: 0; font-size: 7.8pt;">
+          <tbody>
+            <tr><td><strong>Movement Area</strong></td><td><em>Aire de mouvement</em></td></tr>
+            <tr><td><strong>Maneuvering Area</strong></td><td><em>Aire de man&oelig;uvre</em></td></tr>
+            <tr><td><strong>Apron</strong></td><td><em>Aire de trafic</em></td></tr>
+            <tr><td><strong>Obstacle Limitation Surfaces (OLS)</strong></td><td><em>Surfaces de limitation d'obstacles</em></td></tr>
+            <tr><td><strong>Accountable Manager</strong></td><td><em>Dirigeant responsable</em></td></tr>
+            <tr><td><strong>Without prejudice to</strong></td><td><em>Sans pr&eacute;judice de</em> (applies alongside)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVITY 1 -->
+  <div class="box">
+    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: The Boundary Trap (Pairs)</h3>
+    <div class="diagram-wrap" style="margin-bottom: 6px; padding: 6px;">
+      <div class="diagram-caption">Figure 0 • Top-Down Aerodrome Boundary Schematic (Not to Scale)</div>
+      <svg viewBox="0 0 680 95" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Airport schematic showing runway, taxiway, apron, and terminal">
+        <rect x="15" y="10" width="650" height="75" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+        <rect x="30" y="18" width="420" height="18" fill="#0f172a"/>
+        <text x="240" y="30" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="600">RUNWAY (MANEUVERING AREA • ATC)</text>
+        <rect x="110" y="36" width="24" height="20" fill="#334155"/>
+        <rect x="340" y="36" width="24" height="20" fill="#334155"/>
+        <text x="235" y="50" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#334155" text-anchor="middle">TAXIWAYS (MANEUVERING)</text>
+        <rect x="60" y="56" width="360" height="22" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+        <text x="240" y="70" font-family="IBM Plex Mono, monospace" font-size="8" fill="#0284c7" text-anchor="middle" font-weight="600">APRON / STANDS (NON-ATC)</text>
+        <rect x="470" y="18" width="180" height="60" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+        <text x="560" y="45" font-family="IBM Plex Mono, monospace" font-size="8" fill="#475569" text-anchor="middle" font-weight="600">TERMINAL &amp; LANDSIDE</text>
+        <text x="560" y="58" font-family="IBM Plex Sans, sans-serif" font-size="7.5" fill="#64748b" text-anchor="middle">Outside Movement Area</text>
+      </svg>
+    </div>
+    <p style="font-size: 8.2pt; margin-bottom: 3px;">
+      <strong>Scenario:</strong> A catering truck collides with a parked aircraft on Stand 14. Did this happen on the <strong>maneuvering area</strong> or the <strong>movement area</strong>? Why does this change which EASA rules and ATC duties apply?
+    </p>
+    <div class="write-line" style="margin-bottom: 0;"></div>
+  </div>
+
+  <!-- ACTIVITY 2 -->
+  <h2><span class="part-num">ACTIVITY 2</span> Guided Practice: Jigsaw Cross-Referencing (Groups of 3)</h2>
+
+  <div class="extract-box">
+    <div class="extract-title">Extracted Provisions • ADR.OR.B.015 &amp; ADR.OR.B.040 (Summary)</div>
+    <p><strong>ADR.OR.B.015 (Application):</strong> Without prejudice to national rules, the operator shall submit an application with its Aerodrome Manual and Safety Management System documentation.<br>
+    <strong>ADR.OR.B.040 (Changes):</strong> Any change affecting the certificate or safety-critical infrastructure <strong>requires prior approval</strong> from the Competent Authority. The operator shall submit a <strong>safety assessment</strong> and notify the authority <strong>before</strong> implementing the change.</p>
+  </div>
+
+  <div class="box">
+    <h3 style="margin-top: 0;">Map the Cross-Reference Chain (Each Student Traces One Box)</h3>
+    <div class="grid-3" style="margin-bottom: 0;">
+      <div class="role-card">
+        <strong style="color: #0284c7;">1. Trigger (ADR.OR.B.040)</strong>
+        <p style="font-size: 7.9pt; margin: 3px 0 3px;">What kind of change requires prior approval?</p>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+      <div class="role-card">
+        <strong style="color: #0284c7;">2. Safety Check (SMS)</strong>
+        <p style="font-size: 7.9pt; margin: 3px 0 3px;">What document must be completed before approval?</p>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+      <div class="role-card">
+        <strong style="color: #0284c7;">3. Authority Step (DSAC)</strong>
+        <p style="font-size: 7.9pt; margin: 3px 0 3px;">When must the Competent Authority be notified?</p>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVITY 3 -->
+  <h2><span class="part-num">ACTIVITY 3</span> Production: "Define the Incident" Peer Quiz (Pairs)</h2>
+
+  <div class="box">
+    <h3 style="margin-top: 0;">Classify Each Incident Using Annex I (Area + Rule Impact), Then Swap &amp; Check</h3>
+    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>1.</strong> A grass-cutting tractor enters a taxiway strip without radio clearance.</p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>2.</strong> A baggage cart speeds at 38 km/h behind a parked aircraft at Gate 4.</p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>3.</strong> A temporary 45 m crane penetrates the approach surface 900 m from Runway 27.</p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>4.</strong> A delivery van reverses into a terminal baggage belt inside the landside loading bay.</p>
+    <div class="write-line" style="margin-bottom: 6px;"></div>
+
+    <div class="grid-2" style="margin-bottom: 0; border-top: 1px solid #e2e8f0; padding-top: 6px; font-size: 8.1pt;">
+      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Used exact Annex I terms (<em>movement / maneuvering / apron / OLS</em>).</span></div></div>
+      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Explained clearly whether ATC or operator rules apply.</span></div></div>
+    </div>
+  </div>
+
+  <div class="orientation-note" style="margin-bottom: 0;">
+    <strong>PDF Navigation Tip &amp; Transition to Part 2:</strong> Use <code>Ctrl+F</code> with quotation marks (e.g. <code>"manoeuvring area"</code> &mdash; note British English spelling in EASA texts) to jump straight to exact phrase matches. <strong>Next up (Part 2 — Hour 2):</strong> Apply these apron boundary concepts to EASA SIB 2024-09 and stand-up ramp safety briefings.
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- PART 2 (HOUR 2): APPLIED PRACTICE — SIB 2024-09 & RAMP BRIEFINGS    -->
+  <!-- =================================================================== -->
+  <section style="break-before: page;">
+    <h2><span class="part-num">PART 2</span> Hour 2 — Applied Practice: EASA SIB 2024-09 &amp; Ramp Safety Briefings</h2>
+
+    <div class="orientation-note" style="margin-bottom: 10px;">
+      On European airport aprons, ground support equipment (GSE) works inches from aircraft under tight 25- to 30-minute turnarounds. Below, scan <strong>EASA SIB 2024-09</strong>, practise direct action commands, and run a crisp stand-up ramp briefing.
+    </div>
 
   <!-- PART 01 -->
   <h2><span class="part-num">01</span> Warm-Up: Modal Quick-Fire &amp; Apron Danger Zones</h2>
@@ -749,6 +891,7 @@
     <div class="write-line"></div>
     <div class="write-line" style="margin-bottom: 0;"></div>
   </div>
+  </section>
 
   <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
   <section class="annex-section">

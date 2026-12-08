@@ -491,72 +491,148 @@
 
   <div class="scenario-box">
     <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 4px;">
-      European aerodrome rules under <strong>Regulation (EU) No 139/2014</strong> and <strong>CS-ADR-DSN</strong> use exact modal verbs to separate hard law (<strong>shall / must</strong>), strict bans (<strong>shall not</strong>), strong advice (<strong>should</strong>), and permissions (<strong>may</strong>).
-    </p>
     <p style="margin-bottom: 0;">
-      Today you'll scan real EASA obstacle rules, turn dense legal wording into plain English, catch safety bugs in a partner listening game, and negotiate a crane restriction with a building contractor near Runway 09.
+      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, learn how EASA aerodrome rules are structured (<strong>IR vs. AMC vs. GM</strong>), decode reference codes, and spot mandatory obligations using the Three-Pass Reading Strategy. In <strong>Part 2 (Hour 2)</strong>, apply these rules to Runway 09 crane clearance and diplomatic ramp negotiation.
     </p>
   </div>
 
-  <!-- PART 01 -->
-  <h2><span class="part-num">01</span> Warm-Up, Four Corners &amp; The Modal Ladder</h2>
+  <!-- PART 1 (HOUR 1) -->
+  <h2><span class="part-num">PART 1</span> Hour 1 — Decoding the Architecture of EASA Documents</h2>
 
-  <div class="task-steps">
-    <strong>Pair Warm-Up:</strong> Discuss these three questions with a partner before we start.
-    <ol>
-      <li>Why do official aviation manuals often run to 300–500 pages?</li>
-      <li>When you need to find one rule in a huge PDF, how do you track it down quickly?</li>
-      <li>Have you ever had to explain a complicated rule to someone who didn't understand why it mattered?</li>
-    </ol>
-  </div>
-
-  <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">Stand-Up Activity: Four Corners (Modal Authority)</h3>
-    <p style="margin-bottom: 4px;">
-      Your teacher will mark four corners of the room: <strong>SHALL / MUST</strong> (Hard Law), <strong>SHALL NOT</strong> (Banned), <strong>SHOULD</strong> (Strong Advice), and <strong>MAY</strong> (Allowed / Optional).
-    </p>
-    <p style="margin-bottom: 0;">
-      Listen to each real airport rule read aloud, move to the corner that matches its legal strength, and explain your choice in one sentence to the person next to you.
-    </p>
-  </div>
-
+  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: EASA Document Hierarchy <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(Easy Access Rules for Aerodromes — Reg. (EU) 139/2014)</span></h3>
   <table>
     <thead>
       <tr>
-        <th style="width: 18%;">Modal Verb</th>
-        <th style="width: 20%;">Legal Strength</th>
-        <th>What It Means on the Airfield</th>
-        <th style="width: 24%;">Spoken Tone</th>
+        <th style="width: 24%;">Document Level</th>
+        <th style="width: 14%;">Key Modal</th>
+        <th style="width: 62%;">What It Means for an Airport &amp; TSEEAC Inspector</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><span class="mono-tag">SHALL / MUST</span></td>
-        <td><strong>100% Mandatory</strong></td>
-        <td>Hard law. Breaking it is a safety breach and a legal violation.</td>
-        <td>Firm, direct requirement</td>
+        <td><strong style="color: #b91c1c;">Implementing Rule (IR)</strong><br><span style="font-size: 7.6pt; color: #64748b;">e.g. ADR.AR / ADR.OR / ADR.OPS</span></td>
+        <td><span class="mono-tag">SHALL</span><br><span class="danger-tag" style="margin-top: 2px; display: inline-block;">SHALL NOT</span></td>
+        <td><strong>Hard Law (100% Mandatory).</strong> Breaking an IR is a legal breach. Any exception requires a formal regulatory derogation.</td>
       </tr>
       <tr>
-        <td><span class="danger-tag">SHALL NOT</span></td>
-        <td><strong>Strict Ban</strong></td>
-        <td>Zero tolerance. Forbidden under EASA rules and local procedures.</td>
-        <td>Clear, absolute "no"</td>
-      </tr>
-      <tr>
+        <td><strong style="color: #0284c7;">Acceptable Means of Compliance (AMC)</strong><br><span style="font-size: 7.6pt; color: #64748b;">e.g. AMC1 ADR.OPS...</span></td>
         <td><span class="mono-tag">SHOULD</span></td>
-        <td><strong>Strong Advice</strong></td>
-        <td>Recommended best practice (AMC). Any alternative needs formal approval.</td>
-        <td>Professional recommendation</td>
+        <td><strong>Standard Way to Comply (Soft Law).</strong> Following AMC gives a <em>presumption of compliance</em>. Using another method requires an approved <strong>AltMoC</strong> (Alternative Means of Compliance).</td>
       </tr>
       <tr>
+        <td><strong style="color: #475569;">Guidance Material (GM)</strong><br><span style="font-size: 7.6pt; color: #64748b;">e.g. GM1 ADR.OPS...</span></td>
         <td><span class="ok-tag">MAY / CAN</span></td>
-        <td><strong>Permitted</strong></td>
-        <td>Allowed option or discretion when safety conditions are met.</td>
-        <td>Helpful option / permission</td>
+        <td><strong>Non-Binding Explanation.</strong> Helpful examples and background context explaining <em>why</em> a rule exists or how to apply it.</td>
       </tr>
     </tbody>
   </table>
+
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">B2 Reading Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
+    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
+      <div style="font-size: 8.1pt; line-height: 1.4;">
+        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">The Three-Pass Reading Strategy</div>
+        <div><strong>Pass 1 — Structural Scan:</strong> Read only the reference code, title, and label (<code>IR</code>, <code>AMC1</code>, <code>GM1</code>).</div>
+        <div><strong>Pass 2 — Subject &amp; Modal Scan:</strong> Spot <em>who</em> must act (Competent Authority vs. Aerodrome Operator) and the modal (<em>shall / should / may</em>).</div>
+        <div><strong>Pass 3 — Detail &amp; Exception Scan:</strong> Read numbers, deadlines, conditions, and cross-references.</div>
+      </div>
+      <div style="font-size: 8pt;">
+        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">TSEEAC Regulatory Mini-Glossary</div>
+        <table style="margin-bottom: 0; font-size: 7.8pt;">
+          <tbody>
+            <tr><td><strong>Competent Authority</strong></td><td><em>Autorité compétente</em> (e.g. DSAC in France)</td></tr>
+            <tr><td><strong>Aerodrome Operator</strong></td><td><em>Exploitant d'aérodrome</em></td></tr>
+            <tr><td><strong>Shall</strong></td><td><em>Obligation stricte</em> (binding legal duty)</td></tr>
+            <tr><td><strong>Deviation / Derogation</strong></td><td><em>Écart accepté / dérogation</em></td></tr>
+            <tr><td><strong>Oversight</strong></td><td><em>Surveillance continue</em></td></tr>
+            <tr><td><strong>AltMoC</strong></td><td><em>Moyen alternatif de conformité</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVITY 1 -->
+  <div class="box">
+    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: The Wall of Text Challenge (Pairs)</h3>
+    <p style="font-size: 8.2pt; margin-bottom: 5px;">
+      Use the <strong>Three-Pass Reading Strategy</strong> on this unformatted extract from <strong>ADR.OR.D.005</strong>, then answer the 3 quick questions below with your partner.
+    </p>
+    <div class="extract-box" style="margin-bottom: 7px;">
+      <div class="extract-title">Unformatted Extract • ADR.OR.D.005 — Management System (IR)</div>
+      <p>The aerodrome operator shall establish, implement and maintain a management system that includes clearly defined lines of responsibility and accountability throughout the aerodrome operator, including a direct safety accountability of the accountable manager. The operator should ensure that safety policy is communicated to all personnel and may adapt the complexity of its management system to the size of the aerodrome and the nature of its operations.</p>
+    </div>
+    <div class="grid-3" style="margin-bottom: 0; font-size: 8.1pt;">
+      <div>
+        <strong>1. Who must act?</strong>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+      <div>
+        <strong>2. What is 100% mandatory (shall)?</strong>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+      <div>
+        <strong>3. What is flexible / optional (may)?</strong>
+        <div class="write-line" style="margin-bottom: 0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVITY 2 -->
+  <h2><span class="part-num">ACTIVITY 2</span> Code Decoding &amp; Color-Coding (ADR.OPS.A.005) (Pairs)</h2>
+
+  <div class="orientation-note" style="margin-bottom: 8px;">
+    <strong>Code Decoder:</strong> <code>ADR.OPS.A.005</code> = <strong>ADR</strong> (Aerodromes) &bull; <strong>OPS</strong> (Operations) &bull; <strong>A</strong> (Subpart A — Aerodrome Data) &bull; <strong>005</strong> (Rule 005).<br>
+    <strong>Task:</strong> Highlight or mark <strong>SHALL</strong> (red/box), <strong>SHOULD</strong> (blue/underline), and <strong>MAY</strong> (green/circle) in the extract below, then answer the 3 compliance questions.
+  </div>
+
+  <div class="extract-box">
+    <div class="extract-title">Mixed Extract • Aerodrome Data &amp; Reporting (IR + AMC1 + GM1)</div>
+    <p><strong>IR ADR.OPS.A.005:</strong> The aerodrome operator <strong>shall</strong> determine and report aerodrome-related data in accordance with the accuracy and integrity requirements set out in the Aeronautical Information Services rules.</p>
+    <p><strong>AMC1 ADR.OPS.A.005:</strong> The aerodrome operator <strong>should</strong> verify obstacle and runway data at least once every 12 months and <strong>should</strong> retain verification records for a minimum of 5 years.</p>
+    <p><strong>GM1 ADR.OPS.A.005:</strong> Electronic survey tools <strong>may</strong> be used to speed up annual runway obstacle checks.</p>
+  </div>
+
+  <div class="box">
+    <h3 style="margin-top: 0;">Compliance Check (Tick Legal Breach vs. Alternative Method)</h3>
+    <p style="font-size: 8.2pt; margin-bottom: 3px;"><strong>1. An airport refuses to report updated runway length data to AIS.</strong> &nbsp; [ &nbsp; ] Legal Breach (IR) &nbsp; [ &nbsp; ] Alternative Method (AMC)</p>
+    <p style="font-size: 8.2pt; margin-bottom: 3px;"><strong>2. An airport stores verification records for 4 years using an approved digital audit log (AltMoC).</strong> &nbsp; [ &nbsp; ] Legal Breach (IR) &nbsp; [ &nbsp; ] Alternative Method (AMC)</p>
+    <p style="font-size: 8.2pt; margin-bottom: 0;"><strong>3. An airport uses manual laser surveys instead of electronic drone tools.</strong> &nbsp; [ &nbsp; ] Legal Breach (IR) &nbsp; [ &nbsp; ] Allowed Option (GM)</p>
+  </div>
+
+  <!-- ACTIVITY 3 -->
+  <h2><span class="part-num">ACTIVITY 3</span> Speaking Task: The "TSEEAC Briefing" Role-Play (Groups of 3)</h2>
+
+  <div class="box">
+    <h3 style="margin-top: 0;">Scenario &amp; Spoken Frame</h3>
+    <p style="font-size: 8.2pt; margin-bottom: 5px;">
+      A junior airport manager asks a <strong>TSEEAC Inspector</strong>: <em>"AMC1 says we 'should' keep records for 5 years — so is it optional?"</em><br>
+      In groups of 3 (<strong>TSEEAC Inspector</strong>, <strong>Junior Airport Manager</strong>, <strong>Peer Coach</strong>), deliver a clear spoken answer using at least 3 target terms (<em>binding, presumption of compliance, AltMoC, DSAC / competent authority</em>):
+    </p>
+    <div class="task-steps" style="margin-bottom: 6px; font-size: 8.1pt;">
+      <strong>Spoken Frame:</strong> <em>"No, it is not simply optional. While AMC1 uses 'should' rather than 'shall', following it gives you a <strong>presumption of compliance</strong>. If you want to use a different period, you must submit an <strong>AltMoC</strong> to the <strong>competent authority (DSAC)</strong> for approval..."</em>
+    </div>
+    <div class="grid-2" style="margin-bottom: 0; font-size: 8.1pt;">
+      <div>
+        <div class="check-row"><div class="check-box"></div><span>Explained clearly that AMC is <strong>not</strong> "optional".</span></div>
+        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Used <em>presumption of compliance</em> and <em>AltMoC</em> accurately.</span></div>
+      </div>
+      <div>
+        <div class="check-row"><div class="check-box"></div><span>Mentioned approval by the <em>competent authority (DSAC)</em>.</span></div>
+        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Kept a calm, helpful TSEEAC advisory tone.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="orientation-note" style="margin-bottom: 0;">
+    <strong>PDF Navigation Tip &amp; Transition to Part 2:</strong> Never read a 1,000-page EASA PDF from Page 1—always use the <strong>Bookmarks panel</strong>, <code>Ctrl+F</code>, and the blue/grey header boxes (<code>IR</code> vs. <code>AMC</code>/<code>GM</code>). <strong>Next up (Part 2 — Hour 2):</strong> Apply these EASA rule-reading skills to Runway 09 crane clearance and diplomatic ramp negotiation.
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- PART 2 (HOUR 2): APPLIED PRACTICE — CRANE RULES & RAMP NEGOTIATION  -->
+  <!-- =================================================================== -->
+  <section style="break-before: page;">
+    <h2><span class="part-num">PART 2</span> Hour 2 — Applied Practice: EASA Crane Rules &amp; Ramp Negotiation</h2>
 
   <div class="box-tint">
     <h3 style="margin-top: 0; color: #0284c7;">B2 Vocabulary Quick Reference — Obstacles &amp; Airside Rules</h3>
@@ -888,6 +964,7 @@
     <div class="write-line"></div>
     <div class="write-line" style="margin-bottom: 0;"></div>
   </div>
+  </section>
 
   <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
   <section class="annex-section">
