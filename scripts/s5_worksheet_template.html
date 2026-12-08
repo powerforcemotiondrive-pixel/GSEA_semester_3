@@ -357,23 +357,73 @@
 
   <div class="scenario-box">
     <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 4px;">
-      Serious airside incidents rarely have a single cause. Hidden organisational pressures (tight turnarounds, MEL maintenance deferrals) line up with storm weather and an active frontline slip.
-    </p>
     <p style="margin-bottom: 0;">
-      Today you'll rebuild the timeline of <strong>Occurrence BEA/EASA-2024-089</strong> on the board, cross-check ATC logs, METARs, MEL tech logs, and witness statements, use 5 cause-and-effect connectors, and map everything onto the <strong>Swiss Cheese Model</strong>.
+      <strong>Goal:</strong> Cross-check multi-source evidence (ATC, weather, MEL tech logs, and MORs) for <strong>Occurrence BEA/EASA-2024-089</strong>, separate background root causes from frontline slips using <strong>cause-and-effect connectors</strong>, and present a clear <strong>Swiss Cheese debrief</strong> without blaming staff.
     </p>
   </div>
 
   <!-- PART 1 (HOUR 1) -->
   <h2><span class="part-num">PART 1</span> Hour 1 — Multi-Source Incident Investigation &amp; Root Cause Analysis</h2>
 
+  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: Immediate Cause vs. Root Cause <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(EU 376/2014 MOR &amp; Swiss Cheese — context only)</span></h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 24%;">Layer</th>
+        <th style="width: 38%;">What It Means</th>
+        <th style="width: 38%;">Investigation Example (LFBO)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong style="color: #b91c1c;">IMMEDIATE CAUSE (Active Slip)</strong></td>
+        <td>The final frontline action or weather trigger right before the event.</td>
+        <td>Abrupt braking snapped the shear pin; aircraft veered off RWY 14L in 4 mm standing water.</td>
+      </tr>
+      <tr>
+        <td><strong style="color: #0284c7;">ROOT CAUSE (Latent Condition)</strong></td>
+        <td>Hidden management, parts, or schedule pressure already waiting in the system.</td>
+        <td>Anti-Skid Valve #2 deferred on MEL due to backorder + 20-min turnaround rush.</td>
+      </tr>
+    </tbody>
+  </table>
+
   <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">Energy Booster 1 — Evidence Jigsaw: "Spot the Hidden Contradiction"</h3>
-    <p style="font-size: 8.3pt; margin-bottom: 4px;">
-      In groups of 4, each person reads ONE clue strip aloud <strong>without showing their paper</strong>:
+    <h3 style="margin-top: 0; color: #0284c7;">B2 Vocabulary &amp; Cause-and-Effect Quick Reference</h3>
+    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
+      <div style="font-size: 8.1pt; line-height: 1.4;">
+        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Key Investigation &amp; MEL Words</div>
+        <div><strong>MEL (Minimum Equipment List):</strong> rules allowing dispatch with an item deferred.</div>
+        <div><strong>MOR:</strong> Mandatory Occurrence Report (must be filed within 72 hours).</div>
+        <div><strong>Shear pin:</strong> calibrated bolt designed to snap to protect the nose gear.</div>
+        <div><strong>Hydroplaning:</strong> tires losing grip on standing water (&gt; 3 mm = contaminated).</div>
+        <div><strong>Swiss Cheese Model:</strong> holes in defence layers lining up to cause an event.</div>
+      </div>
+      <div style="font-size: 8.1pt;">
+        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">5 Cause-and-Effect Connectors</div>
+        <table style="margin-bottom: 0; font-size: 7.8pt;">
+          <thead>
+            <tr><th style="width: 36%;">Connector</th><th>Role &amp; Grammar</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>stemming from</strong></td><td>background root (+ noun: <em>...from parts delays</em>)</td></tr>
+            <tr><td><strong>triggered by</strong></td><td>immediate spark (+ noun: <em>...by hard braking</em>)</td></tr>
+            <tr><td><strong>resulting in</strong></td><td>physical outcome (+ noun: <em>...in an overrun</em>)</td></tr>
+            <tr><td><strong>attributable to</strong></td><td>main factor (+ noun: <em>...to radio congestion</em>)</td></tr>
+            <tr><td><strong>consequently</strong></td><td>logical result (+ clause: <em>...; consequently, it closed</em>)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVITY 1 -->
+  <div class="box">
+    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: Spot the Hidden Contradiction (Groups of 4 &rarr; Pairs)</h3>
+    <p style="font-size: 8.3pt; margin-bottom: 5px;">
+      In groups of 4, each person reads <strong>one</strong> clue strip aloud: <strong>1)</strong> put the 4 events in chronological order, and <strong>2)</strong> name the hidden contradiction between the Tech Log and the landing.
     </p>
-    <div class="grid-2" style="margin-bottom: 4px; font-size: 8pt;">
+    <div class="grid-2" style="margin-bottom: 6px; font-size: 8pt;">
       <div>
         <strong>Student A (ATC):</strong> "At 14:52, Tower cleared AF182 to land on RWY 14L, warning of 34 kt gusts and standing water."<br>
         <strong>Student B (Weather):</strong> "SPECI at 14:50Z reports 4 mm standing water covering 100% of RWY 14L."
@@ -383,66 +433,66 @@
         <strong>Student D (Driver MOR):</strong> "Towbar shear pin snapped at 14:24 when a catering truck cut across during turnaround rush."
       </div>
     </div>
-    <p style="font-size: 8.2pt; margin-bottom: 0;"><strong>Team Mission (Spoken Only):</strong> 1) Put the 4 events in exact chronological order. 2) Name the ONE hidden contradiction between the Tech Log and the landing!</p>
+    <div class="task-steps" style="margin-bottom: 0; font-size: 8.1pt;">
+      <strong>Pair Discussion — Useful Phrases:</strong>
+      <ul>
+        <li><em>"The chronological order starts at 14:24 when..."</em></li>
+        <li><em>"The contradiction is that MEL 32-42-01A only allowed dry-runway dispatch, yet..."</em></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ACTIVITY 2 -->
+  <h2><span class="part-num">ACTIVITY 2</span> Scanning the Multi-Source Incident Exhibits (Individual &rarr; Pairs)</h2>
+
+  <div class="grid-2" style="margin-bottom: 8px;">
+    <div class="extract-box" style="margin-bottom: 0;">
+      <div class="extract-title">Exhibits A &amp; B • ATC Radio &amp; Weather (LFBO)</div>
+      <p>&bull; <strong>14:22:15 [GND]:</strong> Push &amp; start approved Stand 14, expect RWY 14L.<br>
+      &bull; <strong>14:24:05 [AFR182]:</strong> <em>"Hold push! Towbar shear pin just snapped!"</em><br>
+      &bull; <strong>14:52:18 [TWR]:</strong> Cleared to land 14L, wind <code>190° 22G34KT</code>, caution standing water.<br>
+      &bull; <strong>14:53:02 [AFR182]:</strong> <em>"Veered right off centreline onto soft strip!"</em><br>
+      &bull; <strong>SPECI 14:50Z:</strong> <code>20024G36KT 3000 +TSRA OVC012CB WS ALL RWY 100% STANDING WATER 4MM</code>.</p>
+    </div>
+    <div class="extract-box" style="margin-bottom: 0;">
+      <div class="extract-title">Exhibits C &amp; D • Tech Log (MEL) &amp; MORs (F-GTAZ)</div>
+      <p>&bull; <strong>Tech Log:</strong> Right MLG Anti-Skid Valve #2 deferred under MEL 32-42-01A (Cat C, part on backorder; contaminated runway requires +25% recalculation). Tire #3 tread: 2.1 mm (min 2.0 mm, &gt; 60% less water channeling).<br>
+      &bull; <strong>Captain MOR:</strong> Felt uncontrollable right yaw on reverse.<br>
+      &bull; <strong>Tug Driver MOR:</strong> Cited 20-min delay, jammed radio, and crossing catering truck.<br>
+      &bull; <strong>Line Tech MOR:</strong> Cited central logistics delay &amp; schedule rush.</p>
+    </div>
+  </div>
+
+  <div class="grid-3" style="margin-bottom: 8px;">
+    <div class="role-card">
+      <strong style="color: #0284c7;">Exhibit 01: Shear Pin (Stand 14)</strong>
+      <p style="font-size: 7.9pt; margin: 3px 0 0;">Abrupt steering + hard braking in heavy rain snapped the calibrated shear pin, protecting the nose gear.</p>
+    </div>
+    <div class="role-card">
+      <strong style="color: #0284c7;">Exhibit 02: Excursion (RWY 14L)</strong>
+      <p style="font-size: 7.9pt; margin: 3px 0 0;">Right main gear veered onto waterlogged grass during rollout due to 4 mm standing water + deferred anti-skid.</p>
+    </div>
+    <div class="role-card">
+      <strong style="color: #b91c1c;">Exhibit 03: Nacelle Strike (Stand 22)</strong>
+      <p style="font-size: 7.9pt; margin: 3px 0 0;">Unchocked belt loader rolled in 35 kt gusts, scraping a 40 cm gouge in a turbofan nacelle.</p>
+    </div>
   </div>
 
   <div class="box">
-    <h3 style="margin-top: 0;">Step 1 — Opening Baseline &amp; 3 Physical Incident Exhibits</h3>
-    <div class="grid-2" style="margin-bottom: 6px; font-size: 8.1pt;">
-      <div>
-        <p style="margin-bottom: 2px;"><strong>1. MOR statutory deadline (EU 376/2014):</strong></p>
-        <div class="write-line"></div>
-        <p style="margin-bottom: 2px;"><strong>2. Why towbar shear pins are designed to break:</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-      <div>
-        <p style="margin-bottom: 2px;"><strong>3. Contaminated runway water threshold (EASA):</strong></p>
-        <div class="write-line"></div>
-        <p style="margin-bottom: 2px;"><strong>4. Latent condition vs. active failure:</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-    </div>
-    <div class="grid-3" style="margin-bottom: 0;">
-      <div class="role-card">
-        <strong style="color: #0284c7;">Exhibit 01: Shear Pin (Stand 14)</strong>
-        <p style="font-size: 7.9pt; margin: 3px 0 0;">Abrupt steering + hard braking in heavy rain snapped the calibrated shear pin, protecting the nose gear.</p>
-      </div>
-      <div class="role-card">
-        <strong style="color: #0284c7;">Exhibit 02: Excursion (RWY 14L)</strong>
-        <p style="font-size: 7.9pt; margin: 3px 0 0;">Right main gear veered onto waterlogged grass during rollout due to 4 mm standing water + deferred anti-skid.</p>
-      </div>
-      <div class="role-card">
-        <strong style="color: #b91c1c;">Exhibit 03: Nacelle Strike (Stand 22)</strong>
-        <p style="font-size: 7.9pt; margin: 3px 0 0;">Unchocked belt loader rolled in 35 kt gusts, scraping a 40 cm gouge in a turbofan nacelle.</p>
-      </div>
-    </div>
+    <h3 style="margin-top: 0;">Quick Check (Write short notes, not full paragraphs)</h3>
+    <p style="font-size: 8.3pt; margin-bottom: 2px;"><strong>1. What is the statutory deadline for filing an MOR under Regulation (EU) 376/2014?</strong></p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.3pt; margin-bottom: 2px;"><strong>2. Why is a towbar shear pin designed to break under sudden force?</strong></p>
+    <div class="write-line"></div>
+    <p style="font-size: 8.3pt; margin-bottom: 2px;"><strong>3. What two factors combined on RWY 14L to cause the right-side excursion?</strong></p>
+    <div class="write-line" style="margin-bottom: 0;"></div>
   </div>
 
-  <!-- STEP 2 -->
-  <h2><span class="part-num">STEP 2</span> Multi-Source Incident Dossier (BEA/EASA-2024-089)</h2>
-
-  <div class="grid-2">
-    <div class="box" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Exhibits A &amp; B: ATC Radio &amp; Weather (LFBO)</h3>
-      <p style="font-size: 7.9pt; margin-bottom: 0;">
-        <strong>14:22:15–20 [GND]:</strong> Push &amp; start approved Stand 14, expect RWY 14L.<br>
-        <strong>14:24:05 [AFR182]:</strong> <em>"Hold push! Towbar shear pin just snapped!"</em><br>
-        <strong>14:52:18 [TWR]:</strong> Cleared to land 14L, wind <code>190° 22G34KT</code>, caution standing water.<br>
-        <strong>14:53:02 [AFR182]:</strong> <em>"Veered right off centreline onto soft strip!"</em><br>
-        <strong>SPECI 14:50Z:</strong> <code>20024G36KT 3000 +TSRA OVC012CB WS ALL RWY 100% STANDING WATER 4MM</code>.
-      </p>
-    </div>
-    <div class="box" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Exhibits C &amp; D: Tech Log (MEL) &amp; MORs</h3>
-      <p style="font-size: 7.9pt; margin-bottom: 0;">
-        <strong>Tech Log (F-GTAZ):</strong> Right MLG Anti-Skid Valve #2 deferred under MEL 32-42-01A (Cat C, part on backorder; contaminated runway requires +25% recalculation). Tire #3 tread: 2.1 mm (min 2.0 mm, &gt; 60% less water channeling).<br>
-        <strong>MORs:</strong> Captain felt uncontrollable right yaw on reverse; Tug Driver cited 20-min delay, jammed radio, and crossing catering truck; Line Tech cited central logistics delay &amp; schedule rush.
-      </p>
-    </div>
-  </div>
+  <!-- ACTIVITY 3 -->
+  <h2><span class="part-num">ACTIVITY 3</span> Cause-and-Effect Language Practice (Pairs)</h2>
 
   <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">Energy Booster 2 — Domino Cause-and-Effect Relay (Spoken Only)</h3>
+    <h3 style="margin-top: 0; color: #0284c7;">Part A — Domino Spoken Relay</h3>
     <p style="font-size: 8.2pt; margin-bottom: 0;">
       In pairs, link these 4 scrambled clues into one smooth spoken story using at least 3 connectors (<em>stemming from, triggered by, resulting in, attributable to, consequently</em>):
       <strong>[A]</strong> Logistics delayed anti-skid valve 3 days &bull;
@@ -452,28 +502,8 @@
     </p>
   </div>
 
-  <!-- STEP 3 & 4 -->
-  <h2><span class="part-num">STEP 3–4</span> Cause-and-Effect Language Practice &amp; Swiss Cheese Matrix</h2>
-
-  <table>
-    <thead>
-      <tr>
-        <th style="width: 19%;">Connector</th>
-        <th style="width: 24%;">Investigation Role</th>
-        <th>Airfield Example</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td><strong>stemming from</strong></td><td>Background organisational root</td><td>"Control loss was a risk <strong>stemming from</strong> parts delays."</td></tr>
-      <tr><td><strong>triggered by</strong></td><td>Immediate frontline spark</td><td>"The pin fracture was <strong>triggered by</strong> hard braking."</td></tr>
-      <tr><td><strong>resulting in</strong></td><td>Direct physical outcome</td><td>"Standing water caused skidding, <strong>resulting in</strong> an overrun."</td></tr>
-      <tr><td><strong>attributable to</strong></td><td>Main contributing factor</td><td>"The mix-up was <strong>attributable to</strong> radio congestion."</td></tr>
-      <tr><td><strong>consequently</strong></td><td>Logical operational effect</td><td>"Water reached 4 mm; <strong>consequently</strong>, the runway closed."</td></tr>
-    </tbody>
-  </table>
-
   <div class="box">
-    <h3 style="margin-top: 0;">Practice Sentences (Choose the Best Connector)</h3>
+    <h3 style="margin-top: 0;">Part B — Written Practice (Choose the Best Connector)</h3>
     <p style="font-size: 8.2pt; margin-bottom: 2.5px;"><strong>1.</strong> The towbar shear pin fracture was <span class="write-line-sm"></span> sudden emergency braking. <em>[triggered by | stemming from | consequently]</em></p>
     <p style="font-size: 8.2pt; margin-bottom: 2.5px;"><strong>2.</strong> Operating with a deferred anti-skid valve was a latent risk <span class="write-line-sm"></span> logistics delays. <em>[attributable to | resulting in | stemming from]</em></p>
     <p style="font-size: 8.2pt; margin-bottom: 2.5px;"><strong>3.</strong> The aircraft hydroplaned at 85 knots, <span class="write-line-sm"></span> a veer onto the grass shoulder. <em>[resulting in | triggered by | stemming from]</em></p>
@@ -481,12 +511,15 @@
     <p style="font-size: 8.2pt; margin-bottom: 0;"><strong>5.</strong> Standing water reached 4 mm; <span class="write-line-sm"></span>, the operator suspended ops on RWY 14L. <em>[stemming from | consequently | triggered by]</em></p>
   </div>
 
+  <!-- ACTIVITY 4 -->
+  <h2><span class="part-num">ACTIVITY 4</span> Speaking Task: Swiss Cheese Matrix &amp; Safety Directorate Debrief (Pairs)</h2>
+
   <div class="box">
-    <h3 style="margin-top: 0;">Swiss Cheese Root Cause Matrix &amp; Safety Directorate Debrief</h3>
+    <h3 style="margin-top: 0;">Complete the Swiss Cheese Matrix, Then Brief Your Partner as Safety Directorate</h3>
     <table style="margin-bottom: 6px;">
       <thead>
         <tr>
-          <th style="width: 28%;">Swiss Cheese Layer</th>
+          <th style="width: 30%;">Swiss Cheese Layer</th>
           <th>Evidence from Occurrence 2024-089</th>
         </tr>
       </thead>
@@ -507,6 +540,10 @@
         <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Proposed 2 practical safety fixes (no staff blame).</span></div>
       </div>
     </div>
+  </div>
+
+  <div class="orientation-note" style="margin-bottom: 0;">
+    <strong>Wrap-Up &amp; Transition to Part 2:</strong> Share one systemic root cause and one practical fix with the class. <strong>Next up (Part 2 — Hour 2):</strong> Apply these same investigation and causal-language skills in teams to 4 maintenance and automation case studies.
   </div>
 
   <!-- =================================================================== -->
