@@ -1238,33 +1238,33 @@
           "quizSubtitle": "Target pace: ~45 seconds per scenario • Mix of Operational Dilemmas & Rule Spot-Checks",
           "videos": [
             {
-              "title": "Video 1: Obstacle Limitation Surfaces (OLS) 3D Animation",
-              "channel": "Aviation Safety & Aerodrome Engineering",
+              "title": "Video 1: Introduction to Obstacle Limitation Surfaces (OLS)",
+              "channel": "Aviation Projects",
               "duration": "6 mins",
-              "videoId": "oeJcvKZG2w8",
-              "watchUrl": "https://www.youtube.com/watch?v=oeJcvKZG2w8",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/oeJcvKZG2w8",
-              "caption": "Visual 3D fly-through demonstrating how the approach, transitional, and horizontal surfaces protect runways from tall cranes and obstacles.",
+              "videoId": "TNvvNO6euu4",
+              "watchUrl": "https://www.youtube.com/watch?v=TNvvNO6euu4",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/TNvvNO6euu4",
+              "caption": "Visual breakdown of how Obstacle Limitation Surfaces (approach, transitional, and horizontal slopes) protect runways from cranes and tall structures.",
               "part": "Part 1"
             },
             {
-              "title": "Video 2: How EASA Makes Aviation Regulations in Europe",
-              "channel": "EASA Official",
-              "duration": "5 mins",
-              "videoId": "XeUxBxDUGCk",
-              "watchUrl": "https://www.youtube.com/watch?v=XeUxBxDUGCk",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/XeUxBxDUGCk",
-              "caption": "An official guide explaining how Basic Regulations, Implementing Rules (IR), Acceptable Means of Compliance (AMC), and Guidance Material (GM) work together.",
+              "title": "Video 2: EASA Aviation Regulations Explained",
+              "channel": "Airline Basics",
+              "duration": "12 mins",
+              "videoId": "HomWJMlTnrQ",
+              "watchUrl": "https://www.youtube.com/watch?v=HomWJMlTnrQ",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/HomWJMlTnrQ",
+              "caption": "Clear walkthrough of how European EASA aviation regulations, Implementing Rules, AMC, and Guidance Material fit together.",
               "part": "Part 2"
             },
             {
-              "title": "Video 3: Understanding NOTAMs for Flight Operations",
+              "title": "Video 3: What Are NOTAMs?",
               "channel": "FlightInsight",
               "duration": "7 mins",
-              "videoId": "H701DOaQvDM",
-              "watchUrl": "https://www.youtube.com/watch?v=H701DOaQvDM",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/H701DOaQvDM",
-              "caption": "A practical breakdown of how Notice to Airmen (NOTAM) alerts inform pilots about temporary airport hazards, broken lights, and construction cranes.",
+              "videoId": "OXOqDqV7XPM",
+              "watchUrl": "https://www.youtube.com/watch?v=OXOqDqV7XPM",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/OXOqDqV7XPM",
+              "caption": "Practical explanation of how Notices to Airmen (NOTAMs) alert pilots and dispatchers to temporary runway works, cranes, and hazards.",
               "part": "Part 3"
             }
           ],
@@ -2389,22 +2389,34 @@
           ],
           "videos": [
             {
-              "title": "EASA Ground Safety & Ramp Collision Precursor Analysis",
+              "title": "Video 1: Airport Ramp Operations & Safety Zones",
+              "channel": "The Airport School",
+              "duration": "6 mins",
+              "videoId": "A9IvVzduE-I",
+              "watchUrl": "https://www.youtube.com/watch?v=A9IvVzduE-I",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/A9IvVzduE-I",
+              "caption": "Visual overview of airport apron zones, ground support equipment movement areas, and ramp safety boundaries.",
+              "part": "Part 1"
+            },
+            {
+              "title": "Video 2: What Happens to an Aircraft During Its Turnaround?",
+              "channel": "Simple Flying",
               "duration": "8 mins",
-              "summary": "Technical briefing analyzing European Central Repository (ECR) safety data, exploring root causes of apron vehicle collisions and near-misses.",
-              "url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
+              "videoId": "EiKeGmkX6fY",
+              "watchUrl": "https://www.youtube.com/watch?v=EiKeGmkX6fY",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/EiKeGmkX6fY",
+              "caption": "Step-by-step look at commercial aircraft turnaround operations, GSE staging clearances, and time pressures on the apron.",
+              "part": "Part 2"
             },
             {
-              "title": "Apron Vehicle Operations & Stand Clearance Demarcation",
-              "duration": "10 mins",
-              "summary": "Operational visual walkthrough illustrating Equipment Clearance Areas (ECA), Equipment Staging Areas (ESA), and tractor-trailer blind-spot geometry.",
-              "url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
-            },
-            {
-              "title": "Just Culture in Ground Handling & Non-Punitive Reporting",
-              "duration": "7 mins",
-              "summary": "Industry safety seminar detailing how transparent, non-punitive incident reporting prevents undetected aircraft structural damage.",
-              "url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
+              "title": "Video 3: What Is a Just Culture?",
+              "channel": "CAA International",
+              "duration": "5 mins",
+              "videoId": "ugl9FaBOlKA",
+              "watchUrl": "https://www.youtube.com/watch?v=ugl9FaBOlKA",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/ugl9FaBOlKA",
+              "caption": "Official UK Civil Aviation Authority briefing on how non-punitive Just Culture reporting prevents hidden structural damage and ramp incidents.",
+              "part": "Part 3"
             }
           ],
           "articles": [
@@ -3504,33 +3516,33 @@
           ],
           "videos": [
             {
-              "title": "Video 1: Runway End Safety Areas (RESA) & Overrun Accidents",
-              "channel": "ICAO Safety / NLR Research",
-              "duration": "7 mins",
-              "videoId": "7KkBE0HgNJQ",
-              "watchUrl": "https://www.youtube.com/watch?v=7KkBE0HgNJQ",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/7KkBE0HgNJQ",
-              "caption": "Explains why 90m and 240m safety buffers are required beyond runway ends, how overruns occur in wet weather, and how engineered arresting beds work.",
+              "title": "Video 1: Understanding Displaced Thresholds: Runway Safety Explained",
+              "channel": "Aeroscope Aviation",
+              "duration": "6 mins",
+              "videoId": "nHTSrBWieq0",
+              "watchUrl": "https://www.youtube.com/watch?v=nHTSrBWieq0",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/nHTSrBWieq0",
+              "caption": "Clear visual guide to temporary and permanent displaced thresholds, Landing Distance Available (LDA), and Take-Off Run Available (TORA).",
               "part": "Part 1"
             },
             {
-              "title": "Video 2: Displaced Thresholds & Declared Distances Explained",
-              "channel": "Boldmethod Pilot Training",
-              "duration": "6 mins",
-              "videoId": "udS812jbAiE",
-              "watchUrl": "https://www.youtube.com/watch?v=udS812jbAiE",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/udS812jbAiE",
-              "caption": "Flight pilot perspective on how landing distances (LDA) change when thresholds are moved forward for runway construction or obstacle clearance.",
+              "title": "Video 2: Runway End Safety Area (RESA) — ICAO Annex 14",
+              "channel": "The World of ATC",
+              "duration": "5 mins",
+              "videoId": "kPBi2a262eo",
+              "watchUrl": "https://www.youtube.com/watch?v=kPBi2a262eo",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/kPBi2a262eo",
+              "caption": "Technical explanation of Runway End Safety Area (RESA) dimensions, overrun protection, and compensatory safety margins.",
               "part": "Part 2"
             },
             {
-              "title": "Video 3: How Major Airports Resurface Runways Without Closing",
-              "channel": "Megaprojects / Airport Engineering",
-              "duration": "8 mins",
-              "videoId": "EiKeGmkX6fY",
-              "watchUrl": "https://www.youtube.com/watch?v=EiKeGmkX6fY",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/EiKeGmkX6fY",
-              "caption": "Engineering documentary showing how major airports conduct night runway culvert repairs and resurfacing while maintaining commercial operations by day.",
+              "title": "Video 3: Airfield Runway Lighting & Night Maintenance",
+              "channel": "Airfield Electric",
+              "duration": "4 mins",
+              "videoId": "LPZ63tRi4wQ",
+              "watchUrl": "https://www.youtube.com/watch?v=LPZ63tRi4wQ",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/LPZ63tRi4wQ",
+              "caption": "On-site look at runway pavement lighting maintenance and how airports carry out essential works while keeping runways operational.",
               "part": "Part 3"
             }
           ],
@@ -4445,19 +4457,34 @@
           ],
           "videos": [
             {
-              "title": "Video 1: EASA Aerodrome Oversight & Airside Audit Walkarounds",
-              "duration": "8:45",
-              "summary": "Follow European civil aviation inspectors during a live airside compliance audit evaluating apron stands, fuel hydrant safety, and non-conformance logging."
+              "title": "Video 1: Who Checks a Runway Before an Aircraft Lands?",
+              "channel": "The Aviation Insights",
+              "duration": "7 mins",
+              "videoId": "lLUqXvcs7Gg",
+              "watchUrl": "https://www.youtube.com/watch?v=lLUqXvcs7Gg",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/lLUqXvcs7Gg",
+              "caption": "Walkthrough of daily airside safety inspections, surface condition checks, and Foreign Object Debris (FOD) walkdowns.",
+              "part": "Part 1"
             },
             {
-              "title": "Video 2: Ramp Fuel Servicing Emergencies & Spill Containment",
-              "duration": "6:20",
-              "summary": "Technical briefing on deadman control valves, high-pressure hydrant pits, pneumatic drain plugs, and immediate absorbent boom deployment."
+              "title": "Video 2: Airport & Runway Guard Lighting Explained",
+              "channel": "ATC FOR YOU",
+              "duration": "8 mins",
+              "videoId": "-xM-Y245kUo",
+              "watchUrl": "https://www.youtube.com/watch?v=-xM-Y245kUo",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/-xM-Y245kUo",
+              "caption": "Visual guide to airfield ground lighting, runway guard lights (wig-wags), holding points, and incursion prevention.",
+              "part": "Part 2"
             },
             {
-              "title": "Video 3: Runway Incursion Prevention & Guard Light Maintenance",
-              "duration": "7:15",
-              "summary": "Aviation safety documentary examining how visual airfield ground aids and unobstructed sightlines prevent inadvertent runway incursions."
+              "title": "Video 3: Fuel Spill During Aircraft Refueling — Ramp Safety in Action",
+              "channel": "Aviation Gallery",
+              "duration": "5 mins",
+              "videoId": "iJ42seO0ZMY",
+              "watchUrl": "https://www.youtube.com/watch?v=iJ42seO0ZMY",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/iJ42seO0ZMY",
+              "caption": "Real-world ramp fuel servicing emergency highlighting hydrant safety, spill containment, and immediate stand response.",
+              "part": "Part 3"
             }
           ],
           "articles": [
@@ -5355,30 +5382,33 @@
         "materials": {
           "videos": [
             {
-              "title": "Video 1: The Swiss Cheese Model of Accident Causation",
-              "watchUrl": "https://www.youtube.com/watch?v=F0RFvB4tI8c",
-              "tag": "Safety Theory",
-              "videoId": "F0RFvB4tI8c",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/F0RFvB4tI8c",
-              "caption": "Focus: James Reason's foundational systemic safety model: how organizational weaknesses, unsafe working conditions, and active frontline errors align to cause accidents.",
+              "title": "Video 1: James Reason Explains the Swiss Cheese Model",
+              "channel": "Cengiz Turkoglu",
+              "duration": "6 mins",
+              "videoId": "KND5py-z8yI",
+              "watchUrl": "https://www.youtube.com/watch?v=KND5py-z8yI",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/KND5py-z8yI",
+              "caption": "Professor James Reason explains how latent organisational conditions and active frontline slips align across defensive layers.",
               "part": "Part 1"
             },
             {
-              "title": "Video 2: Aircraft Hydroplaning & Contaminated Runway Operations",
-              "watchUrl": "https://www.youtube.com/watch?v=xT1N3nUo090",
-              "tag": "Flight Physics",
-              "videoId": "xT1N3nUo090",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/xT1N3nUo090",
-              "caption": "Focus: Pavement water depth, dynamic hydroplaning speed formulas, tire tread channeling, and braking friction coefficient degradation on wet runways.",
+              "title": "Video 2: What Is Hydroplaning in Aviation? Wet Runway Landings",
+              "channel": "Sciborg",
+              "duration": "7 mins",
+              "videoId": "O_sixyPWUbE",
+              "watchUrl": "https://www.youtube.com/watch?v=O_sixyPWUbE",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/O_sixyPWUbE",
+              "caption": "Clear breakdown of standing water depth, dynamic hydroplaning physics, braking friction loss, and runway excursion risk.",
               "part": "Part 2"
             },
             {
-              "title": "Video 3: Pushback Towbar Shear Pin Protection & Tug Operations",
-              "watchUrl": "https://www.youtube.com/watch?v=W5T9J31qYyM",
-              "tag": "Ramp Mechanics",
-              "videoId": "W5T9J31qYyM",
-              "embedUrl": "https://www.youtube-nocookie.com/embed/W5T9J31qYyM",
-              "caption": "Focus: Ramp engineering: how calibrated shear pins protect nose gear assemblies from high-torque twisting during pushback maneuvering in slick conditions.",
+              "title": "Video 3: Why Does an Aircraft Towbar Shear During Pushback?",
+              "channel": "Cockpit Effex",
+              "duration": "5 mins",
+              "videoId": "TCTgZq6ZQ44",
+              "watchUrl": "https://www.youtube.com/watch?v=TCTgZq6ZQ44",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/TCTgZq6ZQ44",
+              "caption": "Ramp engineering explanation of how calibrated towbar shear pins fracture under overload to protect the nose landing gear.",
               "part": "Part 3"
             }
           ],
@@ -6381,6 +6411,38 @@
               ],
               "correct": 1,
               "explanation": "The Language & Vocab Coach monitors peer speaking, tracks technical aviation terms, and conducts constructive feedback during the debriefing stage."
+            }
+          ],
+          "videos": [
+            {
+              "title": "Video 1: Why 10,000 Pounds of Rubber Are Stripped From Runways",
+              "channel": "Insider",
+              "duration": "6 mins",
+              "videoId": "k8eXZNWVMFc",
+              "watchUrl": "https://www.youtube.com/watch?v=k8eXZNWVMFc",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/k8eXZNWVMFc",
+              "caption": "Inside look at ultra-high-pressure (UHP) hydro-blasting and why rubber build-up degrades runway braking friction.",
+              "part": "Part 1"
+            },
+            {
+              "title": "Video 2: What Is Airport Runway Friction Testing?",
+              "channel": "Friction One",
+              "duration": "5 mins",
+              "videoId": "DZnRzFvlyCg",
+              "watchUrl": "https://www.youtube.com/watch?v=DZnRzFvlyCg",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/DZnRzFvlyCg",
+              "caption": "Technical guide to Continuous Friction Measuring Equipment (CFME) surveys and verifying runway friction restoration.",
+              "part": "Part 2"
+            },
+            {
+              "title": "Video 3: What Is a Safety Management System (SMS)?",
+              "channel": "AVISAV",
+              "duration": "6 mins",
+              "videoId": "OyxXF0jC3gM",
+              "watchUrl": "https://www.youtube.com/watch?v=OyxXF0jC3gM",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/OyxXF0jC3gM",
+              "caption": "Overview of aviation Safety Management Systems, compliance audits, root-cause remediation, and Corrective Action Plans (CAPs).",
+              "part": "Part 3"
             }
           ]
         }
@@ -8613,33 +8675,33 @@
             "quizSubtitle": "Target pace: ~45 seconds per scenario • Mix of Operational Dilemmas & Rule Spot-Checks",
             "videos": [
               {
-                "title": "Video 1: Obstacle Limitation Surfaces (OLS) 3D Animation",
-                "channel": "Aviation Safety & Aerodrome Engineering",
+                "title": "Video 1: Introduction to Obstacle Limitation Surfaces (OLS)",
+                "channel": "Aviation Projects",
                 "duration": "6 mins",
-                "videoId": "oeJcvKZG2w8",
-                "watchUrl": "https://www.youtube.com/watch?v=oeJcvKZG2w8",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/oeJcvKZG2w8",
-                "caption": "Visual 3D fly-through demonstrating how the approach, transitional, and horizontal surfaces protect runways from tall cranes and obstacles.",
+                "videoId": "TNvvNO6euu4",
+                "watchUrl": "https://www.youtube.com/watch?v=TNvvNO6euu4",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/TNvvNO6euu4",
+                "caption": "Visual breakdown of how Obstacle Limitation Surfaces (approach, transitional, and horizontal slopes) protect runways from cranes and tall structures.",
                 "part": "Part 1"
               },
               {
-                "title": "Video 2: How EASA Makes Aviation Regulations in Europe",
-                "channel": "EASA Official",
-                "duration": "5 mins",
-                "videoId": "XeUxBxDUGCk",
-                "watchUrl": "https://www.youtube.com/watch?v=XeUxBxDUGCk",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/XeUxBxDUGCk",
-                "caption": "An official guide explaining how Basic Regulations, Implementing Rules (IR), Acceptable Means of Compliance (AMC), and Guidance Material (GM) work together.",
+                "title": "Video 2: EASA Aviation Regulations Explained",
+                "channel": "Airline Basics",
+                "duration": "12 mins",
+                "videoId": "HomWJMlTnrQ",
+                "watchUrl": "https://www.youtube.com/watch?v=HomWJMlTnrQ",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/HomWJMlTnrQ",
+                "caption": "Clear walkthrough of how European EASA aviation regulations, Implementing Rules, AMC, and Guidance Material fit together.",
                 "part": "Part 2"
               },
               {
-                "title": "Video 3: Understanding NOTAMs for Flight Operations",
+                "title": "Video 3: What Are NOTAMs?",
                 "channel": "FlightInsight",
                 "duration": "7 mins",
-                "videoId": "H701DOaQvDM",
-                "watchUrl": "https://www.youtube.com/watch?v=H701DOaQvDM",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/H701DOaQvDM",
-                "caption": "A practical breakdown of how Notice to Airmen (NOTAM) alerts inform pilots about temporary airport hazards, broken lights, and construction cranes.",
+                "videoId": "OXOqDqV7XPM",
+                "watchUrl": "https://www.youtube.com/watch?v=OXOqDqV7XPM",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/OXOqDqV7XPM",
+                "caption": "Practical explanation of how Notices to Airmen (NOTAMs) alert pilots and dispatchers to temporary runway works, cranes, and hazards.",
                 "part": "Part 3"
               }
             ],
@@ -9764,22 +9826,34 @@
             ],
             "videos": [
               {
-                "title": "EASA Ground Safety & Ramp Collision Precursor Analysis",
+                "title": "Video 1: Airport Ramp Operations & Safety Zones",
+                "channel": "The Airport School",
+                "duration": "6 mins",
+                "videoId": "A9IvVzduE-I",
+                "watchUrl": "https://www.youtube.com/watch?v=A9IvVzduE-I",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/A9IvVzduE-I",
+                "caption": "Visual overview of airport apron zones, ground support equipment movement areas, and ramp safety boundaries.",
+                "part": "Part 1"
+              },
+              {
+                "title": "Video 2: What Happens to an Aircraft During Its Turnaround?",
+                "channel": "Simple Flying",
                 "duration": "8 mins",
-                "summary": "Technical briefing analyzing European Central Repository (ECR) safety data, exploring root causes of apron vehicle collisions and near-misses.",
-                "url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
+                "videoId": "EiKeGmkX6fY",
+                "watchUrl": "https://www.youtube.com/watch?v=EiKeGmkX6fY",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/EiKeGmkX6fY",
+                "caption": "Step-by-step look at commercial aircraft turnaround operations, GSE staging clearances, and time pressures on the apron.",
+                "part": "Part 2"
               },
               {
-                "title": "Apron Vehicle Operations & Stand Clearance Demarcation",
-                "duration": "10 mins",
-                "summary": "Operational visual walkthrough illustrating Equipment Clearance Areas (ECA), Equipment Staging Areas (ESA), and tractor-trailer blind-spot geometry.",
-                "url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
-              },
-              {
-                "title": "Just Culture in Ground Handling & Non-Punitive Reporting",
-                "duration": "7 mins",
-                "summary": "Industry safety seminar detailing how transparent, non-punitive incident reporting prevents undetected aircraft structural damage.",
-                "url": "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
+                "title": "Video 3: What Is a Just Culture?",
+                "channel": "CAA International",
+                "duration": "5 mins",
+                "videoId": "ugl9FaBOlKA",
+                "watchUrl": "https://www.youtube.com/watch?v=ugl9FaBOlKA",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/ugl9FaBOlKA",
+                "caption": "Official UK Civil Aviation Authority briefing on how non-punitive Just Culture reporting prevents hidden structural damage and ramp incidents.",
+                "part": "Part 3"
               }
             ],
             "articles": [
@@ -10879,33 +10953,33 @@
             ],
             "videos": [
               {
-                "title": "Video 1: Runway End Safety Areas (RESA) & Overrun Accidents",
-                "channel": "ICAO Safety / NLR Research",
-                "duration": "7 mins",
-                "videoId": "7KkBE0HgNJQ",
-                "watchUrl": "https://www.youtube.com/watch?v=7KkBE0HgNJQ",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/7KkBE0HgNJQ",
-                "caption": "Explains why 90m and 240m safety buffers are required beyond runway ends, how overruns occur in wet weather, and how engineered arresting beds work.",
+                "title": "Video 1: Understanding Displaced Thresholds: Runway Safety Explained",
+                "channel": "Aeroscope Aviation",
+                "duration": "6 mins",
+                "videoId": "nHTSrBWieq0",
+                "watchUrl": "https://www.youtube.com/watch?v=nHTSrBWieq0",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/nHTSrBWieq0",
+                "caption": "Clear visual guide to temporary and permanent displaced thresholds, Landing Distance Available (LDA), and Take-Off Run Available (TORA).",
                 "part": "Part 1"
               },
               {
-                "title": "Video 2: Displaced Thresholds & Declared Distances Explained",
-                "channel": "Boldmethod Pilot Training",
-                "duration": "6 mins",
-                "videoId": "udS812jbAiE",
-                "watchUrl": "https://www.youtube.com/watch?v=udS812jbAiE",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/udS812jbAiE",
-                "caption": "Flight pilot perspective on how landing distances (LDA) change when thresholds are moved forward for runway construction or obstacle clearance.",
+                "title": "Video 2: Runway End Safety Area (RESA) — ICAO Annex 14",
+                "channel": "The World of ATC",
+                "duration": "5 mins",
+                "videoId": "kPBi2a262eo",
+                "watchUrl": "https://www.youtube.com/watch?v=kPBi2a262eo",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/kPBi2a262eo",
+                "caption": "Technical explanation of Runway End Safety Area (RESA) dimensions, overrun protection, and compensatory safety margins.",
                 "part": "Part 2"
               },
               {
-                "title": "Video 3: How Major Airports Resurface Runways Without Closing",
-                "channel": "Megaprojects / Airport Engineering",
-                "duration": "8 mins",
-                "videoId": "EiKeGmkX6fY",
-                "watchUrl": "https://www.youtube.com/watch?v=EiKeGmkX6fY",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/EiKeGmkX6fY",
-                "caption": "Engineering documentary showing how major airports conduct night runway culvert repairs and resurfacing while maintaining commercial operations by day.",
+                "title": "Video 3: Airfield Runway Lighting & Night Maintenance",
+                "channel": "Airfield Electric",
+                "duration": "4 mins",
+                "videoId": "LPZ63tRi4wQ",
+                "watchUrl": "https://www.youtube.com/watch?v=LPZ63tRi4wQ",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/LPZ63tRi4wQ",
+                "caption": "On-site look at runway pavement lighting maintenance and how airports carry out essential works while keeping runways operational.",
                 "part": "Part 3"
               }
             ],
@@ -11820,19 +11894,34 @@
             ],
             "videos": [
               {
-                "title": "Video 1: EASA Aerodrome Oversight & Airside Audit Walkarounds",
-                "duration": "8:45",
-                "summary": "Follow European civil aviation inspectors during a live airside compliance audit evaluating apron stands, fuel hydrant safety, and non-conformance logging."
+                "title": "Video 1: Who Checks a Runway Before an Aircraft Lands?",
+                "channel": "The Aviation Insights",
+                "duration": "7 mins",
+                "videoId": "lLUqXvcs7Gg",
+                "watchUrl": "https://www.youtube.com/watch?v=lLUqXvcs7Gg",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/lLUqXvcs7Gg",
+                "caption": "Walkthrough of daily airside safety inspections, surface condition checks, and Foreign Object Debris (FOD) walkdowns.",
+                "part": "Part 1"
               },
               {
-                "title": "Video 2: Ramp Fuel Servicing Emergencies & Spill Containment",
-                "duration": "6:20",
-                "summary": "Technical briefing on deadman control valves, high-pressure hydrant pits, pneumatic drain plugs, and immediate absorbent boom deployment."
+                "title": "Video 2: Airport & Runway Guard Lighting Explained",
+                "channel": "ATC FOR YOU",
+                "duration": "8 mins",
+                "videoId": "-xM-Y245kUo",
+                "watchUrl": "https://www.youtube.com/watch?v=-xM-Y245kUo",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/-xM-Y245kUo",
+                "caption": "Visual guide to airfield ground lighting, runway guard lights (wig-wags), holding points, and incursion prevention.",
+                "part": "Part 2"
               },
               {
-                "title": "Video 3: Runway Incursion Prevention & Guard Light Maintenance",
-                "duration": "7:15",
-                "summary": "Aviation safety documentary examining how visual airfield ground aids and unobstructed sightlines prevent inadvertent runway incursions."
+                "title": "Video 3: Fuel Spill During Aircraft Refueling — Ramp Safety in Action",
+                "channel": "Aviation Gallery",
+                "duration": "5 mins",
+                "videoId": "iJ42seO0ZMY",
+                "watchUrl": "https://www.youtube.com/watch?v=iJ42seO0ZMY",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/iJ42seO0ZMY",
+                "caption": "Real-world ramp fuel servicing emergency highlighting hydrant safety, spill containment, and immediate stand response.",
+                "part": "Part 3"
               }
             ],
             "articles": [
@@ -12730,30 +12819,33 @@
           "materials": {
             "videos": [
               {
-                "title": "Video 1: The Swiss Cheese Model of Accident Causation",
-                "watchUrl": "https://www.youtube.com/watch?v=F0RFvB4tI8c",
-                "tag": "Safety Theory",
-                "videoId": "F0RFvB4tI8c",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/F0RFvB4tI8c",
-                "caption": "Focus: James Reason's foundational systemic safety model: how organizational weaknesses, unsafe working conditions, and active frontline errors align to cause accidents.",
+                "title": "Video 1: James Reason Explains the Swiss Cheese Model",
+                "channel": "Cengiz Turkoglu",
+                "duration": "6 mins",
+                "videoId": "KND5py-z8yI",
+                "watchUrl": "https://www.youtube.com/watch?v=KND5py-z8yI",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/KND5py-z8yI",
+                "caption": "Professor James Reason explains how latent organisational conditions and active frontline slips align across defensive layers.",
                 "part": "Part 1"
               },
               {
-                "title": "Video 2: Aircraft Hydroplaning & Contaminated Runway Operations",
-                "watchUrl": "https://www.youtube.com/watch?v=xT1N3nUo090",
-                "tag": "Flight Physics",
-                "videoId": "xT1N3nUo090",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/xT1N3nUo090",
-                "caption": "Focus: Pavement water depth, dynamic hydroplaning speed formulas, tire tread channeling, and braking friction coefficient degradation on wet runways.",
+                "title": "Video 2: What Is Hydroplaning in Aviation? Wet Runway Landings",
+                "channel": "Sciborg",
+                "duration": "7 mins",
+                "videoId": "O_sixyPWUbE",
+                "watchUrl": "https://www.youtube.com/watch?v=O_sixyPWUbE",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/O_sixyPWUbE",
+                "caption": "Clear breakdown of standing water depth, dynamic hydroplaning physics, braking friction loss, and runway excursion risk.",
                 "part": "Part 2"
               },
               {
-                "title": "Video 3: Pushback Towbar Shear Pin Protection & Tug Operations",
-                "watchUrl": "https://www.youtube.com/watch?v=W5T9J31qYyM",
-                "tag": "Ramp Mechanics",
-                "videoId": "W5T9J31qYyM",
-                "embedUrl": "https://www.youtube-nocookie.com/embed/W5T9J31qYyM",
-                "caption": "Focus: Ramp engineering: how calibrated shear pins protect nose gear assemblies from high-torque twisting during pushback maneuvering in slick conditions.",
+                "title": "Video 3: Why Does an Aircraft Towbar Shear During Pushback?",
+                "channel": "Cockpit Effex",
+                "duration": "5 mins",
+                "videoId": "TCTgZq6ZQ44",
+                "watchUrl": "https://www.youtube.com/watch?v=TCTgZq6ZQ44",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/TCTgZq6ZQ44",
+                "caption": "Ramp engineering explanation of how calibrated towbar shear pins fracture under overload to protect the nose landing gear.",
                 "part": "Part 3"
               }
             ],
@@ -13756,6 +13848,38 @@
                 ],
                 "correct": 1,
                 "explanation": "The Language & Vocab Coach monitors peer speaking, tracks technical aviation terms, and conducts constructive feedback during the debriefing stage."
+              }
+            ],
+            "videos": [
+              {
+                "title": "Video 1: Why 10,000 Pounds of Rubber Are Stripped From Runways",
+                "channel": "Insider",
+                "duration": "6 mins",
+                "videoId": "k8eXZNWVMFc",
+                "watchUrl": "https://www.youtube.com/watch?v=k8eXZNWVMFc",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/k8eXZNWVMFc",
+                "caption": "Inside look at ultra-high-pressure (UHP) hydro-blasting and why rubber build-up degrades runway braking friction.",
+                "part": "Part 1"
+              },
+              {
+                "title": "Video 2: What Is Airport Runway Friction Testing?",
+                "channel": "Friction One",
+                "duration": "5 mins",
+                "videoId": "DZnRzFvlyCg",
+                "watchUrl": "https://www.youtube.com/watch?v=DZnRzFvlyCg",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/DZnRzFvlyCg",
+                "caption": "Technical guide to Continuous Friction Measuring Equipment (CFME) surveys and verifying runway friction restoration.",
+                "part": "Part 2"
+              },
+              {
+                "title": "Video 3: What Is a Safety Management System (SMS)?",
+                "channel": "AVISAV",
+                "duration": "6 mins",
+                "videoId": "OyxXF0jC3gM",
+                "watchUrl": "https://www.youtube.com/watch?v=OyxXF0jC3gM",
+                "embedUrl": "https://www.youtube-nocookie.com/embed/OyxXF0jC3gM",
+                "caption": "Overview of aviation Safety Management Systems, compliance audits, root-cause remediation, and Corrective Action Plans (CAPs).",
+                "part": "Part 3"
               }
             ]
           }
