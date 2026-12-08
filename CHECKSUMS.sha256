@@ -2,16 +2,23 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-04T10:40:21.439Z
+# Generated: 2026-12-08T14:59:15.150Z
 # ============================================================================
 
-2c49c86b486132e254664baf8bf6a1944e0647d70027adb0fc387aa18026f3cf  imsmanifest.xml
+d2aed452e34cc5b8eb61b13828d99e6176b362cd50dc008f741563dc2455c49c  imsmanifest.xml
 213a8b854ed5afdf4242468f5d58241ab231c22711ef9f286aac8c93281e48e6  COPYRIGHT.md
-935546b1b71fbcf41fbaa3b870250c64e3e5cf70b75c561b93ddf3087021439e  index.html
-0c184f89a98becbb7e2e84aa59efd4e0fb92e93d155d3c3fdf2d27bbaa9baf19  admin.html
-0b62fff39205a614f4a54aac4b606f22da76d01d0cf8a9bf6f53a9c3c688d54f  presentation.html
-6f780dcc398f317df5e5aa5befbfc2293cb70eeb9de03f6aa53444bf754afb66  portfolio.html
-27f1ccee85ee8b31c767e8f98cbfaaa5caccafd7f57cd32dfdea2741f7ffb519  output.css
+7100148e5c64bbac7dc48e41a1eb6b7948bc487f2d890a3f238f2b44d5be5d2c  index.html
+12a9f38ad22570bb18ce3883709f229d88085a7a7bb58785b1111a7e99a98e37  admin.html
+aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.html
+35344ddf205b1c25dc00fdcc5042b1b128efe50e8136da35e251aed2236ba5e5  portfolio.html
+bef0dfc234a7908cd9d0db614e85348c6fcf15b3bb54268112ea61af71171e66  output.css
+08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7  fonts/ibm-plex-mono-latin-400-normal.woff2
+01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22  fonts/ibm-plex-mono-latin-500-normal.woff2
+0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83  fonts/ibm-plex-mono-latin-600-normal.woff2
+3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e  fonts/ibm-plex-sans-latin-400-normal.woff2
+0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203  fonts/ibm-plex-sans-latin-500-normal.woff2
+8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f  fonts/ibm-plex-sans-latin-600-normal.woff2
+42e7b0c143c19df9d99fd896e76b48f846edf0902d200bc29796b34d12c33aa7  fonts/ibm-plex-sans-latin-700-normal.woff2
 802c6576b93234f0919ba1cd6a75df844053f773f1a2e71b277ac463305b6f37  data/course-data.js
 bfac1fbaa7fb337e34eed50c87e7a9a449c5be80112aeed6c2ae0254e0724881  images/aas_m1card1.jpg
 f52e89458efa94b0699a10d97147f8a9b99d46395b563ef0f9210a5f2de99fd3  images/aas_m1card2.jpg
@@ -33,9 +40,11 @@ f2287bb65f200efd4effdaf67b07c5d910badb842d766c278a165b041285fdc3  images/charts/
 8bac59dfd79178dda6433c4d75d4a77463f2d2368a19e091f169ce6775778ad3  images/ddrs_aas_mod2.jpg
 4009992ccb1ade6981044b509931fd153c418d3c2a9825fb65207a94b545918c  images/ddrs_aas_mod3.jpg
 53052cf828d43ecdc2d87dae624d7cf8f068cac83c7f60d38be82f803e290cf9  images/enac_logo_white.png
+5d79967df86da2a1590f716612e30f494049b40adfb9b43019b375b644bef0d0  images/enac_rf_logo.png
 9aeef869b02d3b9e5a57c9ad0fec384c4749110a075b69b434a72b132c66f277  images/fe_aas_mod1.jpg
 5fd3f0c9363dbad60d3b3ca10e01e29022c2c9b76d0764ecea7846199dabcc48  images/fe_aas_mod2.jpg
 397b1b7733621795c3d8b6a347021495fa9dffa965c8fd21d00326a44ea86ab8  images/fe_progress_check.jpg
+97d91a319302db1cabc8ca70842b47f5eabb4e04a4e379ca2c411f49b0b39c33  images/noticeboard_banner.jpg
 24622e60e6cdac9f76ca364d26d443ae71e6e0e8c5fb2f238f21ab2814675e2f  images/s3_m1_session1_easa.jpg
 9ecedb2308c2a37d1429bb6f781d01ec37ccdeba309019c5123e92b77f17232b  images/s3_m1_session2_audit.jpg
 131553e90488749b01e4bc57e38377981aada2298e5ae8d26ce77b6fc6bb2fd6  images/s3_m1_session3_derogation.jpg

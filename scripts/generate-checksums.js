@@ -39,11 +39,13 @@ function generateChecksums() {
     'presentation.html',
     'portfolio.html',
     'immersion.html',
-    'output.css',
-    'fonts'
+    'output.css'
   ];
 
-  // Add data/, images/, and docs/
+  // Add fonts/, data/, images/, and docs/
+  if (fs.existsSync(path.join(rootDir, 'fonts'))) {
+    scanFiles(path.join(rootDir, 'fonts'), 'fonts').forEach(f => targetFiles.push(f));
+  }
   if (fs.existsSync(path.join(rootDir, 'data'))) {
     scanFiles(path.join(rootDir, 'data'), 'data').forEach(f => targetFiles.push(f));
   }

@@ -2693,7 +2693,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       } catch (e) {}
 
       // Hero banner image, badge, and subtitle
-      const heroImage = "images/s3_m1_session4_aerodrome.jpg";
+      const heroImage = "images/noticeboard_banner.jpg";
       const heroBadge = "TECHNICAL ENGLISH (LV125E) • SEMESTER 3 NOTICEBOARD";
       const heroSubtitle = "Welcome to Semester 3 Technical English! Here is your home bulletin for weekly lessons, EASA regulations, MTF ICAO Level 4 exam preparation, study resources, and course announcements.";
 
