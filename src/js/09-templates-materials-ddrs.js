@@ -1502,7 +1502,7 @@
 
             <!-- Optional Warning Banner -->
             ${slide.warning ? `
-              <div class="p-3.5 bg-amber-50 text-amber-800/70 border border-amber-600/70 text-amber-200 rounded-none text-xs sm:text-sm font-semibold flex items-center gap-2">
+              <div class="p-3.5 bg-amber-50 text-amber-800 border border-amber-300 rounded-none text-xs sm:text-sm font-semibold flex items-center gap-2">
                 
                 <span>${slide.warning}</span>
               </div>
@@ -1671,7 +1671,7 @@
             <div class="p-3 bg-sky-50 border border-sky-200 border-l-2 border-l-[#009FE3] text-slate-800 rounded-none text-xs font-medium flex items-start gap-2.5">
               
               <div class="leading-relaxed">
-                <strong class="font-bold text-sky-300 uppercase tracking-wider mr-1">Key Operational Takeaway:</strong>
+                <strong class="font-bold text-sky-700 uppercase tracking-wider mr-1">Key Operational Takeaway:</strong>
                 <span>${slide.takeaway}</span>
               </div>
             </div>

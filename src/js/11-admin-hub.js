@@ -2003,7 +2003,7 @@
                   <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-none text-[10px] font-mono font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
                     Comprehensive Course Book
                   </span>
-                  <span class="text-[11px] font-mono text-slate-600/80">
+                  <span class="text-[11px] font-mono text-slate-300">
                     79 Pages • 8.3 MB PDF
                   </span>
                 </div>
@@ -2012,7 +2012,7 @@
                   <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">
                     GSEA Semester 3 Module 1: Complete Student Book
                   </h2>
-                  <p class="text-xs sm:text-sm text-slate-600/90 font-medium mt-0.5">
+                  <p class="text-xs sm:text-sm text-slate-300 font-medium mt-0.5">
                     EASA Docs, Safety Investigations &amp; Aerodrome Audits (Sessions 1–7)
                   </p>
                 </div>

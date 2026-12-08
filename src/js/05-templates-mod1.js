@@ -945,12 +945,12 @@ function renderLessonContentTabSession2(sessionData, theme) {
 
             <!-- SIB Viewer -->
             <div class="rounded-none border border-amber-300 bg-white text-slate-900 overflow-hidden">
-              <div class="bg-amber-50 text-amber-800 px-4 py-2.5 border-b border-amber-800/80 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-2 font-mono font-bold text-amber-200">
-                  <svg width="15" height="15" class="text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+              <div class="bg-amber-50 text-amber-800 px-4 py-2.5 border-b border-amber-200 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-2 font-mono font-bold text-amber-800">
+                  <svg width="15" height="15" class="text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
                   <span>${doc.docRef || 'EASA SIB No. 2023-08'}</span>
                 </div>
-                <span class="bg-amber-50 text-amber-800 text-amber-100 text-[10px] font-bold px-2 py-0.5 rounded-none">AUTHENTIC EASA EXTRACT</span>
+                <span class="bg-white text-amber-800 border border-amber-300 text-[10px] font-bold px-2 py-0.5 rounded-none">AUTHENTIC EASA EXTRACT</span>
               </div>
               <div class="p-4 font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-800 bg-slate-50 max-h-96 overflow-y-auto select-text">${doc.docText || ''}</div>
             </div>
@@ -1500,7 +1500,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <!-- Exemption File Viewer -->
             <div class="rounded-none border border-sky-200 bg-white text-slate-900 overflow-hidden">
               <div class="bg-slate-100 px-4 py-2.5 border-b border-slate-200 flex items-center justify-between text-xs text-slate-900">
-                <div class="flex items-center gap-2 font-mono font-bold text-sky-200">
+                <div class="flex items-center gap-2 font-mono font-bold text-sky-800">
                   <svg width="15" height="15" class="text-sky-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                   <span>${doc.docRef || 'EASA/ADR-EXEMP/2024-009'}</span>
                 </div>
@@ -2098,8 +2098,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <!-- Template Structure -->
             <div class="p-3.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-none space-y-2">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Executive Spoken Template</span>
-              <div class="space-y-1.5 text-xs text-slate-200 font-medium">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700">Executive Spoken Template</span>
+              <div class="space-y-1.5 text-xs text-slate-800 font-medium">
                 ${(safety.template || []).map(tpl => `
                   <div class="p-2 bg-white rounded-none border border-slate-200">
                     ${tpl}
@@ -2600,11 +2600,11 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 <span>&darr;</span>
               </button>
               <div id="model-s5-script" class="hidden mt-3 p-4 bg-slate-50 text-slate-800 rounded-none space-y-2 border border-slate-200 text-xs sm:text-[12.5px] leading-relaxed">
-                <div class="flex items-center justify-between text-sky-400 border-b border-slate-800 pb-2">
+                <div class="flex items-center justify-between text-sky-700 border-b border-slate-200 pb-2">
                   <span class="font-bold uppercase tracking-wider text-[10px]">Model Spoken Briefing (Audio Transcript)</span>
                   <button type="button" onclick="if(window.speakText) window.speakText(document.getElementById('s5-model-text').innerText)" class="px-2.5 py-1 bg-sky-600 hover:bg-sky-500 text-white rounded-none text-[10px] font-bold cursor-pointer">Read Aloud</button>
                 </div>
-                <div id="s5-model-text" class="text-slate-200 whitespace-pre-line pt-1">
+                <div id="s5-model-text" class="text-slate-800 whitespace-pre-line pt-1">
                   ${debrief.modelDebriefScript || ''}
                 </div>
               </div>
@@ -2693,11 +2693,11 @@ function renderLessonContentTabSession3(sessionData, theme) {
           <!-- Rules to Reality Wrap-Up -->
           <div class="p-4 rounded-none bg-slate-50 border border-slate-200 text-slate-900 space-y-2">
             <div class="flex items-center justify-between">
-              <span class="text-[10px] font-bold text-amber-400 uppercase tracking-wider">60-Second Pair Wrap-Up</span>
-              <span class="text-[10px] font-bold text-slate-400">Rules to Reality</span>
+              <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider">60-Second Pair Wrap-Up</span>
+              <span class="text-[10px] font-bold text-slate-500">Rules to Reality</span>
             </div>
-            <h5 class="text-xs sm:text-sm font-bold text-white">${rulesToReality.title || "Rules to Reality: The 60-Second Investigator's Verdict"}</h5>
-            <p class="text-xs text-slate-300 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why did AF182 end up on the grass?' You must use at least 2 cause-and-effect connectors and mention one latent failure."}</p>
+            <h5 class="text-xs sm:text-sm font-bold text-slate-900">${rulesToReality.title || "Rules to Reality: The 60-Second Investigator's Verdict"}</h5>
+            <p class="text-xs text-slate-700 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why did AF182 end up on the grass?' You must use at least 2 cause-and-effect connectors and mention one latent failure."}</p>
           </div>
         </div>
       `;
@@ -3306,11 +3306,11 @@ function renderLessonContentTabSession3(sessionData, theme) {
           <!-- Rules to Reality Wrap-Up -->
           <div class="p-4 rounded-none bg-slate-50 border border-slate-200 text-slate-900 space-y-2">
             <div class="flex items-center justify-between">
-              <span class="text-[10px] font-bold text-amber-400 uppercase tracking-wider">60-Second Compliance Pitch</span>
-              <span class="text-[10px] font-bold text-slate-400">Rules to Reality</span>
+              <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider">60-Second Compliance Pitch</span>
+              <span class="text-[10px] font-bold text-slate-500">Rules to Reality</span>
             </div>
-            <h5 class="text-xs sm:text-sm font-bold text-white">${rulesToReality.title || "Rules to Reality: The 60-Second Compliance Pitch"}</h5>
-            <p class="text-xs text-slate-300 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why can\'t an aerodrome operator simply promise to fix a finding next year?' You must use at least 2 commitment phrases and distinguish a Level 1 hazard from a Level 2 non-compliance."}</p>
+            <h5 class="text-xs sm:text-sm font-bold text-slate-900">${rulesToReality.title || "Rules to Reality: The 60-Second Compliance Pitch"}</h5>
+            <p class="text-xs text-slate-700 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why can\'t an aerodrome operator simply promise to fix a finding next year?' You must use at least 2 commitment phrases and distinguish a Level 1 hazard from a Level 2 non-compliance."}</p>
           </div>
         </div>
       `;
