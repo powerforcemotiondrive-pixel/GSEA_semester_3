@@ -1891,9 +1891,9 @@
           num: "04",
           title: "Session 4 - Ground Inspection & Audit Findings",
           topic: "On-site airfield inspections, non-conformance classification (Level 1 vs Level 2), and audit report writing.",
-          file: "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
-          pages: "12 pages",
-          size: "1.1 MB"
+          file: "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
+          pages: "10 pages",
+          size: "292 KB"
         },
         {
           session: 5,

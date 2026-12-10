@@ -2,12 +2,12 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-04T10:40:21.439Z
+# Generated: 2026-12-10T07:55:30.077Z
 # ============================================================================
 
-2c49c86b486132e254664baf8bf6a1944e0647d70027adb0fc387aa18026f3cf  imsmanifest.xml
+8ab56bdc4798b3d0a5bca01f4c7cc0fe7d964c9876a3d4e540efbb3e425bcbbe  imsmanifest.xml
 213a8b854ed5afdf4242468f5d58241ab231c22711ef9f286aac8c93281e48e6  COPYRIGHT.md
-935546b1b71fbcf41fbaa3b870250c64e3e5cf70b75c561b93ddf3087021439e  index.html
+e071cd50ffc927ddfe47c1087074b0dc10a9596f3e3872eaa66705af05c92d68  index.html
 0c184f89a98becbb7e2e84aa59efd4e0fb92e93d155d3c3fdf2d27bbaa9baf19  admin.html
 0b62fff39205a614f4a54aac4b606f22da76d01d0cf8a9bf6f53a9c3c688d54f  presentation.html
 6f780dcc398f317df5e5aa5befbfc2293cb70eeb9de03f6aa53444bf754afb66  portfolio.html
@@ -66,6 +66,7 @@ f6b448fff97e4c907b5db0309fbe9334dee857111b55d0f564868be78195369a  docs/GSEA_S3_M
 ca57156d453c9e18c029ac201197362ff0d140e582d11f784ac9d8e38dde1ac5  docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf
 b355f279c6e06605a3407dc88480389c5bb5a7c89236cffa1df5b8db619fab80  docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf
 807384327ba1d45495c14fcd12c1d0ab03c756e98b4597edf4637e7f6a610b3a  docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf
+52c218bfcfb173f0811b64da769126dbe93013c0e3340822230665e12afa5aaf  docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf
 f679d830965c5eb755dc86254af1acd40d0b07b78f7c89ad033c30fec4eb8a5a  docs/GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf
 760d39619a57ea29b3f1a3fa4d7086d1cd870f55cd2b6cd63fed4e098094155c  docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf
 e829d2223e784602826654d4443c2891f942cfdf3cec2334fc6126bc4ea2d7ec  docs/GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf

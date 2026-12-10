@@ -50,7 +50,7 @@ async function run() {
     path.join(docsDir, 'GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S3_Lesson_Worksheet.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S4_Lesson_Worksheet.pdf'),
+    path.join(docsDir, 'GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S5_Lesson_Worksheet.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf'),
