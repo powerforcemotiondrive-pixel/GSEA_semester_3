@@ -1778,7 +1778,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Translating Airfield Non-Conformities into Spoken Technical Debriefs'}</p>
               </div>
               <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S4_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
+                <a href="${docUrl('GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
                 <button type="button" onclick="openSessionOverviewModal(1, 4)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
                 <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
               </div>
@@ -1863,7 +1863,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 <h4 class="text-sm sm:text-base font-bold text-slate-900">${doc.title || 'Activity 1: EASA Field Audit Dossier & Inspection Exhibits'}</h4>
                 <p class="text-xs text-slate-500">${doc.badge || 'Official Oversight Record • EASA/ADR-INSP/2024-012'}</p>
               </div>
-              <a href="${docUrl('GSEA_S3_M1_S4_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white bg-[#009FE3] hover:bg-[#0284c7] transition-all cursor-pointer shrink-0">
+              <a href="${docUrl('GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white bg-[#009FE3] hover:bg-[#0284c7] transition-all cursor-pointer shrink-0">
                 <span>View Full Inspection PDF &rarr;</span>
               </a>
             </div>

@@ -3948,8 +3948,8 @@
             "document": {
               "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
               "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
-              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
+              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             },
             "requirements": [
@@ -3973,8 +3973,8 @@
           "document": {
             "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
             "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-            "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
-            "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+            "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
+            "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
             "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
           }
         },
@@ -11385,8 +11385,8 @@
               "document": {
                 "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
                 "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-                "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
-                "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+                "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
+                "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
                 "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
               },
               "requirements": [
@@ -11410,8 +11410,8 @@
             "document": {
               "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
               "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
-              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
+              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
               "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
             }
           },

@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Session 4: Understanding EASA Documents &amp; Aviation Case Studies — GSEA Semester 3</title>
+  <style>
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 14mm 16mm 18mm 16mm;
+      @bottom-left {
+        content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E)";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+      @bottom-center {
+        content: "Session 4 — EASA Documents & Aviation Case Studies";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+      @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        font-weight: 600;
+        color: #475569;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      border-radius: 0;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.44;
+      color: #0f172a;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #009FE3;
+    }
+    .header-left { flex: 1; min-width: 0; }
+    .kicker {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #009FE3;
+      margin-bottom: 3px;
+    }
+    h1 {
+      margin: 0 0 3px;
+      font-size: 16.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .subtitle { margin: 0; font-size: 9.2pt; color: #475569; }
+    .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
+
+    .orientation-note {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #009FE3;
+      padding: 8px 11px;
+      margin-bottom: 11px;
+      font-size: 8.6pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .scenario-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid #009FE3;
+      padding: 9px 12px;
+      margin-bottom: 12px;
+      break-inside: avoid;
+    }
+    .scenario-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0284c7;
+      margin-bottom: 3px;
+    }
+
+    h2 {
+      margin: 15px 0 7px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #cbd5e1;
+      font-size: 11.2pt;
+      font-weight: 700;
+      color: #0284c7;
+      letter-spacing: -0.01em;
+      break-after: avoid;
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+    }
+    .part-num {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #009FE3;
+    }
+    h3 {
+      margin: 9px 0 5px;
+      font-size: 9.3pt;
+      font-weight: 700;
+      color: #0f172a;
+      break-after: avoid;
+    }
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
+    }
+
+    .box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .box-tint {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .answer-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.5pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .answer-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.3pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 4px;
+    }
+    .extract-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #009FE3;
+      padding: 8px 11px;
+      margin-bottom: 8px;
+      font-size: 8.6pt;
+      line-height: 1.45;
+      color: #1e293b;
+      break-inside: avoid;
+    }
+    .extract-title {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #0284c7;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+      font-size: 8.2pt;
+      break-inside: avoid;
+    }
+    table.flow-table {
+      break-inside: auto;
+    }
+    table.flow-table tr {
+      break-inside: avoid;
+    }
+    thead { display: table-header-group; }
+    th {
+      background: #f0f9ff;
+      color: #0f172a;
+      font-weight: 600;
+      text-align: left;
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+    }
+    td {
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+      color: #334155;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+
+    .write-line {
+      border-bottom: 1px solid #cbd5e1;
+      height: 18px;
+      margin-bottom: 4px;
+    }
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 8.5pt;
+      margin-bottom: 5px;
+    }
+    .check-box {
+      width: 11px;
+      height: 11px;
+      border: 1.5px solid #0284c7;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+    .callout-green {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 8px 11px;
+      margin: 6px 0 10px;
+      font-size: 8.4pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .page-break { break-before: page; }
+  </style>
+</head>
+<body>
+
+  <!-- Page 1 Header -->
+  <header class="doc-header">
+    <div class="header-left">
+      <div class="kicker">GSEA Semester 3 &bull; Technical English (AT LV125E) &bull; Module 1, Session 4</div>
+      <h1>Understanding EASA Documents &amp; Aviation Case Studies</h1>
+      <p class="subtitle">Instructional Guide, Regulatory Reading, Modal Precision &amp; Student Exercises</p>
+    </div>
+    <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
+  </header>
+
+  <!-- 1. LESSON OVERVIEW & OBJECTIVES -->
+  <h2><span class="part-num">SECTION 1</span> Lesson Overview &amp; Objectives</h2>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Course Structure &bull; 2 Hours Total</div>
+    <p style="margin-bottom: 3px;"><strong>Course:</strong> ENAC GSEA Semester 3 Technical English (AT LV125E) &mdash; Module 1, Session 4</p>
+    <p style="margin-bottom: 0;"><strong>Schedule:</strong> <strong>Hour 1:</strong> EASA Documents, Numbering Codes, Modal Verbs &amp; Airside Audit &bull; <strong>Hour 2:</strong> Aviation Case Study Workshop</p>
+  </div>
+
+  <div class="box-tint">
+    <h3 style="margin-top: 0; color: #0284c7;">Learning Objectives</h3>
+    <p style="font-size: 8.5pt; margin-bottom: 4px;">By the end of this session, students will be able to:</p>
+    <ul style="font-size: 8.4pt; margin-bottom: 0;">
+      <li>Understand what EASA regulatory documents are and how they are organized into binding rules, certification specifications, and guidance material.</li>
+      <li>Decode EASA document references, rule numbers, certification specifications, and oversight codes.</li>
+      <li>Recognize and use modal verbs (obligation, permission, advice, and past modal deductions) correctly in operational aviation contexts.</li>
+      <li>Classify airside inspection findings into Level 1 (immediate hazard) and Level 2 (30-day Corrective Action Plan) and deliver a concise 3-bullet spoken audit notice.</li>
+      <li>Analyze real-world aviation incidents involving fuel management, weight and balance, and takeoff performance in teams, presenting Key Facts, Root Causes, and Safety Fixes.</li>
+    </ul>
+  </div>
+
+  <!-- 2. HOUR 1 -->
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; Understanding EASA Documents, Codes &amp; Modal Verbs</h2>
+
+  <h3>Section 1A: How to Read EASA Documents (Plain-English Guide)</h3>
+  <p style="font-size: 8.6pt;">The European Union Aviation Safety Agency (EASA) publishes aviation safety standards across three main layers:</p>
+  <ul style="font-size: 8.5pt;">
+    <li><strong>Hard Law (Binding Rules):</strong> Regulations issued by the European Union that all member states, aerodrome operators, and airlines must obey by law. For airports, the primary regulation is Regulation (EU) No 139/2014. It contains annexes divided into Parts, such as Part-AR (Authority Requirements for oversight bodies) and Part-ADR.OPS (Aerodrome Operations for airport operators). Individual articles within these parts are identified as &ldquo;Points&rdquo; (e.g., Point ADR.OPS.B.010).</li>
+    <li><strong>Certification Specifications (CS):</strong> Detailed technical standards defining how physical assets such as runways, taxiways, lighting systems, and aircraft must be engineered and built (e.g., CS-ADR-DSN for aerodrome design).</li>
+    <li><strong>Soft Law (AMC &amp; GM):</strong> Acceptable Means of Compliance (AMC) demonstrate an established, pre-approved method to satisfy a legal rule. Guidance Material (GM) provides explanatory text, illustrations, and contextual examples to assist personnel with day-to-day implementation.</li>
+  </ul>
+
+  <div class="orientation-note">
+    <strong>Method for Scanning EASA Rules:</strong>
+    <ol style="margin: 3px 0 0; padding-left: 17px; font-size: 8.4pt;">
+      <li><strong>Check the title and code:</strong> Determine whether the rule applies to the oversight authority (e.g., <code>ADR.AR</code>) or the operational aerodrome organization (e.g., <code>ADR.OPS</code>).</li>
+      <li><strong>Identify the action verb:</strong> Note the level of obligation. &ldquo;Shall&rdquo; and &ldquo;must&rdquo; denote mandatory legal obligations; &ldquo;may&rdquo; denotes an authorized option or permission; &ldquo;should&rdquo; denotes a recommended standard or duty of care.</li>
+      <li><strong>Verify the threshold or condition:</strong> Identify measurable criteria such as dimensions (e.g., maximum grass height of 200 mm, minimum clearance of 15 mm) or operational timeframes (e.g., 24-hour response or 30-day plan).</li>
+    </ol>
+  </div>
+
+  <h3>Section 1B: Understanding EASA Codes and Numbering</h3>
+  <table class="flow-table">
+    <thead>
+      <tr>
+        <th style="width: 24%;">Reference Code</th>
+        <th style="width: 40%;">Breakdown and Meaning</th>
+        <th style="width: 36%;">Scope / Application</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>ADR.AR.C.055</code></td>
+        <td>ADR = Aerodromes | AR = Authority Requirements | C = Subpart C (Oversight and Enforcement) | 055 = Rule Number</td>
+        <td>Defines the classification and handling of audit findings (Level 1 vs. Level 2) and oversight enforcement.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.OPS.B.010</code></td>
+        <td>ADR = Aerodromes | OPS = Operations (Operator Rules) | B = Subpart B (Operational Services) | 010 = Specific Point</td>
+        <td>Rescue and firefighting services (RFFS) readiness and response criteria.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.OPS.B.015</code></td>
+        <td>ADR = Aerodromes | OPS = Operations (Operator Rules) | B = Subpart B (Operational Services) | 015 = Specific Point</td>
+        <td>Apron safety, traffic control, and vehicle airside operations.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.OPS.B.016</code></td>
+        <td>ADR = Aerodromes | OPS = Operations (Operator Rules) | B = Subpart B (Operational Services) | 016 = Specific Point</td>
+        <td>Foreign Object Debris (FOD) control and aerodrome sweeping procedures.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.OPS.B.025</code></td>
+        <td>ADR = Aerodromes | OPS = Operations (Operator Rules) | B = Subpart B (Operational Services) | 025 = Specific Point</td>
+        <td>Aircraft refueling procedures and hazardous spill containment.</td>
+      </tr>
+      <tr>
+        <td><code>CS-ADR-DSN.M.710</code></td>
+        <td>CS = Certification Specification | ADR-DSN = Aerodrome Design | Book M = Visual Aids for Navigation / Lighting | 710 = Specification Number</td>
+        <td>Technical design specifications for taxiway holding point lights and Runway Guard Lights.</td>
+      </tr>
+      <tr>
+        <td><code>CS-ADR-DSN.Q.850</code></td>
+        <td>CS = Certification Specification | ADR-DSN = Aerodrome Design | Book Q = Visual Aids for Obstacles / Surface Layout | 850 = Specification Number</td>
+        <td>Physical apron safety marking standards, clearances, and paint line visibility.</td>
+      </tr>
+      <tr>
+        <td><code>EASA/ADR-INSP/2024-012</code></td>
+        <td>Agency / Domain - Action / Year - Sequential ID</td>
+        <td>Official inspection report reference code issued by an EASA oversight audit team.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Operational Aerodrome Reference Codes (ICAO 4-Letter)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 14%;">ICAO</th>
+        <th style="width: 36%;">Aerodrome Name</th>
+        <th style="width: 14%;">ICAO</th>
+        <th style="width: 36%;">Aerodrome Name</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>LFSE</strong></td><td>Lyon-Saint Exup&eacute;ry (France)</td><td><strong>CYUL</strong></td><td>Montr&eacute;al-Trudeau (Canada)</td></tr>
+      <tr><td><strong>CYEG</strong></td><td>Edmonton Int'l (Canada)</td><td><strong>CYWG</strong></td><td>Winnipeg Richardson (Canada)</td></tr>
+      <tr><td><strong>CYYZ</strong></td><td>Toronto Pearson (Canada)</td><td><strong>LPPT</strong></td><td>Lisbon Portela (Portugal)</td></tr>
+      <tr><td><strong>LPLA</strong></td><td>Lajes Airport (Azores, Portugal)</td><td><strong>KCLT</strong></td><td>Charlotte Douglas (USA)</td></tr>
+      <tr><td><strong>KGSP</strong></td><td>Greenville-Spartanburg (USA)</td><td><strong>YMML</strong></td><td>Melbourne Tullamarine (Australia)</td></tr>
+      <tr><td><strong>OMDB</strong></td><td>Dubai Int'l (UAE)</td><td></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Finding Classification System (Point ADR.AR.C.055)</h3>
+  <div class="grid-2">
+    <div style="border: 1px solid #fecaca; background: #fef2f2; padding: 7px 9px; font-size: 8.2pt;">
+      <strong style="color: #b91c1c;">Level 1 Finding:</strong> Any severe non-compliance with aerodrome safety requirements that lowers safety or seriously endangers flight operations. Mandates immediate corrective or restrictive action by the oversight authority, up to and including immediate suspension, prohibition, or restriction of affected operations until the hazard is contained.
+    </div>
+    <div style="border: 1px solid #bae6fd; background: #f0f9ff; padding: 7px 9px; font-size: 8.2pt;">
+      <strong style="color: #0284c7;">Level 2 Finding:</strong> Any non-compliance with aerodrome safety standards that could lower safety or compromise flight operations if left uncorrected, but does not present an immediate threat to active operations. The operator is issued a formal notification and must produce and implement an acceptable Corrective Action Plan (CAP), typically within up to 30 days.
+    </div>
+  </div>
+
+  <div class="box">
+    <h3 style="margin-top: 0; color: #0284c7;">Section 1B Student Exercise</h3>
+    <p style="font-size: 8.4pt; margin-bottom: 4px;"><strong>Instructions:</strong> Decode the provided regulatory codes and determine whether each listed airside walkaround alert constitutes a Level 1 or Level 2 finding under Point ADR.AR.C.055.</p>
+    <ol style="font-size: 8.4pt; margin-bottom: 0;">
+      <li>What is the fundamental difference between the scope of <code>ADR.AR</code> and <code>ADR.OPS</code>?</li>
+      <li>In the design specification code <code>CS-ADR-DSN.M.710</code>, what do the abbreviations &ldquo;CS&rdquo; and &ldquo;DSN&rdquo; stand for?</li>
+      <li>Classify each of the following six walkaround alerts as either a Level 1 Finding or a Level 2 Finding:
+        <ul style="margin-top: 3px;">
+          <li><strong>a)</strong> Jet A-1 fuel pooling near an unsealed storm drain on Stand 14.</li>
+          <li><strong>b)</strong> Wild grass 650 mm tall partially obscuring Runway Guard Lights at Taxiway Bravo 2.</li>
+          <li><strong>c)</strong> Missing covered magnetic FOD bin at a busy ground handling staging bay.</li>
+          <li><strong>d)</strong> A fuel bowser operator wedging the deadman handle open with metal lockwire.</li>
+          <li><strong>e)</strong> Paint fading on a parking boundary line on a non-active remote cargo stand.</li>
+          <li><strong>f)</strong> Loose stainless steel lockwire offcuts found 10 metres from an active aircraft engine intake.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <div class="answer-box">
+    <div class="answer-label">Section 1B &mdash; Complete Answer Key</div>
+    <ol style="margin: 0; padding-left: 17px;">
+      <li><strong>Scope Difference:</strong> <code>ADR.AR</code> represents Authority Requirements, governing the standards, inspection duties, and enforcement procedures followed by regulatory inspectors. <code>ADR.OPS</code> represents Aerodrome Operations, setting direct legal obligations and operating standards for the airport operator.</li>
+      <li><strong>Abbreviation Meaning:</strong> &ldquo;CS&rdquo; stands for Certification Specifications; &ldquo;DSN&rdquo; stands for Design (Aerodrome Design).</li>
+      <li><strong>Classifications:</strong>
+        <ul style="margin-top: 2px; margin-bottom: 0;">
+          <li><strong>a) Level 1 Finding:</strong> The presence of pooling Jet A-1 fuel near an unsealed drainage conduit is an immediate fire, vapor ignition, and environmental risk requiring the immediate closure of Stand 14.</li>
+          <li><strong>b) Level 2 Finding:</strong> The systemic maintenance failure warrants a 30-day Corrective Action Plan (CAP) to address groundskeeping cycles; however, immediate mowing must occur within 24 hours as an interim safety fix.</li>
+          <li><strong>c) Level 2 Finding:</strong> The absence of the bin is an equipment deficit to be corrected via a 30-day CAP, alongside an immediate walkaround FOD sweep.</li>
+          <li><strong>d) Level 1 Finding:</strong> Bypassing a primary deadman fail-safe switch compromises emergency fuel shutoff, creating an immediate operational risk of uncontained fuel spill and fire.</li>
+          <li><strong>e) Level 2 Finding:</strong> The stand is non-active, meaning the faded line poses no immediate hazard to running aircraft. The defect is logged under a standard 30-day CAP.</li>
+          <li><strong>f) Level 1 Finding (Urgent):</strong> If adjacent aircraft are operating or engines are turning, loose metallic debris 10 metres away represents an immediate ingestion and catastrophic engine failure hazard, requiring immediate ramp stoppage and foreign object removal.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <h3>Section 1C: Modal Verbs in Aviation Documents</h3>
+  <p style="font-size: 8.5pt;">Modal verbs establish exact degrees of obligation, capability, advice, or evidence-based deduction.</p>
+
+  <div class="extract-box">
+    <div class="extract-title">1. Obligation and Prohibition: must, must not, shall, have to</div>
+    <p><strong>Example Text 1:</strong> &ldquo;Under Point ADR.OPS.B.025, an aerodrome operator <strong>must</strong> establish and enforce clear safety procedures for aircraft refueling. During fuel servicing, ground staff <strong>must not</strong> wedge or bypass a deadman control valve. If a fuel spill occurs near a storm drain, the refueling crew <strong>has to</strong> stop pumping immediately, deploy absorbent booms, and notify Rescue and Firefighting Services.&rdquo;</p>
+    <p style="margin-bottom: 2px;"><strong>Comprehension Questions:</strong> 1) Which modal verbs in the text state a mandatory legal obligation? &bull; 2) What action are refueling personnel explicitly prohibited from taking?</p>
+    <p style="margin-bottom: 0; color: #15803d;"><strong>Answers:</strong> 1) &ldquo;Must&rdquo; and &ldquo;has to&rdquo; denote absolute obligations. (Note: in formal EASA statutory legal texts, the verb &ldquo;shall&rdquo; carries this identical mandatory force.) &bull; 2) Personnel are strictly prohibited from wedging or bypassing the deadman control valve (&ldquo;must not wedge or bypass&rdquo;).</p>
+  </div>
+
+  <div class="extract-box">
+    <div class="extract-title">2. Permission, Possibility and Ability: can, may, could</div>
+    <p><strong>Example Text 2:</strong> &ldquo;An aircraft with an inoperative Fuel Quantity Indication System <strong>may</strong> be dispatched under Minimum Equipment List (MEL) 28-41-01, provided maintenance staff verify the fuel load manually with drip-sticks before every flight. Small operational deviations <strong>can</strong> sometimes be managed temporarily through local restrictions, whereas uncontained fuel leaks <strong>could</strong> ignite if hot engine parts or static sparks are present.&rdquo;</p>
+    <p style="margin-bottom: 2px;"><strong>Comprehension Questions:</strong> 1) Which modal verb grants formal regulatory permission subject to conditions? &bull; 2) Which modal verb identifies an uncontained danger or potential physical consequence?</p>
+    <p style="margin-bottom: 0; color: #15803d;"><strong>Answers:</strong> 1) &ldquo;May&rdquo; indicates formal conditional permission (&ldquo;may be dispatched... provided...&rdquo;). &bull; 2) &ldquo;Could&rdquo; indicates a hazardous possibility (&ldquo;could ignite&rdquo;).</p>
+  </div>
+
+  <div class="extract-box">
+    <div class="extract-title">3. Advice, Duty and Expected Standards: should, should not, ought to</div>
+    <p><strong>Example Text 3:</strong> &ldquo;Airport groundskeeping teams <strong>should</strong> inspect vegetation height around all taxiway holding points on a regular schedule so grass never exceeds the 200 mm limit. Maintenance technicians <strong>should not</strong> sign off a flight-control adjustment without an independent second check. Supervisors <strong>ought to</strong> review shift handover logs carefully whenever a task remains incomplete.&rdquo;</p>
+    <p style="margin-bottom: 2px;"><strong>Comprehension Questions:</strong> 1) How does the strength of &ldquo;must&rdquo; in Text 1 differ from &ldquo;should&rdquo; in Text 3? &bull; 2) Identify two recommended procedural safeguards detailed in Text 3.</p>
+    <p style="margin-bottom: 0; color: #15803d;"><strong>Answers:</strong> 1) &ldquo;Must&rdquo; establishes an unconditional, legally binding rule where non-compliance is an immediate regulatory violation. &ldquo;Should&rdquo; denotes standard operating best practice, administrative duty, or professional guidance. &bull; 2) Safeguards: (1) Systematically inspecting aerodrome grass height around holding points; (2) Requiring an independent second inspection before signing off flight-control adjustments (and reviewing shift handover logs for incomplete tasks).</p>
+  </div>
+
+  <div class="extract-box">
+    <div class="extract-title">4. Past Modal Deductions in Audits and Investigations: must have, could have, should have, can't have + Past Participle (V3)</div>
+    <p><strong>Grammar Rule:</strong> Form past modal deductions using <code>Modal + have + Past Participle (V3)</code>. Never use &ldquo;of&rdquo; instead of &ldquo;have&rdquo; (e.g., avoid &ldquo;must of&rdquo; or &ldquo;should of&rdquo;).</p>
+    <p><strong>Example Text 4:</strong> &ldquo;During the Stand 14 audit, inspectors found a 42 m&sup2; pool of Jet A-1 fuel and a deadman handle tied back with wire. Because the handle could not stay open by itself, the operator <strong>must have jammed</strong> the valve deliberately before walking away. The crew <strong>should have stayed</strong> at the vehicle throughout refueling and deployed absorbent booms immediately. If the fuel had reached the unsealed storm drain, it <strong>could have caused</strong> a major fire or environmental incident. Because the bowser was unattended during active pumping, the technician <strong>can't have followed</strong> the refueling checklist.&rdquo;</p>
+    <p style="margin-bottom: 2px;"><strong>Comprehension Questions:</strong> Match each past modal deduction from the text to its investigatory function: (a) High logical certainty based on physical facts &bull; (b) Missed procedural obligation / unfulfilled duty &bull; (c) Dangerous potential consequence that did not occur &bull; (d) Logical impossibility based on observed evidence.</p>
+    <p style="margin-bottom: 0; color: #15803d;"><strong>Answers:</strong> (a) <strong>must have jammed</strong> &bull; (b) <strong>should have stayed / (should have) deployed</strong> &bull; (c) <strong>could have caused</strong> &bull; (d) <strong>can't have followed</strong></p>
+  </div>
+
+  <h3>Section 1D: Airside Audit Dossier &amp; Oral Notice Practice</h3>
+
+  <div class="answer-box">
+    <div class="answer-label">Warm-Up Discussion Model Answers</div>
+    <ol style="margin: 0; padding-left: 17px;">
+      <li><strong>Fuel Spill Hazards &amp; Standard Radio Transmission:</strong>
+        <br><em>Hazards:</em> Jet A-1 generates combustible vapors that can ignite upon exposure to hot aircraft brake assemblies, auxiliary power units (APUs), or electrostatic discharge. Fuel entering drainage networks presents an explosion hazard within subterranean ducts and contaminates local surface water.
+        <br><em>Radio Call Model:</em> &ldquo;Ground Control, Stand 14 Safety Auditor. We have an uncontained Jet A-1 spill of approximately 40 square metres spreading toward an active storm drain on Stand 14. Stop all aircraft pushbacks, halt passenger boarding, and dispatch RFFS units immediately.&rdquo;
+      </li>
+      <li><strong>Level 1 vs. Level 2 Distinction in Plain English:</strong> A Level 1 finding represents an active, immediate safety hazard that requires instant operational intervention&mdash;such as halting refueling or closing a taxiway&mdash;to prevent an imminent accident. A Level 2 finding represents a non-immediate administrative or maintenance standard failure that gives the operator up to 30 days to rectify root causes without suspending daily flight activities.</li>
+      <li><strong>Objective Utility of Past Modals:</strong> Using past modal deductions (e.g., &ldquo;The refueler must have experienced severe time pressure&rdquo;) grounds discussions in observable physical evidence and organizational context rather than personal accusation, supporting an open Just Culture reporting environment.</li>
+    </ol>
+  </div>
+
+  <div class="answer-box">
+    <div class="answer-label">Audit Dossier Comprehension Answers (EASA/ADR-INSP/2024-012 at LFSE)</div>
+    <ol style="margin: 0; padding-left: 17px;">
+      <li><strong>FIND-01 Stand Closure Cause:</strong> A pooled volume of 42 m&sup2; of Jet A-1 was expanding within 8.2 metres of an open storm drainage line with an unattended bowser and a mechanically overridden deadman switch. This presented an acute fire and contamination hazard.</li>
+      <li><strong>FIND-02 Height Violation:</strong> Surrounding vegetation measured 650 mm in height, exceeding the certified regulatory upper boundary of 200 mm by over 300% and obscuring visibility of the Runway Guard Light fixtures by approximately 60%.</li>
+      <li><strong>FIND-03 Foreign Object Debris Risk:</strong> Oversight inspectors isolated structural hardware, including loose metallic lockwire ends, fractured shear bolts, and discarded identification tags within 12 metres of engine intake danger zones on active aprons.</li>
+    </ol>
+  </div>
+
+  <div class="answer-box">
+    <div class="answer-label">Past Modal Deduction Practice &mdash; Model Answers</div>
+    <ol style="margin: 0; padding-left: 17px;">
+      <li>The ground handling technician <strong>must have left</strong> the bowser vehicle completely unattended during active dispensing.</li>
+      <li>The aerodrome maintenance team <strong>should have cut</strong> back the overgrown vegetation at Taxiway Bravo 2 before it breached the 200 mm threshold.</li>
+      <li>Uncollected metallic wire trimmings <strong>could have caused</strong> severe structural damage if ingested into an active turbofan engine.</li>
+      <li>The fueling contractor <strong>can't have adhered</strong> to mandatory ramp safety regulations while dispensing fuel on Stand 14.</li>
+    </ol>
+  </div>
+
+  <div class="callout-green">
+    <strong style="color: #15803d;">3-Bullet Oral Audit Notice Template &amp; Spoken Model (FIND-01)</strong>
+    <ul style="margin: 4px 0 6px;">
+      <li><strong>Bullet 1 (Finding &amp; Location):</strong> Identify the specific location, the nature of the violation, and its severity classification.</li>
+      <li><strong>Bullet 2 (Root Cause Deduction):</strong> Provide a deduction regarding the underlying procedural or human factor failure using a past modal verb (<code>must have</code>, <code>should have</code>, <code>can't have</code>).</li>
+      <li><strong>Bullet 3 (Immediate Action &amp; Deadline):</strong> Specify the operational restriction applied right now and state the deadline for corrective action.</li>
+    </ul>
+    <p style="margin-bottom: 0;"><strong>Model Oral Briefing (FIND-01):</strong> <em>&ldquo;This is an official Level 1 Finding notification regarding an active fuel hazard identified on Stand 14. &bull; The fueling operator must have deliberately tied open the deadman control handle before leaving the pumping station unattended, leading to an uncontained 42 square metre fuel spill. &bull; We have suspended all aircraft operations on Stand 14 with immediate effect; the operator must deploy containment booms immediately and submit a comprehensive Corrective Action Plan within 24 hours.&rdquo;</em></p>
+  </div>
+
+  <!-- 3. HOUR 2 -->
+  <section class="page-break">
+    <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Aviation Case Study Workshop</h2>
+
+    <h3>Section 2A: Workshop Instructions</h3>
+    <div class="grid-2">
+      <div class="box" style="margin-bottom: 0;">
+        <div class="scenario-label">Team Allocation</div>
+        <p style="font-size: 8.3pt; margin-bottom: 4px;">The class is organized into four working groups. Each group evaluates one designated incident dossier:</p>
+        <ul style="font-size: 8.3pt; margin-bottom: 0;">
+          <li><strong>Team 1:</strong> Air Canada Flight 143 (Fuel Conversion / System Management)</li>
+          <li><strong>Team 2:</strong> Air Transat Flight 236 (Maintenance Error / Fuel Leak)</li>
+          <li><strong>Team 3:</strong> Air Midwest Flight 5481 (Weight &amp; Balance / Rigging Oversight)</li>
+          <li><strong>Team 4:</strong> Emirates Flight 407 (Data Entry / Takeoff Performance)</li>
+        </ul>
+      </div>
+      <div class="box-tint" style="margin-bottom: 0;">
+        <div class="scenario-label">Step-by-Step Instructions</div>
+        <ol style="font-size: 8.2pt; margin-bottom: 0;">
+          <li><strong>Analyze Documentation:</strong> Review the technical data in your team dossier, checking all calculations, system clearances, and operational logs.</li>
+          <li><strong>Structure the Spoken Presentation:</strong> Prepare a 3-part briefing: <strong>Key Facts</strong> (dates, aircraft, route, sequence), <strong>Root Causes</strong> (human, technical, organizational failures using <strong>at least two past modal deductions</strong>), and <strong>Safety Fixes</strong>.</li>
+          <li><strong>Deliver Briefing &amp; Handle Q&amp;A:</strong> Present your findings to the class and answer peer inquiries.</li>
+          <li><strong>Peer Q&amp;A Tracker:</strong> Formulate and log at least one relevant technical question for every other case.</li>
+        </ol>
+      </div>
+    </div>
+
+    <h3>Section 2B: Complete Case Study Dossiers &amp; Answer Keys</h3>
+
+    <!-- TEAM 1 -->
+    <div class="box">
+      <div class="scenario-label">Team 1 &bull; Air Canada Flight 143 (&ldquo;The Gimli Glider&rdquo;)</div>
+      <p style="font-size: 8.3pt; margin-bottom: 4px;"><strong>Date &amp; Aircraft:</strong> 23 July 1983 &mdash; Boeing 767-233 (Registration: C-GAUN)</p>
+      <p style="font-size: 8.2pt;"><strong>Key Facts:</strong> Operating from Montreal (CYUL) to Edmonton (CYEG) with 61 passengers and 8 crew members on board, the brand-new Boeing 767 ran entirely out of usable fuel while cruising at FL410 over Red Lake, Ontario. Both Pratt &amp; Whitney JT9D turbofans flamed out. The loss of engine-driven generators caused primary glass cockpit displays to go dark, triggering the automatic deployment of the Ram Air Turbine (RAT) to supply emergency hydraulic pressure for the flight controls. Utilizing sideslip maneuvers to dissipate altitude, the flight crew executed an unpowered dead-stick landing on former Runway 32L at Gimli, Manitoba, which had been converted into an active motorsport drag strip. There were no fatalities among the 69 occupants.</p>
+      <p style="font-size: 8.2pt;"><strong>Root Causes &amp; Numbers:</strong> The aircraft had been cleared for flight under Minimum Equipment List (MEL) provision 28-41-01 with both channels of the Fuel Quantity Indication System (FQIS) inoperative due to a fault, requiring manual float drip-stick measurements. Ground crews measured 7,682 litres of fuel remaining in the tanks. Because Air Canada was transitioning to the metric system on its new 767 fleet, flight personnel and refuelers attempted to compute the required fuel mass in kilograms. However, they erroneously applied the imperial specific gravity factor of 1.77 lb/L instead of the proper metric factor for Jet A-1, which is 0.803 kg/L.</p>
+      <p style="font-size: 8.1pt; background: #f8fafc; padding: 5px 8px; border: 1px solid #e2e8f0;"><strong>Fuel Calculation Details (CYUL Uplift):</strong> Drip-stick fuel measured: 7,682 L (Left Wing: 3,758 L; Right Wing: 3,924 L) &bull; Erroneous imperial calc: <code>7,682 L &times; 1.77 = 13,597 lb</code> (treated as 13,597 kg) &bull; Fuel added at Montreal: <code>(22,300 kg &minus; 13,597) &divide; 1.77 = 4,917 L</code> &bull; Total fuel loaded: <code>7,682 L + 4,917 L = 12,599 L</code> &bull; Actual fuel mass on board: <code>12,599 L &times; 0.803 kg/L = 10,117 kg</code> (45.4% of required 22,300 kg).</p>
+      <ul style="font-size: 8.2pt;">
+        <li><em>Past Modal Deduction 1:</em> &ldquo;The crew and ground handlers <strong>must have confused</strong> pounds per litre with kilograms per litre during manual fuel uplift calculations.&rdquo;</li>
+        <li><em>Past Modal Deduction 2:</em> &ldquo;Flight operations <strong>should have cross-checked</strong> unit conversion standards before authorizing an MEL dispatch without operable electronic cockpit fuel readouts.&rdquo;</li>
+      </ul>
+      <p style="font-size: 8.2pt;"><strong>Safety Fixes:</strong> Standardization of metric conversion procedures across all airline line maintenance and ground handling stations; procedural changes requiring explicit unit declarations on all fuel load calculation sheets; updated MEL rules restricting dispatch approvals when all primary automatic FQIS instrumentation channels are non-functional.</p>
+      <p style="font-size: 8.1pt; margin-bottom: 0; color: #15803d;"><strong>Sample Peer Q&amp;A:</strong> <em>Q:</em> Why were the flight crew unable to detect the fuel exhaustion earlier in cruise flight via cockpit displays? &bull; <em>A:</em> All three electronic cockpit fuel quantity gauges were unpowered because the maintenance crew had pulled and tagged the FQIS circuit breakers under MEL 28-41-01, leaving the pilots without automated fuel mass tracking.</p>
+    </div>
+
+    <!-- TEAM 2 -->
+    <div class="box">
+      <div class="scenario-label">Team 2 &bull; Air Transat Flight 236 (&ldquo;The Azores Glider&rdquo;)</div>
+      <p style="font-size: 8.3pt; margin-bottom: 4px;"><strong>Date &amp; Aircraft:</strong> 24 August 2001 &mdash; Airbus A330-243 (Registration: C-GITS)</p>
+      <p style="font-size: 8.2pt;"><strong>Key Facts:</strong> En route from Toronto (CYYZ) to Lisbon (LPPT) crossing the North Atlantic with 293 passengers and 13 crew, the widebody Airbus experienced a massive fuel leak in its right engine nacelle (~5 metric tonnes per hour) at FL390. Fuel exhaustion caused both engines to flame out sequentially. The crew carried out an unpowered glide lasting 19 minutes over a distance of 65 nautical miles, landing at Lajes Air Base (LPLA) in the Azores. Main landing gear tires ruptured during heavy emergency braking, but all 306 occupants survived.</p>
+      <p style="font-size: 8.2pt;"><strong>Root Causes &amp; Numbers:</strong> Five days prior to the incident, maintenance technicians in Toronto installed a replacement Rolls-Royce Trent 772 engine. Because the proper hydraulic pump line was unavailable, mechanics fitted a hydraulic line assembly from an older engine variant. This part lacked the proper form fit, leaving a physical clearance of under 2 mm between the rigid hydraulic line and the adjacent flexible high-pressure fuel line (violating the Airbus Aircraft Maintenance Manual standard of at least 15 mm). No independent duplicate inspection was performed. Engine vibration during flight caused the hydraulic pipe to chafe through the fuel line wall at 04:38 UTC. When the ECAM issued a &ldquo;FUEL IMBALANCE&rdquo; alert at 05:36 UTC, the flight crew misdiagnosed the event as a computer sensor failure rather than an active leak. Without executing the mandatory Fuel Leak checklist, they opened the fuel cross-feed valve, dumping the remaining fuel reserves directly into the ocean.</p>
+      <ul style="font-size: 8.2pt;">
+        <li><em>Past Modal Deduction 1:</em> &ldquo;The maintenance technician <strong>must have forced</strong> an incompatible hydraulic line into position without confirming the 15 mm design clearance.&rdquo;</li>
+        <li><em>Past Modal Deduction 2:</em> &ldquo;A quality control inspector <strong>should have verified</strong> fluid line clearances during an independent duplicate inspection before releasing the aircraft to service.&rdquo;</li>
+        <li><em>Past Modal Deduction 3:</em> &ldquo;The flight crew <strong>can't have applied</strong> the formal Fuel Leak checklist before selecting the cross-feed valve to open.&rdquo;</li>
+      </ul>
+      <p style="font-size: 8.2pt;"><strong>Safety Fixes:</strong> Mandatory duplicate independent inspections for all maintenance tasks involving the replacement or adjustment of fluid lines within powerplants; software revisions to Airbus flight management computers to generate automated fuel decay alerts; revised operating procedures directing crews to confirm absence of structural leaks before activating fuel transfer cross-feed lines.</p>
+      <p style="font-size: 8.1pt; margin-bottom: 0; color: #15803d;"><strong>Sample Peer Q&amp;A:</strong> <em>Q:</em> How did opening the cross-feed valve worsen the emergency? &bull; <em>A:</em> It linked the intact left wing tank with the breached right-side fuel supply manifold, allowing usable reserve fuel to drain overboard until both engines suffered fuel starvation.</p>
+    </div>
+
+    <!-- TEAM 3 -->
+    <div class="box">
+      <div class="scenario-label">Team 3 &bull; Air Midwest Flight 5481</div>
+      <p style="font-size: 8.3pt; margin-bottom: 4px;"><strong>Date &amp; Aircraft:</strong> 8 January 2003 &mdash; Beechcraft 1900D (Registration: N233YV)</p>
+      <p style="font-size: 8.2pt;"><strong>Key Facts:</strong> Operating as US Airways Express from Charlotte Douglas International (KCLT) to Greenville-Spartanburg (KGSP) with 19 passengers and 2 flight crew, the commuter aircraft commenced its takeoff roll on Runway 18R. Immediately following rotation, the aircraft pitched up uncontrollably to an extreme angle of attack exceeding +52 degrees. The aircraft entered an aerodynamic stall and crashed into an airport maintenance hangar 37 seconds after liftoff. All 21 persons on board were killed.</p>
+      <p style="font-size: 8.2pt;"><strong>Root Causes &amp; Numbers:</strong> The investigation identified two separate systemic breakdowns:</p>
+      <ol style="font-size: 8.1pt; margin-bottom: 5px;">
+        <li><em>Weight &amp; Balance Discrepancies:</em> The airline utilized outdated FAA standard average weights dating from 1995 (AC 120-27C: 175 lb per winter adult passenger; 20 lb per checked bag). Actual passenger weights averaged approximately 195 lb, while 23 aft baggage items averaged 35&ndash;40 lb each (with two bags weighing 70&ndash;80 lb). Consequently, the actual gross weight was approximately 580 lb above the Maximum Takeoff Weight (MTOW) of 17,120 lb, and the aircraft's Center of Gravity (CG) was located at 5% aft of the certified rear structural limit.</li>
+        <li><em>Defective Flight-Control Rigging:</em> Two days prior at an outside maintenance contractor, an apprentice mechanic adjusted the elevator control cable turnbuckles without direct supervision, routing the cables backwards and omitting the required post-installation measurement with a calibrated protractor. This error reduced available downward elevator travel from the certified design standard of 14&deg; down to just 7&deg; down. When the aft CG forced the nose upward during rotation, the restricted elevator travel could not generate sufficient down-pitch force to overcome the pitch-up moment.</li>
+      </ol>
+      <ul style="font-size: 8.2pt;">
+        <li><em>Past Modal Deduction 1:</em> &ldquo;The unsupervised apprentice mechanic <strong>must have adjusted</strong> the elevator control cable turnbuckles improperly.&rdquo;</li>
+        <li><em>Past Modal Deduction 2:</em> &ldquo;The maintenance facility inspector <strong>should not have signed</strong> off the functional flight control rigging check without measuring control surface travel with a protractor.&rdquo;</li>
+      </ul>
+      <p style="font-size: 8.2pt;"><strong>Safety Fixes:</strong> The FAA updated advisory circulars (AC 120-27D/E) to raise standard passenger and baggage weight estimates by +20 lb per passenger; airlines were required to conduct actual passenger weight surveys; mandatory secondary sign-offs were implemented for maintenance work on primary flight-control systems.</p>
+      <p style="font-size: 8.1pt; margin-bottom: 0; color: #15803d;"><strong>Sample Peer Q&amp;A:</strong> <em>Q:</em> Could the flight crew have regained pitch control if the elevator had been properly rigged? &bull; <em>A:</em> Post-accident wind tunnel tests and simulations indicated that the certified 14&deg; nose-down elevator travel would have provided sufficient aerodynamic control authority to counter the pitch-up moment caused by the aft CG.</p>
+    </div>
+
+    <!-- TEAM 4 -->
+    <div class="box">
+      <div class="scenario-label">Team 4 &bull; Emirates Flight 407</div>
+      <p style="font-size: 8.3pt; margin-bottom: 4px;"><strong>Date &amp; Aircraft:</strong> 20 March 2009 &mdash; Airbus A340-500 (Registration: A6-ERG)</p>
+      <p style="font-size: 8.2pt;"><strong>Key Facts:</strong> Departing Melbourne (YMML) Runway 16 bound for Dubai (OMDB) with 257 passengers and 18 crew, the long-range Airbus A340-500 had insufficient takeoff acceleration. During rotation, the aircraft failed to climb away, dragging its aft fuselage across 510 metres of runway pavement. The aircraft eventually became airborne 148 metres beyond the end of the paved runway, clipping runway approach lights and an instrument localizer antenna before dumping fuel over water and returning for a safe landing at Melbourne.</p>
+      <p style="font-size: 8.2pt;"><strong>Root Causes &amp; Numbers:</strong> Both pilots were suffering from cumulative fatigue (the First Officer had flown 88 flight hours within the preceding 14 days; the Captain had logged 98 hours). While transferring data from the printed ACARS loadsheet into the Electronic Flight Bag (EFB) performance calculation software, the First Officer inadvertently entered an assumed Takeoff Weight (TOW) of 262.9 tonnes instead of the actual loadsheet weight of 362.9 tonnes&mdash;a typographical discrepancy of exactly 100 tonnes. The Captain reviewed the EFB output without identifying the error. Based on this incorrect 262.9-tonne figure, the EFB generated an excessive reduced-thrust FLEX temperature of 74&deg;C (~77% N1 engine thrust) and an incorrect rotation speed (Vr) of 144 knots (~27 knots below the required 171 knots). When the pilot rotated at 144 knots, the heavy 362.9-tonne aircraft had insufficient airspeed to generate lift. The Captain applied TOGA maximum thrust 5 seconds after the tail struck the runway, preventing a catastrophic stall.</p>
+      <ul style="font-size: 8.2pt;">
+        <li><em>Past Modal Deduction 1:</em> &ldquo;The fatigued First Officer <strong>must have mistyped</strong> the initial digit of the aircraft takeoff weight into the EFB.&rdquo;</li>
+        <li><em>Past Modal Deduction 2:</em> &ldquo;The flight crew <strong>should have cross-checked</strong> the computed EFB performance data against the printed ACARS loadsheet before departure.&rdquo;</li>
+        <li><em>Past Modal Deduction 3:</em> &ldquo;The EFB program <strong>can't have had</strong> an automated gross-weight sanity check to reject anomalous data inputs.&rdquo;</li>
+      </ul>
+      <p style="font-size: 8.2pt;"><strong>Safety Fixes:</strong> Standard operating procedures were updated to introduce a mandatory independent &ldquo;Gross Error Check&rdquo; comparing EFB data entries to operational flight plan weights within a tolerance of &plusmn;2 tonnes; avionics manufacturers updated EFB and FMS software to flag anomalous gross weights and calculate automated takeoff acceleration monitoring warnings.</p>
+      <p style="font-size: 8.1pt; margin-bottom: 0; color: #15803d;"><strong>Sample Peer Q&amp;A:</strong> <em>Q:</em> Why did an understated takeoff weight cause the aircraft to underperform during departure? &bull; <em>A:</em> Understating aircraft weight by 100 tonnes caused the software to calculate an excessively high assumed temperature (74&deg;C), commanding a deep engine thrust reduction and calculating an unachievably low rotation speed (144 kt) that could not generate sufficient aerodynamic lift for the 362.9-tonne aircraft.</p>
+    </div>
+  </section>
+
+  <!-- 4. STUDENT VOCABULARY GLOSSARY -->
+  <section class="page-break">
+    <h2><span class="part-num">SECTION 4</span> Student Vocabulary Glossary (Plain English)</h2>
+    <table class="flow-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Term / Acronym</th>
+          <th style="width: 72%;">Definition &amp; Operational Context</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Absorbent Booms</strong></td><td>Flexible synthetic barrier pads used to contain and absorb apron chemical or fuel spills.</td></tr>
+        <tr><td><strong>ACARS</strong></td><td>Aircraft Communications Addressing and Reporting System: digital air-ground datalink for loadsheets and reports.</td></tr>
+        <tr><td><strong>Aft CG Limit</strong></td><td>Aft-most Center of Gravity balance limit; exceeding it causes dangerous, unrecoverable pitch-up behavior.</td></tr>
+        <tr><td><strong>AMC / GM</strong></td><td>Acceptable Means of Compliance (pre-approved ways to satisfy rules) / Guidance Material (illustrative explanations).</td></tr>
+        <tr><td><strong>CAP</strong></td><td>Corrective Action Plan: formal action roadmap to resolve audit findings (standard 30-day deadline for Level 2).</td></tr>
+        <tr><td><strong>Cross-Feed Valve</strong></td><td>Motorized manifold valve allowing fuel tanks on one side of the aircraft to supply engines on the opposite side.</td></tr>
+        <tr><td><strong>CS</strong></td><td>Certification Specifications: technical airworthiness and aerodrome engineering standards issued by EASA.</td></tr>
+        <tr><td><strong>Deadman Valve</strong></td><td>Fail-safe refueling control requiring continuous grip; releasing it instantly halts fuel flow to prevent spills.</td></tr>
+        <tr><td><strong>Drip-Stick (Float-Stick)</strong></td><td>Calibrated under-wing measuring stick used to determine tank fuel volume manually when FQIS is inoperative.</td></tr>
+        <tr><td><strong>ECAM</strong></td><td>Electronic Centralized Aircraft Monitor: Airbus system alerting pilots to faults and displaying corrective checklists.</td></tr>
+        <tr><td><strong>EFB</strong></td><td>Electronic Flight Bag: pilot computer used for takeoff performance, weight &amp; balance, and approach charts.</td></tr>
+        <tr><td><strong>FLEX Thrust</strong></td><td>Assumed temperature reduced takeoff thrust setting that decreases engine wear and saves maintenance costs.</td></tr>
+        <tr><td><strong>FOD</strong></td><td>Foreign Object Debris: loose airfield debris (wire, bolts, baggage parts) posing engine ingestion or tire puncture risks.</td></tr>
+        <tr><td><strong>FQIS</strong></td><td>Fuel Quantity Indication System: tank sensor computer displaying total fuel weight on flight deck instruments.</td></tr>
+        <tr><td><strong>Level 1 Finding</strong></td><td>Severe non-compliance posing immediate risk; requires immediate operational suspension or restriction.</td></tr>
+        <tr><td><strong>Level 2 Finding</strong></td><td>Non-compliance that could compromise safety over time; requires an approved CAP within up to 30 days.</td></tr>
+        <tr><td><strong>MEL</strong></td><td>Minimum Equipment List: approved document governing dispatch permissions with inoperative equipment.</td></tr>
+        <tr><td><strong>Past Modal Deduction</strong></td><td>Modal + have + V3 (must have, should have, could have, can't have) used for evidence-based root cause analysis.</td></tr>
+        <tr><td><strong>RAT</strong></td><td>Ram Air Turbine: deployable wind turbine providing emergency hydraulic or electrical power during dual engine flameout.</td></tr>
+        <tr><td><strong>Runway Guard Lights</strong></td><td>Elevated or in-pavement flashing yellow lights (wig-wags) warning pilots and vehicles at taxiway hold positions.</td></tr>
+        <tr><td><strong>Specific Gravity</strong></td><td>Fuel density ratio (~0.803 kg/L for Jet A-1) applied to convert volumetric dipstick measurements into fuel mass.</td></tr>
+        <tr><td><strong>Tailstrike</strong></td><td>Contact between the rear fuselage and runway pavement during over-rotation at takeoff or high flare during landing.</td></tr>
+        <tr><td><strong>TOGA</strong></td><td>Takeoff / Go-Around: maximum rated engine thrust setting used for takeoff acceleration or missed approach.</td></tr>
+        <tr><td><strong>Turnbuckle</strong></td><td>Threaded metal sleeve used by mechanics to adjust and lock flight control cable tension and surface travel.</td></tr>
+        <tr><td><strong>Vr (Rotation Speed)</strong></td><td>Target takeoff airspeed at which the pilot initiates control column pitch-up to transition the aircraft into flight.</td></tr>
+      </tbody>
+    </table>
+
+    <!-- 5. END-OF-LESSON SELF-CHECK & 3-2-1 REFLECTION -->
+    <h2><span class="part-num">SECTION 5</span> End-of-Lesson Self-Check &amp; 3-2-1 Reflection</h2>
+
+    <div class="box">
+      <h3 style="margin-top: 0; color: #0284c7;">Self-Check Checklist</h3>
+      <p style="font-size: 8.4pt; margin-bottom: 6px;">Review your progress from today's lesson. You should be able to check off each of the following competencies:</p>
+      <div class="check-row"><div class="check-box"></div><span>I can explain the difference between EASA Hard Law (Binding Rules), Certification Specifications (CS), and Soft Law (AMC/GM).</span></div>
+      <div class="check-row"><div class="check-box"></div><span>I can decode an EASA reference code and distinguish between Authority Requirements (<code>ADR.AR</code>) and Aerodrome Operations (<code>ADR.OPS</code>).</span></div>
+      <div class="check-row"><div class="check-box"></div><span>I can differentiate between a Level 1 Finding (immediate operational halt) and a Level 2 Finding (30-day Corrective Action Plan).</span></div>
+      <div class="check-row"><div class="check-box"></div><span>I can identify and correctly use modal verbs of obligation, permission, and advice in technical texts.</span></div>
+      <div class="check-row"><div class="check-box"></div><span>I can construct past modal deductions using <code>Modal + have + Past Participle (V3)</code> to analyze incident root causes based on evidence.</span></div>
+      <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>I can deliver a structured 3-bullet spoken audit notice summarizing finding, root cause, and immediate actions.</span></div>
+    </div>
+
+    <div class="box-tint" style="margin-bottom: 0;">
+      <h3 style="margin-top: 0; color: #0284c7;">3-2-1 Exit Reflection Exercise</h3>
+      <p style="font-size: 8.3pt; margin-bottom: 4px;">Complete this short reflection before leaving the session:</p>
+      <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>3 Technical Terms:</strong> Write down three aviation terms from today's glossary that you pronounced and used out loud during team discussions.</p>
+      <div class="write-line"></div>
+      <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>2 Past Modal Deductions:</strong> Write down two past modal deductions you constructed to explain root causes in today's incident dossiers (using <code>must have</code>, <code>could have</code>, <code>should have</code>, or <code>can't have</code>).</p>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+      <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>1 Safety Lesson:</strong> Summarize one key operational or safety lesson you learned from the Hour 2 case study analyses that you will remember in your aviation career.</p>
+      <div class="write-line" style="margin-bottom: 0;"></div>
+    </div>
+  </section>
+
+</body>
+</html>
