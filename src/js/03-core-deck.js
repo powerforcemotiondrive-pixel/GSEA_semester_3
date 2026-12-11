@@ -2822,28 +2822,27 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       const promoCode = (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.promoName) ? ADMIN_PROMO_CONFIG.promoName : 'GSEA25A';
 
       noticeboardEl.innerHTML = `
-        <!-- 1. Arrival Banner (Option 3: Soft Right Fade + Cyan Vertical Divider) -->
+        <!-- 1. Arrival Banner (Variation A: Vertical Promotion ID + Right Cyan Line) -->
         <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0B1426]">
           <div class="relative w-full h-36 sm:h-44 md:h-48">
-            <img src="${heroImage}" alt="Semester 3 Noticeboard" class="w-full h-full object-cover object-center select-none" />
-            <img src="images/enac_logo_white.png" alt="ENAC" class="absolute top-3.5 left-4 sm:top-4 sm:left-5 h-7 sm:h-8 w-auto opacity-90 select-none pointer-events-none z-20" />
-            <div class="absolute inset-0 z-10" style="background: linear-gradient(to top, rgba(11, 20, 38, 0.86) 0%, rgba(11, 20, 38, 0.25) 60%, transparent 100%), linear-gradient(to right, transparent 42%, rgba(11, 20, 38, 0.88) 72%, rgba(11, 20, 38, 0.96) 100%);"></div>
-            <div class="relative z-15 h-full flex flex-col justify-end p-4 sm:p-5 sm:pr-64 space-y-1">
-              <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
-                ${heroBadge}
-              </span>
-              <h2 class="text-xl sm:text-2xl font-bold text-white leading-tight tracking-tight">
-                Student Noticeboard
-              </h2>
-              <p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-xl">
-                ${heroSubtitle}
-              </p>
-            </div>
-            <div class="hidden sm:flex flex-col justify-center items-start absolute top-4 bottom-4 right-0 w-60 lg:w-64 border-l-2 border-l-[#009FE3] px-5 z-20">
-              <span class="border border-slate-700 bg-slate-900/70 text-[#7dd3fc] font-mono text-[9.5px] font-bold uppercase tracking-[0.12em] px-2 py-0.5 mb-2">ENAC &bull; LV125E</span>
-              <div class="text-2xl lg:text-[26px] font-black tracking-tight leading-none text-white mb-2">${promoCode}</div>
-              <span class="bg-[#009FE3] text-white font-mono text-[10px] font-bold uppercase tracking-[0.12em] px-2.5 py-1">SEMESTER 3</span>
-              <div class="mt-2 font-mono text-[9.5px] tracking-[0.1em] text-slate-400 uppercase">TECHNICAL ENGLISH &bull; AT</div>
+            <img src="${heroImage}" alt="Semester 3 Noticeboard" class="absolute inset-0 w-full h-full object-cover object-center select-none" />
+            <img src="images/enac_logo_white.png" alt="ENAC" class="absolute top-3.5 left-4 sm:top-4 sm:left-5 h-7 sm:h-8 w-auto opacity-90 select-none pointer-events-none z-30" />
+            <div class="absolute inset-0 z-10" style="background: linear-gradient(to top, rgba(11, 20, 38, 0.86) 0%, rgba(11, 20, 38, 0.25) 60%, transparent 100%), linear-gradient(to right, transparent 58%, rgba(11, 20, 38, 0.85) 84%, rgba(11, 20, 38, 0.96) 100%);"></div>
+            <div class="absolute inset-0 z-20 flex items-stretch justify-between gap-4 p-4 sm:p-5">
+              <div class="flex flex-col justify-end min-w-0 max-w-2xl space-y-1 pt-8">
+                <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
+                  ${heroBadge}
+                </span>
+                <h2 class="text-xl sm:text-2xl font-bold text-white leading-tight tracking-tight">
+                  Student Noticeboard
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed">
+                  ${heroSubtitle}
+                </p>
+              </div>
+              <div class="flex items-center justify-center shrink-0 border-r-[3px] border-r-[#009FE3] pr-3 my-0.5">
+                <span class="font-mono text-base sm:text-lg font-extrabold tracking-[0.18em] text-white leading-none select-none" style="writing-mode: vertical-rl; transform: rotate(180deg);">${promoCode}</span>
+              </div>
             </div>
           </div>
         </div>
