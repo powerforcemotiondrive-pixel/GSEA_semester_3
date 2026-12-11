@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 4: Ground Inspection &amp; Audit Findings — GSEA Semester 3</title>
+  <title>Session 4: Navigating AMC &amp; GM for Operational Problem-Solving &amp; Real-World Incident Case Studies — GSEA Semester 3</title>
   <style>
     @font-face {
       font-family: "IBM Plex Sans";
@@ -60,7 +60,7 @@
         vertical-align: top;
       }
       @bottom-center {
-        content: "Session 4 — Ground Inspection & Audit Findings";
+        content: "Session 4 — Navigating AMC & GM & Real-World Incident Case Studies";
         font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
         color: #64748b;
@@ -89,8 +89,8 @@
       margin: 0;
       padding: 0;
       font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 9.5pt;
-      line-height: 1.45;
+      font-size: 9.1pt;
+      line-height: 1.42;
       color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
@@ -118,13 +118,13 @@
     }
     h1 {
       margin: 0 0 3px;
-      font-size: 17pt;
+      font-size: 15.5pt;
       font-weight: 700;
       color: #0f172a;
       letter-spacing: -0.02em;
       line-height: 1.15;
     }
-    .subtitle { margin: 0; font-size: 9.5pt; color: #475569; }
+    .subtitle { margin: 0; font-size: 9pt; color: #475569; }
     .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
 
     .orientation-note {
@@ -132,8 +132,8 @@
       border: 1px solid #bae6fd;
       border-left: 3px solid #009FE3;
       padding: 8px 11px;
-      margin-bottom: 12px;
-      font-size: 8.8pt;
+      margin-bottom: 10px;
+      font-size: 8.6pt;
       color: #0f172a;
       break-inside: avoid;
     }
@@ -142,7 +142,7 @@
       border: 1px solid #e2e8f0;
       border-left: 3px solid #009FE3;
       padding: 9px 12px;
-      margin-bottom: 14px;
+      margin-bottom: 11px;
       break-inside: avoid;
     }
     .scenario-label {
@@ -156,40 +156,44 @@
     }
 
     h2 {
-      margin: 16px 0 7px;
+      margin: 14px 0 7px;
       padding-bottom: 4px;
       border-bottom: 1px solid #cbd5e1;
-      font-size: 11.5pt;
+      font-size: 11pt;
       font-weight: 700;
       color: #0284c7;
       letter-spacing: -0.01em;
-      break-after: avoid;
       display: flex;
       align-items: baseline;
       gap: 7px;
+      break-after: avoid;
     }
     .part-num {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 9pt;
+      font-size: 8.6pt;
       font-weight: 600;
       color: #009FE3;
     }
     h3 {
-      margin: 10px 0 5px;
-      font-size: 9.5pt;
+      margin: 9px 0 5px;
+      font-size: 9.2pt;
       font-weight: 700;
       color: #0f172a;
       break-after: avoid;
     }
-    p { margin: 0 0 7px; color: #334155; }
 
-    .box {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      padding: 9px 11px;
-      margin-bottom: 10px;
-      break-inside: avoid;
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.9pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
     }
+
     .box-tint {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
@@ -197,527 +201,294 @@
       margin-bottom: 10px;
       break-inside: avoid;
     }
-    .task-steps {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
+    .card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-left: 3px solid #009FE3;
-      padding: 7px 11px;
-      margin-bottom: 10px;
-      font-size: 8.8pt;
+      padding: 9px 11px;
+      margin-bottom: 8px;
       break-inside: avoid;
     }
-    .task-steps ul, .task-steps ol { margin: 4px 0 0; padding-left: 16px; }
-    .task-steps li { margin-bottom: 2px; color: #334155; }
-
-    .extract-box {
-      background: #ffffff;
+    .card-title {
+      font-weight: 700;
+      font-size: 9.2pt;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .answer-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.4pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .answer-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.4pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 3px;
+    }
+    .flow-box {
+      background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-left: 3px solid #009FE3;
       padding: 9px 12px;
       margin-bottom: 10px;
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.7pt;
-      line-height: 1.45;
-      color: #1e293b;
+      font-size: 8.2pt;
+      line-height: 1.5;
+      color: #0f172a;
       break-inside: avoid;
     }
-    .extract-title {
-      font-weight: 600;
-      color: #0284c7;
-      margin-bottom: 5px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+    .script-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #0284c7;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.7pt;
+      font-style: italic;
+      color: #0f172a;
+      break-inside: avoid;
     }
-    .extract-box p {
-      margin: 0 0 5px;
-      color: #1e293b;
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-    }
-    .extract-box p:last-child { margin-bottom: 0; }
 
     table {
       width: 100%;
       border-collapse: collapse;
       margin-bottom: 10px;
-      font-size: 8.4pt;
-      break-inside: avoid;
-    }
-    thead { display: table-header-group; }
-    th {
-      background: #f0f9ff;
-      color: #0f172a;
-      font-weight: 600;
-      text-align: left;
-      padding: 5px 8px;
-      border: 1px solid #cbd5e1;
-    }
-    td {
-      padding: 5px 8px;
-      border: 1px solid #cbd5e1;
-      vertical-align: top;
-      color: #334155;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .role-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-top: 2px solid #009FE3;
-      padding: 8px 9px;
       font-size: 8.3pt;
     }
-    .role-card ul { margin: 4px 0 0; padding-left: 14px; }
-    .role-card li { margin-bottom: 2px; color: #334155; }
-
-    .write-line {
-      border-bottom: 1px solid #cbd5e1;
-      height: 18px;
-      margin-bottom: 4px;
-    }
-    .check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 7px;
-      font-size: 8.5pt;
-      margin-bottom: 5px;
-    }
-    .check-box {
-      width: 11px;
-      height: 11px;
-      border: 1.5px solid #0284c7;
-      margin-top: 2px;
-      flex-shrink: 0;
-    }
-    .diagram-wrap {
+    th, td {
       border: 1px solid #cbd5e1;
-      background: #ffffff;
-      padding: 8px 10px;
-      margin-bottom: 10px;
-      break-inside: avoid;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
     }
-    .diagram-caption {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-bottom: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .annex-section { break-before: page; }
-    .annex-header {
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #009FE3;
-    }
-    .annex-header h2.annex-title {
-      margin: 0 0 2px;
-      padding: 0;
-      border: 0;
-      font-size: 13.5pt;
+    th {
+      background: #f1f5f9;
       font-weight: 700;
       color: #0f172a;
-      display: block;
     }
-    .rule-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin: 8px 0 4px;
-      break-after: avoid;
-    }
-    .rule-title { font-size: 9.2pt; font-weight: 700; color: #0f172a; }
-    .rule-tag {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 1.5px 6px;
-      border: 1px solid;
-    }
-    .rule-tag-hard { color: #b91c1c; background: #fef2f2; border-color: #fecaca; }
-    .rule-tag-amc { color: #0284c7; background: #f0f9ff; border-color: #bae6fd; }
-    .callout-green {
-      background: #f0fdf4;
-      border: 1px solid #bbf7d0;
-      border-left: 3px solid #15803d;
-      padding: 7px 10px;
-      margin: 6px 0 8px;
-      font-size: 8.4pt;
-      color: #0f172a;
-      break-inside: avoid;
-    }
-    .annex-list { margin: 3px 0 7px; padding-left: 16px; font-size: 8.6pt; color: #334155; }
-    .annex-list li { margin-bottom: 3px; }
-    .annex-meta {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-top: 8px;
-      padding-top: 6px;
-      border-top: 1px solid #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      break-inside: avoid;
-    }
+    tr { break-inside: avoid; }
+    .page-break { page-break-before: always; }
   </style>
 </head>
 <body>
 
-  <!-- Page 1 Header -->
   <header class="doc-header">
     <div class="header-left">
-      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
-      <h1>Session 4: Ground Inspection &amp; Audit Findings</h1>
-      <p class="subtitle">Classifying non-compliances, making past deductions, and briefing the Airport Director</p>
+      <div class="kicker">ENAC GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 4</div>
+      <h1>Session 4: Navigating AMC &amp; GM for Operational Problem-Solving &amp; Real-World Incident Case Studies</h1>
+      <p class="subtitle">Integrated Student Worksheet, EASA AMC/GM PDF Searches, Real-World Incident Dossiers, Answer Keys &amp; Glossary</p>
     </div>
     <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
   </header>
 
+  <h2><span class="part-num">SECTION 1</span> How Hour 1 and Hour 2 Connect (Workflow Overview)</h2>
+  <p>In Session 3, you learned how modal verbs (<code>shall</code>, <code>should</code>, <code>may</code>) separate Hard Law from Soft Law. In Session 4, you discover where practical operational solutions actually live inside EASA documents&mdash;and what happens in the real world when those AMC/GM procedures are ignored or poorly executed:</p>
+  <div class="box-tint">
+    <ul>
+      <li><strong>Hour 1 &mdash; Raid the AMC &amp; GM to Solve Live Ops Desk Crises:</strong> High-level Implementing Rules (<code>IR</code>) are often too broad during an operational emergency. You execute a 3-step PDF search (<code>IR &rarr; AMC &rarr; GM</code>) to extract concrete action checklists for four urgent airport and ATC dilemmas.</li>
+      <li style="margin-bottom: 0;"><strong>Hour 2 &mdash; Research &amp; Present Real-World Incident Case Studies:</strong> Working in four teams, you investigate real historical aviation incidents where an operational, NOTAM, communication, software, or emergency exercise breakdown occurred, search your EASA PDFs for the governing AMC/GM baseline, and present a structured briefing to the class.</li>
+    </ul>
+  </div>
+
   <div class="orientation-note">
-    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
+    <strong>What You Need Open on Your Pair Laptop (3 Official EASA PDFs):</strong>
+    <ul style="margin: 4px 0 0; padding-left: 16px;">
+      <li><strong>PDF 1:</strong> <em>Easy Access Rules for Air Traffic Management / Air Navigation Services (ATM/ANS)</em> &mdash; Regulation (EU) 2017/373 (Annex III <code>ATM/ANS.OR</code>, Annex IV <code>Part-ATS</code>, Annex VI <code>Part-AIS</code>)</li>
+      <li><strong>PDF 2:</strong> <em>Easy Access Rules for Aerodromes (ADR)</em> &mdash; Regulation (EU) No 139/2014 (<code>ADR.OPS</code>)</li>
+      <li><strong>PDF 3:</strong> <em>Easy Access Rules for Standardised European Rules of the Air (SERA)</em> &mdash; Regulation (EU) No 923/2012 (for Hour 2 incident cross-checks)</li>
+    </ul>
   </div>
 
-  <div class="scenario-box">
-    <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 0;">
-      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, cross-read <strong>CS-ADR-DSN</strong> narrative rules, lookup tables, and geometric diagrams using the <strong>Text &rarr; Table &rarr; Figure</strong> loop. In <strong>Part 2 (Hour 2)</strong>, apply technical analysis to 4 fuel, weight &amp; balance, and performance case studies.
-    </p>
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; Navigating AMC &amp; GM for Operational Problem-Solving (60 Min)</h2>
+
+  <h3>Section 1A: Session Objectives &amp; Teacher Playbook</h3>
+  <ul>
+    <li>Use Acceptable Means of Compliance (<code>AMC</code>) and Guidance Material (<code>GM</code>) as practical problem-solving tools to resolve everyday airport and ATC dilemmas.</li>
+    <li>Execute a rigorous 3-step regulatory search: (1) Identify the primary Implementing Rule (<code>IR</code>); (2) Check the prescribed <code>AMC</code> baseline; (3) Scroll down to the <code>GM</code> for step-by-step operational margins.</li>
+    <li>Deliver calm, actionable advice to operational management without blocking operations unnecessarily.</li>
+  </ul>
+
+  <p><strong>Teacher Analogy (The Recipe vs. The Cake):</strong> An Implementing Rule (<code>IR</code>) tells you: <em>&ldquo;Bake a safe cake.&rdquo;</em> That is too vague in a busy commercial kitchen. You must scroll beneath the rule into the <code>AMC</code> and <code>GM</code> to find the oven temperature, baking time, and exact ingredients. Practical operational problem-solving lives in the Guidance Material.</p>
+
+  <div class="flow-box">
+    <strong>[TOP: IR (Law)]</strong> &nbsp;&nbsp;&nbsp; <code>ATS.OR.135</code>: &ldquo;Maintain contingency procedures&rdquo;<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&darr; <em>(Too vague! What do I do right now?)</em><br>
+    <strong>[BOTTOM: GM (Action)]</strong> <code>GM2 ATS.OR.135</code>:<br>
+    &nbsp;&nbsp;1. Warn aircraft to verify clearances<br>
+    &nbsp;&nbsp;2. Shift to standby frequency<br>
+    &nbsp;&nbsp;3. Call ANFR spectrum police immediately
   </div>
 
-  <!-- PART 1 (HOUR 1) -->
-  <h2><span class="part-num">PART 1</span> Hour 1 — Reading Technical Specs &amp; Design Standards (CS-ADR-DSN)</h2>
+  <div class="script-box">
+    <strong>Exact Opening Script &amp; Hook (00:00&ndash;00:03):</strong> Point to the board: &ldquo;When a Tower Supervisor calls you in panic at 02:00 in the morning because a rogue radio signal is broadcasting fake taxi clearances to airliners, reading them a high-level EU regulation won&rsquo;t help anyone. Your job today is to scroll past the high-level law, raid the Guidance Material underneath it, and give the supervisor a 3-step action checklist over the phone. Let&rsquo;s see who can build the checklist first.&rdquo;
+  </div>
 
-  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: The "Text &rarr; Table &rarr; Figure" Loop <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(CS-ADR-DSN — context only)</span></h3>
+  <h3>Section 1B: Step-by-Step Classroom Sequence</h3>
+  <ol>
+    <li><strong>Step 1 &mdash; Warm-Up Contrast (00:00&ndash;00:10):</strong> Open <em>Easy Access Rules for ATM/ANS</em> (Reg. 2017/373, Part-ATS). Compare high-level <code>ATS.OR.135</code> (Exchange of operational data) with <code>GM2 ATS.OR.135</code> underneath it. Observe how the GM turns a 3-line legal duty into a concrete step-by-step operational procedure.</li>
+    <li><strong>Step 2 &mdash; The 3-Step Problem-Solving Architecture (00:10&ndash;00:22):</strong>
+      <ul>
+        <li><strong>Step 1 (The Boundary):</strong> Locate the binding constraint in the Implementing Rule (<code>IR</code>).</li>
+        <li><strong>Step 2 (The Solution Blueprint):</strong> Check the established standard in the <code>AMC</code> directly beneath it.</li>
+        <li><strong>Step 3 (The Implementation Margin):</strong> Read the <code>GM</code> for concrete step-by-step actions, examples, and exceptions.</li>
+      </ul>
+    </li>
+    <li><strong>Step 3 &mdash; &ldquo;Can We Do This?&rdquo; Ops Desk Helpdesk Simulation (Laptops Open, 00:22&ndash;00:40):</strong> Pairs investigate the four urgent operational crises in Section 1C using their EASA PDFs, scrolling past the IR into the AMC and GM to build a practical 3- to 5-step action checklist on scrap paper.</li>
+    <li><strong>Step 4 &mdash; Live Phone Call Roleplay (Back-to-Back, 00:40&ndash;00:50):</strong> Pairs sit physically back-to-back to simulate a live phone consultation. Student A plays a stressed Duty Tower Supervisor calling in panic; Student B acts as the TSEEAC Technical/Operations Desk Officer, guiding them calmly through the exact action checklist from the GM without saying <em>&ldquo;According to GM2 ATS.OR.135...&rdquo;</em> or reading legal text verbatim.</li>
+    <li><strong>Step 5 &mdash; Rapid Operational Desk Briefings (00:50&ndash;01:00):</strong> Teams deliver 90-second operational verdicts starting with: <em>&ldquo;Yes, provided that...&rdquo;</em>, <em>&ldquo;No, because...&rdquo;</em>, or <em>&ldquo;The alternative path is...&rdquo;</em></li>
+  </ol>
+
+  <div class="page-break"></div>
+
+  <h3>Section 1C: Ops Desk Helpdesk &mdash; Student Scenario Cards &amp; Answer Key</h3>
+  <p><strong>Student Instructions:</strong> Open the specified EASA PDF on your laptop. Follow the 3-step search (<code>IR &rarr; AMC &rarr; GM</code>) to decide whether the request can go ahead and write a clear action checklist.</p>
+
+  <div class="card">
+    <div class="card-title">Card 1: Rapid Runway Repair &amp; AIS Publication Delays</div>
+    <p><strong>Scenario:</strong> A severe lightning strike damages runway pavement at a regional aerodrome. Repairs will close the runway&rsquo;s primary high-speed taxiway exit for 14 days. The AIS clerk claims that under AIRAC cycle rules, this change must be published 28 days in advance, so work cannot proceed immediately.</p>
+    <p style="margin-bottom: 0;"><strong>Laptop Search Target (ATM/ANS &amp; ADR PDFs):</strong> Search <code>AIS.OR.330</code>, <code>GM1 AIS.OR.330(a)</code>, <code>AIS.OR.505</code>, and <code>ADR.OPS.A.005</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 1)</div>
+    <strong>Operational Decision:</strong> <em>Yes, work can proceed immediately via an urgent NOTAM.</em> While major planned permanent changes follow the 28-day AIRAC publication cycle (<code>AIS.OR.505</code>), unexpected unserviceabilities and temporary short-duration changes at short notice are handled by issuing an immediate <strong>NOTAM</strong> through the NOTAM Office (NOF) under <code>AIS.OR.330</code>, <code>GM1 AIS.OR.330(a)</code>, and <code>ADR.OPS.A.005</code>, specifying the taxiway closure, lighting changes, and revised taxi routing.
+  </div>
+
+  <div class="card">
+    <div class="card-title">Card 2: False Radio Transmissions on Tower Frequency</div>
+    <p><strong>Scenario:</strong> An unauthorized radio transmission (a phantom station / phantom controller) is detected on the primary tower frequency (<code>118.100 MHz</code>) during afternoon arrivals, broadcasting fake taxi clearances to airliners.</p>
+    <p style="margin-bottom: 0;"><strong>Laptop Search Target (ATM/ANS PDF &mdash; Part-ATS):</strong> Search <code>ATS.OR.135</code> and scroll down to <code>GM2 ATS.OR.135</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 2)</div>
+    <strong>Operational Decision:</strong> <em>Execute the 5-step GM2 ATS.OR.135 unauthenticated transmission procedure immediately:</em> (1) Correct any false clearances and instruct all aircraft on frequency to verify all previous clearances; (2) Warn all traffic on the frequency of phantom transmissions; (3) Mandate full readbacks and use full, discrete aircraft callsigns (no abbreviated callsigns); (4) Shift operational communications to an alternate/standby frequency; (5) Alert national spectrum authorities (<strong>ANFR</strong> in France) to locate the interference and file a mandatory occurrence report under Reg. (EU) No 376/2014.
+  </div>
+
+  <div class="card">
+    <div class="card-title">Card 3: Routine Software Patch on the ATS Surveillance Data Processor (SDP)</div>
+    <p><strong>Scenario:</strong> A CNS technician wants to install a &ldquo;routine&rdquo; cybersecurity software patch on the radar data processor tonight at 02:00 UTC during low traffic, stating: <em>&ldquo;It&rsquo;s a minor patch&mdash;we don&rsquo;t need any paperwork, safety case, or DSAC notification.&rdquo;</em></p>
+    <p style="margin-bottom: 0;"><strong>Laptop Search Target (ATM/ANS PDF &mdash; Part-ATM/ANS.OR):</strong> Search <code>ATM/ANS.OR.A.040</code>, <code>ATM/ANS.OR.A.045</code>, <code>AMC1 ATM/ANS.OR.A.045</code>, and <code>GM1 ATM/ANS.OR.A.045(a)/(e)/(f)</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 3)</div>
+    <strong>Operational Decision:</strong> <em>Stop &mdash; no blind deployment without documented change management.</em> Under <code>ATM/ANS.OR.A.045</code>, any change to a functional system (hardware, software, human, or procedures) must follow the provider&rsquo;s approved change management procedure (<code>ATM/ANS.OR.A.040</code>). Even if pre-agreed safety criteria allow a low-risk patch without prior DSAC approval, a documented safety assessment/argument and traceability record are still mandatory&mdash;it cannot be deployed with zero paperwork.
+  </div>
+
+  <div class="card">
+    <div class="card-title">Card 4: Streamlining Aerodrome Emergency Service Exercises</div>
+    <p><strong>Scenario:</strong> The airport operator and local fire brigade want to sign a private Letter of Agreement (LoA) reducing full-scale runway incursion emergency exercises from the EASA standard to tabletop-only exercises.</p>
+    <p style="margin-bottom: 0;"><strong>Laptop Search Target (ADR PDF):</strong> Search <code>ADR.OPS.B.005</code> and <code>AMC1 ADR.OPS.B.005(c)</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 4)</div>
+    <strong>Operational Decision:</strong> <em>Rejected unless approved by DSAC as an AltMoC.</em> <code>AMC1 ADR.OPS.B.005(c)</code> sets the baseline interval for full-scale aerodrome emergency exercises (at intervals not exceeding two years, with partial/tabletop exercises in intervening years). A private local LoA cannot waive an EASA AMC baseline without submitting a formal safety assessment and obtaining prior DSAC approval for an Alternative Means of Compliance (<code>AltMoC</code>).
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Real-World Incident Case Studies &amp; EASA AMC/GM Investigation (60 Min)</h2>
+
+  <h3>Section 2A: Team Research &amp; Presentation Instructions</h3>
+  <ol>
+    <li><strong>Step 1 &mdash; Team Assignment &amp; Incident Investigation (15 Mins):</strong> Divide the class into 4 teams. Each team researches one real-world aviation incident dossier below (Section 2B) and opens their EASA PDFs to inspect the exact <code>IR</code>, <code>AMC</code>, and <code>GM</code> provisions linked to that failure.</li>
+    <li><strong>Step 2 &mdash; Build a 3-Minute Team Briefing (4-Part Structure):</strong>
+      <ul>
+        <li><strong>1. Incident Snapshot:</strong> Aircraft/airport, date, and what happened in plain English.</li>
+        <li><strong>2. Operational Breakdown:</strong> What procedure, communication, software update, or emergency coordination failed?</li>
+        <li><strong>3. EASA Rule &amp; AMC/GM Proof:</strong> Quote or summarize the exact EASA <code>IR / AMC / GM</code> rule you searched on your laptop and explain how following the Guidance Material prevents this accident.</li>
+        <li><strong>4. Safety Takeaway &amp; 1 Class Question:</strong> State one concrete lesson for future TSEEAC / aviation officers and ask the class one check question.</li>
+      </ul>
+    </li>
+    <li><strong>Step 3 &mdash; Group Presentations &amp; Peer Discussion (30 Mins &mdash; ~7 Mins per Team):</strong> Present without reading straight from notes; classmates use the Glossary (Section 2C) and EASA PDFs to answer each team&rsquo;s check question.</li>
+  </ol>
+
+  <h3>Section 2B: Four Real-World Incident Case Studies + EASA AMC/GM Search Tasks</h3>
+
+  <div class="card">
+    <div class="card-title">Case Study 1: Air Canada Flight 759 &mdash; Taxiway Overflight Near-Miss &amp; Missed NOTAM (San Francisco, 7 July 2017)</div>
+    <p><strong>Incident Summary:</strong> Arriving at night at San Francisco International Airport (KSFO), an Airbus A320 (ACA759) was cleared to land on Runway 28R. Parallel Runway 28L was closed for maintenance, with its runway lights turned off and a lighted flashing &ldquo;X&rdquo; placed at the threshold. Misidentifying Runway 28R as 28L, the flight crew lined up with parallel <strong>Taxiway C</strong>&mdash;where four widebody airliners were waiting in line for departure. ACA759 descended to 59 feet above the ground directly over the first parked aircraft before initiating a go-around, missing a catastrophic collision by metres. The Runway 28L closure had been buried deep inside a dense 27-page pre-flight NOTAM briefing packet.</p>
+    <p style="margin-bottom: 0;"><strong>Team 1 EASA PDF Research Task:</strong> Open <em>Easy Access Rules for ATM/ANS</em> (Part-AIS) and <em>Aerodromes</em> (Part-ADR). Search <code>AIS.OR.330</code>, <code>AMC1 AIS.OR.330</code> / <code>GM1 AIS.OR.330</code>, and <code>ADR.OPS.A.005</code>. How must aerodrome and AIS teams format and prioritize urgent runway-closure NOTAMs and visual unserviceability markings so crews do not miss critical closure data?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 1 Presentation Key &amp; EASA Answer</div>
+    <strong>Root Causes:</strong> Crew fatigue/visual illusion at night compounded by critical runway-closure NOTAM information buried inside routine pages of minor airport notices. <strong>EASA Link:</strong> Under <code>AIS.OR.330</code> and <code>ADR.OPS.A.005</code>, aerodrome operators and AIS providers must issue clear, standardized NOTAMs (with accurate Q-codes and plain-language Item E descriptions) and maintain unmistakable visual unserviceability markings/lighting (<code>ADR.OR.D.015</code> / <code>CS-ADR-DSN</code>) whenever a runway is closed.
+  </div>
+
+  <div class="card">
+    <div class="card-title">Case Study 2: Tenerife Airport Disaster &mdash; Frequency Interference, Non-Standard Phraseology &amp; Missed Readback (Los Rodeos, 27 March 1977)</div>
+    <p><strong>Incident Summary:</strong> In dense fog at Los Rodeos Airport (GCXO) with no ground surveillance radar, a KLM Boeing 747 began its takeoff roll on the single active runway while a Pan Am Boeing 747 was still back-taxiing on the same runway in zero visibility. Moments earlier, simultaneous radio transmissions on the tower frequency caused a 3-second heterodyne squeal that blocked the tower controller&rsquo;s critical instruction (<em>&ldquo;Stand by for takeoff, I will call you&rdquo;</em>), while ambiguous phrasing (<em>&ldquo;We are now at takeoff&rdquo;</em>) masked the unauthorized takeoff roll. The resulting collision killed 583 people.</p>
+    <p style="margin-bottom: 0;"><strong>Team 2 EASA PDF Research Task:</strong> Open <em>Easy Access Rules for SERA</em> and <em>ATM/ANS</em> (Part-ATS). Search <code>SERA.14001</code> / <code>SERA.14055</code> (Radiotelephony procedures &amp; readback requirements) and <code>ATS.OR.135</code> / <code>GM2 ATS.OR.135</code>. What mandatory communication safeguards (discrete callsigns, blocked-transmission verification, and explicit runway clearance words) prevent blocked or misunderstood clearances?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 2 Presentation Key &amp; EASA Answer</div>
+    <strong>Root Causes:</strong> Blocked/heterodyned VHF transmission, non-standard phraseology (using the word &ldquo;takeoff&rdquo; outside an actual takeoff clearance), and failure to verify unconfirmed clearances in low visibility. <strong>EASA Link:</strong> Under <code>SERA.14055</code> and <code>GM2 ATS.OR.135</code>, controllers and pilots must use strict ICAO standard phraseology, reserve the word &ldquo;takeoff&rdquo; exclusively for actual takeoff clearances, use full discrete callsigns, and immediately verify clearances whenever frequency interference or simultaneous transmissions occur.
+  </div>
+
+  <div class="page-break"></div>
+
+  <div class="card">
+    <div class="card-title">Case Study 3: NATS UK Flight Data Processing System Meltdown &mdash; Software &amp; Functional System Change Failure (Swanwick, 28 August 2023)</div>
+    <p><strong>Incident Summary:</strong> A single corrupted flight plan containing two identically named waypoints outside UK airspace triggered a software exception in the UK NATS automated Flight Data Processing (FDP) system. Both the primary and backup sub-systems entered fail-safe maintenance mode simultaneously, forcing controllers to revert to manual paper flight strips and causing over 1,500 flight cancellations across Europe. Investigators found that software edge-case validation and functional system change-management testing had failed to catch how the updated system handled duplicate waypoint identifiers.</p>
+    <p style="margin-bottom: 0;"><strong>Team 3 EASA PDF Research Task:</strong> Open <em>Easy Access Rules for ATM/ANS</em> (Part-ATM/ANS.OR). Search <code>ATM/ANS.OR.A.040</code> (Change management), <code>ATM/ANS.OR.A.045</code> (Changes to a functional system), and <code>GM1 ATM/ANS.OR.A.045</code>. Why does EASA treat software and data-processing updates as &ldquo;changes to a functional system&rdquo; requiring formal safety arguments and fallback procedures?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 3 Presentation Key &amp; EASA Answer</div>
+    <strong>Root Causes:</strong> Unhandled software logic exception when processing duplicate waypoint codes, causing simultaneous primary and backup FDP shutdown. <strong>EASA Link:</strong> Under <code>ATM/ANS.OR.A.045</code> and <code>GM1 ATM/ANS.OR.A.045</code>, any modification to ATS software or data-processing architecture is a change to a functional system requiring documented hazard identification, safety assessment, verification testing, and operational fallback readiness before live deployment.
+  </div>
+
+  <div class="card">
+    <div class="card-title">Case Study 4: Asiana Airlines Flight 214 &mdash; Post-Crash Aerodrome Emergency Coordination &amp; Rescue Response (San Francisco, 6 July 2013)</div>
+    <p><strong>Incident Summary:</strong> A Boeing 777-200ER struck the seawall short of Runway 28L at San Francisco (KSFO) during a visual approach and caught fire on the runway edge. While the Airport Rescue and Firefighting (ARFF/RFFS) teams arrived rapidly and extinguished the cabin fire, the NTSB investigation uncovered serious coordination gaps between airport firefighters, external municipal mutual-aid responders, and incident command&mdash;including confusion over command posts, radio frequencies, and tracking surviving passengers near the wreckage.</p>
+    <p style="margin-bottom: 0;"><strong>Team 4 EASA PDF Research Task:</strong> Open <em>Easy Access Rules for Aerodromes</em> (Part-ADR). Search <code>ADR.OPS.B.005</code> (Aerodrome emergency planning) and <code>AMC1 ADR.OPS.B.005(a)/(b)/(c)</code>. What specific coordination duties, communication tests, and periodic full-scale exercises does the AMC require between the airport operator and external emergency services?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 4 Presentation Key &amp; EASA Answer</div>
+    <strong>Root Causes:</strong> Fragmented interagency communications, unclear command-post handoffs, and inadequate joint training between airport RFFS and external municipal agencies. <strong>EASA Link:</strong> Under <code>ADR.OPS.B.005</code> and <code>AMC1 ADR.OPS.B.005</code>, the aerodrome operator must establish a unified Aerodrome Emergency Plan (AEP) integrating all on-airport and off-airport agencies, test communications regularly, and conduct full-scale live emergency exercises at least every two years (with partial exercises in the intervening year).
+  </div>
+
+  <div class="page-break"></div>
+
+  <h3>Section 2C: Student Vocabulary Glossary &amp; Useful Ops Desk Phrases</h3>
   <table>
     <thead>
       <tr>
-        <th style="width: 24%;">Step</th>
-        <th style="width: 38%;">What You Check</th>
-        <th style="width: 38%;">Why It Matters</th>
+        <th style="width: 28%;">Term / Phrase</th>
+        <th style="width: 72%;">Plain-English Aviation Definition &amp; Operational Use</th>
       </tr>
     </thead>
     <tbody>
-      <tr>
-        <td><strong style="color: #0284c7;">1. Text Rule (CS)</strong></td>
-        <td>Read the baseline specification wording and any exceptions.</td>
-        <td>Tells you whether a dimension is mandatory or conditional.</td>
-      </tr>
-      <tr>
-        <td><strong style="color: #0284c7;">2. Lookup Table</strong></td>
-        <td>Match the Aerodrome Reference Code (e.g. <code>3C</code>, <code>4D</code>, <code>4E</code>) and footnotes.</td>
-        <td>Gives exact metric minimums; footnotes often adjust values.</td>
-      </tr>
-      <tr>
-        <td><strong style="color: #b91c1c;">3. Figure Geometry</strong></td>
-        <td>Check where the measurement starts and ends (centreline vs. edge).</td>
-        <td>Prevents costly measurement errors when auditing drawings.</td>
-      </tr>
+      <tr><td><strong>AEP (Aerodrome Emergency Plan)</strong></td><td>The master airport plan coordinating RFFS, ATC, police, medical teams, and external municipal responders during an emergency.</td></tr>
+      <tr><td><strong>AIRAC Cycle</strong></td><td>Aeronautical Information Regulation and Control; the standardized 28-day international schedule for publishing planned permanent aeronautical data changes.</td></tr>
+      <tr><td><strong>AltMoC</strong></td><td>Alternative Means of Compliance; an alternative way to satisfy an EU rule that requires a safety assessment and prior DSAC approval.</td></tr>
+      <tr><td><strong>AMC &amp; GM</strong></td><td>Acceptable Means of Compliance (standard approved methods) and Guidance Material (practical explanations, checklists, and examples).</td></tr>
+      <tr><td><strong>ANFR</strong></td><td><em>Agence Nationale des Fr&eacute;quences</em>; France&rsquo;s national radio spectrum agency responsible for locating and stopping illegal radio interference.</td></tr>
+      <tr><td><strong>Discrete Callsign</strong></td><td>The full, unambiguous aircraft identification (e.g., <em>Air France 124B</em>) used instead of abbreviated callsigns when confusion or interference occurs.</td></tr>
+      <tr><td><strong>FDP / SDP</strong></td><td>Flight Data Processor / Surveillance Data Processor; core ATC computer systems that process flight plans and radar tracks.</td></tr>
+      <tr><td><strong>Functional System</strong></td><td>Any combination of equipment, software, procedures, and human operators performing an ATM/ANS or aerodrome safety function.</td></tr>
+      <tr><td><strong>Heterodyne / Blocked Transmission</strong></td><td>Audio interference or a high-pitched squeal caused when two transmitters key up on the same VHF radio frequency at the same time.</td></tr>
+      <tr><td><strong>LoA (Letter of Agreement)</strong></td><td>A formal operational agreement between two adjacent ATC units or between an airport operator and local emergency services.</td></tr>
+      <tr><td><strong>NOTAM</strong></td><td>Notice to Airmen / Air Missions; an urgent telecommunication notice alerting pilots and ops staff to temporary or unexpected hazards and closures.</td></tr>
+      <tr><td><strong>Phantom Station</strong></td><td>An unauthorized transmitter broadcasting fake or misleading ATC instructions on an aviation radio frequency.</td></tr>
+      <tr><td><strong>Useful Ops Desk Phrases</strong></td><td><em>&ldquo;Yes, provided that you issue an immediate NOTAM...&rdquo;</em> | <em>&ldquo;No, because a local LoA cannot override an EASA AMC without an AltMoC...&rdquo;</em> | <em>&ldquo;Switch to your standby frequency immediately and mandate full readbacks.&rdquo;</em></td></tr>
     </tbody>
   </table>
 
-  <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">B2 Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
-    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
-      <div style="font-size: 8.1pt; line-height: 1.4;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Aerodrome Reference Code</div>
-        <div><strong>Number (1&ndash;4):</strong> Aeroplane reference field length (take-off distance).</div>
-        <div><strong>Letter (A&ndash;F):</strong> Wingspan (e.g. <strong>C</strong> = 24&ndash;36 m like A320; <strong>D</strong> = 36&ndash;52 m; <strong>E</strong> = 52&ndash;65 m like B777/A350).</div>
-      </div>
-      <div style="font-size: 8pt;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">CS-ADR-DSN Design Mini-Glossary</div>
-        <table style="margin-bottom: 0; font-size: 7.8pt;">
-          <tbody>
-            <tr><td><strong>Aerodrome Reference Code</strong></td><td><em>Code de r&eacute;f&eacute;rence d'a&eacute;rodrome</em></td></tr>
-            <tr><td><strong>RESA</strong></td><td><em>Aire de s&eacute;curit&eacute; d'extr&eacute;mit&eacute; de piste</em></td></tr>
-            <tr><td><strong>Frangibility</strong></td><td><em>Frangibilit&eacute;</em> (breaks cleanly on impact)</td></tr>
-            <tr><td><strong>PCR</strong> (replaced PCN)</td><td><em>Classement de r&eacute;sistance des chauss&eacute;es</em></td></tr>
-            <tr><td><strong>Threshold</strong></td><td><em>Seuil</em> (usable landing start)</td></tr>
-            <tr><td><strong>Clearway / Stopway</strong></td><td><em>Prolongement d&eacute;gag&eacute; / d'arr&ecirc;t</em></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-
-  <!-- ACTIVITY 1 -->
-  <div class="box">
-    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: Decode the Airport Code (4E vs. 3C) (Pairs)</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 4px;">
-      <strong>1.</strong> Match a typical aircraft to Code <strong>3C</strong> and Code <strong>4E</strong>. <strong>2.</strong> Why does changing a single code letter affect taxiway width, object separation, and RESA?
-    </p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
-
-  <!-- ACTIVITY 2 -->
-  <h2><span class="part-num">ACTIVITY 2</span> Guided Practice: Technical Scavenger Hunt (CS-ADR-DSN) (Pairs)</h2>
-
-  <div class="extract-box">
-    <div class="extract-title">CS-ADR-DSN Chapters B, C &amp; D • Selected Design Standards (Summary Table)</div>
-    <table style="margin-bottom: 5px; font-size: 7.7pt;">
-      <thead>
-        <tr>
-          <th>Design Element</th>
-          <th>Code 3C</th>
-          <th>Code 4D</th>
-          <th>Code 4E</th>
-          <th>Key Rule / Footnote</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td><strong>RESA Minimum Length</strong></td><td>90 m</td><td>90 m</td><td>90 m</td><td>Recommended: 240 m where practicable (Code 3/4)</td></tr>
-        <tr><td><strong>Taxiway Width</strong></td><td>15 m</td><td>23 m (or 18 m)*</td><td>23 m</td><td>*18 m permitted only for outer-main-gear wheel span &lt; 9 m</td></tr>
-        <tr><td><strong>Taxiway Centreline to Object</strong></td><td>26 m</td><td>37 m</td><td>43.5 m</td><td>Measured from taxiway centreline to fixed/mobile object</td></tr>
-        <tr><td><strong>Visual Aids in Runway Strip</strong></td><td colspan="3">Must be <strong>frangible</strong> &amp; mounted as low as possible</td><td>Applies to any light/sign inside the graded strip</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Scavenger Hunt Questions (Use the Table &amp; Rules Above)</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>1. What is the minimum RESA length for a Code 4 runway?</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>2. What minimum separation is required between a Code E taxiway centreline and an object?</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>3. When must visual aid structures inside the runway strip be frangible?</strong></p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
-
-  <!-- ACTIVITY 3 -->
-  <h2><span class="part-num">ACTIVITY 3</span> Production: Design Modification Review (Code 3C &rarr; 4D) (Groups of 3)</h2>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Scenario &amp; Mitigation Proposal</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 4px;">
-      A regional <strong>Code 3C</strong> airport wants to welcome a larger <strong>Code 4D</strong> aircraft twice a week without widening its taxiways. Identify <strong>2 physical shortfalls</strong> from the table above and propose <strong>1 operational mitigation</strong> (bridging back to Lesson 1's <em>deviation / AltMoC</em> concept):
-    </p>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>Physical Shortfalls (2):</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>Operational Mitigation / AltMoC (1):</strong></p>
-    <div class="write-line" style="margin-bottom: 6px;"></div>
-
-    <div class="grid-2" style="margin-bottom: 0; border-top: 1px solid #e2e8f0; padding-top: 6px; font-size: 8.1pt;">
-      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Cited exact metric gaps from <code>CS-ADR-DSN</code> (width &amp; clearance).</span></div></div>
-      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Proposed a realistic mitigation (e.g. follow-me / wingtip marshallers / AltMoC).</span></div></div>
-    </div>
-  </div>
-
-  <div class="orientation-note" style="margin-bottom: 0;">
-    <strong>PDF Navigation Tip &amp; Transition to Part 2:</strong> In <code>CS-ADR-DSN</code>, distinguish between <strong>CS</strong> (baseline design specification) and <strong>GM1 CS-ADR-DSN</strong> (worked calculation examples and geometry diagrams at the end of each chapter). <strong>Next up (Part 2 — Hour 2):</strong> Apply technical performance analysis in teams to 4 fuel and weight &amp; balance case studies.
-  </div>
-
-  <!-- =================================================================== -->
-  <!-- PART 2 (HOUR 2): AVIATION CASE STUDY WORKSHOP (4 TEAMS)             -->
-  <!-- =================================================================== -->
-  <section style="break-before: page;">
-    <h2><span class="part-num">PART 2</span> Hour 2 — Aviation Case Study Workshop: Fuel, Weight &amp; Balance, Performance</h2>
-
-    <div class="orientation-note" style="margin-bottom: 10px;">
-      <strong>Shared Briefing Structure (4 Teams):</strong> <strong>1) Key Facts</strong> (flight, aircraft, date, location, what happened) &bull; <strong>2) Root Causes</strong> (use past modals: <em>must have, could have, should have</em>) &bull; <strong>3) Safety Fixes</strong> (concrete changes preventing a repeat).
-    </div>
-
-    <!-- TEAM 1 -->
-    <div class="box">
-      <div class="scenario-label">Team 1 Case Dossier • Air Canada Flight 143 ("The Gimli Glider")</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Boeing 767-233 (C-GAUN) • 23 July 1983 • FL410 &rarr; Gimli, MB</strong> — <em>FQIS MEL Dispatch &amp; Metric/Imperial Fuel Conversion Error</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Maintenance &amp; MEL):</strong> 22 July: FQIS Channels A &amp; B inoperative (all cockpit fuel gauges blank). Circuit breaker pulled/collared; dispatched under <strong>MEL 28-41-01</strong> (manual drip-stick check required prior to each flight). At Montreal (YUL), bowser metered in metric litres; crew asked for specific gravity conversion factor.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (Fuel Sheet YUL &rarr; YEG, Required 22,300 kg):</strong> Drip-sticks measured 7,682 L on board. Crew used <strong>1.77</strong> (old lb/L imperial factor!) instead of <strong>0.803 kg/L</strong>. Calculation: <code>7,682 × 1.77 = 13,597</code> (assumed kg, actually lbs = 6,168 kg!), added 4,917 L. Actual fuel at takeoff: <code>12,599 L × 0.803 = 10,117 kg</code> (<strong>only 45% of required!</strong>).
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (FDR &amp; CVR):</strong> 23:58Z left fuel pressure low at FL410. 00:08Z #1 flames out; 00:12Z #2 flames out; RAT deployed. Crew executed dead-stick forward slip onto former RCAF Runway 32L at Gimli (drag-racing strip). Nose gear collapsed; all 69 aboard survived.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 1 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 2 -->
-    <div class="box">
-      <div class="scenario-label">Team 2 Case Dossier • Air Transat Flight 236 ("Azores Glider")</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A330-243 (C-GITS) • 24 August 2001 • North Atlantic &rarr; Lajes (LPLA)</strong> — <em>Incorrect Hydraulic Pipe &amp; Cross-Feed Fuel Leak</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Maintenance Work Order, 19 Aug):</strong> Engine #2 (Trent 772B-60) replacement. Technician forced an older Trent 772 hydraulic pipe (wrong part number) onto Engine #2. Clearance to flexible fuel feed hose was <strong>&lt; 2 mm</strong> (AMM minimum: <strong>15 mm</strong>); no duplicate independent inspection performed.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (Flight &amp; Fuel Log, CYYZ &rarr; LPPT, 306 POB):</strong> 04:38Z chafing ruptures Engine #2 fuel line (~5 tonnes/hr leak). 05:03Z Oil Temp High / Oil Press Low on Eng #2. 05:36Z ECAM <em>FUEL IMBALANCE</em>: crew opens Cross-Feed Valve assuming sensor error, draining Left Wing fuel straight out of Engine #2 leak! 05:45Z MAYDAY FUEL. 06:13Z Eng #2 flames out; 06:26Z Eng #1 flames out 65 NM from Lajes.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (CVR &amp; GPIAA Findings):</strong> Crew disbelieved ECAM fuel readings and ran "Fuel Imbalance" without checking "Fuel Leak" conditions. 19-minute / 65 NM unpowered glide to RWY 33 at Lajes; hard landing blew 8 tires, all 306 survived.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 2 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 3 -->
-    <div class="box">
-      <div class="scenario-label">Team 3 Case Dossier • Air Midwest Flight 5481</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Beechcraft 1900D (N233YV) • 8 January 2003 • Charlotte (KCLT)</strong> — <em>Out-of-Limits Aft CG &amp; Elevator Cable Error</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Maintenance Log, 6 Jan):</strong> Detail 6 elevator cable tension check. Apprentice adjusted turnbuckles unsupervised, skipping AMM steps and restricting nose-down elevator travel from <strong>14° down to only 7° down</strong>. Protractor travel check signed off without being measured.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (Weight &amp; Balance, 19 Pax, 2 Crew):</strong> Used 1936-era FAA average weights (175 lb adult, 20 lb bag). Actual passenger weight ~195 lb; heavy aft bags (35–80 lb each). Aircraft was <strong>~580 lb over MTOW</strong> (17,120 lb) and <strong>5% AFT of certified aft CG limit</strong>.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (CVR &amp; NTSB Fixes):</strong> Uncommanded pitch-up past +52° nose-up on rotation; column hit mechanical stop at 7° down (37 s flight, 21 fatalities). Fixes: FAA updated AC 120-27D/E (+20 lb adult weights); mandatory independent sign-off on flight control rigging.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 3 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 4 -->
-    <div class="box">
-      <div class="scenario-label">Team 4 Case Dossier • Emirates Flight 407</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A340-500 (A6-ERG) • 20 March 2009 • Melbourne (YMML) RWY 16</strong> — <em>EFB Takeoff Weight Entry Error &amp; Tailstrike</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Loadsheet &amp; EFB):</strong> Actual ACARS TOW: <strong>362.9 tonnes</strong>. Fatigued FO entered <strong>262.9 tonnes</strong> into EFB (<strong>100 tonnes too low!</strong>), computing FLEX 74°C (~77% N1) and Vr 144 kt (required Vr ~171 kt — 27 kt too low). Captain didn't cross-check against ACARS loadsheet.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC &amp; FDR):</strong> 11:30:38Z rotates at 144 kt; insufficient lift; tail scrapes runway for <strong>510 m</strong>. Captain selects TOGA 5 s later; jet lifts off <strong>148 m beyond paved end</strong>, clipping approach lights and localizer antenna, then dumps fuel and returns safely.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (ATSB Findings &amp; Fixes):</strong> Crew fatigue (98 h / 88 h in 14 days); EFB lacked gross-weight sanity check. Fixes: mandatory ±2 t EFB vs. ACARS/FMS Gross Error Check; Airbus Takeoff Monitoring / Weight Sanity alerts.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 4 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <div class="box-tint" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Peer Q&amp;A Tracker &amp; 3-2-1 Reflection</h3>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">Jot down 1 question for another team, plus 3 technical terms and 2 past modal deductions you used out loud today:</p>
-      <div class="write-line"></div>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-  </section>
-
-  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
-  <section class="annex-section">
-    <header class="annex-header">
-      <div class="kicker">Reference Document • Additional Material • EASA/ADR-INSP/2024-012</div>
-      <h2 class="annex-title">EASA Airfield Audit &amp; Ground Inspection Report: Non-Conformance Findings</h2>
-      <p class="subtitle">Issued 12 October 2024 • St. Exupéry International Aerodrome (LFSE) • Part-ADR.AR.C.055</p>
-    </header>
-
-    <div class="scenario-box" style="margin-bottom: 8px;">
-      <div class="scenario-label">Audit Metadata &amp; Statutory Framework (Part-ADR.AR.C.055)</div>
-      <p style="font-size: 8.5pt; margin-bottom: 4px;">
-        <strong>Aerodrome:</strong> St. Exupéry Int'l (LFSE) • <strong>Scope:</strong> Apron, RGL &amp; GSE Staging • <strong>Authority:</strong> Reg. (EU) 139/2014 Part-ADR • <strong>Lead Inspector:</strong> P. PARRIS &amp; Team
-      </p>
-      <div class="grid-2" style="margin-bottom: 0;">
-        <div style="border: 1px solid #fecaca; background: #fef2f2; padding: 6px 8px; font-size: 8.2pt;">
-          <strong style="color: #b91c1c;">LEVEL 1 FINDING (Critical Hazard):</strong> Significant non-compliance that lowers safety or seriously hazards aircraft operations. <strong>Enforcement:</strong> Immediate prohibition or restriction of stand, taxiway, or operation until danger is eliminated.
-        </div>
-        <div style="border: 1px solid #bae6fd; background: #f0f9ff; padding: 6px 8px; font-size: 8.2pt;">
-          <strong style="color: #0284c7;">LEVEL 2 FINDING (Systemic Issue):</strong> Non-compliance that could lower safety if left uncorrected. <strong>Enforcement:</strong> Formal <strong>30-day Corrective Action Plan (CAP)</strong> required; failure to correct elevates to Level 1.
-        </div>
-      </div>
-    </div>
-
-    <h2><span class="part-num">EX 01</span> Exhibit FIND-01: Fuel Hydrant Servicing Spill (Stand 14)</h2>
-    <div class="rule-head">
-      <span class="rule-title">Point ADR.OPS.B.010 &amp; Point ADR.OPS.B.025</span>
-      <span class="rule-tag rule-tag-hard">Level 1 Finding • Immediate Stand Closure</span>
-    </div>
-    <ul class="annex-list">
-      <li><strong>Physical Observation (09:42 Local):</strong> During A330-300 turnaround on Stand 14, an uncontained <strong>~42 m² Jet A-1 kerosene spill</strong> surrounded fuel hydrant pit HP-14, migrating within <strong>8.2 metres</strong> of an unsealed stormwater drain inlet.</li>
-      <li><strong>Regulatory Violations:</strong> Deadman control mechanism jammed with an unauthorized wire wedge (ADR.OPS.B.010); hydrocarbon contamination risk to local water table (ADR.OPS.B.025); neither bowser crew nor handling agent deployed pneumatic drain covers, absorbent granules, or containment booms.</li>
-      <li><strong>Enforcement:</strong> Immediate Stand 14 closure; boarding halted until RFFS foam washdown and boom containment confirmed.</li>
-    </ul>
-
-    <!-- Clean V2 SVG Schematic 1.1 -->
-    <div class="diagram-wrap">
-      <div class="diagram-caption">Exhibit 1.1 • Stand 14 Layout: Jet A-1 Spill Perimeter &amp; Unsealed Storm Drain</div>
-      <svg viewBox="0 0 680 95" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stand 14 fuel spill 42 square meters 8.2 meters from storm drain">
-        <rect x="16" y="10" width="648" height="75" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
-        <line x1="40" y1="28" x2="430" y2="28" stroke="#0f172a" stroke-width="2" />
-        <text x="150" y="22" font-family="IBM Plex Mono, monospace" font-size="8" fill="#0f172a" font-weight="600">STAND 14 (A330-300 STOP)</text>
-        <ellipse cx="290" cy="52" rx="85" ry="22" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,2" />
-        <rect x="265" y="42" width="38" height="18" fill="#ffffff" stroke="#b91c1c" stroke-width="1.2" />
-        <text x="284" y="54" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#b91c1c" text-anchor="middle" font-weight="600">HP-14</text>
-        <text x="290" y="71" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#b91c1c" text-anchor="middle">JET A-1 SPILL ~42 m² (No Booms)</text>
-        <line x1="375" y1="52" x2="495" y2="52" stroke="#b91c1c" stroke-width="1.2" />
-        <text x="435" y="47" font-family="IBM Plex Mono, monospace" font-size="8" fill="#b91c1c" text-anchor="middle" font-weight="600">8.2 m</text>
-        <rect x="495" y="38" width="110" height="28" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" />
-        <text x="550" y="55" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#0284c7" text-anchor="middle" font-weight="600">STORM DRAIN INLET</text>
-      </svg>
-    </div>
-
-    <h2><span class="part-num">EX 02</span> Exhibit FIND-02: Obscured Runway Guard Lights (Taxiway Bravo 2)</h2>
-    <div class="rule-head">
-      <span class="rule-title">CS-ADR-DSN.M.710 &amp; Point ADR.OPS.B.015</span>
-      <span class="rule-tag rule-tag-amc">Level 2 Finding • 30-Day CAP</span>
-    </div>
-    <ul class="annex-list">
-      <li><strong>Physical Observation (18:15 Local):</strong> Elevated Configuration A alternating yellow Runway Guard Lights (450 mm fixture) at Taxiway Bravo 2 (RWY 08L holding position) obscured by <strong>650 mm overgrown wild grass</strong> (max certified limit: <strong>200 mm</strong>).</li>
-      <li><strong>Safety Consequence:</strong> Yellow flasher beam intensity reduced by <strong>~60%</strong> at dusk/night, degrading runway incursion protection. Emergency grass cutting ordered within 24 hours + formal 30-day CAP.</li>
-    </ul>
-
-    <!-- Clean V2 SVG Schematic 2.1 -->
-    <div class="diagram-wrap">
-      <div class="diagram-caption">Exhibit 2.1 • Elevation Profile: Taxiway B2 RGL Obscuration by 650 mm Vegetation</div>
-      <svg viewBox="0 0 680 90" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="450mm RGL fixture obscured by 650mm grass exceeding 200mm limit">
-        <line x1="20" y1="74" x2="660" y2="74" stroke="#334155" stroke-width="1.5" />
-        <rect x="130" y="42" width="24" height="32" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" />
-        <circle cx="142" cy="49" r="5" fill="#facc15" stroke="#0f172a" stroke-width="0.8" />
-        <text x="142" y="34" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#0284c7" text-anchor="middle" font-weight="600">RGL FIXTURE (450 mm)</text>
-        <!-- Grass 650mm -->
-        <polyline points="165,74 173,26 181,74 189,26 197,74 205,26 213,74 221,26 229,74" fill="none" stroke="#15803d" stroke-width="1.8" />
-        <text x="200" y="18" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#b91c1c" text-anchor="middle" font-weight="600">GRASS: 650 mm (MAX 200 mm)</text>
-        <!-- Obscured beam -->
-        <polygon points="154,48 450,24 450,68" fill="#fef2f2" stroke="#b91c1c" stroke-width="1" stroke-dasharray="4,2" opacity="0.8" />
-        <text x="345" y="50" font-family="IBM Plex Mono, monospace" font-size="8" fill="#b91c1c" text-anchor="middle" font-weight="600">OBSCURED BEAM CONE (~60% LOSS)</text>
-        <text x="560" y="50" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#334155" text-anchor="middle">CS-ADR-DSN.M.710</text>
-      </svg>
-    </div>
-
-    <h2><span class="part-num">EX 03</span> Exhibit FIND-03: Missing FOD Control Stations (Stand 12 ESA)</h2>
-    <div class="rule-head">
-      <span class="rule-title">Point ADR.OPS.B.016 &amp; CS-ADR-DSN.Q.850</span>
-      <span class="rule-tag rule-tag-amc">Level 2 Finding • 30-Day CAP</span>
-    </div>
-    <ul class="annex-list">
-      <li><strong>Physical Observation:</strong> In Equipment Staging Area ESA-12 serving Stand 12, the mandatory covered magnetized FOD disposal bin was completely missing. Metallic lockwire offcuts, sheared bolt heads, and baggage stretch-wrap were scattered within <strong>12 metres</strong> of an operating aircraft engine intake hazard zone (15 m).</li>
-      <li><strong>Enforcement:</strong> Immediate ramp sweep ordered, permanent covered magnetic bin installation within 7 days, and formal 30-day CAP.</li>
-    </ul>
-
-    <div class="callout-green">
-      <strong style="color: #15803d;">Formal 3-Bullet Spoken Audit Notice Template:</strong>
-      <strong>1)</strong> <em>"Director, our team has identified a [Level 1 / Level 2] finding at [Location], in non-compliance with [EASA Rule]..."</em> &bull;
-      <strong>2)</strong> <em>"Based on the physical evidence, the ground operator must have failed to... and the condition could have caused..."</em> &bull;
-      <strong>3)</strong> <em>"We have immediately enacted [prohibition/restriction], and the operator shall submit a formal CAP within [immediate / 30 calendar days]."</em>
-    </div>
-
-    <div class="annex-meta">
-      <span>EASA Form ADR-INSP-2024-012 • St. Exupéry Aerodrome (LFSE)</span>
-      <span>Confidential Oversight Record • Technical English Dataset</span>
-    </div>
-  </section>
+  <h2><span class="part-num">SECTION 4</span> End-of-Session Self-Check &amp; Wrap-Up</h2>
+  <p>Complete this printable checklist before leaving the classroom:</p>
+  <ul>
+    <li>&#9744; I can apply the 3-step EASA search method (<code>IR &rarr; AMC &rarr; GM</code>) to extract practical operational procedures from Guidance Material.</li>
+    <li>&#9744; I can explain when to use an urgent NOTAM (<code>AIS.OR.330</code>) versus the 28-day AIRAC cycle (<code>AIS.OR.505</code>), and how to respond to phantom radio transmissions (<code>GM2 ATS.OR.135</code>).</li>
+    <li>&#9744; I can guide a stressed supervisor calmly over the phone in plain English without reading regulatory jargon verbatim.</li>
+    <li>&#9744; I can research a real-world aviation incident, locate the matching EASA <code>AMC/GM</code> baseline on my laptop, and present a clear 4-part team briefing.</li>
+  </ul>
 
 </body>
 </html>

@@ -11,9 +11,9 @@
       const aasSessionTitles = {
         1: {
           s1: "Session 1 - EASA Document Architecture & Regulatory Hierarchy",
-          s2: "Session 2 - Safety Alerts & Ramp Briefings",
-          s3: "Session 3 - Special Requests & Runway Safety Cases",
-          s4: "Session 4 - Ground Inspection & Audit Findings",
+          s2: "Session 2 - Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
+          s3: "Session 3 - The Language of Obligation & Aeronautical Picture Investigation",
+          s4: "Session 4 - Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
           s5: "Session 5 - Multi-Source Incident Investigation & Root Cause Analysis",
           s6: "Session 6 - The Corrective Action Plan & CAP Review"
         },
@@ -69,10 +69,10 @@
 
       const aasDescriptions = {
         1: {
-          s1: `Welcome to Session 1! In Hour 1, we learn how EASA Easy Access Rules PDFs are structured, map the 4-tier legal stack (Basic Regulation, Implementing Rules, AMC, GM), navigate Regulation (EU) 2017/373 live in split-screen, and practice shutting down compliance bluffs in plain spoken English.<br><br><em>Hour 2 (MTF Bridge):</em> Practice MTF spoken skills through Picture Descriptions, Short Aviation News Summaries, or Aviation Case Study Briefings.<br><br>${formativeEvaluationNotice}`,
-          s2: `Welcome to Session 2! Today we examine an official EASA Safety Information Bulletin on ramp collision risks and vehicle speed limits.<br><br><em>Document skill:</em> Scanning a dense safety bulletin quickly, finding the core danger, and delivering a punchy 90-second spoken ramp briefing.<br><br>${formativeEvaluationNotice}`,
-          s3: `Welcome to Session 3! In this lesson, we explore an authentic EASA runway safety case and temporary exemption request.<br><br><em>Document skill:</em> Understanding conditional phrases (provided that, in lieu of) to explain safety solutions, reviewing temporary runway works, and giving a spoken briefing to airline pilots.<br><br>${formativeEvaluationNotice}`,
-          s4: `Welcome to Session 4! Today we work with an authentic EASA airfield audit report to practice reporting ground safety non-compliances.<br><br><em>Document skill:</em> Sorting findings into immediate hazards (Level 1) vs. minor issues (Level 2), making past deductions (must have, could have), and giving a 2-minute briefing to the Airport Director.<br><br>${formativeEvaluationNotice}`,
+          s1: `Learn how European aviation rules are structured and how to navigate live EASA PDFs without getting lost in legal text.`,
+          s2: `Decode any EASA reference code in two seconds using the Postal Code / GPS method, look up six real-world operational scenarios in live PDFs, and match 4 incident news texts to their governing EASA rules.`,
+          s3: `Separate mandatory Hard Law (<code>shall</code>) from Soft Law (<code>should</code>) and discretionary options (<code>may</code>) in Part-ATCO &amp; ATM/ANS, then describe 4 aeronautical scenes and prove their governing EASA rules.`,
+          s4: `Execute a 3-step EASA search (<code>IR → AMC → GM</code>) to resolve four urgent Ops Desk crises, then investigate four real-world aviation incidents and brief the class on their governing AMC/GM baselines.`,
           s5: `Welcome to Session 5! In this class, we act as safety investigators examining an authentic EASA and BEA technical incident dossier.<br><br><em>Document skill:</em> Cross-referencing three different evidence sources (air traffic radio transcripts, weather reports, and driver statements) to discover root causes, and delivering a 2-minute team debrief.<br><br>${formativeEvaluationNotice}`,
           s6: `Welcome to Session 6! Today we work with official EASA Corrective Action Plan (CAP) documentation and prepare for Session 7.<br><br><em>Document skill:</em> Using formal commitment language (we undertake to, subject to approval) to agree on CAP deadlines, and collaborating in teams of up to 4 to design your Session 7 peer activity.<br><br>${formativeEvaluationNotice}`
         },
@@ -89,6 +89,35 @@
       };
 
       const desc = aasDescriptions[modNumber] || aasDescriptions[1];
+
+      const aasCardCallouts = {
+        1: {
+          s1: {
+            focus: `<strong>Hour 1:</strong> EASA 4-tier legal stack (IR, AMC, GM, AltMoC), Level 1 vs. Level 2 findings &amp; live PDF walkthrough. <strong>Hour 2:</strong> Operational case study briefings &amp; MTF spoken practice.`,
+            feTip: `We use <strong>Approche par Compétences (APC)</strong>: you are assessed on real operational speaking—like explaining EASA rules in plain English without reading from the screen—rather than memorizing theory.`,
+            why: `As future GSEA / TSEEAC officers, you must rapidly tell binding law (<em>shall</em>) from guidance (<em>should/may</em>) during audits, inspections, and shift handovers.`,
+            mtf: `Builds your ability to scan technical aviation texts quickly, isolate key facts, and give clear 60–90s spoken summaries for the Module 2 ICAO MTF exam.`
+          },
+          s2: {
+            focus: `<strong>Hour 1:</strong> Decoding <code>.AR.</code>, <code>.OR.</code>, <code>.OPS.</code> &amp; <code>SERA</code> + 6 live EASA scenario lookups &amp; 45-second handovers. <strong>Hour 2:</strong> 4 incident gap-fill news texts + EASA Rule Match.`,
+            feTip: `We use <strong>Approche par Compétences (APC)</strong>: you build real workplace skills—using the PDF Bookmark Tree to cite exact rule coordinates and thresholds live—rather than memorizing theory.`,
+            why: `Knowing whether a rule targets DSAC (<code>.AR.</code>), the ANSP/airport (<code>.OR.</code>), or shift staff (<code>.OPS.</code>) lets you solve live operational questions fast.`,
+            mtf: `Directly trains the Module 2 MTF Text Exercise: deducing aviation vocabulary from context, paraphrasing with active verbs, and linking incidents to EASA rules.`
+          },
+          s3: {
+            focus: `<strong>Hour 1:</strong> Traffic-signal modal force (<code>shall</code>, <code>should</code>, <code>may</code>), Courtroom shortcuts &amp; 4 Part-ATCO Audit Cards. <strong>Hour 2:</strong> 4 operational pictures + EASA rule proof.`,
+            feTip: `We use <strong>Approche par Compétences (APC)</strong>: you are assessed on practical communication—using <em>shall / should / may</em> to justify real operational decisions—rather than memorizing theory.`,
+            why: `Confusing <em>shall</em> (binding law) with <em>should</em> (AMC recipe) or <em>may</em> (authority discretion) leads directly to Level 1 audit findings or invalid exams.`,
+            mtf: `Directly trains the Module 2 MTF Picture Exercise: 5-step spatial description, present-continuous actions, and immediate operational decisions.`
+          },
+          s4: {
+            focus: `<strong>Hour 1:</strong> 3-step <code>IR → AMC → GM</code> search + 4 urgent Ops Desk Helpdesk crises &amp; back-to-back phone roleplays. <strong>Hour 2:</strong> 4 real-world incident case studies (Air Canada 759, Tenerife, NATS UK, Asiana 214) linked to EASA rules.`,
+            feTip: `We use <strong>Approche par Compétences (APC)</strong>: you are assessed on practical problem-solving—raiding AMC/GM to guide stressed ops staff calmly over the phone and briefing real incidents clearly—rather than memorizing theory.`,
+            why: `High-level Implementing Rules are too broad during a live crisis; knowing how to scroll down into AMC and GM lets GSEA / TSEEAC officers deliver fast, lawful action checklists.`,
+            mtf: `Directly trains structured 3-minute operational briefings: incident snapshot, root-cause breakdown, EASA rule proof, and clear safety takeaways.`
+          }
+        }
+      };
 
       const sessionCount = modNumber === 1 ? 6 : 8;
       const teachingPages = [];
@@ -110,6 +139,7 @@
           tag: tagLabel,
           title: titles[`s${s}`] || titles.s4,
           description: desc[`s${s}`] || desc.s4,
+          cardCallouts: (aasCardCallouts[modNumber] && aasCardCallouts[modNumber][`s${s}`]) || null,
           sessionNum: s,
           imageUrl: images[`card${s}`] || images.card4
         });

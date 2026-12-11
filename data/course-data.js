@@ -1540,82 +1540,65 @@
           }
         },
         "objectives": {
-          "title": "Session 2 Objectives - Safety Alerts & Ramp Briefings",
-          "summary": "By the end of this session, GSEA students will be able to distinguish mandatory Safety Directives from advisory Safety Information Bulletins, turn heavy regulatory text into direct spoken action commands, condense dense safety alerts using the Executive 3-Bullet Rule (maximum 12 words per bullet), speak with natural rhythm and keyword stress, deliver a professional 90-second morning ramp safety briefing, and field spontaneous operational challenge questions with confidence.",
+          "title": "Session 2 Objectives — Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
+          "summary": "By the end of this session, GSEA students will be able to deconstruct any EASA reference string (.AR., .OR., .OPS., SERA), locate real provisions inside live EASA Easy Access Rules PDFs to solve six operational scenario questions, deliver a 45-second plain-English shift handover, and connect 4 gap-fill aviation incident news texts to their governing EASA rules.",
           "items": [
             {
               "num": 1,
-              "title": "Modal Quick-Fire & Ramp Awareness (Review & Fluency)",
-              "description": "Rapidly identify strict mandatory rules, standard guidelines, and permissions in operational statements, and discuss apron hazard zones.",
-              "part": "Part 1"
+              "title": "Deconstruct EASA Reference Strings",
+              "description": "Break down any EASA code into its operational world (WHERE), target entity (WHO: .AR. DSAC, .OR. ANSP/Airport, .OPS. Front-line Staff), subpart, and rule number.",
+              "part": "Hour 1 • 1A"
             },
             {
               "num": 2,
-              "title": "Turning Heavy Regulations into Action Words (Language Accuracy)",
-              "description": "Convert stiff official phrases (the execution of continuous surveillance, prior to the entry of vehicles) into direct active commands (inspect, monitor, wait before entering).",
-              "part": "Part 2"
+              "title": "Live EASA PDF Operational Lookups",
+              "description": "Navigate modular structures and SERA four-digit sections via the PDF Bookmark Tree to answer 6 real-world operational scenario questions (right-of-way, VMC minima, ATC clearances, DSAC oversight, maintenance, RFFS limits).",
+              "part": "Hour 1 • 1B–1D"
             },
             {
               "num": 3,
-              "title": "The Executive 3-Bullet Rule: SIB Extraction (Synthesis & Precision)",
-              "description": "Condense dense EASA SIB extracts into exactly 3 actionable directives of no more than 12 words each, starting with strong active verbs.",
-              "part": "Part 3"
+              "title": "45-Second Shift Handover",
+              "description": "Brief a TSEEAC trainee in plain English on two assigned rules, explaining who must act and what operational risk is prevented without reading legal text.",
+              "part": "Hour 1 • Step 4"
             },
             {
               "num": 4,
-              "title": "Natural Rhythm & Stress Clinic (Spoken Rhythm & Delivery)",
-              "description": "Use natural speech pauses (|) and stress operative keywords to deliver clear, confident technical instructions on the ramp.",
-              "part": "Part 4"
-            },
-            {
-              "num": 5,
-              "title": "The 90-Second Stand-Up Briefing (Spoken Interaction & Signposting)",
-              "description": "Structure and deliver a crisp 90-second spoken briefing using authentic transition signposts (\"Good morning team...\", \"The primary takeaway is...\", \"Under no circumstances should you...\").",
-              "part": "Part 5"
-            },
-            {
-              "num": 6,
-              "title": "Active Listening & Operational Challenges (Interactive Clarification)",
-              "description": "Role-play ramp supervisors and safety leads, listening critically to oral briefings and asking targeted operational questions under time pressure.",
-              "part": "Part 6"
+              "title": "MTF News Practice & EASA Rule Match",
+              "description": "Solve 3-gap aeronautical incident news texts from context, deliver a 60–90s spoken summary using active verbs, and verify the governing EASA rule in live PDFs.",
+              "part": "Hour 2 • 2A–2B"
             }
           ]
         },
         "lessonPlan": {
-          "title": "Session 2 Lesson Plan - Safety Alerts & Ramp Briefings (2 Hours)",
-          "summary": "A 2-hour communicative spoken English session covering rapid modal review, EASA Safety Information Bulletin SIB 2024-09 (Ramp Collision Risks & Speed Management), turning heavy regulations into spoken action commands, the Executive 3-Bullet Rule, natural spoken rhythm, and 'The 90-Second Stand-Up' paired briefing simulations across three real-world apron scenarios.",
+          "title": "Session 2 Lesson Plan — EASA Alphanumeric Matrix & Real-World Case Application",
+          "summary": "A 2-hour integrated class connecting Hour 1 EASA coordinate lookups directly to Hour 2 real-world aviation incident news texts (with EASA Rule Match tasks and MTF oral summaries).",
           "items": [
             {
-              "part": "Part 1",
-              "title": "Part 1: Warm-up: Modal Quick-Fire & Ramp Hazard Scan",
-              "description": "Students complete the 4-item modal quick-fire sprint to reinforce Session 1 foundations, then brainstorm the most hazard-prone areas of the apron in pairs."
+              "part": "Hour 1 • Workflow & 1A",
+              "title": "How Hour 1 & Hour 2 Connect + Postal Code Analogy",
+              "description": "Open the 3 official EASA PDFs (ADR, SERA, ATM/ANS or ATCO), learn the 2-second middle-letter scan (.AR., .OR., .OPS.), and predict the 6 naked codes with laptops closed."
             },
             {
-              "part": "Part 2",
-              "title": "Part 2: Authentic Document Extract: EASA SIB 2024-09 (Ramp Collisions & Speed)",
-              "description": "Students scan authentic extracts from EASA SIB No. 2024-09 regarding GSE impacts, speed regimes, and telematics geofencing, and complete reading comprehension checks."
+              "part": "Hour 1 • 1C–1D",
+              "title": "Coordinate Decoder & 6 Real-World EASA Scenario Lookups",
+              "description": "Navigate via PDF Bookmark Tree (no Ctrl+F at first) to solve 6 operational scenarios (SERA.3210, SERA.5005(a), SERA.8015(a), ADR.AR.B.005, ADR.OR.D.015, ADR.OPS.B.010) and deliver 45-second shift handovers."
             },
             {
-              "part": "Part 3",
-              "title": "Part 3: Language Clinic: From Official Rules to Spoken Action Commands",
-              "description": "Students practice converting heavy administrative text into direct spoken imperatives, master the Executive 3-Bullet Rule (12 words max, action verbs), and practice natural speech pauses and keyword stress."
+              "part": "Hour 2 • 2A–2B",
+              "title": "4 Aeronautical Incident News Texts + EASA Rule Match",
+              "description": "4 teams solve 3-paragraph gap-fill incident reports, look up the matching EASA rule (ADR.OPS.B.015 / SERA.8015 / AD vs. SIB / ATS.OR.315 / SERA.4001 & CZIBs), and present 60–90s MTF summaries."
             },
             {
-              "part": "Part 4",
-              "title": "Part 4: Spoken Interaction: 'The 90-Second Stand-Up' Briefings",
-              "description": "In pairs, students take turns delivering 90-second morning briefings as TSEEAC Airside Safety Officers across 3 ramp scenarios, while their partner role-plays the Ground Supervisor asking mandatory operational challenge questions with peer feedback."
-            },
-            {
-              "part": "Part 5",
-              "title": "Part 5: Safety Check & Stand-Up Reality Wrap-Up",
-              "description": "Students collaborate on the 4-step ramp risk check and deliver an unscripted 60-second pair wrap-up explaining how morning briefings prevent critical breakdowns in communication on the tarmac."
+              "part": "Wrap-Up",
+              "title": "16-Term Plain-English Glossary & Self-Check",
+              "description": "Consolidate key aviation terms (AD, CZIB, RTO, Readback Discipline, VMC) and complete the 4-item self-check."
             }
           ]
         },
         "lessonContent": {
           "hero": {
-            "title": "Safety Alerts & Ramp Briefings",
-            "subtitle": "EASA SIB 2024-09, Action Commands & 90-Second Stand-Up Briefings",
+            "title": "Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
+            "subtitle": "Integrated EASA Document Lookups, Operational Scenarios & MTF Incident News Practice",
             "image": "images/s3_m1_session2_audit.jpg",
             "targetLevel": "CEFR B1–B2",
             "roleContext": "GSEA Student Training (TSEEAC Airside Safety & Ground Operations Focus)",
@@ -2845,82 +2828,65 @@
           }
         },
         "objectives": {
-          "title": "Session 3 Objectives - Special Requests & Runway Safety Cases",
-          "summary": "By the end of this session, GSEA students will be able to explain how airports handle real-world challenges through temporary permissions (exemptions), use connecting words to explain rules and conditions (provided that, due to, in order to, in lieu of), read an authentic runway works exemption file, prepare and deliver a 3-minute spoken briefing to airline pilots, and complete a simple Safety Check.",
+          "title": "Session 3 Objectives — The Language of Obligation & Aeronautical Picture Investigation",
+          "summary": "By the end of this session, GSEA students will be able to distinguish the legal force of modal verbs (shall, should, may) inside EASA regulations, separate a direct legal violation from an unapproved AMC deviation, conduct compliance audit checks in Part-ATCO and ATM/ANS, and deliver a structured 5-step spoken description of four aeronautical pictures backed by verified EASA rules.",
           "items": [
             {
               "num": 1,
-              "title": "Discuss Temporary Airport Work (Fluency & Spontaneous Speech)",
-              "description": "Brainstorm real reasons airports need to do heavy runway repairs without closing completely.",
-              "part": "Part 1"
+              "title": "Decode Modal Legal Force (Shall / Should / May)",
+              "description": "Use the Traffic-Signal framework to separate Hard Law (shall), Soft Law AMC recipes (should requiring AltMoC to deviate), and discretionary options (may).",
+              "part": "Hour 1 • 1A–1B"
             },
             {
               "num": 2,
-              "title": "Understand Special Permissions (Exemptions & Flexibility)",
-              "description": "Learn how Article 71 permits temporary flexibility when standard rules cannot be met.",
-              "part": "Part 2"
+              "title": "\"Legal or Illegal?\" Courtroom Roleplay",
+              "description": "Search Part-ATCO (Reg. 2015/340) live to classify four workplace shortcuts and defend or prosecute them in plain spoken English without reading from the screen.",
+              "part": "Hour 1 • 1C"
             },
             {
               "num": 3,
-              "title": "Connecting Words for Explaining Rules (Language Focus)",
-              "description": "Practice connecting phrases to give clear reasons: because of, provided that, in order to, as long as, in lieu of.",
-              "part": "Part 3"
+              "title": "DSAC Safety Audit Cards",
+              "description": "Investigate 4 realistic audit scenarios (STDI medicals, assessor endorsement, night-shift fatigue, ELP lapse) and deliver spoken audit justifications citing exact clauses.",
+              "part": "Hour 1 • 1D"
             },
             {
               "num": 4,
-              "title": "Read the Runway Work Request (Authentic Document Scanning)",
-              "description": "Scan an authentic temporary exemption file (EASA/ADR-EXEMP/2024-009) for Runway 26 drainage repairs with a reduced safety area (RESA).",
-              "part": "Part 4"
-            },
-            {
-              "num": 5,
-              "title": "Deliver a 3-Minute Airline Briefing (Spoken Presentation)",
-              "description": "Prepare and deliver a spoken operational briefing to airline representatives explaining the 4 safety rules protecting flights.",
-              "part": "Part 5"
-            },
-            {
-              "num": 6,
-              "title": "Complete the Decision Safety Check (Risk Evaluation)",
-              "description": "Evaluate the risks and agree on whether the runway works can be safely approved.",
-              "part": "Part 6"
+              "title": "Aeronautical Picture Description & EASA Proof",
+              "description": "Describe 4 operational photographs and non-routine incident illustrations using the 5-Step Framework and prove the governing shall / should / may rule in live PDFs.",
+              "part": "Hour 2 • 2A–2B"
             }
           ]
         },
         "lessonPlan": {
-          "title": "Session 3 Lesson Plan - Special Requests & Runway Safety Cases (2 Hours)",
-          "summary": "A 2-hour communicative spoken English session on temporary aerodrome works, Article 71 exemptions, connecting words for explaining rules, an airline operational briefing simulation, and a simple Safety Check.",
+          "title": "Session 3 Lesson Plan — Language of Obligation & Aeronautical Picture Investigation",
+          "summary": "A 2-hour practical class. Hour 1 masters shall / should / may legal force through Part-ATCO courtroom debates and 4 DSAC Audit Cards. Hour 2 trains the Module 2 MTF Picture Exercise across 4 operational scenes linked to EASA rules.",
           "items": [
             {
-              "title": "Part 1: Warm-up: Keeping Airports Open During Repairs",
-              "description": "Pairs discuss how airports maintain operations during runway maintenance and answer 4 spot-check questions.",
-              "part": "Part 1"
+              "part": "Hour 1 • 1A–1B",
+              "title": "Traffic-Signal Modal Distinction & Part-ATCO Walkthrough",
+              "description": "Contrast ATCO.MED.A.005 (shall) with AMC1 ATCO.MED.A.020 (should) in the live Part-ATCO PDF."
             },
             {
-              "title": "Part 2: Reading the Runway Work Request",
-              "description": "Scanning authentic exemption file EASA/ADR-EXEMP/2024-009 for reduced RESA and the 4 compensatory safety rules.",
-              "part": "Part 2"
+              "part": "Hour 1 • 1C",
+              "title": "\"Legal or Illegal?\" PDF Raid & Courtroom Debate",
+              "description": "Verify 4 workplace shortcuts in Part-ATCO (ATCO.MED.A.030, ATCO.B.030, ATCO.C.045, ATCO.AR.A.005) and argue Defense vs. Prosecutor roles."
             },
             {
-              "title": "Part 3: Connecting Words: Giving Reasons & Explaining Conditions",
-              "description": "Language clinic practicing condition linkers (provided that, as long as) and purpose/cause linkers (in order to, due to) across 5 exercises.",
-              "part": "Part 3"
+              "part": "Hour 1 • 1D",
+              "title": "4 DSAC Audit Cards & Oral Justifications",
+              "description": "Search target clauses in Part-ATCO and ATM/ANS (ATS.OR.315, ATM/ANS.OR.A.015) and deliver spoken DSAC audit verdicts."
             },
             {
-              "title": "Part 4: Spoken Briefing: Explaining the Plan to Airline Pilots",
-              "description": "GSEA students prepare and deliver a 3-minute spoken presentation to airline representatives explaining the 4 safety rules, followed by Q&A.",
-              "part": "Part 4"
-            },
-            {
-              "title": "Part 5: Safety Check: Is it Safe to Land?",
-              "description": "Structured 4-step safety evaluation of the reduced RESA, overrun risks, compensatory barriers, and granting temporary operational approval.",
-              "part": "Part 5"
+              "part": "Hour 2 • 2A–2B",
+              "title": "5-Step Picture Description & EASA Rule Search",
+              "description": "Describe 4 operational pictures (Security Checkpoint, Apron Turnaround, Cabin Medical, Cockpit Smoke) and cite the governing EASA / EU rule."
             }
           ]
         },
         "lessonContent": {
           "hero": {
-            "title": "Special Requests & Runway Safety Cases",
-            "subtitle": "Temporary Works, Connecting Words & Airline Operational Briefings",
+            "title": "The Language of Obligation & Aeronautical Picture Investigation",
+            "subtitle": "Shall, Should & May in Part-ATCO / ATM/ANS + 4 Operational Picture Investigations",
             "image": "images/s3_m1_session3_derogation.jpg",
             "targetLevel": "CEFR B1–B2",
             "roleContext": "GSEA Student Training • Aerodrome Safety & Works Planning",
@@ -3880,157 +3846,166 @@
       },
       "4": {
         "session": 4,
-        "title": "Ground Inspection & Audit Findings",
+        "title": "Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
         "overview": {
-          "intro": "Welcome to Session 4 of Technical English! Today we work with an authentic aerodrome audit report. When safety inspectors visit an airport, they look for safety issues (called non-compliances). You will learn how to sort findings into two simple categories: immediate safety hazards (Level 1) and minor issues (Level 2). You will also practice using past deduction phrases (must have, could have) to explain to your director what probably happened.",
-          "whyItMatters": "Safety inspectors do not just find problems; they have to prioritize them. If fuel is leaking near a passenger gate, that needs immediate action today. If a sign has faded paint, it can wait until next week. Knowing how to explain these differences clearly in English gives decision-makers confidence in your safety advice.",
+          "intro": "In Session 3, you learned how modal verbs (shall, should, may) separate Hard Law from Soft Law. In Session 4, you discover where practical operational solutions actually live inside EASA documents—and what happens in the real world when those AMC/GM procedures are ignored or poorly executed.",
+          "whyItMatters": "High-level Implementing Rules (IR) are often too broad during an operational emergency. Knowing how to execute a 3-step PDF search (IR → AMC → GM) lets GSEA / TSEEAC officers extract concrete action checklists and deliver calm, lawful advice over the phone.",
           "keyTerms": [
             {
-              "term": "Level 1 Finding",
-              "ipa": "/ˈlev.l̩ wʌn ˈfaɪn.dɪŋ/",
-              "definition": "A critical non-compliance with aerodrome safety standards that lowers safety or seriously hazards aircraft operations, requiring immediate operational restriction."
+              "term": "AEP (Aerodrome Emergency Plan)",
+              "ipa": "/ˌeɪ.iːˈpiː/",
+              "definition": "The master airport plan coordinating RFFS, ATC, police, medical teams, and external municipal responders during an emergency."
             },
             {
-              "term": "Level 2 Finding",
-              "ipa": "/ˈlev.l̩ tuː ˈfaɪn.dɪŋ/",
-              "definition": "A non-compliance with aerodrome specifications or procedures that could lower safety if uncorrected, requiring a formal 30-day Corrective Action Plan."
+              "term": "AIRAC Cycle",
+              "ipa": "/ˈeɪ.ræk ˈsaɪ.kl̩/",
+              "definition": "Aeronautical Information Regulation and Control; the standardized 28-day international schedule for publishing planned permanent aeronautical data changes."
             },
             {
-              "term": "Non-Conformance",
-              "ipa": "/ˌnɒn.kənˈfɔː.məns/",
-              "definition": "A documented failure to meet a specific technical specification, statutory regulation, or certified aerodrome manual procedure."
+              "term": "AltMoC",
+              "ipa": "/ˈɔːlt.mɒk/",
+              "definition": "Alternative Means of Compliance; an alternative way to satisfy an EU rule that requires a safety assessment and prior DSAC approval."
             },
             {
-              "term": "Corrective Action Plan (CAP)",
-              "ipa": "/kəˈrek.tɪv ˈæk.ʃən plæn/",
-              "definition": "A formal documented schedule submitted by the aerodrome operator detailing specific actions, responsible persons, and deadlines to resolve an audit finding."
+              "term": "AMC & GM",
+              "ipa": "/ˌeɪ.emˈsiː ænd dʒiːˈem/",
+              "definition": "Acceptable Means of Compliance (standard approved methods) and Guidance Material (practical explanations, checklists, and examples)."
             },
             {
-              "term": "Past Deductions (Must have / Could have)",
-              "ipa": "/pɑːst dɪˈdʌk.ʃənz/",
-              "definition": "Clear spoken sentences using 'must have', 'could have', and 'should have' to explain how an airfield defect or incident happened based on evidence."
+              "term": "ANFR",
+              "ipa": "/ˌeɪ.en.efˈɑːr/",
+              "definition": "Agence Nationale des Fréquences; France's national radio spectrum agency responsible for locating and stopping illegal radio interference."
             },
             {
-              "term": "Foreign Object Debris (FOD)",
-              "ipa": "/ˈfɒr.ən ˈɒb.dʒɪkt ˈdeb.riː/",
-              "definition": "Any loose item, metal lockwire, baggage tag, or gravel on an apron or taxiway capable of damaging aircraft tires or being ingested into jet engines."
+              "term": "Discrete Callsign",
+              "ipa": "/dɪˈskriːt ˈkɔːl.saɪn/",
+              "definition": "The full, unambiguous aircraft identification (e.g., Air France 124B) used instead of abbreviated callsigns when confusion or interference occurs."
             },
             {
-              "term": "Runway Guard Lights (RGL)",
-              "ipa": "/ˈrʌn.weɪ ɡɑːd laɪts/",
-              "definition": "Elevated or in-pavement yellow alternating flasher fixtures (wig-wags) positioned at taxiway holding positions to warn flight crews before entering an active runway."
+              "term": "FDP / SDP",
+              "ipa": "/ˌef.diːˈpiː / ˌes.diːˈpiː/",
+              "definition": "Flight Data Processor / Surveillance Data Processor; core ATC computer systems that process flight plans and radar tracks."
             },
             {
-              "term": "Containment Boom",
-              "ipa": "/kənˈteɪn.mənt buːm/",
-              "definition": "A portable floating or weighted barrier deployed on apron pavement to block fuel spills from reaching stormwater drains or unsealed soil."
+              "term": "Functional System",
+              "ipa": "/ˈfʌŋk.ʃən.əl ˈsɪs.təm/",
+              "definition": "Any combination of equipment, software, procedures, and human operators performing an ATM/ANS or aerodrome safety function."
             },
             {
-              "term": "Unpaved Runway Strip",
-              "ipa": "/ʌnˈpeɪvd ˈrʌn.weɪ strɪp/",
-              "definition": "The prepared grassy ground area bordering runways and taxiways which must be kept mowed (maximum 200 mm height) to prevent obscuring optical lighting."
+              "term": "Heterodyne / Blocked Transmission",
+              "ipa": "/ˈhet.ər.ə.daɪn/",
+              "definition": "Audio interference or a high-pitched squeal caused when two transmitters key up on the same VHF radio frequency at the same time."
             },
             {
-              "term": "Audit Observation",
-              "ipa": "/ˈɔː.dɪt ˌɒb.zəˈveɪ.ʃən/",
-              "definition": "A factual statement of operational reality recorded by an airside safety inspector during an audit walkaround, supported by photographic or measured evidence."
+              "term": "LoA (Letter of Agreement)",
+              "ipa": "/ˌel.əʊˈeɪ/",
+              "definition": "A formal operational agreement between two adjacent ATC units or between an airport operator and local emergency services."
+            },
+            {
+              "term": "NOTAM",
+              "ipa": "/ˈnəʊ.tæm/",
+              "definition": "Notice to Airmen / Air Missions; an urgent telecommunication notice alerting pilots and ops staff to temporary or unexpected hazards and closures."
+            },
+            {
+              "term": "Phantom Station",
+              "ipa": "/ˈfæn.təm ˈsteɪ.ʃən/",
+              "definition": "An unauthorized transmitter broadcasting fake or misleading ATC instructions on an aviation radio frequency."
             }
           ],
           "speakingTask": {
-            "title": "Authentic EASA Task • Photo-Audit Challenge & 3-Bullet Debrief",
-            "instructions": "Working in pairs or trios, open the authentic EASA Airfield Audit Report (EASA/ADR-INSP/2024-012) below. Each group reviews one physical non-conformance exhibit, uses past modal deductions (must have, could have, should have) to determine how the failure occurred, and delivers a concise 2-minute oral audit debrief to the Airport Director.",
+            "title": "Hour 1 & Hour 2 • Ops Desk Roleplay & Real-World Incident Briefings",
+            "instructions": "In Hour 1, sit back-to-back in pairs to run a live Ops Desk phone call: guide a stressed Duty Tower Supervisor through the 3-step GM action checklist without reading legal text verbatim. In Hour 2, investigate one of 4 real-world aviation incidents (Air Canada 759, Tenerife 1977, NATS UK 2023, Asiana 214), find the matching EASA AMC/GM baseline, and deliver a 4-part team briefing.",
             "document": {
-              "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
-              "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-              "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+              "title": "Session 4 Worksheet: Navigating AMC & GM & Real-World Incident Case Studies",
+              "subtitle": "IR → AMC → GM Ops Desk Helpdesk & Historical Incident Dossiers",
+              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "moodleNote": "Also available via the Worksheet button at the top of Session 4"
             },
             "requirements": [
-              "Use at least 4 of today's 10 technical terms from the list above.",
-              "Formulate at least two clear past modal deductions (must have / could have / should have + past participle).",
-              "Deliver a structured 3-bullet formal oral debrief (Finding & Location, Root Cause Deduction, Immediate Action & Deadline)."
+              "Execute the 3-step regulatory search: IR (Boundary) → AMC (Solution Blueprint) → GM (Implementation Margin).",
+              "Deliver calm, plain-English operational verdicts starting with 'Yes, provided that...', 'No, because...', or 'The alternative path is...'.",
+              "Present a structured 4-part incident briefing: Incident Snapshot, Operational Breakdown, EASA Rule & AMC/GM Proof, and Safety Takeaway."
             ],
             "statements": {
-              "group1": "Group 1 Statement (Exhibit 01 • Stand 14 Fuel Hydrant Spill): Explain why an uncontained 42 m² fuel spill flowing toward a storm drain is classified as a Level 1 Finding, and deduce how the deadman valve was jammed.",
-              "group2": "Group 2 Statement (Exhibit 02 • Holding Point B2 Obscured Guard Lights): Explain why 650 mm tall overgrown grass obscuring runway guard lights degrades incursion protection, and deduce why maintenance missed this location.",
-              "group3": "Group 3 Statement (Exhibit 03 • Stand 12 Missing FOD Stations): Explain how missing magnetic FOD bins and scattered lockwire threaten operating jet engines, and deduce why ground crews left debris on the ramp."
+              "group1": "Card 1 & Case 1: Rapid Runway Repair / Air Canada 759 — Urgent NOTAMs (AIS.OR.330) vs. 28-day AIRAC cycle (AIS.OR.505).",
+              "group2": "Card 2 & Case 2: Phantom Radio Transmissions / Tenerife 1977 — GM2 ATS.OR.135 unauthenticated transmission steps & SERA.14055 readbacks.",
+              "group3": "Card 3 & Case 3: SDP Software Patch / NATS UK 2023 — ATM/ANS.OR.A.040 & A.045 change management for functional systems."
             },
             "usefulPhrases": [
-              "Based on the physical evidence on Stand 14, the refueling crew must have failed to...",
-              "The fuel spill could have entered the water table if...",
-              "Under Point ADR.AR.C.055, this non-compliance is classified as a Level 1 finding because...",
-              "The airfield maintenance team should have mowed the grass around Taxiway Bravo 2...",
-              "To eliminate this immediate hazard, our inspection team has ordered..."
+              "Yes, provided that you issue an immediate NOTAM through the NOTAM Office...",
+              "No, because a local LoA cannot override an EASA AMC without a formal AltMoC...",
+              "Switch to your standby frequency immediately and mandate full readbacks with discrete callsigns.",
+              "Under ATM/ANS.OR.A.045, any software update to a functional system requires a documented safety assessment."
             ]
           },
           "document": {
-            "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
-            "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-            "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-            "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-            "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+            "title": "Session 4 Worksheet: Navigating AMC & GM & Real-World Incident Case Studies",
+            "subtitle": "IR → AMC → GM Ops Desk Helpdesk & Historical Incident Dossiers",
+            "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+            "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+            "moodleNote": "Also available via the Worksheet button at the top of Session 4"
           }
         },
         "objectives": {
-          "title": "Session 4 Objectives - Ground Inspection & Audit Findings",
-          "summary": "By the end of this session, GSEA students will be able to distinguish between Level 1 and Level 2 EASA non-conformances, use past modal deductions (must have, could have, should have) to explain how airfield deficiencies occurred, analyze authentic inspection schematics and photos, and deliver a structured 3-bullet oral audit debrief to an airport director.",
+          "title": "Session 4 Objectives - Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
+          "summary": "By the end of this session, GSEA students will be able to use Acceptable Means of Compliance (AMC) and Guidance Material (GM) to solve urgent operational dilemmas, guide stressed staff calmly over the phone in plain English, and link real-world aviation incidents to their governing EASA AMC/GM baselines.",
           "items": [
             {
               "num": 1,
-              "title": "Categorize Audit Observations (EASA Part-ADR.AR.C.055)",
-              "description": "Distinguish between Level 1 immediate hazards (stand/taxiway restriction) and Level 2 systemic non-compliances (30-day corrective action deadline).",
+              "title": "Use AMC & GM as Problem-Solving Tools",
+              "description": "Scroll past broad Implementing Rules (IR) into Acceptable Means of Compliance (AMC) and Guidance Material (GM) to resolve everyday airport and ATC dilemmas.",
               "part": "Part 1"
             },
             {
               "num": 2,
-              "title": "Inspect Real Airfield Exhibits (Schematic & Photo Scanning)",
-              "description": "Scan technical CAD drawings and inspection evidence covering fuel hydrant leaks, obscured runway guard lights, and uncontained ramp FOD.",
-              "part": "Part 2"
+              "title": "Execute the 3-Step Regulatory Search (IR → AMC → GM)",
+              "description": "Locate the binding IR boundary, check the prescribed AMC solution blueprint, and extract step-by-step operational margins from the GM.",
+              "part": "Part 1"
             },
             {
               "num": 3,
-              "title": "Past Modal Deductions for Root Cause Analysis (Language Focus)",
-              "description": "Master past modals (must have, could have, should have, can't have + past participle) to reconstruct failure sequences during technical debriefs.",
-              "part": "Part 3"
+              "title": "Deliver Calm Operational Advice Over the Phone",
+              "description": "Guide a stressed Duty Tower Supervisor or operations manager through an action checklist in plain English without reading legal text verbatim.",
+              "part": "Part 1"
             },
             {
               "num": 4,
-              "title": "The Photo-Audit Speaking Challenge (Collaborative Simulation)",
-              "description": "Working in pairs or trios, inspect an authentic non-conformance exhibit, formulate spoken deductions, and challenge partner conclusions.",
-              "part": "Part 4"
+              "title": "Investigate Real-World Aviation Incidents",
+              "description": "Research Air Canada 759, Tenerife 1977, NATS UK 2023, or Asiana 214 and trace each operational breakdown to its governing EASA IR/AMC/GM baseline.",
+              "part": "Part 2"
             },
             {
               "num": 5,
-              "title": "Deliver the 3-Bullet Oral Audit Notice (Operational Debrief)",
-              "description": "Synthesize findings and deliver a professional 2-minute oral briefing addressing the Airport Director with immediate enforcement decisions.",
-              "part": "Part 5"
+              "title": "Deliver a 4-Part Incident Team Briefing",
+              "description": "Present an Incident Snapshot, Operational Breakdown, EASA Rule Proof, and Safety Takeaway plus a class check question.",
+              "part": "Part 2"
             }
           ]
         },
         "lessonPlan": {
-          "title": "Session 4 Lesson Plan - Ground Inspection & Audit Findings (2 Hours)",
-          "summary": "A communicative 4-part lesson guiding students from field photo observations to formal audit debriefs using past modal deductions.",
+          "title": "Session 4 Lesson Plan - Navigating AMC & GM & Real-World Incident Case Studies",
+          "summary": "Hour 1 moves from the Recipe vs. Cake analogy and ATS.OR.135 warm-up into 4 live Ops Desk Helpdesk dilemmas and back-to-back phone roleplays. Hour 2 shifts to 4 real-world incident case studies with live EASA PDF research and team briefings.",
           "parts": [
             {
               "num": "Part 1",
-              "title": "Ramp Observation Warm-Up & Finding Classification",
-              "description": "Activate background knowledge on airside safety walkarounds; establish the statutory distinction between Level 1 critical hazards and Level 2 systemic findings under Part-ADR.AR.C.055."
+              "title": "Warm-Up Contrast & 3-Step Search Architecture",
+              "description": "Compare high-level ATS.OR.135 with GM2 ATS.OR.135 in Easy Access Rules for ATM/ANS; map Step 1 (IR Boundary), Step 2 (AMC Blueprint), and Step 3 (GM Margin)."
             },
             {
               "num": "Part 2",
-              "title": "Analyzing Field Inspection Exhibits & Technical CAD Schematics",
-              "description": "Students inspect three real-world inspection exhibits (Stand 14 fuel spill, Taxiway B2 obscured guard lights, Stand 12 missing FOD bins), identifying cited rules and physical evidence."
+              "title": "Ops Desk Helpdesk Simulation & Phone Roleplay",
+              "description": "Pairs investigate 4 urgent operational crises (NOTAMs, phantom radio, SDP software patch, emergency exercises) and run back-to-back live phone roleplays."
             },
             {
               "num": "Part 3",
-              "title": "Grammar Clinic • Past Modal Deductions for Root Cause Analysis",
-              "description": "Focus on expressing deduction and certainty about past events using must have, could have, should have, and can't have + past participle."
+              "title": "Real-World Incident Investigation (4 Teams)",
+              "description": "Teams research Air Canada 759, Tenerife 1977, NATS UK 2023, or Asiana 214 and locate the exact governing EASA IR, AMC, and GM provisions."
             },
             {
               "num": "Part 4",
-              "title": "Photo-Audit Spoken Debrief Challenge & 3-Bullet Executive Notice",
-              "description": "Teams synthesize their assigned finding, deduce root causes, agree on immediate mitigations, and deliver a formal 2-minute spoken briefing to the Airport Director."
+              "title": "Team Briefings, Peer Check & MTF Speaking Studio",
+              "description": "Each team delivers a structured 4-part briefing without reading from notes, followed by peer Q&A and self-check wrap-up."
             }
           ]
         },
@@ -4216,188 +4191,86 @@
           }
         },
         "revision": {
-          "title": "Session 4 Vocabulary • Ground Inspection & Audit Findings",
-          "summary": "30 essential technical terms for GSEA students covering EASA audit findings, apron fuel safety, lighting maintenance, FOD control, and past modal deduction language.",
+          "title": "Session 4 Vocabulary • AMC & GM Problem-Solving & Incident Investigation",
+          "summary": "Essential technical terms and Ops Desk phrases covering NOTAMs, AIRAC cycles, phantom radio procedures, functional system change management, and aerodrome emergency planning.",
           "terms": [
             {
               "num": "01",
-              "term": "Level 1 Finding",
-              "definition": "A critical non-compliance that lowers safety or seriously hazards aircraft operations, requiring immediate operational restriction.",
-              "part": "Part 1"
+              "term": "AEP (Aerodrome Emergency Plan)",
+              "definition": "The master airport plan coordinating RFFS, ATC, police, medical teams, and external municipal responders during an emergency.",
+              "part": "Hour 2"
             },
             {
               "num": "02",
-              "term": "Level 2 Finding",
-              "definition": "A systemic non-compliance that could lower safety if uncorrected, requiring a formal 30-day Corrective Action Plan.",
-              "part": "Part 2"
+              "term": "AIRAC Cycle",
+              "definition": "Aeronautical Information Regulation and Control; the standardized 28-day international schedule for publishing planned permanent aeronautical data changes.",
+              "part": "Hour 1"
             },
             {
               "num": "03",
-              "term": "Non-Conformance",
-              "definition": "A documented failure of an aerodrome facility or procedure to comply with statutory standards or the certified manual.",
-              "part": "Part 3"
+              "term": "AltMoC",
+              "definition": "Alternative Means of Compliance; an alternative way to satisfy an EU rule that requires a safety assessment and prior DSAC approval.",
+              "part": "Hour 1"
             },
             {
               "num": "04",
-              "term": "Corrective Action Plan (CAP)",
-              "definition": "A formal action schedule submitted by the aerodrome operator detailing solutions, responsibilities, and deadlines to close an audit finding.",
-              "part": "Part 4"
+              "term": "AMC & GM",
+              "definition": "Acceptable Means of Compliance (standard approved methods) and Guidance Material (practical explanations, checklists, and examples).",
+              "part": "Hour 1"
             },
             {
               "num": "05",
-              "term": "Immediate Operational Restriction",
-              "definition": "A mandatory statutory order temporarily closing or restricting an aircraft stand, taxiway, or runway due to a Level 1 hazard.",
-              "part": "Part 5"
+              "term": "ANFR",
+              "definition": "Agence Nationale des Fréquences; France's national radio spectrum agency responsible for locating and stopping illegal radio interference.",
+              "part": "Hour 1"
             },
             {
               "num": "06",
-              "term": "Point ADR.AR.C.055",
-              "definition": "The European statutory standard governing findings, non-conformances, and enforcement actions by the competent authority.",
-              "part": "Part 6"
+              "term": "Discrete Callsign",
+              "definition": "The full, unambiguous aircraft identification (e.g., Air France 124B) used instead of abbreviated callsigns when confusion or interference occurs.",
+              "part": "Hour 2"
             },
             {
               "num": "07",
-              "term": "Fuel Hydrant Pit",
-              "definition": "An underground airside refueling connection point on an apron stand where pressurized aviation kerosene is transferred to aircraft.",
-              "part": "Part 7"
+              "term": "FDP / SDP",
+              "definition": "Flight Data Processor / Surveillance Data Processor; core ATC computer systems that process flight plans and radar tracks.",
+              "part": "Hour 1 & 2"
             },
             {
               "num": "08",
-              "term": "Deadman Control Mechanism",
-              "definition": "A mandatory hand-held safety trigger on refueling equipment that immediately cuts off fuel flow if released by the operator.",
-              "part": "Part 8"
+              "term": "Functional System",
+              "definition": "Any combination of equipment, software, procedures, and human operators performing an ATM/ANS or aerodrome safety function.",
+              "part": "Hour 1 & 2"
             },
             {
               "num": "09",
-              "term": "Containment Boom",
-              "definition": "A flexible, weighted floating or pavement barrier deployed around fuel leaks to prevent hazardous hydrocarbons from spreading.",
-              "part": "Part 9"
+              "term": "Heterodyne / Blocked Transmission",
+              "definition": "Audio interference or a high-pitched squeal caused when two transmitters key up on the same VHF radio frequency at the same time.",
+              "part": "Hour 2"
             },
             {
               "num": "10",
-              "term": "Stormwater Drain Inlet",
-              "definition": "A surface grating on an apron pavement designed to drain rainwater, which must be protected during fuel servicing.",
-              "part": "Part 10"
+              "term": "LoA (Letter of Agreement)",
+              "definition": "A formal operational agreement between two adjacent ATC units or between an airport operator and local emergency services.",
+              "part": "Hour 1"
             },
             {
               "num": "11",
-              "term": "Absorbent Granules",
-              "definition": "Granular airside spill response material spread over hydrocarbon leaks to soak up kerosene and neutralize ignition hazards.",
-              "part": "Part 11"
+              "term": "NOTAM",
+              "definition": "Notice to Airmen / Air Missions; an urgent telecommunication notice alerting pilots and ops staff to temporary or unexpected hazards and closures.",
+              "part": "Hour 1 & 2"
             },
             {
               "num": "12",
-              "term": "Hydrocarbon Contamination",
-              "definition": "The dangerous pollution of airport groundwater, storm drainage, or soil caused by uncontained jet fuel or motor oil spills.",
-              "part": "Part 12"
+              "term": "Phantom Station",
+              "definition": "An unauthorized transmitter broadcasting fake or misleading ATC instructions on an aviation radio frequency.",
+              "part": "Hour 1"
             },
             {
               "num": "13",
-              "term": "Runway Guard Lights (RGL)",
-              "definition": "A pair of alternating flashing yellow optical units installed beside a taxiway holding position to prevent inadvertent runway incursions.",
-              "part": "Part 13"
-            },
-            {
-              "num": "14",
-              "term": "Configuration A Guard Light",
-              "definition": "The elevated pairs of yellow flashing lights positioned on both sides of a taxiway at the runway holding position line.",
-              "part": "Part 14"
-            },
-            {
-              "num": "15",
-              "term": "CS-ADR-DSN.M.710",
-              "definition": "The European aerodrome design specification setting physical elevation, color, and beam intensity standards for runway guard lights.",
-              "part": "Part 15"
-            },
-            {
-              "num": "16",
-              "term": "Overgrown Airfield Vegetation",
-              "definition": "Tall wild grasses or weeds exceeding 200 mm in height that obstruct pilot sightlines or hide visual airfield ground aids.",
-              "part": "Part 16"
-            },
-            {
-              "num": "17",
-              "term": "Luminous Beam Obscuration",
-              "definition": "The reduction in optical light intensity reaching a pilot cockpit caused by dirt, damaged lenses, or blocking vegetation.",
-              "part": "Part 17"
-            },
-            {
-              "num": "18",
-              "term": "Inadvertent Runway Incursion",
-              "definition": "The unauthorized entry of an aircraft, vehicle, or pedestrian onto an active runway surface, creating a severe collision hazard.",
-              "part": "Part 18"
-            },
-            {
-              "num": "19",
-              "term": "Foreign Object Debris (FOD)",
-              "definition": "Any loose item on an apron or taxiway capable of damaging aircraft structures, puncturing tires, or destroying jet engines.",
-              "part": "Part 19"
-            },
-            {
-              "num": "20",
-              "term": "Engine Ingestion Danger Zone",
-              "definition": "The 15-meter critical safety perimeter in front of operating turbofan engines where loose debris can be sucked inside.",
-              "part": "Part 20"
-            },
-            {
-              "num": "21",
-              "term": "Magnetic FOD Receptacle",
-              "definition": "A specialized heavy-duty airside disposal bin equipped with magnetic bars to securely collect metallic lockwire and bolts.",
-              "part": "Part 21"
-            },
-            {
-              "num": "22",
-              "term": "Metallic Lockwire Offcuts",
-              "definition": "Sharp stainless-steel wire pieces clipped during airframe or brake servicing that pose a critical tire puncture and ingestion threat.",
-              "part": "Part 22"
-            },
-            {
-              "num": "23",
-              "term": "GSE Staging Area",
-              "definition": "A designated painted zone where ground support vehicles park safely before aircraft arrival and during turnaround.",
-              "part": "Part 23"
-            },
-            {
-              "num": "24",
-              "term": "Daily Airside Walkaround",
-              "definition": "The routine visual inspection conducted by airport operations staff on foot or in vehicles to detect pavement defects and hazards.",
-              "part": "Part 24"
-            },
-            {
-              "num": "25",
-              "term": "Deduction Modal (Must have + V3)",
-              "definition": "A spoken grammatical structure expressing near-certainty that an action happened in the past based on physical proof.",
-              "part": "Part 25"
-            },
-            {
-              "num": "26",
-              "term": "Possibility Modal (Could have + V3)",
-              "definition": "A spoken structure expressing an alternative past outcome or risk that was possible but did not materialize.",
-              "part": "Part 26"
-            },
-            {
-              "num": "27",
-              "term": "Obligation Modal (Should have + V3)",
-              "definition": "A spoken structure identifying an unfulfilled duty or standard procedure that was neglected by operational personnel.",
-              "part": "Part 27"
-            },
-            {
-              "num": "28",
-              "term": "Impossibility Modal (Can't have + V3)",
-              "definition": "A spoken structure expressing that an event was logically impossible in the past based on available facts.",
-              "part": "Part 28"
-            },
-            {
-              "num": "29",
-              "term": "Root Cause Analysis (RCA)",
-              "definition": "A structured investigation methodology that uncovers the underlying systemic failures behind an operational non-conformance.",
-              "part": "Part 29"
-            },
-            {
-              "num": "30",
-              "term": "Oral Audit Debrief",
-              "definition": "A concise, structured spoken presentation delivered by airside inspectors to airport executives summarizing findings and mitigations.",
-              "part": "Part 30"
+              "term": "Useful Ops Desk Phrases",
+              "definition": "\"Yes, provided that you issue an immediate NOTAM...\" | \"No, because a local LoA cannot override an EASA AMC without an AltMoC...\" | \"Switch to your standby frequency immediately and mandate full readbacks.\"",
+              "part": "Hour 1"
             }
           ]
         },
@@ -4659,6 +4532,23 @@
               "name": "FAA Airport Safety & Standards Hub",
               "desc": "Federal aviation administration advisory circulars, pavement marking standards, and FOD control guides.",
               "url": "https://www.faa.gov/airports/airport_safety"
+            }
+          ],
+          "easaDocs": [
+            {
+              "title": "Easy Access Rules for ATM/ANS — Regulation (EU) 2017/373",
+              "description": "Official EASA PDF covering Annex III (ATM/ANS.OR), Annex IV (Part-ATS), and Annex VI (Part-AIS) for Ops Desk lookups.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATM-ANS.pdf"
+            },
+            {
+              "title": "Easy Access Rules for Aerodromes — Regulation (EU) No 139/2014",
+              "description": "Official EASA PDF covering ADR.OPS.A.005 (Aerodrome data / NOTAM) and ADR.OPS.B.005 (Aerodrome emergency planning).",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Aerodromes_139-2014_Apr2022.pdf"
+            },
+            {
+              "title": "Easy Access Rules for SERA — Regulation (EU) No 923/2012",
+              "description": "Official EASA PDF covering SERA.14001 and SERA.14055 (radiotelephony procedures and readback requirements).",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
             }
           ]
         },
@@ -8971,82 +8861,65 @@
             }
           },
           "objectives": {
-            "title": "Session 2 Objectives - Safety Alerts & Ramp Briefings",
-            "summary": "By the end of this session, GSEA students will be able to distinguish mandatory Safety Directives from advisory Safety Information Bulletins, turn heavy regulatory text into direct spoken action commands, condense dense safety alerts using the Executive 3-Bullet Rule (maximum 12 words per bullet), speak with natural rhythm and keyword stress, deliver a professional 90-second morning ramp safety briefing, and field spontaneous operational challenge questions with confidence.",
+            "title": "Session 2 Objectives — Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
+            "summary": "By the end of this session, GSEA students will be able to deconstruct any EASA reference string (.AR., .OR., .OPS., SERA), locate real provisions inside live EASA Easy Access Rules PDFs to solve six operational scenario questions, deliver a 45-second plain-English shift handover, and connect 4 gap-fill aviation incident news texts to their governing EASA rules.",
             "items": [
               {
                 "num": 1,
-                "title": "Modal Quick-Fire & Ramp Awareness (Review & Fluency)",
-                "description": "Rapidly identify strict mandatory rules, standard guidelines, and permissions in operational statements, and discuss apron hazard zones.",
-                "part": "Part 1"
+                "title": "Deconstruct EASA Reference Strings",
+                "description": "Break down any EASA code into its operational world (WHERE), target entity (WHO: .AR. DSAC, .OR. ANSP/Airport, .OPS. Front-line Staff), subpart, and rule number.",
+                "part": "Hour 1 • 1A"
               },
               {
                 "num": 2,
-                "title": "Turning Heavy Regulations into Action Words (Language Accuracy)",
-                "description": "Convert stiff official phrases (the execution of continuous surveillance, prior to the entry of vehicles) into direct active commands (inspect, monitor, wait before entering).",
-                "part": "Part 2"
+                "title": "Live EASA PDF Operational Lookups",
+                "description": "Navigate modular structures and SERA four-digit sections via the PDF Bookmark Tree to answer 6 real-world operational scenario questions (right-of-way, VMC minima, ATC clearances, DSAC oversight, maintenance, RFFS limits).",
+                "part": "Hour 1 • 1B–1D"
               },
               {
                 "num": 3,
-                "title": "The Executive 3-Bullet Rule: SIB Extraction (Synthesis & Precision)",
-                "description": "Condense dense EASA SIB extracts into exactly 3 actionable directives of no more than 12 words each, starting with strong active verbs.",
-                "part": "Part 3"
+                "title": "45-Second Shift Handover",
+                "description": "Brief a TSEEAC trainee in plain English on two assigned rules, explaining who must act and what operational risk is prevented without reading legal text.",
+                "part": "Hour 1 • Step 4"
               },
               {
                 "num": 4,
-                "title": "Natural Rhythm & Stress Clinic (Spoken Rhythm & Delivery)",
-                "description": "Use natural speech pauses (|) and stress operative keywords to deliver clear, confident technical instructions on the ramp.",
-                "part": "Part 4"
-              },
-              {
-                "num": 5,
-                "title": "The 90-Second Stand-Up Briefing (Spoken Interaction & Signposting)",
-                "description": "Structure and deliver a crisp 90-second spoken briefing using authentic transition signposts (\"Good morning team...\", \"The primary takeaway is...\", \"Under no circumstances should you...\").",
-                "part": "Part 5"
-              },
-              {
-                "num": 6,
-                "title": "Active Listening & Operational Challenges (Interactive Clarification)",
-                "description": "Role-play ramp supervisors and safety leads, listening critically to oral briefings and asking targeted operational questions under time pressure.",
-                "part": "Part 6"
+                "title": "MTF News Practice & EASA Rule Match",
+                "description": "Solve 3-gap aeronautical incident news texts from context, deliver a 60–90s spoken summary using active verbs, and verify the governing EASA rule in live PDFs.",
+                "part": "Hour 2 • 2A–2B"
               }
             ]
           },
           "lessonPlan": {
-            "title": "Session 2 Lesson Plan - Safety Alerts & Ramp Briefings (2 Hours)",
-            "summary": "A 2-hour communicative spoken English session covering rapid modal review, EASA Safety Information Bulletin SIB 2024-09 (Ramp Collision Risks & Speed Management), turning heavy regulations into spoken action commands, the Executive 3-Bullet Rule, natural spoken rhythm, and 'The 90-Second Stand-Up' paired briefing simulations across three real-world apron scenarios.",
+            "title": "Session 2 Lesson Plan — EASA Alphanumeric Matrix & Real-World Case Application",
+            "summary": "A 2-hour integrated class connecting Hour 1 EASA coordinate lookups directly to Hour 2 real-world aviation incident news texts (with EASA Rule Match tasks and MTF oral summaries).",
             "items": [
               {
-                "part": "Part 1",
-                "title": "Part 1: Warm-up: Modal Quick-Fire & Ramp Hazard Scan",
-                "description": "Students complete the 4-item modal quick-fire sprint to reinforce Session 1 foundations, then brainstorm the most hazard-prone areas of the apron in pairs."
+                "part": "Hour 1 • Workflow & 1A",
+                "title": "How Hour 1 & Hour 2 Connect + Postal Code Analogy",
+                "description": "Open the 3 official EASA PDFs (ADR, SERA, ATM/ANS or ATCO), learn the 2-second middle-letter scan (.AR., .OR., .OPS.), and predict the 6 naked codes with laptops closed."
               },
               {
-                "part": "Part 2",
-                "title": "Part 2: Authentic Document Extract: EASA SIB 2024-09 (Ramp Collisions & Speed)",
-                "description": "Students scan authentic extracts from EASA SIB No. 2024-09 regarding GSE impacts, speed regimes, and telematics geofencing, and complete reading comprehension checks."
+                "part": "Hour 1 • 1C–1D",
+                "title": "Coordinate Decoder & 6 Real-World EASA Scenario Lookups",
+                "description": "Navigate via PDF Bookmark Tree (no Ctrl+F at first) to solve 6 operational scenarios (SERA.3210, SERA.5005(a), SERA.8015(a), ADR.AR.B.005, ADR.OR.D.015, ADR.OPS.B.010) and deliver 45-second shift handovers."
               },
               {
-                "part": "Part 3",
-                "title": "Part 3: Language Clinic: From Official Rules to Spoken Action Commands",
-                "description": "Students practice converting heavy administrative text into direct spoken imperatives, master the Executive 3-Bullet Rule (12 words max, action verbs), and practice natural speech pauses and keyword stress."
+                "part": "Hour 2 • 2A–2B",
+                "title": "4 Aeronautical Incident News Texts + EASA Rule Match",
+                "description": "4 teams solve 3-paragraph gap-fill incident reports, look up the matching EASA rule (ADR.OPS.B.015 / SERA.8015 / AD vs. SIB / ATS.OR.315 / SERA.4001 & CZIBs), and present 60–90s MTF summaries."
               },
               {
-                "part": "Part 4",
-                "title": "Part 4: Spoken Interaction: 'The 90-Second Stand-Up' Briefings",
-                "description": "In pairs, students take turns delivering 90-second morning briefings as TSEEAC Airside Safety Officers across 3 ramp scenarios, while their partner role-plays the Ground Supervisor asking mandatory operational challenge questions with peer feedback."
-              },
-              {
-                "part": "Part 5",
-                "title": "Part 5: Safety Check & Stand-Up Reality Wrap-Up",
-                "description": "Students collaborate on the 4-step ramp risk check and deliver an unscripted 60-second pair wrap-up explaining how morning briefings prevent critical breakdowns in communication on the tarmac."
+                "part": "Wrap-Up",
+                "title": "16-Term Plain-English Glossary & Self-Check",
+                "description": "Consolidate key aviation terms (AD, CZIB, RTO, Readback Discipline, VMC) and complete the 4-item self-check."
               }
             ]
           },
           "lessonContent": {
             "hero": {
-              "title": "Safety Alerts & Ramp Briefings",
-              "subtitle": "EASA SIB 2024-09, Action Commands & 90-Second Stand-Up Briefings",
+              "title": "Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
+              "subtitle": "Integrated EASA Document Lookups, Operational Scenarios & MTF Incident News Practice",
               "image": "images/s3_m1_session2_audit.jpg",
               "targetLevel": "CEFR B1–B2",
               "roleContext": "GSEA Student Training (TSEEAC Airside Safety & Ground Operations Focus)",
@@ -10276,82 +10149,65 @@
             }
           },
           "objectives": {
-            "title": "Session 3 Objectives - Special Requests & Runway Safety Cases",
-            "summary": "By the end of this session, GSEA students will be able to explain how airports handle real-world challenges through temporary permissions (exemptions), use connecting words to explain rules and conditions (provided that, due to, in order to, in lieu of), read an authentic runway works exemption file, prepare and deliver a 3-minute spoken briefing to airline pilots, and complete a simple Safety Check.",
+            "title": "Session 3 Objectives — The Language of Obligation & Aeronautical Picture Investigation",
+            "summary": "By the end of this session, GSEA students will be able to distinguish the legal force of modal verbs (shall, should, may) inside EASA regulations, separate a direct legal violation from an unapproved AMC deviation, conduct compliance audit checks in Part-ATCO and ATM/ANS, and deliver a structured 5-step spoken description of four aeronautical pictures backed by verified EASA rules.",
             "items": [
               {
                 "num": 1,
-                "title": "Discuss Temporary Airport Work (Fluency & Spontaneous Speech)",
-                "description": "Brainstorm real reasons airports need to do heavy runway repairs without closing completely.",
-                "part": "Part 1"
+                "title": "Decode Modal Legal Force (Shall / Should / May)",
+                "description": "Use the Traffic-Signal framework to separate Hard Law (shall), Soft Law AMC recipes (should requiring AltMoC to deviate), and discretionary options (may).",
+                "part": "Hour 1 • 1A–1B"
               },
               {
                 "num": 2,
-                "title": "Understand Special Permissions (Exemptions & Flexibility)",
-                "description": "Learn how Article 71 permits temporary flexibility when standard rules cannot be met.",
-                "part": "Part 2"
+                "title": "\"Legal or Illegal?\" Courtroom Roleplay",
+                "description": "Search Part-ATCO (Reg. 2015/340) live to classify four workplace shortcuts and defend or prosecute them in plain spoken English without reading from the screen.",
+                "part": "Hour 1 • 1C"
               },
               {
                 "num": 3,
-                "title": "Connecting Words for Explaining Rules (Language Focus)",
-                "description": "Practice connecting phrases to give clear reasons: because of, provided that, in order to, as long as, in lieu of.",
-                "part": "Part 3"
+                "title": "DSAC Safety Audit Cards",
+                "description": "Investigate 4 realistic audit scenarios (STDI medicals, assessor endorsement, night-shift fatigue, ELP lapse) and deliver spoken audit justifications citing exact clauses.",
+                "part": "Hour 1 • 1D"
               },
               {
                 "num": 4,
-                "title": "Read the Runway Work Request (Authentic Document Scanning)",
-                "description": "Scan an authentic temporary exemption file (EASA/ADR-EXEMP/2024-009) for Runway 26 drainage repairs with a reduced safety area (RESA).",
-                "part": "Part 4"
-              },
-              {
-                "num": 5,
-                "title": "Deliver a 3-Minute Airline Briefing (Spoken Presentation)",
-                "description": "Prepare and deliver a spoken operational briefing to airline representatives explaining the 4 safety rules protecting flights.",
-                "part": "Part 5"
-              },
-              {
-                "num": 6,
-                "title": "Complete the Decision Safety Check (Risk Evaluation)",
-                "description": "Evaluate the risks and agree on whether the runway works can be safely approved.",
-                "part": "Part 6"
+                "title": "Aeronautical Picture Description & EASA Proof",
+                "description": "Describe 4 operational photographs and non-routine incident illustrations using the 5-Step Framework and prove the governing shall / should / may rule in live PDFs.",
+                "part": "Hour 2 • 2A–2B"
               }
             ]
           },
           "lessonPlan": {
-            "title": "Session 3 Lesson Plan - Special Requests & Runway Safety Cases (2 Hours)",
-            "summary": "A 2-hour communicative spoken English session on temporary aerodrome works, Article 71 exemptions, connecting words for explaining rules, an airline operational briefing simulation, and a simple Safety Check.",
+            "title": "Session 3 Lesson Plan — Language of Obligation & Aeronautical Picture Investigation",
+            "summary": "A 2-hour practical class. Hour 1 masters shall / should / may legal force through Part-ATCO courtroom debates and 4 DSAC Audit Cards. Hour 2 trains the Module 2 MTF Picture Exercise across 4 operational scenes linked to EASA rules.",
             "items": [
               {
-                "title": "Part 1: Warm-up: Keeping Airports Open During Repairs",
-                "description": "Pairs discuss how airports maintain operations during runway maintenance and answer 4 spot-check questions.",
-                "part": "Part 1"
+                "part": "Hour 1 • 1A–1B",
+                "title": "Traffic-Signal Modal Distinction & Part-ATCO Walkthrough",
+                "description": "Contrast ATCO.MED.A.005 (shall) with AMC1 ATCO.MED.A.020 (should) in the live Part-ATCO PDF."
               },
               {
-                "title": "Part 2: Reading the Runway Work Request",
-                "description": "Scanning authentic exemption file EASA/ADR-EXEMP/2024-009 for reduced RESA and the 4 compensatory safety rules.",
-                "part": "Part 2"
+                "part": "Hour 1 • 1C",
+                "title": "\"Legal or Illegal?\" PDF Raid & Courtroom Debate",
+                "description": "Verify 4 workplace shortcuts in Part-ATCO (ATCO.MED.A.030, ATCO.B.030, ATCO.C.045, ATCO.AR.A.005) and argue Defense vs. Prosecutor roles."
               },
               {
-                "title": "Part 3: Connecting Words: Giving Reasons & Explaining Conditions",
-                "description": "Language clinic practicing condition linkers (provided that, as long as) and purpose/cause linkers (in order to, due to) across 5 exercises.",
-                "part": "Part 3"
+                "part": "Hour 1 • 1D",
+                "title": "4 DSAC Audit Cards & Oral Justifications",
+                "description": "Search target clauses in Part-ATCO and ATM/ANS (ATS.OR.315, ATM/ANS.OR.A.015) and deliver spoken DSAC audit verdicts."
               },
               {
-                "title": "Part 4: Spoken Briefing: Explaining the Plan to Airline Pilots",
-                "description": "GSEA students prepare and deliver a 3-minute spoken presentation to airline representatives explaining the 4 safety rules, followed by Q&A.",
-                "part": "Part 4"
-              },
-              {
-                "title": "Part 5: Safety Check: Is it Safe to Land?",
-                "description": "Structured 4-step safety evaluation of the reduced RESA, overrun risks, compensatory barriers, and granting temporary operational approval.",
-                "part": "Part 5"
+                "part": "Hour 2 • 2A–2B",
+                "title": "5-Step Picture Description & EASA Rule Search",
+                "description": "Describe 4 operational pictures (Security Checkpoint, Apron Turnaround, Cabin Medical, Cockpit Smoke) and cite the governing EASA / EU rule."
               }
             ]
           },
           "lessonContent": {
             "hero": {
-              "title": "Special Requests & Runway Safety Cases",
-              "subtitle": "Temporary Works, Connecting Words & Airline Operational Briefings",
+              "title": "The Language of Obligation & Aeronautical Picture Investigation",
+              "subtitle": "Shall, Should & May in Part-ATCO / ATM/ANS + 4 Operational Picture Investigations",
               "image": "images/s3_m1_session3_derogation.jpg",
               "targetLevel": "CEFR B1–B2",
               "roleContext": "GSEA Student Training • Aerodrome Safety & Works Planning",
@@ -11311,157 +11167,166 @@
         },
         "4": {
           "session": 4,
-          "title": "Ground Inspection & Audit Findings",
+          "title": "Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
           "overview": {
-            "intro": "Welcome to Session 4 of Technical English! Today we work with an authentic aerodrome audit report. When safety inspectors visit an airport, they look for safety issues (called non-compliances). You will learn how to sort findings into two simple categories: immediate safety hazards (Level 1) and minor issues (Level 2). You will also practice using past deduction phrases (must have, could have) to explain to your director what probably happened.",
-            "whyItMatters": "Safety inspectors do not just find problems; they have to prioritize them. If fuel is leaking near a passenger gate, that needs immediate action today. If a sign has faded paint, it can wait until next week. Knowing how to explain these differences clearly in English gives decision-makers confidence in your safety advice.",
+            "intro": "In Session 3, you learned how modal verbs (shall, should, may) separate Hard Law from Soft Law. In Session 4, you discover where practical operational solutions actually live inside EASA documents—and what happens in the real world when those AMC/GM procedures are ignored or poorly executed.",
+            "whyItMatters": "High-level Implementing Rules (IR) are often too broad during an operational emergency. Knowing how to execute a 3-step PDF search (IR → AMC → GM) lets GSEA / TSEEAC officers extract concrete action checklists and deliver calm, lawful advice over the phone.",
             "keyTerms": [
               {
-                "term": "Level 1 Finding",
-                "ipa": "/ˈlev.l̩ wʌn ˈfaɪn.dɪŋ/",
-                "definition": "A critical non-compliance with aerodrome safety standards that lowers safety or seriously hazards aircraft operations, requiring immediate operational restriction."
+                "term": "AEP (Aerodrome Emergency Plan)",
+                "ipa": "/ˌeɪ.iːˈpiː/",
+                "definition": "The master airport plan coordinating RFFS, ATC, police, medical teams, and external municipal responders during an emergency."
               },
               {
-                "term": "Level 2 Finding",
-                "ipa": "/ˈlev.l̩ tuː ˈfaɪn.dɪŋ/",
-                "definition": "A non-compliance with aerodrome specifications or procedures that could lower safety if uncorrected, requiring a formal 30-day Corrective Action Plan."
+                "term": "AIRAC Cycle",
+                "ipa": "/ˈeɪ.ræk ˈsaɪ.kl̩/",
+                "definition": "Aeronautical Information Regulation and Control; the standardized 28-day international schedule for publishing planned permanent aeronautical data changes."
               },
               {
-                "term": "Non-Conformance",
-                "ipa": "/ˌnɒn.kənˈfɔː.məns/",
-                "definition": "A documented failure to meet a specific technical specification, statutory regulation, or certified aerodrome manual procedure."
+                "term": "AltMoC",
+                "ipa": "/ˈɔːlt.mɒk/",
+                "definition": "Alternative Means of Compliance; an alternative way to satisfy an EU rule that requires a safety assessment and prior DSAC approval."
               },
               {
-                "term": "Corrective Action Plan (CAP)",
-                "ipa": "/kəˈrek.tɪv ˈæk.ʃən plæn/",
-                "definition": "A formal documented schedule submitted by the aerodrome operator detailing specific actions, responsible persons, and deadlines to resolve an audit finding."
+                "term": "AMC & GM",
+                "ipa": "/ˌeɪ.emˈsiː ænd dʒiːˈem/",
+                "definition": "Acceptable Means of Compliance (standard approved methods) and Guidance Material (practical explanations, checklists, and examples)."
               },
               {
-                "term": "Past Deductions (Must have / Could have)",
-                "ipa": "/pɑːst dɪˈdʌk.ʃənz/",
-                "definition": "Clear spoken sentences using 'must have', 'could have', and 'should have' to explain how an airfield defect or incident happened based on evidence."
+                "term": "ANFR",
+                "ipa": "/ˌeɪ.en.efˈɑːr/",
+                "definition": "Agence Nationale des Fréquences; France's national radio spectrum agency responsible for locating and stopping illegal radio interference."
               },
               {
-                "term": "Foreign Object Debris (FOD)",
-                "ipa": "/ˈfɒr.ən ˈɒb.dʒɪkt ˈdeb.riː/",
-                "definition": "Any loose item, metal lockwire, baggage tag, or gravel on an apron or taxiway capable of damaging aircraft tires or being ingested into jet engines."
+                "term": "Discrete Callsign",
+                "ipa": "/dɪˈskriːt ˈkɔːl.saɪn/",
+                "definition": "The full, unambiguous aircraft identification (e.g., Air France 124B) used instead of abbreviated callsigns when confusion or interference occurs."
               },
               {
-                "term": "Runway Guard Lights (RGL)",
-                "ipa": "/ˈrʌn.weɪ ɡɑːd laɪts/",
-                "definition": "Elevated or in-pavement yellow alternating flasher fixtures (wig-wags) positioned at taxiway holding positions to warn flight crews before entering an active runway."
+                "term": "FDP / SDP",
+                "ipa": "/ˌef.diːˈpiː / ˌes.diːˈpiː/",
+                "definition": "Flight Data Processor / Surveillance Data Processor; core ATC computer systems that process flight plans and radar tracks."
               },
               {
-                "term": "Containment Boom",
-                "ipa": "/kənˈteɪn.mənt buːm/",
-                "definition": "A portable floating or weighted barrier deployed on apron pavement to block fuel spills from reaching stormwater drains or unsealed soil."
+                "term": "Functional System",
+                "ipa": "/ˈfʌŋk.ʃən.əl ˈsɪs.təm/",
+                "definition": "Any combination of equipment, software, procedures, and human operators performing an ATM/ANS or aerodrome safety function."
               },
               {
-                "term": "Unpaved Runway Strip",
-                "ipa": "/ʌnˈpeɪvd ˈrʌn.weɪ strɪp/",
-                "definition": "The prepared grassy ground area bordering runways and taxiways which must be kept mowed (maximum 200 mm height) to prevent obscuring optical lighting."
+                "term": "Heterodyne / Blocked Transmission",
+                "ipa": "/ˈhet.ər.ə.daɪn/",
+                "definition": "Audio interference or a high-pitched squeal caused when two transmitters key up on the same VHF radio frequency at the same time."
               },
               {
-                "term": "Audit Observation",
-                "ipa": "/ˈɔː.dɪt ˌɒb.zəˈveɪ.ʃən/",
-                "definition": "A factual statement of operational reality recorded by an airside safety inspector during an audit walkaround, supported by photographic or measured evidence."
+                "term": "LoA (Letter of Agreement)",
+                "ipa": "/ˌel.əʊˈeɪ/",
+                "definition": "A formal operational agreement between two adjacent ATC units or between an airport operator and local emergency services."
+              },
+              {
+                "term": "NOTAM",
+                "ipa": "/ˈnəʊ.tæm/",
+                "definition": "Notice to Airmen / Air Missions; an urgent telecommunication notice alerting pilots and ops staff to temporary or unexpected hazards and closures."
+              },
+              {
+                "term": "Phantom Station",
+                "ipa": "/ˈfæn.təm ˈsteɪ.ʃən/",
+                "definition": "An unauthorized transmitter broadcasting fake or misleading ATC instructions on an aviation radio frequency."
               }
             ],
             "speakingTask": {
-              "title": "Authentic EASA Task • Photo-Audit Challenge & 3-Bullet Debrief",
-              "instructions": "Working in pairs or trios, open the authentic EASA Airfield Audit Report (EASA/ADR-INSP/2024-012) below. Each group reviews one physical non-conformance exhibit, uses past modal deductions (must have, could have, should have) to determine how the failure occurred, and delivers a concise 2-minute oral audit debrief to the Airport Director.",
+              "title": "Hour 1 & Hour 2 • Ops Desk Roleplay & Real-World Incident Briefings",
+              "instructions": "In Hour 1, sit back-to-back in pairs to run a live Ops Desk phone call: guide a stressed Duty Tower Supervisor through the 3-step GM action checklist without reading legal text verbatim. In Hour 2, investigate one of 4 real-world aviation incidents (Air Canada 759, Tenerife 1977, NATS UK 2023, Asiana 214), find the matching EASA AMC/GM baseline, and deliver a 4-part team briefing.",
               "document": {
-                "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
-                "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-                "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-                "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-                "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+                "title": "Session 4 Worksheet: Navigating AMC & GM & Real-World Incident Case Studies",
+                "subtitle": "IR → AMC → GM Ops Desk Helpdesk & Historical Incident Dossiers",
+                "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+                "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+                "moodleNote": "Also available via the Worksheet button at the top of Session 4"
               },
               "requirements": [
-                "Use at least 4 of today's 10 technical terms from the list above.",
-                "Formulate at least two clear past modal deductions (must have / could have / should have + past participle).",
-                "Deliver a structured 3-bullet formal oral debrief (Finding & Location, Root Cause Deduction, Immediate Action & Deadline)."
+                "Execute the 3-step regulatory search: IR (Boundary) → AMC (Solution Blueprint) → GM (Implementation Margin).",
+                "Deliver calm, plain-English operational verdicts starting with 'Yes, provided that...', 'No, because...', or 'The alternative path is...'.",
+                "Present a structured 4-part incident briefing: Incident Snapshot, Operational Breakdown, EASA Rule & AMC/GM Proof, and Safety Takeaway."
               ],
               "statements": {
-                "group1": "Group 1 Statement (Exhibit 01 • Stand 14 Fuel Hydrant Spill): Explain why an uncontained 42 m² fuel spill flowing toward a storm drain is classified as a Level 1 Finding, and deduce how the deadman valve was jammed.",
-                "group2": "Group 2 Statement (Exhibit 02 • Holding Point B2 Obscured Guard Lights): Explain why 650 mm tall overgrown grass obscuring runway guard lights degrades incursion protection, and deduce why maintenance missed this location.",
-                "group3": "Group 3 Statement (Exhibit 03 • Stand 12 Missing FOD Stations): Explain how missing magnetic FOD bins and scattered lockwire threaten operating jet engines, and deduce why ground crews left debris on the ramp."
+                "group1": "Card 1 & Case 1: Rapid Runway Repair / Air Canada 759 — Urgent NOTAMs (AIS.OR.330) vs. 28-day AIRAC cycle (AIS.OR.505).",
+                "group2": "Card 2 & Case 2: Phantom Radio Transmissions / Tenerife 1977 — GM2 ATS.OR.135 unauthenticated transmission steps & SERA.14055 readbacks.",
+                "group3": "Card 3 & Case 3: SDP Software Patch / NATS UK 2023 — ATM/ANS.OR.A.040 & A.045 change management for functional systems."
               },
               "usefulPhrases": [
-                "Based on the physical evidence on Stand 14, the refueling crew must have failed to...",
-                "The fuel spill could have entered the water table if...",
-                "Under Point ADR.AR.C.055, this non-compliance is classified as a Level 1 finding because...",
-                "The airfield maintenance team should have mowed the grass around Taxiway Bravo 2...",
-                "To eliminate this immediate hazard, our inspection team has ordered..."
+                "Yes, provided that you issue an immediate NOTAM through the NOTAM Office...",
+                "No, because a local LoA cannot override an EASA AMC without a formal AltMoC...",
+                "Switch to your standby frequency immediately and mandate full readbacks with discrete callsigns.",
+                "Under ATM/ANS.OR.A.045, any software update to a functional system requires a documented safety assessment."
               ]
             },
             "document": {
-              "title": "EASA Airfield Audit & Ground Inspection Report: Non-Conformance Findings",
-              "subtitle": "Point ADR.AR.C.055 Audit Observations • Fuel Spills, RGL Obscuration & FOD Control",
-              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-              "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+              "title": "Session 4 Worksheet: Navigating AMC & GM & Real-World Incident Case Studies",
+              "subtitle": "IR → AMC → GM Ops Desk Helpdesk & Historical Incident Dossiers",
+              "filename": "GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "path": "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+              "moodleNote": "Also available via the Worksheet button at the top of Session 4"
             }
           },
           "objectives": {
-            "title": "Session 4 Objectives - Ground Inspection & Audit Findings",
-            "summary": "By the end of this session, GSEA students will be able to distinguish between Level 1 and Level 2 EASA non-conformances, use past modal deductions (must have, could have, should have) to explain how airfield deficiencies occurred, analyze authentic inspection schematics and photos, and deliver a structured 3-bullet oral audit debrief to an airport director.",
+            "title": "Session 4 Objectives - Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
+            "summary": "By the end of this session, GSEA students will be able to use Acceptable Means of Compliance (AMC) and Guidance Material (GM) to solve urgent operational dilemmas, guide stressed staff calmly over the phone in plain English, and link real-world aviation incidents to their governing EASA AMC/GM baselines.",
             "items": [
               {
                 "num": 1,
-                "title": "Categorize Audit Observations (EASA Part-ADR.AR.C.055)",
-                "description": "Distinguish between Level 1 immediate hazards (stand/taxiway restriction) and Level 2 systemic non-compliances (30-day corrective action deadline).",
+                "title": "Use AMC & GM as Problem-Solving Tools",
+                "description": "Scroll past broad Implementing Rules (IR) into Acceptable Means of Compliance (AMC) and Guidance Material (GM) to resolve everyday airport and ATC dilemmas.",
                 "part": "Part 1"
               },
               {
                 "num": 2,
-                "title": "Inspect Real Airfield Exhibits (Schematic & Photo Scanning)",
-                "description": "Scan technical CAD drawings and inspection evidence covering fuel hydrant leaks, obscured runway guard lights, and uncontained ramp FOD.",
-                "part": "Part 2"
+                "title": "Execute the 3-Step Regulatory Search (IR → AMC → GM)",
+                "description": "Locate the binding IR boundary, check the prescribed AMC solution blueprint, and extract step-by-step operational margins from the GM.",
+                "part": "Part 1"
               },
               {
                 "num": 3,
-                "title": "Past Modal Deductions for Root Cause Analysis (Language Focus)",
-                "description": "Master past modals (must have, could have, should have, can't have + past participle) to reconstruct failure sequences during technical debriefs.",
-                "part": "Part 3"
+                "title": "Deliver Calm Operational Advice Over the Phone",
+                "description": "Guide a stressed Duty Tower Supervisor or operations manager through an action checklist in plain English without reading legal text verbatim.",
+                "part": "Part 1"
               },
               {
                 "num": 4,
-                "title": "The Photo-Audit Speaking Challenge (Collaborative Simulation)",
-                "description": "Working in pairs or trios, inspect an authentic non-conformance exhibit, formulate spoken deductions, and challenge partner conclusions.",
-                "part": "Part 4"
+                "title": "Investigate Real-World Aviation Incidents",
+                "description": "Research Air Canada 759, Tenerife 1977, NATS UK 2023, or Asiana 214 and trace each operational breakdown to its governing EASA IR/AMC/GM baseline.",
+                "part": "Part 2"
               },
               {
                 "num": 5,
-                "title": "Deliver the 3-Bullet Oral Audit Notice (Operational Debrief)",
-                "description": "Synthesize findings and deliver a professional 2-minute oral briefing addressing the Airport Director with immediate enforcement decisions.",
-                "part": "Part 5"
+                "title": "Deliver a 4-Part Incident Team Briefing",
+                "description": "Present an Incident Snapshot, Operational Breakdown, EASA Rule Proof, and Safety Takeaway plus a class check question.",
+                "part": "Part 2"
               }
             ]
           },
           "lessonPlan": {
-            "title": "Session 4 Lesson Plan - Ground Inspection & Audit Findings (2 Hours)",
-            "summary": "A communicative 4-part lesson guiding students from field photo observations to formal audit debriefs using past modal deductions.",
+            "title": "Session 4 Lesson Plan - Navigating AMC & GM & Real-World Incident Case Studies",
+            "summary": "Hour 1 moves from the Recipe vs. Cake analogy and ATS.OR.135 warm-up into 4 live Ops Desk Helpdesk dilemmas and back-to-back phone roleplays. Hour 2 shifts to 4 real-world incident case studies with live EASA PDF research and team briefings.",
             "parts": [
               {
                 "num": "Part 1",
-                "title": "Ramp Observation Warm-Up & Finding Classification",
-                "description": "Activate background knowledge on airside safety walkarounds; establish the statutory distinction between Level 1 critical hazards and Level 2 systemic findings under Part-ADR.AR.C.055."
+                "title": "Warm-Up Contrast & 3-Step Search Architecture",
+                "description": "Compare high-level ATS.OR.135 with GM2 ATS.OR.135 in Easy Access Rules for ATM/ANS; map Step 1 (IR Boundary), Step 2 (AMC Blueprint), and Step 3 (GM Margin)."
               },
               {
                 "num": "Part 2",
-                "title": "Analyzing Field Inspection Exhibits & Technical CAD Schematics",
-                "description": "Students inspect three real-world inspection exhibits (Stand 14 fuel spill, Taxiway B2 obscured guard lights, Stand 12 missing FOD bins), identifying cited rules and physical evidence."
+                "title": "Ops Desk Helpdesk Simulation & Phone Roleplay",
+                "description": "Pairs investigate 4 urgent operational crises (NOTAMs, phantom radio, SDP software patch, emergency exercises) and run back-to-back live phone roleplays."
               },
               {
                 "num": "Part 3",
-                "title": "Grammar Clinic • Past Modal Deductions for Root Cause Analysis",
-                "description": "Focus on expressing deduction and certainty about past events using must have, could have, should have, and can't have + past participle."
+                "title": "Real-World Incident Investigation (4 Teams)",
+                "description": "Teams research Air Canada 759, Tenerife 1977, NATS UK 2023, or Asiana 214 and locate the exact governing EASA IR, AMC, and GM provisions."
               },
               {
                 "num": "Part 4",
-                "title": "Photo-Audit Spoken Debrief Challenge & 3-Bullet Executive Notice",
-                "description": "Teams synthesize their assigned finding, deduce root causes, agree on immediate mitigations, and deliver a formal 2-minute spoken briefing to the Airport Director."
+                "title": "Team Briefings, Peer Check & MTF Speaking Studio",
+                "description": "Each team delivers a structured 4-part briefing without reading from notes, followed by peer Q&A and self-check wrap-up."
               }
             ]
           },
@@ -11647,188 +11512,86 @@
             }
           },
           "revision": {
-            "title": "Session 4 Vocabulary • Ground Inspection & Audit Findings",
-            "summary": "30 essential technical terms for GSEA students covering EASA audit findings, apron fuel safety, lighting maintenance, FOD control, and past modal deduction language.",
+            "title": "Session 4 Vocabulary • AMC & GM Problem-Solving & Incident Investigation",
+            "summary": "Essential technical terms and Ops Desk phrases covering NOTAMs, AIRAC cycles, phantom radio procedures, functional system change management, and aerodrome emergency planning.",
             "terms": [
               {
                 "num": "01",
-                "term": "Level 1 Finding",
-                "definition": "A critical non-compliance that lowers safety or seriously hazards aircraft operations, requiring immediate operational restriction.",
-                "part": "Part 1"
+                "term": "AEP (Aerodrome Emergency Plan)",
+                "definition": "The master airport plan coordinating RFFS, ATC, police, medical teams, and external municipal responders during an emergency.",
+                "part": "Hour 2"
               },
               {
                 "num": "02",
-                "term": "Level 2 Finding",
-                "definition": "A systemic non-compliance that could lower safety if uncorrected, requiring a formal 30-day Corrective Action Plan.",
-                "part": "Part 2"
+                "term": "AIRAC Cycle",
+                "definition": "Aeronautical Information Regulation and Control; the standardized 28-day international schedule for publishing planned permanent aeronautical data changes.",
+                "part": "Hour 1"
               },
               {
                 "num": "03",
-                "term": "Non-Conformance",
-                "definition": "A documented failure of an aerodrome facility or procedure to comply with statutory standards or the certified manual.",
-                "part": "Part 3"
+                "term": "AltMoC",
+                "definition": "Alternative Means of Compliance; an alternative way to satisfy an EU rule that requires a safety assessment and prior DSAC approval.",
+                "part": "Hour 1"
               },
               {
                 "num": "04",
-                "term": "Corrective Action Plan (CAP)",
-                "definition": "A formal action schedule submitted by the aerodrome operator detailing solutions, responsibilities, and deadlines to close an audit finding.",
-                "part": "Part 4"
+                "term": "AMC & GM",
+                "definition": "Acceptable Means of Compliance (standard approved methods) and Guidance Material (practical explanations, checklists, and examples).",
+                "part": "Hour 1"
               },
               {
                 "num": "05",
-                "term": "Immediate Operational Restriction",
-                "definition": "A mandatory statutory order temporarily closing or restricting an aircraft stand, taxiway, or runway due to a Level 1 hazard.",
-                "part": "Part 5"
+                "term": "ANFR",
+                "definition": "Agence Nationale des Fréquences; France's national radio spectrum agency responsible for locating and stopping illegal radio interference.",
+                "part": "Hour 1"
               },
               {
                 "num": "06",
-                "term": "Point ADR.AR.C.055",
-                "definition": "The European statutory standard governing findings, non-conformances, and enforcement actions by the competent authority.",
-                "part": "Part 6"
+                "term": "Discrete Callsign",
+                "definition": "The full, unambiguous aircraft identification (e.g., Air France 124B) used instead of abbreviated callsigns when confusion or interference occurs.",
+                "part": "Hour 2"
               },
               {
                 "num": "07",
-                "term": "Fuel Hydrant Pit",
-                "definition": "An underground airside refueling connection point on an apron stand where pressurized aviation kerosene is transferred to aircraft.",
-                "part": "Part 7"
+                "term": "FDP / SDP",
+                "definition": "Flight Data Processor / Surveillance Data Processor; core ATC computer systems that process flight plans and radar tracks.",
+                "part": "Hour 1 & 2"
               },
               {
                 "num": "08",
-                "term": "Deadman Control Mechanism",
-                "definition": "A mandatory hand-held safety trigger on refueling equipment that immediately cuts off fuel flow if released by the operator.",
-                "part": "Part 8"
+                "term": "Functional System",
+                "definition": "Any combination of equipment, software, procedures, and human operators performing an ATM/ANS or aerodrome safety function.",
+                "part": "Hour 1 & 2"
               },
               {
                 "num": "09",
-                "term": "Containment Boom",
-                "definition": "A flexible, weighted floating or pavement barrier deployed around fuel leaks to prevent hazardous hydrocarbons from spreading.",
-                "part": "Part 9"
+                "term": "Heterodyne / Blocked Transmission",
+                "definition": "Audio interference or a high-pitched squeal caused when two transmitters key up on the same VHF radio frequency at the same time.",
+                "part": "Hour 2"
               },
               {
                 "num": "10",
-                "term": "Stormwater Drain Inlet",
-                "definition": "A surface grating on an apron pavement designed to drain rainwater, which must be protected during fuel servicing.",
-                "part": "Part 10"
+                "term": "LoA (Letter of Agreement)",
+                "definition": "A formal operational agreement between two adjacent ATC units or between an airport operator and local emergency services.",
+                "part": "Hour 1"
               },
               {
                 "num": "11",
-                "term": "Absorbent Granules",
-                "definition": "Granular airside spill response material spread over hydrocarbon leaks to soak up kerosene and neutralize ignition hazards.",
-                "part": "Part 11"
+                "term": "NOTAM",
+                "definition": "Notice to Airmen / Air Missions; an urgent telecommunication notice alerting pilots and ops staff to temporary or unexpected hazards and closures.",
+                "part": "Hour 1 & 2"
               },
               {
                 "num": "12",
-                "term": "Hydrocarbon Contamination",
-                "definition": "The dangerous pollution of airport groundwater, storm drainage, or soil caused by uncontained jet fuel or motor oil spills.",
-                "part": "Part 12"
+                "term": "Phantom Station",
+                "definition": "An unauthorized transmitter broadcasting fake or misleading ATC instructions on an aviation radio frequency.",
+                "part": "Hour 1"
               },
               {
                 "num": "13",
-                "term": "Runway Guard Lights (RGL)",
-                "definition": "A pair of alternating flashing yellow optical units installed beside a taxiway holding position to prevent inadvertent runway incursions.",
-                "part": "Part 13"
-              },
-              {
-                "num": "14",
-                "term": "Configuration A Guard Light",
-                "definition": "The elevated pairs of yellow flashing lights positioned on both sides of a taxiway at the runway holding position line.",
-                "part": "Part 14"
-              },
-              {
-                "num": "15",
-                "term": "CS-ADR-DSN.M.710",
-                "definition": "The European aerodrome design specification setting physical elevation, color, and beam intensity standards for runway guard lights.",
-                "part": "Part 15"
-              },
-              {
-                "num": "16",
-                "term": "Overgrown Airfield Vegetation",
-                "definition": "Tall wild grasses or weeds exceeding 200 mm in height that obstruct pilot sightlines or hide visual airfield ground aids.",
-                "part": "Part 16"
-              },
-              {
-                "num": "17",
-                "term": "Luminous Beam Obscuration",
-                "definition": "The reduction in optical light intensity reaching a pilot cockpit caused by dirt, damaged lenses, or blocking vegetation.",
-                "part": "Part 17"
-              },
-              {
-                "num": "18",
-                "term": "Inadvertent Runway Incursion",
-                "definition": "The unauthorized entry of an aircraft, vehicle, or pedestrian onto an active runway surface, creating a severe collision hazard.",
-                "part": "Part 18"
-              },
-              {
-                "num": "19",
-                "term": "Foreign Object Debris (FOD)",
-                "definition": "Any loose item on an apron or taxiway capable of damaging aircraft structures, puncturing tires, or destroying jet engines.",
-                "part": "Part 19"
-              },
-              {
-                "num": "20",
-                "term": "Engine Ingestion Danger Zone",
-                "definition": "The 15-meter critical safety perimeter in front of operating turbofan engines where loose debris can be sucked inside.",
-                "part": "Part 20"
-              },
-              {
-                "num": "21",
-                "term": "Magnetic FOD Receptacle",
-                "definition": "A specialized heavy-duty airside disposal bin equipped with magnetic bars to securely collect metallic lockwire and bolts.",
-                "part": "Part 21"
-              },
-              {
-                "num": "22",
-                "term": "Metallic Lockwire Offcuts",
-                "definition": "Sharp stainless-steel wire pieces clipped during airframe or brake servicing that pose a critical tire puncture and ingestion threat.",
-                "part": "Part 22"
-              },
-              {
-                "num": "23",
-                "term": "GSE Staging Area",
-                "definition": "A designated painted zone where ground support vehicles park safely before aircraft arrival and during turnaround.",
-                "part": "Part 23"
-              },
-              {
-                "num": "24",
-                "term": "Daily Airside Walkaround",
-                "definition": "The routine visual inspection conducted by airport operations staff on foot or in vehicles to detect pavement defects and hazards.",
-                "part": "Part 24"
-              },
-              {
-                "num": "25",
-                "term": "Deduction Modal (Must have + V3)",
-                "definition": "A spoken grammatical structure expressing near-certainty that an action happened in the past based on physical proof.",
-                "part": "Part 25"
-              },
-              {
-                "num": "26",
-                "term": "Possibility Modal (Could have + V3)",
-                "definition": "A spoken structure expressing an alternative past outcome or risk that was possible but did not materialize.",
-                "part": "Part 26"
-              },
-              {
-                "num": "27",
-                "term": "Obligation Modal (Should have + V3)",
-                "definition": "A spoken structure identifying an unfulfilled duty or standard procedure that was neglected by operational personnel.",
-                "part": "Part 27"
-              },
-              {
-                "num": "28",
-                "term": "Impossibility Modal (Can't have + V3)",
-                "definition": "A spoken structure expressing that an event was logically impossible in the past based on available facts.",
-                "part": "Part 28"
-              },
-              {
-                "num": "29",
-                "term": "Root Cause Analysis (RCA)",
-                "definition": "A structured investigation methodology that uncovers the underlying systemic failures behind an operational non-conformance.",
-                "part": "Part 29"
-              },
-              {
-                "num": "30",
-                "term": "Oral Audit Debrief",
-                "definition": "A concise, structured spoken presentation delivered by airside inspectors to airport executives summarizing findings and mitigations.",
-                "part": "Part 30"
+                "term": "Useful Ops Desk Phrases",
+                "definition": "\"Yes, provided that you issue an immediate NOTAM...\" | \"No, because a local LoA cannot override an EASA AMC without an AltMoC...\" | \"Switch to your standby frequency immediately and mandate full readbacks.\"",
+                "part": "Hour 1"
               }
             ]
           },
@@ -12090,6 +11853,23 @@
                 "name": "FAA Airport Safety & Standards Hub",
                 "desc": "Federal aviation administration advisory circulars, pavement marking standards, and FOD control guides.",
                 "url": "https://www.faa.gov/airports/airport_safety"
+              }
+            ],
+            "easaDocs": [
+              {
+                "title": "Easy Access Rules for ATM/ANS — Regulation (EU) 2017/373",
+                "description": "Official EASA PDF covering Annex III (ATM/ANS.OR), Annex IV (Part-ATS), and Annex VI (Part-AIS) for Ops Desk lookups.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATM-ANS.pdf"
+              },
+              {
+                "title": "Easy Access Rules for Aerodromes — Regulation (EU) No 139/2014",
+                "description": "Official EASA PDF covering ADR.OPS.A.005 (Aerodrome data / NOTAM) and ADR.OPS.B.005 (Aerodrome emergency planning).",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Aerodromes_139-2014_Apr2022.pdf"
+              },
+              {
+                "title": "Easy Access Rules for SERA — Regulation (EU) No 923/2012",
+                "description": "Official EASA PDF covering SERA.14001 and SERA.14055 (radiotelephony procedures and readback requirements).",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
               }
             ]
           },

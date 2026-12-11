@@ -2,16 +2,16 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-11T08:44:02.984Z
+# Generated: 2026-12-11T13:12:54.075Z
 # ============================================================================
 
-8ab56bdc4798b3d0a5bca01f4c7cc0fe7d964c9876a3d4e540efbb3e425bcbbe  imsmanifest.xml
+184f9106faa7cf244a037e4ef0b905b84e2310b7a0c2047aa2efb1967135479d  imsmanifest.xml
 213a8b854ed5afdf4242468f5d58241ab231c22711ef9f286aac8c93281e48e6  COPYRIGHT.md
-286bf39f993f8cfd89139d5951b0b39e1d02304b5ecadd68ac6ee5339d19db61  index.html
-4a9c587224b9c2167b1fc679c491b0a4a8adf775ca65c0aebe621a0f9c202eba  admin.html
+091c6928884b405d0f288f32abcc16c33f564a4b4b4e9d5155e6d9cf53f57f76  index.html
+021514ba0b5b20991a33c0e16afbb4472289eef08571f2ea7beb9150d0a3a4b6  admin.html
 aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.html
 35344ddf205b1c25dc00fdcc5042b1b128efe50e8136da35e251aed2236ba5e5  portfolio.html
-692cbe63db214ad7434968ab565d57f962ba976d5aa4249dbc5a999837122511  output.css
+12335736a2a7d80c0c8fa05bbcf6f92434344f161b5628f643e4111b714aa433  output.css
 08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7  fonts/ibm-plex-mono-latin-400-normal.woff2
 01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22  fonts/ibm-plex-mono-latin-500-normal.woff2
 0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83  fonts/ibm-plex-mono-latin-600-normal.woff2
@@ -19,7 +19,7 @@ aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.h
 0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203  fonts/ibm-plex-sans-latin-500-normal.woff2
 8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f  fonts/ibm-plex-sans-latin-600-normal.woff2
 42e7b0c143c19df9d99fd896e76b48f846edf0902d200bc29796b34d12c33aa7  fonts/ibm-plex-sans-latin-700-normal.woff2
-b01f7656c6d1a963b890ed6cd76a979c22b1c6b17e33c280991c263d558f6b07  data/course-data.js
+e320c0ebbec022f91d68175f63c88155dc2279ae4cf21d138bd43632ddd2f1d4  data/course-data.js
 bfac1fbaa7fb337e34eed50c87e7a9a449c5be80112aeed6c2ae0254e0724881  images/aas_m1card1.jpg
 f52e89458efa94b0699a10d97147f8a9b99d46395b563ef0f9210a5f2de99fd3  images/aas_m1card2.jpg
 e0334c57519ecb7b3677770af7648e2b89d60539902763194f701ce3b0de0f1c  images/aas_m1card3.jpg
@@ -53,6 +53,10 @@ d53782018fa1b2d9276a5bd97f1e28a911f203408e2e67136e6393ccfcdc68e7  images/s3_m1_s
 f50d9f679fcc6b19f3ec016b1470246395f03a762c33f177d1e930fb3d78f36f  images/s3_m1_session5_sid_star.jpg
 c67966ac4aad1dff1514ab9f173ae75255163452751dee94933a2b09b2830384  images/s3_m1_session6_approach.jpg
 3d56f345df83d77f32aed997e45b8eec3c18c3fee27bf48c08745ade2cefb8f0  images/s3_m1_session6_cap.jpg
+f60a5965c90198ebdcb17309a1db825d4d9df300795314b3e5127ff962deed83  images/s3_s3_pic1_security_checkpoint.jpg
+a998ba957779b22da0ec20d8d63712cab8dd38a4165a0238779ecf8a66742704  images/s3_s3_pic2_apron_turnaround.jpg
+6cf5bc4d018e0755d0c17fb1cb40cea2a5717fea0920c3d36b22b4946448dd07  images/s3_s3_pic3_cabin_medical.jpg
+5dcfbc55e0b6a88eb933c619ba336d9e6420634c7040261694a13f3fd2368060  images/s3_s3_pic4_cockpit_smoke.jpg
 12890fbdaec7eac31efd9d9b0c7827d4ccae73fcc0b92dd351c8511ab2732e33  images/s3_s4_ramp_fod_inspection.jpg
 4abd34428093ae6b965bdcbac7b94f0a557796fe90d78a74eee3d28b94b71ff7  images/s3_s4_ramp_fuel_spill.jpg
 688b306ff364d26aae1461b4eb247c4733e6206583ca6299f6403382863dd7f3  images/s3_s4_ramp_gse_congestion.jpg

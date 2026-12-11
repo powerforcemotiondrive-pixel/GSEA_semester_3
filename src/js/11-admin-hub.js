@@ -113,7 +113,7 @@
             "courseWeek": "W02",
             "week": "W48",
             "date": "Fri 27 Nov",
-            "title": "Session 2 — Safety Alerts & Ramp Briefings",
+            "title": "Session 2 — Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
             "subtitle": "",
             "tag": "Teaching Session",
             "isFe": false,
@@ -128,7 +128,7 @@
             "courseWeek": "W03",
             "week": "W49",
             "date": "Fri 04 Dec",
-            "title": "Session 3 — Special Requests & Runway Safety Cases",
+            "title": "Session 3 — The Language of Obligation & Aeronautical Picture Investigation",
             "subtitle": "",
             "tag": "Teaching Session",
             "isFe": false,
@@ -143,7 +143,7 @@
             "courseWeek": "W04",
             "week": "W50",
             "date": "Fri 11 Dec",
-            "title": "Session 4 — Ground Inspection & Audit Findings",
+            "title": "Session 4 — Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
             "subtitle": "",
             "tag": "Teaching Session",
             "isFe": false,
@@ -1871,7 +1871,7 @@
         {
           session: 2,
           num: "02",
-          title: "Session 2 - Safety Alerts & Ramp Briefings",
+          title: "Session 2 - Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
           topic: "Operational safety briefings, turnaround hazard communication, and ground handling incident analysis.",
           file: "docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf",
           pages: "12 pages",
@@ -1880,7 +1880,7 @@
         {
           session: 3,
           num: "03",
-          title: "Session 3 - Special Requests & Runway Safety Cases",
+          title: "Session 3 - The Language of Obligation & Aeronautical Picture Investigation",
           topic: "Evaluating airline exemption requests, non-standard ground procedures, and aerodrome hot spots.",
           file: "docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf",
           pages: "10 pages",
@@ -1889,11 +1889,11 @@
         {
           session: 4,
           num: "04",
-          title: "Session 4 - Ground Inspection & Audit Findings",
-          topic: "On-site airfield inspections, non-conformance classification (Level 1 vs Level 2), and audit report writing.",
-          file: "docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf",
-          pages: "10 pages",
-          size: "292 KB"
+          title: "Session 4 - Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
+          topic: "3-step IR → AMC → GM operational problem-solving, Ops Desk Helpdesk roleplays, and real-world incident case studies.",
+          file: "docs/GSEA_S3_M1_S4_Lesson_Worksheet.pdf",
+          pages: "8 pages",
+          size: "240 KB"
         },
         {
           session: 5,

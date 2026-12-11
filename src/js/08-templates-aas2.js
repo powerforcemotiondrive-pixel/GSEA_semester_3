@@ -23,11 +23,7 @@
                 <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">Aerodynamics &amp; Flight Principles</h3>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'The Four Forces of Flight, The Three Axes &amp; Aerodynamic Control'}</p>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <button type="button" onclick="window.printLessonContent()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Print / Save Lesson PDF</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openSessionOverviewModal(2, 1)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              ${renderLessonActionStack()}
             </div>
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
@@ -337,11 +333,7 @@
                 <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'Aircraft Anatomy: Structure &amp; Systems'}</h3>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'External Airframe Components, Flight Deck Controls &amp; Pre-Flight Walkaround Inspections'}</p>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <button type="button" onclick="window.printLessonContent()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Print / Save Lesson PDF</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openSessionOverviewModal(2, 2)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              ${renderLessonActionStack()}
             </div>
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
@@ -902,11 +894,7 @@
                 <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">Commercial Aircraft &amp; Airlines</h3>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Commercial Aircraft Types, Aerospace Manufacturers &amp; Airline Business Models'}</p>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <button type="button" onclick="window.printLessonContent()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Print / Save Lesson PDF</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openSessionOverviewModal(2, 3)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              ${renderLessonActionStack()}
             </div>
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
@@ -1167,11 +1155,7 @@
                 <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">Significant Aviation Accidents &amp; Aircraft Types</h3>
                 <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Landmark Air Accidents, Technical Causal Analysis &amp; The Evolution of Flight Safety'}</p>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <button type="button" onclick="window.printLessonContent()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Print / Save Lesson PDF</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openSessionOverviewModal(2, 4)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              ${renderLessonActionStack()}
             </div>
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">

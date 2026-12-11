@@ -74,6 +74,13 @@ Course administration (student lists, teacher assignments, weekly schedules, and
 - **Zero Silent Condensing**: When porting from a master Google Doc, carry over 100% of student steps, live PDF navigation paths, reference boxes, teacher scripts, floor prompts, and full answer keys (only simplifying academic meta-labels to plain B2 English per Rule I).
 - **Zero Heavy Dark Content Blocks**: Never place heavy dark banners, workflow bars, or dark text boxes (`bg-slate-900`, `bg-slate-800`) inside light lesson content pages. Dark slate is reserved strictly for the top navigation header and bottom footer chrome.
 
+### V2 ENAC Gold Standard Visual Hierarchy (Platform-Wide Standard)
+- **Flat Light Canvas**: Use a clean flat `#f8fafc` workspace background with zero SVG blueprint background patterns.
+- **Strict 3-Colour System**: Use only **White/Slate (`#ffffff` / `#f8fafc` / `#0f172a`) + ENAC Navy (`#0B1426`) + ENAC Cyan (`#009FE3`)**. Never add yellow, green, or multi-colour callout card tints.
+- **1px Hairline Info Boxes**: Standard informational and navigation cards (Noticeboard tiles, 4-box APC callouts, Session Header, `How This Session Works`) use clean `1px` `border-slate-200` hairlines and uniform sky mono eyebrow badges (`bg-sky-50 border-sky-200 text-[#0284c7]`).
+- **4px Cyan Trim Reserved for Focal/Action Panels**: Reserve `border-l-4 border-l-[#009FE3]` strictly for focal/interactive blocks: the Option A Dark Navy Plate, `Live Reference Library`, `MTF Spoken Practice Studio`, and `Pair Vocabulary Games`.
+- **Streamlined 5-Block Lesson Launchpad**: Lesson Content tabs stay concise (Header, Live EASA Reference Library, How This Session Works, MTF Studio Pop-Up Launcher, Pair Vocabulary Games); full exercises, scripts, and answer keys live exclusively in the A4 PDF worksheet.
+
 ### E. Automated Project Backups (`backup1`–`backup3`, `backupt`, `backupg`, `backupl`, `backups` & `backup all`)
 - **`backup1` Trigger**: Whenever the user sends `backup1`, the assistant immediately runs `npm run backup1` (or `node scripts/backup.js semester1`) to bundle a full dated archive into `/Users/philparris/Documents/moodle_backups/GSEA_semester_1/` and confirms the file path and archive size.
 - **`backup2` Trigger**: Whenever the user sends `backup2`, the assistant immediately runs `npm run backup2` (or `node scripts/backup.js semester2`) to bundle a full dated archive into `/Users/philparris/Documents/moodle_backups/GSEA_semester_2/` and confirms the file path and archive size.

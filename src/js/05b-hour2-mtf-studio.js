@@ -522,4 +522,79 @@
       container.outerHTML = window.renderHour2MtfStudio(sNum, { primary: '#009FE3' });
     }
   };
+
+  window.renderPairVocabGamesCard = function () {
+    const picGames = (window.HOUR2_MTF_STUDIO_DATA && window.HOUR2_MTF_STUDIO_DATA.pictures && window.HOUR2_MTF_STUDIO_DATA.pictures.games) || [];
+    const newsGames = (window.HOUR2_MTF_STUDIO_DATA && window.HOUR2_MTF_STUDIO_DATA.news && window.HOUR2_MTF_STUDIO_DATA.news.games) || [];
+    const allGames = picGames.concat(newsGames);
+    return `
+      <div class="no-print p-4 sm:p-5 bg-white border border-slate-200 border-l-4 border-l-[#009FE3] rounded-none space-y-3.5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-3">
+          <div>
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7] block">Vocabulary &amp; Speaking</span>
+            <h4 class="text-sm sm:text-base font-bold text-slate-900">Pair Vocabulary Games (Optional Booster)</h4>
+          </div>
+          <button type="button" onclick="if(window.openVocabActivitiesModal){window.openVocabActivitiesModal();}" class="inline-flex items-center justify-center gap-2 px-4 py-2 bg-[#009FE3] hover:bg-[#0284c7] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shrink-0 rounded-none">
+            <span>Open Vocabulary Activities</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          ${allGames.map(g => `
+            <div class="p-3 bg-slate-50 border border-slate-200 border-l-2 border-l-[#009FE3] space-y-1">
+              <div class="font-bold text-slate-900">${g.title}</div>
+              <span class="font-mono text-[10px] font-semibold uppercase text-[#0284c7] block">${g.mode}</span>
+              <p class="text-slate-600 leading-relaxed">${g.rules}</p>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  };
+
+  window.closeMtfStudioModal = function () {
+    const backdrop = document.getElementById('mtf-studio-modal-backdrop');
+    if (backdrop) {
+      backdrop.classList.add('hidden');
+      backdrop.classList.remove('flex');
+    }
+  };
+
+  window.openMtfStudioModal = function (sessionNum) {
+    const sNum = Number(sessionNum) || 1;
+    let backdrop = document.getElementById('mtf-studio-modal-backdrop');
+    if (!backdrop) {
+      backdrop = document.createElement('div');
+      backdrop.id = 'mtf-studio-modal-backdrop';
+      backdrop.className = 'fixed inset-0 z-[9999] bg-black/50 hidden items-center justify-center p-3 sm:p-6';
+      backdrop.onclick = function (e) {
+        if (e.target === backdrop) window.closeMtfStudioModal();
+      };
+      backdrop.innerHTML = `
+        <div class="bg-white border border-slate-300 w-full max-w-5xl max-h-[90vh] flex flex-col shadow-2xl rounded-none" onclick="event.stopPropagation()">
+          <div class="bg-white border-b border-slate-200 px-5 py-3.5 flex items-center justify-between gap-3 shrink-0">
+            <div>
+              <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#009FE3] block">Hour 2 &bull; Interactive Practice</span>
+              <h3 id="mtf-studio-modal-title" class="text-sm sm:text-base font-bold text-slate-900">MTF Spoken Practice Studio</h3>
+            </div>
+            <button type="button" onclick="window.closeMtfStudioModal()" class="px-3 py-1.5 text-xs font-semibold border border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 cursor-pointer rounded-none">Close &times;</button>
+          </div>
+          <div id="mtf-studio-modal-body" class="p-4 sm:p-5 overflow-y-auto flex-1 bg-slate-50"></div>
+        </div>
+      `;
+      document.body.appendChild(backdrop);
+      if (!window.__mtfModalEscBound) {
+        window.__mtfModalEscBound = true;
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') window.closeMtfStudioModal();
+        });
+      }
+    }
+    const titleEl = document.getElementById('mtf-studio-modal-title');
+    if (titleEl) titleEl.textContent = 'MTF Spoken Practice Studio — Module 1 • Session ' + sNum;
+    const bodyEl = document.getElementById('mtf-studio-modal-body');
+    if (bodyEl) bodyEl.innerHTML = window.renderHour2MtfStudio(sNum, { primary: '#009FE3' });
+    backdrop.classList.remove('hidden');
+    backdrop.classList.add('flex');
+  };
 })();

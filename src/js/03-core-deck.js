@@ -160,14 +160,9 @@
         }
       });
 
-      // Hide image container on error to prevent broken image icons
+      // Card plates render inline SVG/HTML without external image loading
       const imgEl = document.getElementById('card-image');
       const imageContainer = document.getElementById('image-container');
-      if (imgEl && imageContainer) {
-        imgEl.addEventListener('error', () => {
-          imageContainer.classList.add('hidden');
-        });
-      }
 
       // Fullscreen change listener to sync deck expand/compress icons
       const updateDeckFsIcons = () => {
@@ -596,15 +591,15 @@
           `;
 
           const calloutsHtml = `
-            <div class="p-3.5 bg-white border border-slate-200 rounded-none flex items-start gap-2.5 h-full">
-              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-slate-100 border border-slate-200 text-slate-700 shrink-0 mt-0.5">Key Areas</span>
-              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+            <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Key Areas</span>
+              <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">
                 ${areasText}
               </p>
             </div>
-            <div class="p-3.5 bg-emerald-50 border border-emerald-200 rounded-none flex items-start gap-2.5 h-full">
-              <span class="text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-emerald-100 border border-emerald-200 text-emerald-800 shrink-0 mt-0.5">Framework</span>
-              <p class="text-xs sm:text-sm text-emerald-900 font-medium leading-relaxed">
+            <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Framework</span>
+              <p class="text-xs sm:text-[13px] text-slate-700 font-normal leading-relaxed">
                 ${whyText}
               </p>
             </div>
@@ -612,6 +607,38 @@
 
           return { leadHtml, calloutsHtml };
         }
+      }
+
+      // Structured 4-Box Landing Card Format (Focus, FE Tip, Why We Are Doing This, MTF)
+      if (page && page.cardCallouts) {
+        const c = page.cardCallouts;
+        const leadHtml = `
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+            ${rawDesc}
+          </p>
+          <p class="text-[11.5px] sm:text-xs text-slate-500 leading-relaxed font-normal">
+            ${RESOURCE_GUIDE_TEXT}
+          </p>
+        `;
+        const calloutsHtml = `
+          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Focus</span>
+            <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.focus || ''}</p>
+          </div>
+          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">APC (Approche par Compétences)</span>
+            <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.feTip || ''}</p>
+          </div>
+          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Why We Are Doing This</span>
+            <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.why || ''}</p>
+          </div>
+          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">MTF</span>
+            <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.mtf || ''}</p>
+          </div>
+        `;
+        return { leadHtml, calloutsHtml };
       }
 
       // Standard Sessions 1 to 5, Admin, Objectives, Immersion
@@ -642,9 +669,9 @@
         if (overviewText) {
           const focusLabel = (page && page.isImmersion) ? 'Academic Goals' : 'Focus';
           calloutsHtml += `
-            <div class="p-3.5 bg-white border border-slate-200 rounded-none flex items-start gap-2.5 h-full">
-              <span class="inline-flex items-center text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-slate-100 border border-slate-200 text-slate-700 shrink-0 mt-0.5">${focusLabel}</span>
-              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
+            <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">${focusLabel}</span>
+              <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">
                 ${overviewText}
               </p>
             </div>
@@ -652,12 +679,15 @@
         }
 
         if (milestoneText) {
-          const badgeText = (page && page.isFe) ? 'FE Target' : ((page && page.isAdmin) ? 'Admin Action' : (page && page.isImmersion ? 'Homestay' : (page && page.isObjectives ? 'Syllabus' : (page && page.isDocsHub ? 'Course Docs' : 'FE Tip'))));
+          const badgeText = (page && page.isFe) ? 'FE Target' : ((page && page.isAdmin) ? 'Admin Action' : (page && page.isImmersion ? 'Homestay' : (page && page.isObjectives ? 'Syllabus' : (page && page.isDocsHub ? 'Course Docs' : 'APC (Approche par Compétences)'))));
+          const displayMilestone = badgeText === 'APC (Approche par Compétences)'
+            ? 'This course follows <strong>Approche par Compétences (APC)</strong>: you are assessed on real operational communication—explaining rules, briefing clearly, and interacting in English—rather than memorizing theory.'
+            : milestoneText;
           calloutsHtml += `
-            <div class="p-3.5 bg-sky-50 border border-sky-200 rounded-none flex items-start gap-2.5 h-full">
-              <span class="inline-flex items-center text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-white border border-sky-200 text-[#0284c7] shrink-0 mt-0.5">${badgeText}</span>
-              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
-                ${milestoneText}
+            <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
+              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">${badgeText}</span>
+              <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">
+                ${displayMilestone}
               </p>
             </div>
           `;
@@ -673,6 +703,100 @@
         `,
         calloutsHtml: ''
       };
+    }
+
+    function renderCardPlate(page, mod, idx) {
+      const sNum = (page && typeof page.sessionNum !== 'undefined') ? Number(page.sessionNum) : (idx + 1);
+      const isMod1 = mod && Number(mod.id) === 1;
+      const isMod2 = mod && Number(mod.id) === 2;
+
+      const motifs = {
+        stack: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><rect x="14" y="14" width="72" height="14"/><rect x="14" y="34" width="72" height="14"/><rect x="14" y="54" width="72" height="14"/><rect x="14" y="74" width="72" height="14"/></svg>',
+        grid: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><rect x="12" y="12" width="34" height="34"/><rect x="54" y="12" width="34" height="34"/><rect x="12" y="54" width="34" height="34"/><rect x="54" y="54" width="34" height="34"/></svg>',
+        triangle: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><polygon points="50,10 90,82 10,82"/><line x1="50" y1="36" x2="50" y2="58"/><circle cx="50" cy="70" r="2" fill="currentColor"/></svg>',
+        flow: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><rect x="15" y="14" width="70" height="18"/><path d="M50 32 L50 48"/><rect x="15" y="48" width="70" height="18"/><path d="M50 66 L50 82"/><polyline points="42,74 50,82 58,74"/></svg>',
+        nodes: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="28" r="10"/><circle cx="76" cy="28" r="10"/><circle cx="50" cy="74" r="10"/><line x1="33" y1="33" x2="44" y2="66"/><line x1="67" y1="33" x2="56" y2="66"/><line x1="34" y1="28" x2="66" y2="28"/></svg>',
+        checklist: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><rect x="16" y="14" width="68" height="72"/><polyline points="26,34 33,41 44,29"/><line x1="52" y1="36" x2="74" y2="36"/><polyline points="26,56 33,63 44,51"/><line x1="52" y1="58" x2="74" y2="58"/></svg>',
+        radar: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><circle cx="50" cy="50" r="38" stroke-dasharray="4 4"/><line x1="50" y1="5" x2="50" y2="95"/><line x1="5" y1="50" x2="95" y2="50"/><circle cx="50" cy="50" r="14"/></svg>'
+      };
+
+      let kicker = 'ENAC • LV125E';
+      let main = 'GSEA25A';
+      let pill = 'SEMESTER 3';
+      let footer = 'TECHNICAL ENGLISH • AT TRACK';
+      let motif = motifs.radar;
+
+      if (page && page.isFe) {
+        kicker = 'ASSESSMENT • FE';
+        main = 'FE EVALUATION';
+        pill = 'APC BRIEFING';
+        footer = 'APPROCHE PAR COMPÉTENCES';
+        motif = motifs.checklist;
+      } else if (page && page.isAdmin) {
+        kicker = 'ENAC • LV125E';
+        main = 'GSEA25A';
+        pill = 'COURSE ADMIN';
+        footer = 'TIMETABLE • GROUPS • ROTAS';
+      } else if (page && page.isObjectives) {
+        kicker = 'ENAC • LV125E';
+        main = 'SYLLABUS';
+        pill = 'SEMESTER 3';
+        footer = 'OBJECTIVES • ROADMAP • APC';
+        motif = motifs.stack;
+      } else if (page && page.isDocsHub) {
+        kicker = 'MODULE 1 • LIBRARY';
+        main = 'EASA DOCS';
+        pill = 'PDF HUB';
+        footer = 'WORKSHEETS • EASY ACCESS RULES';
+        motif = motifs.grid;
+      } else if (page && page.isPortfolio) {
+        kicker = 'CONTINUOUS TRACK';
+        main = 'PORTFOLIO';
+        pill = 'LEARNING LOG';
+        footer = 'VOCABULARY • REFLECTIONS';
+        motif = motifs.checklist;
+      } else if (page && page.detailsUrl) {
+        kicker = 'ENAC • DDRS';
+        main = 'DDRS';
+        pill = 'SUSTAINABILITY';
+        footer = 'CLIMATE • ETHICS • GOVERNANCE';
+        motif = motifs.nodes;
+      } else if (isMod1 && sNum >= 1 && sNum <= 6) {
+        const m1 = {
+          1: { kicker: 'MODULE 1 • SESSION 01', main: 'EASA STACK', pill: 'IR • AMC • GM', footer: 'REG. (EU) 2017/373 • PART-ATM/ANS', motif: motifs.stack },
+          2: { kicker: 'MODULE 1 • SESSION 02', main: 'ADR.OPS.B', pill: 'GPS CODE', footer: 'PART • SUBPART • SECTION • RULE', motif: motifs.grid },
+          3: { kicker: 'MODULE 1 • SESSION 03', main: 'SHALL / MAY', pill: 'MODAL FORCE', footer: 'PART-ATCO • ADR • PART-CAT • SERA', motif: motifs.triangle },
+          4: { kicker: 'MODULE 1 • SESSION 04', main: 'IR → GM', pill: 'OPS DESK', footer: 'AIR CANADA 759 • TENERIFE • NATS', motif: motifs.flow },
+          5: { kicker: 'MODULE 1 • SESSION 05', main: 'RCA • 376', pill: 'INCIDENT WORK', footer: 'OCCURRENCE REPORTING • ROOT CAUSE', motif: motifs.nodes },
+          6: { kicker: 'MODULE 1 • SESSION 06', main: 'CAP REVIEW', pill: 'SAFETY AUDIT', footer: 'CORRECTIVE ACTION • CLOSURE', motif: motifs.checklist }
+        }[sNum];
+        kicker = m1.kicker;
+        main = m1.main;
+        pill = m1.pill;
+        footer = m1.footer;
+        motif = m1.motif;
+      } else if (isMod2 && sNum >= 1 && sNum <= 8) {
+        kicker = `MODULE 2 • SESSION ${String(sNum).padStart(2, '0')}`;
+        main = `MTF ${String(sNum).padStart(2, '0')}`;
+        pill = 'ICAO LEVEL 4+';
+        footer = 'PICTURE • LISTENING • TEXT • ORAL';
+        motif = motifs.radar;
+      }
+
+      return `
+        <div class="p-5 relative flex-1 flex flex-col justify-between overflow-hidden bg-[#0B1426] text-white">
+          <div class="text-[#009FE3]/20 w-24 h-24 absolute right-3 top-3 pointer-events-none">${motif}</div>
+          <div>
+            <span class="inline-flex self-start border border-slate-700 text-[#7dd3fc] px-2.5 py-0.5 font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em]">${kicker}</span>
+            <div class="text-2xl sm:text-[28px] font-black tracking-tight leading-none text-white my-3">${main}</div>
+            <span class="inline-flex self-start bg-[#009FE3] text-white font-mono text-[10px] font-bold uppercase tracking-[0.14em] px-2.5 py-1">${pill}</span>
+          </div>
+          <div class="border-t border-slate-800 pt-2.5 mt-3 font-mono text-[9.5px] tracking-[0.12em] text-slate-400 uppercase flex items-center justify-between gap-2">
+            <span class="truncate">${footer}</span>
+            <span class="text-[#38bdf8] font-bold shrink-0">GSEA25A</span>
+          </div>
+        </div>
+      `;
     }
 
     function renderCard(idx) {
@@ -747,12 +871,11 @@
         }
       }
 
-      const hasImage = page.imageUrl && page.imageUrl.trim() !== "";
-      if (hasImage) {
-        imgEl.src = page.imageUrl;
+      const plateEl = document.getElementById('card-plate');
+      if (plateEl && imageContainer) {
+        plateEl.innerHTML = renderCardPlate(page, mod, currentIndex);
         imageContainer.classList.remove('hidden');
-      } else {
-        imgEl.src = "";
+      } else if (imageContainer) {
         imageContainer.classList.add('hidden');
       }
 
@@ -2503,8 +2626,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           sessionNum: 4,
           week: 50,
           start: new Date('2026-12-07T00:00:00'),
-          title: "Session 4 — Ground Inspection & Audit Findings",
-          desc: "Aerodrome ground safety audits, classifying Level 1 vs Level 2 non-compliances (Point ADR.AR.C.055), past deductions, and executive briefings."
+          title: "Session 4 — Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
+          desc: "3-step EASA PDF search (IR → AMC → GM) for Ops Desk crises and four real-world incident case studies (Air Canada 759, Tenerife, NATS UK, Asiana 214)."
         },
         {
           modIdx: 0,
@@ -2651,7 +2774,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
     const S3_HOMEWORK_SCHEDULE = [
       { series: "PLT", week: "Week 48", date: "Fri 27 Nov", tasks: "PLT 1 & PLT 2", topic: "Ramp Safety & Telematics Rules", isCurrent: true },
       { series: "PLT", week: "Week 49", date: "Fri 04 Dec", tasks: "PLT 3 & PLT 4", topic: "Special Requests & Runway Safety Cases", isCurrent: false },
-      { series: "PLT", week: "Week 50", date: "Fri 11 Dec", tasks: "PLT 5 & PLT 6", topic: "Ground Inspections & Audit Findings", isCurrent: false },
+      { series: "PLT", week: "Week 50", date: "Fri 11 Dec", tasks: "PLT 5 & PLT 6", topic: "AMC/GM Problem-Solving & Incident Case Studies", isCurrent: false },
       { series: "PLT", week: "Week 51", date: "Fri 18 Dec", tasks: "PLT 7 & PLT 8", topic: "Incident Investigation & Root Causes", isCurrent: false },
       { isHoliday: true, text: "Weeks 52 & 53 — Christmas & Winter Vacation (No Assignments)" },
       { series: "TLT", week: "Week 01", date: "Fri 08 Jan", tasks: "TLT 1 & TLT 2", topic: "Corrective Action Plans & CAP Review", isCurrent: false },

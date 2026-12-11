@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 3: Special Requests &amp; Runway Safety Cases — GSEA Semester 3</title>
+  <title>Session 3: The Language of Obligation &amp; Aeronautical Picture Investigation — GSEA Semester 3</title>
   <style>
     @font-face {
       font-family: "IBM Plex Sans";
@@ -36,12 +36,6 @@
     }
     @font-face {
       font-family: "IBM Plex Mono";
-      src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
-      font-weight: 500;
-      font-style: normal;
-    }
-    @font-face {
-      font-family: "IBM Plex Mono";
       src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
       font-weight: 600;
       font-style: normal;
@@ -60,7 +54,7 @@
         vertical-align: top;
       }
       @bottom-center {
-        content: "Session 3 — Special Requests & Runway Safety Cases";
+        content: "Session 3 — The Language of Obligation & Aeronautical Picture Investigation";
         font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
         color: #64748b;
@@ -89,8 +83,8 @@
       margin: 0;
       padding: 0;
       font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 9.5pt;
-      line-height: 1.45;
+      font-size: 9.1pt;
+      line-height: 1.43;
       color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
@@ -118,13 +112,13 @@
     }
     h1 {
       margin: 0 0 3px;
-      font-size: 17pt;
+      font-size: 16pt;
       font-weight: 700;
       color: #0f172a;
       letter-spacing: -0.02em;
       line-height: 1.15;
     }
-    .subtitle { margin: 0; font-size: 9.5pt; color: #475569; }
+    .subtitle { margin: 0; font-size: 9pt; color: #475569; }
     .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
 
     .orientation-note {
@@ -132,8 +126,8 @@
       border: 1px solid #bae6fd;
       border-left: 3px solid #009FE3;
       padding: 8px 11px;
-      margin-bottom: 12px;
-      font-size: 8.8pt;
+      margin-bottom: 11px;
+      font-size: 8.5pt;
       color: #0f172a;
       break-inside: avoid;
     }
@@ -142,7 +136,7 @@
       border: 1px solid #e2e8f0;
       border-left: 3px solid #009FE3;
       padding: 9px 12px;
-      margin-bottom: 14px;
+      margin-bottom: 11px;
       break-inside: avoid;
     }
     .scenario-label {
@@ -156,10 +150,10 @@
     }
 
     h2 {
-      margin: 16px 0 7px;
+      margin: 14px 0 7px;
       padding-bottom: 4px;
       border-bottom: 1px solid #cbd5e1;
-      font-size: 11.5pt;
+      font-size: 11pt;
       font-weight: 700;
       color: #0284c7;
       letter-spacing: -0.01em;
@@ -170,18 +164,28 @@
     }
     .part-num {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 9pt;
+      font-size: 8.6pt;
       font-weight: 600;
       color: #009FE3;
     }
     h3 {
-      margin: 10px 0 5px;
-      font-size: 9.5pt;
+      margin: 9px 0 5px;
+      font-size: 9.2pt;
       font-weight: 700;
       color: #0f172a;
       break-after: avoid;
     }
-    p { margin: 0 0 7px; color: #334155; }
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.9pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
+    }
 
     .box {
       background: #ffffff;
@@ -197,580 +201,362 @@
       margin-bottom: 10px;
       break-inside: avoid;
     }
-    .task-steps {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #009FE3;
-      padding: 7px 11px;
+    .answer-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 8px 11px;
       margin-bottom: 10px;
-      font-size: 8.8pt;
+      font-size: 8.4pt;
+      color: #0f172a;
       break-inside: avoid;
     }
-    .task-steps ul, .task-steps ol { margin: 4px 0 0; padding-left: 16px; }
-    .task-steps li { margin-bottom: 2px; color: #334155; }
-
-    .extract-box {
+    .answer-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 4px;
+    }
+    .pic-card {
       background: #ffffff;
       border: 1px solid #cbd5e1;
       border-left: 3px solid #009FE3;
-      padding: 9px 12px;
-      margin-bottom: 10px;
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.7pt;
-      line-height: 1.45;
-      color: #1e293b;
+      padding: 9px 11px;
+      margin-bottom: 8px;
       break-inside: avoid;
     }
+    .pic-grid {
+      display: block;
+    }
+    .pic-img {
+      width: 132mm;
+      height: 99mm;
+      object-fit: cover;
+      border: 1px solid #cbd5e1;
+      display: block;
+      margin: 6px auto 8px;
+    }
     .extract-title {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
       font-weight: 600;
       color: #0284c7;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
-    .extract-box p {
-      margin: 0 0 5px;
-      color: #1e293b;
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-    }
-    .extract-box p:last-child { margin-bottom: 0; }
 
     table {
       width: 100%;
       border-collapse: collapse;
       margin-bottom: 10px;
-      font-size: 8.4pt;
-      break-inside: avoid;
+      font-size: 8.2pt;
     }
-    thead { display: table-header-group; }
-    th {
-      background: #f0f9ff;
-      color: #0f172a;
-      font-weight: 600;
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 7px;
       text-align: left;
-      padding: 5px 8px;
-      border: 1px solid #cbd5e1;
-    }
-    td {
-      padding: 5px 8px;
-      border: 1px solid #cbd5e1;
       vertical-align: top;
-      color: #334155;
     }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .role-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-top: 2px solid #009FE3;
-      padding: 8px 9px;
-      font-size: 8.3pt;
-    }
-    .role-card ul { margin: 4px 0 0; padding-left: 14px; }
-    .role-card li { margin-bottom: 2px; color: #334155; }
-
-    .write-line {
-      border-bottom: 1px solid #cbd5e1;
-      height: 18px;
-      margin-bottom: 4px;
-    }
-    .write-line-sm {
-      border-bottom: 1px solid #94a3b8;
-      display: inline-block;
-      min-width: 90px;
-      height: 12px;
-      vertical-align: baseline;
-    }
-    .check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 7px;
-      font-size: 8.5pt;
-      margin-bottom: 5px;
-    }
-    .check-box {
-      width: 11px;
-      height: 11px;
-      border: 1.5px solid #0284c7;
-      margin-top: 2px;
-      flex-shrink: 0;
-    }
-    .diagram-wrap {
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      padding: 8px 10px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .diagram-caption {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-bottom: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    /* Reference Document / Additional Material Annex */
-    .annex-section { break-before: page; }
-    .annex-header {
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #009FE3;
-    }
-    .annex-header h2.annex-title {
-      margin: 0 0 2px;
-      padding: 0;
-      border: 0;
-      font-size: 13.5pt;
+    th {
+      background: #f1f5f9;
       font-weight: 700;
       color: #0f172a;
-      display: block;
     }
-    .rule-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin: 8px 0 4px;
-      break-after: avoid;
-    }
-    .rule-title { font-size: 9.2pt; font-weight: 700; color: #0f172a; }
-    .rule-tag {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 1.5px 6px;
-      border: 1px solid;
-    }
-    .rule-tag-hard { color: #b91c1c; background: #fef2f2; border-color: #fecaca; }
-    .rule-tag-amc { color: #0284c7; background: #f0f9ff; border-color: #bae6fd; }
-    .rule-tag-gm { color: #475569; background: #f8fafc; border-color: #cbd5e1; }
-    .annex-list { margin: 3px 0 7px; padding-left: 16px; font-size: 8.6pt; color: #334155; }
-    .annex-list li { margin-bottom: 3px; }
-    .callout-green {
-      background: #f0fdf4;
-      border: 1px solid #bbf7d0;
-      border-left: 3px solid #15803d;
-      padding: 7px 10px;
-      margin: 6px 0 8px;
-      font-size: 8.4pt;
-      color: #0f172a;
-      break-inside: avoid;
-    }
-    .annex-meta {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-top: 8px;
-      padding-top: 6px;
-      border-top: 1px solid #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      break-inside: avoid;
-    }
+    tr { break-inside: avoid; }
+    .page-break { page-break-before: always; }
   </style>
 </head>
 <body>
-
-  <!-- Page 1 Header -->
   <header class="doc-header">
     <div class="header-left">
-      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
-      <h1>Session 3: Special Requests &amp; Runway Safety Cases</h1>
-      <p class="subtitle">Article 71 exemption cases, displaced thresholds, and airline operational briefings</p>
+      <div class="kicker">ENAC GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 3</div>
+      <h1>Session 3: The Language of Obligation &amp; Aeronautical Picture Investigation</h1>
+      <p class="subtitle">Integrated Student Worksheet, Real EASA PDF Searches, Picture-Description Prompts, Answer Keys &amp; Glossary</p>
     </div>
     <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
   </header>
 
+  <h2><span class="part-num">SECTION 1</span> How Hour 1 and Hour 2 Connect (Workflow Overview)</h2>
+  <p>In Session 2, you learned how to locate EASA rules by their alphanumeric coordinates. In Session 3, you go one step deeper: you look inside the clause to check the <strong>governing modal verb</strong> (<code>shall</code>, <code>should</code>, or <code>may</code>) and apply it to real-world operational situations:</p>
+  <div class="box-tint">
+    <ul>
+      <li><strong>Hour 1 &mdash; Decode Modal Force &amp; Search Part-ATCO / ATM/ANS:</strong> You search the official EASA <em>Easy Access Rules</em> PDFs to separate mandatory Hard Law (<code>shall</code>) from Soft Law (<code>should</code> in AMC) and discretionary options (<code>may</code>), defending or prosecuting real workplace shortcuts.</li>
+      <li style="margin-bottom: 0;"><strong>Hour 2 &mdash; Describe Aeronautical Pictures &amp; Prove the Rule:</strong> Working in pairs, you describe four operational photographs and non-routine incident drawings (security checkpoint, apron turnaround, cabin medical emergency, and cockpit smoke/fire) and then <strong>search your EASA PDFs</strong> to find the exact <code>shall</code> / <code>should</code> / <code>may</code> rule that governs the scene.</li>
+    </ul>
+  </div>
+
   <div class="orientation-note">
-    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
+    <strong>What You Need Open on Your Pair Laptop (4 Official EASA PDFs):</strong>
+    <ul style="margin-bottom: 0;">
+      <li><strong>PDF 1:</strong> <em>Easy Access Rules for Air Traffic Controllers&rsquo; Licensing (Part-ATCO)</em> &mdash; Regulation (EU) 2015/340</li>
+      <li><strong>PDF 2:</strong> <em>Easy Access Rules for Air Traffic Management / Air Navigation Services (ATM/ANS)</em> &mdash; Regulation (EU) 2017/373</li>
+      <li><strong>PDF 3:</strong> <em>Easy Access Rules for Aerodromes (ADR)</em> &mdash; Regulation (EU) No 139/2014</li>
+      <li style="margin-bottom: 0;"><strong>PDF 4:</strong> <em>Easy Access Rules for Air Operations (Air OPS &mdash; Part-CAT)</em> &mdash; Regulation (EU) No 965/2012 &amp; <em>SERA</em> (Reg. 923/2012)</li>
+    </ul>
   </div>
 
-  <div class="scenario-box">
-    <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 0;">
-      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, extract actionable obligations from <code>ADR.OPS.B</code> &amp; SMS rules using the <strong>Actor–Action–Trigger</strong> grid and translate legal prose into duty checklists. In <strong>Part 2 (Hour 2)</strong>, apply these skills to 4 runway-safety case studies.
-    </p>
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; The Language of Obligation: Shall, Should, and May (60 Min)</h2>
+
+  <h3>Section 1A: Session Objectives &amp; Teacher Playbook</h3>
+  <div class="box">
+    <ul>
+      <li>Accurately distinguish the legal force of modal verbs (<code>shall</code>, <code>should</code>, <code>may</code>) within EASA regulations.</li>
+      <li>Differentiate a direct legal violation from an unapproved deviation from an Acceptable Means of Compliance (<code>AMC</code>).</li>
+      <li>Conduct a baseline compliance audit check by searching real Part-ATCO and ATM/ANS clauses.</li>
+    </ul>
+    <p><strong>Teacher Analogy (Traffic Signals):</strong> Modal verbs act like traffic signals in aviation law: <strong>SHALL</strong> = Red Light (absolute legal command; zero room for debate); <strong>SHOULD</strong> = Recommended Speed Limit (the official approved method; if you choose another speed, you must prove to the regulator that you hold a signed permit); <strong>MAY</strong> = Green Turn Arrow (discretionary permission; you are allowed to proceed if conditions suit you).</p>
+    <table style="margin-bottom: 0;">
+      <thead>
+        <tr>
+          <th style="width: 33%;">SHALL</th>
+          <th style="width: 34%;">SHOULD</th>
+          <th style="width: 33%;">MAY</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Hard Law (IR)</strong><br>Mandatory Obligation<br>Non-compliance = <strong>AUDIT FINDING</strong></td>
+          <td><strong>Soft Law (AMC)</strong><br>Standard Recipe<br>Follow or prove approved <strong>AltMoC</strong></td>
+          <td><strong>Discretionary (GM / IR)</strong><br>Permission / Option<br>Permitted, not required</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
-  <!-- PART 1 (HOUR 1) -->
-  <h2><span class="part-num">PART 1</span> Hour 1 — Extracting Operational Obligations (ADR.OPS.B &amp; SMS)</h2>
+  <div class="orientation-note">
+    <strong>Exact Opening Script &amp; Hook (00:00&ndash;00:03):</strong> <em>&ldquo;Write SHALL, SHOULD, MAY across the board. In everyday English conversation, &lsquo;should&rsquo; sounds polite and optional, like &lsquo;you should drink more water.&rsquo; In European aviation law, &lsquo;should&rsquo; means: &lsquo;Do it our way unless you have a formal signed excuse from DSAC in Paris.&rsquo; Whenever you open a clause today, circle the modal verb first&mdash;that single word determines whether your team wins or loses the courtroom debate.&rdquo;</em>
+  </div>
 
-  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: The "Actor &ndash; Action &ndash; Trigger" Extraction Grid <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(ADR.OPS.B &amp; ADR.OR.D — context only)</span></h3>
+  <div class="page-break"></div>
+
+  <h3>Section 1B: Step-by-Step Classroom Sequence</h3>
+  <div class="box-tint">
+    <ol style="margin-bottom: 0;">
+      <li><strong>Step 1 &mdash; The Tri-Modal Distinction (00:00&ndash;00:10):</strong> Review the traffic-signal table comparing Hard Law (<code>shall</code> in Implementing Rules), Soft Law (<code>should</code> in AMC requiring an <code>AltMoC</code> to deviate), and discretionary options (<code>may</code> in IR or GM).</li>
+      <li><strong>Step 2 &mdash; Guided Walkthrough in Part-ATCO (Laptops Open, 00:10&ndash;00:20):</strong> Open <em>Easy Access Rules for Part-ATCO (Reg. 2015/340)</em>. Locate <code>ATCO.MED.A.005</code> (<em>shall</em> hold a valid medical certificate) and compare it directly with <code>AMC1 ATCO.MED.A.020</code> (<em>should</em> undergo cardiovascular risk assessment). Notice how typography and colour coding distinguish IRs from AMCs.</li>
+      <li><strong>Step 3 &mdash; &ldquo;Legal or Illegal?&rdquo; PDF Raid &amp; Courtroom Roleplay (00:20&ndash;00:50):</strong>
+        <ul>
+          <li><strong>PDF Raid (12 Mins):</strong> Search <em>Part-ATCO (Reg. 2015/340)</em> for the 4 workplace shortcuts in Section 1C, highlight the governing modal verb, and write down your verdict.</li>
+          <li><strong>Courtroom Debate (18 Mins):</strong> Half the pairs act as <strong>Defense Counsel</strong>; half act as <strong>Aviation Safety Prosecutors</strong>. Each pair delivers a 90-second spoken argument without reading off the screen.</li>
+        </ul>
+      </li>
+      <li style="margin-bottom: 0;"><strong>Step 4 &mdash; Audit Card Lookup &amp; Oral Finding Justification (00:50&ndash;01:00):</strong> Each pair searches the target clauses on their assigned Audit Card (Section 1D) and delivers a 2-minute spoken DSAC audit verdict.</li>
+    </ol>
+  </div>
+
+  <h3>Section 1C: &ldquo;Legal or Illegal?&rdquo; Workplace Shortcuts (Student Search &amp; Answer Key)</h3>
+  <p><strong>Student Instructions:</strong> Open <em>Easy Access Rules for Part-ATCO (Reg. 2015/340)</em>. Search for the exact rule behind each workplace shortcut, note the modal verb, and decide whether the action is legal or illegal.</p>
   <table>
     <thead>
       <tr>
-        <th style="width: 28%;">1. WHO (Actor)</th>
-        <th style="width: 36%;">2. MUST DO WHAT (Action + Modal)</th>
-        <th style="width: 36%;">3. WHEN / CONDITION (Trigger)</th>
+        <th style="width: 44%;">Workplace Shortcut Scenario (Student Task)</th>
+        <th style="width: 20%;">Courtroom Verdict</th>
+        <th style="width: 36%;">Governing Clause &amp; Modal Force (Answer Key)</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>The aerodrome operator</strong></td>
-        <td><strong>shall ensure that</strong> movement areas are inspected for FOD</td>
-        <td><strong>regularly</strong> and after runway works / severe weather.</td>
+        <td><strong>Shortcut 1:</strong> A student ATCO with a valid student licence works strictly inside a full tower simulator (synthetic training device), not live traffic, even though their Class 3 medical certificate expired last week.</td>
+        <td><strong>LEGAL</strong><br>(Permissible Exception)</td>
+        <td><code>ATCO.MED.A.030</code> (as amended): A Class 3 medical is mandatory for live control privileges, <em>except when privileges are exercised solely in a synthetic training device</em>.</td>
       </tr>
       <tr>
-        <td><strong>The aerodrome operator</strong></td>
-        <td><strong>shall establish</strong> a wildlife hazard management programme</td>
-        <td><strong>where</strong> wildlife strikes pose a safety risk.</td>
+        <td><strong>Shortcut 2:</strong> A controller whose English Language Proficiency (ELP Level 4) expired yesterday at 23:59 UTC works the morning radar departure position handling international flights while waiting for a test slot next week.</td>
+        <td><strong>ILLEGAL</strong><br>(Immediate Grounding / Level 1 Finding)</td>
+        <td><code>ATCO.B.030</code>: Exercising licence privileges <strong>SHALL</strong> be conditioned upon a valid language proficiency endorsement.</td>
+      </tr>
+      <tr>
+        <td><strong>Shortcut 3:</strong> Due to sudden assessor illness, the unit assigns a senior controller with 15 years of experience&mdash;but no Assessor Endorsement&mdash;to conduct a trainee&rsquo;s official unit endorsement exam.</td>
+        <td><strong>ILLEGAL</strong><br>(Critical Finding &mdash; Exam Invalid)</td>
+        <td><code>ATCO.C.045</code>: Mandates the assessor <strong>SHALL</strong> hold a valid assessor endorsement; unit discretion does not apply.</td>
+      </tr>
+      <tr>
+        <td><strong>Shortcut 4:</strong> Because of an unexpected staff shortage, the unit asks the competent authority (DSAC) for a temporary OJTI authorisation rather than waiting for a standard full training cycle.</td>
+        <td><strong>POTENTIALLY LEGAL</strong><br>(Authority Discretion)</td>
+        <td><code>ATCO.AR.A.005</code>: The competent authority <strong>MAY</strong> issue temporary OJTI/assessor authorisations under <code>ATCO.C.025</code> / <code>ATCO.C.065</code> when strict criteria are met&mdash;permitted, not automatic.</td>
       </tr>
     </tbody>
   </table>
 
+  <h3>Section 1D: Student Audit Cards &amp; Teacher Answer Key (Laptop Search)</h3>
+  <p><strong>Student Instructions:</strong> Acting as DSAC Safety Auditors, open the specified EASA PDF, search the listed Investigation Target clauses, identify the exact modal verb (<code>shall</code>, <code>should</code>, or <code>may</code>), and prepare a 2-minute spoken audit justification.</p>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Audit Card 1: The Simulator Instructor&rsquo;s Medical Certificate</div>
+    <p><strong>Scenario:</strong> An Air Traffic Control Training Organisation (ATTO) employs an instructor to deliver practical training exclusively in a high-fidelity synthetic training device (full tower simulator). The instructor&rsquo;s Class 3 Medical Certificate expired 4 months ago. The ATTO manager states: &ldquo;He doesn&rsquo;t control live traffic, so an active medical certificate is unnecessary.&rdquo;</p>
+    <p style="margin-bottom:0;"><strong>Laptop Search Target (Part-ATCO PDF):</strong> Search <code>ATCO.MED.A.030</code>, <code>ATCO.C.010</code>, and <code>ATCO.C.015</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 1)</div>
+    <strong>Scope Check &mdash; Legal for Pure STDI Duties / Breach if Live OJTI.</strong> Under <code>ATCO.C.010(b)</code>, an On-the-Job Training Instructor (OJTI) instructing on live traffic <strong>shall</strong> hold a valid operational licence and Class 3 medical certificate (<code>ATCO.MED.A.030</code>). However, under <code>ATCO.C.015</code> (STDI privileges) combined with <code>ATCO.MED.A.030</code>, Synthetic Training Device Instructors (STDIs) working exclusively in a simulator without exercising live operational licence privileges do not require an active Class 3 medical under EU Hard Law (unless required by national unit rules).
+  </div>
+
+  <div class="page-break"></div>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Audit Card 2: Assessing ATCO Assessor Competence</div>
+    <p><strong>Scenario:</strong> Due to sudden assessor illness, an ANSP designates a senior controller with 15 years of experience to assess a trainee&rsquo;s unit endorsement practical exam. The senior controller has not completed an ATCO Assessor training course and does not hold an Assessor Endorsement (<code>ATCO.C</code>). The manager notes: &ldquo;The regulation says &lsquo;should&rsquo;, so we used our discretion.&rdquo;</p>
+    <p style="margin-bottom:0;"><strong>Laptop Search Target (Part-ATCO PDF):</strong> Search <code>ATCO.AR.A.005</code>, <code>ATCO.C.045</code>, and <code>ATCO.C.065</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 2)</div>
+    <strong>Critical Level 1 Finding / Major Non-Compliance.</strong> The manager is incorrect. <code>ATCO.C.045</code> states the applicant <strong>shall</strong> hold an assessor endorsement. Because this is an Implementing Rule (Hard Law) using the mandatory verb <em>shall</em>, unit discretion does not apply. Only the Competent Authority (DSAC) <strong>may</strong> grant a temporary authorisation under strict conditions (<code>ATCO.AR.A.005</code> / <code>ATCO.C.065</code>). The exam is invalid, and any endorsement issued on this basis must be suspended.
+  </div>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Audit Card 3: Fatigue Rostering Discrepancies</div>
+    <p><strong>Scenario:</strong> A local control tower rosters ATCOs for 7 consecutive night shifts. The ANSP claims that Regulation (EU) 2017/373 Annex IV <code>ATS.OR.315</code> merely says the provider <em>shall</em> implement a fatigue management system, while the limit on consecutive night duties appears in <code>AMC1 ATS.OR.315(a)</code> using the word <em>should</em>. Therefore, they argue they have not broken the law.</p>
+    <p style="margin-bottom:0;"><strong>Laptop Search Target (ATM/ANS PDF):</strong> Search <code>ATS.OR.315</code> and <code>ATM/ANS.OR.A.015</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 3)</div>
+    <strong>Non-Compliance Unless a Validated AltMoC Exists.</strong> While an AMC uses <em>should</em>, an ANSP cannot simply ignore it. To deviate from an AMC, the provider <strong>shall</strong> submit an Alternative Means of Compliance (AltMoC) under <code>ATM/ANS.OR.A.015</code>, supported by a documented safety risk assessment and prior DSAC approval. Without an approved AltMoC, operating beyond the AMC night-shift limit constitutes an unapproved deviation and triggers a regulatory audit finding.
+  </div>
+
+  <div class="scenario-box">
+    <div class="scenario-label">Audit Card 4: Lapse of English Language Proficiency (ELP)</div>
+    <p><strong>Scenario:</strong> An ATCO&rsquo;s Level 4 English Language Proficiency expired yesterday at 23:59 UTC. The controller is scheduled to work the morning radar departure position today, controlling international flights. The operations chief asserts: &ldquo;His operational skills are fine, and we can renew his ELP next week.&rdquo;</p>
+    <p style="margin-bottom:0;"><strong>Laptop Search Target (Part-ATCO PDF):</strong> Search <code>ATCO.B.030</code> and <code>ATCO.B.035</code>.</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Teacher Answer Key (Card 4)</div>
+    <strong>Immediate Grounding / Level 1 Finding.</strong> <code>ATCO.B.030</code> mandates that exercising the privileges of an ATCO licence <strong>shall</strong> be conditioned upon a valid language proficiency endorsement. The word <em>shall</em> establishes an absolute legal condition. Working an operational position after ELP expiry invalidates the controller&rsquo;s licence privileges immediately; the controller must be removed from live traffic until re-evaluated.
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Describing Aeronautical Pictures &amp; Proving the EASA Rule (60 Min)</h2>
+
+  <h3>Section 2A: Step-by-Step Student Instructions &amp; 5-Step Picture Framework</h3>
+  <div class="scenario-box">
+    <div class="scenario-label">Student Instructions</div>
+    <ol style="margin-bottom: 0;">
+      <li><strong>Step 1 &mdash; Picture Assignment &amp; Visual Analysis (3 Mins):</strong> Working in pairs, receive one aviation photograph (security checkpoint or aircraft turnaround) or one non-routine incident drawing (sick passenger in cabin or cockpit fire/smoke). Study the visual details carefully without writing a full script.</li>
+      <li><strong>Step 2 &mdash; EASA PDF Rule Search (4 Mins):</strong> Open the EASA PDF listed on your Picture Card below, search the target clause, and find one concrete <code>shall</code> (mandatory), <code>should</code> (recommended AMC), or <code>may</code> (permitted option) requirement that applies directly to the scene.</li>
+      <li style="margin-bottom: 0;"><strong>Step 3 &mdash; Spoken Picture Description &amp; Peer Q&amp;A (90 Sec + 1 Min Q&amp;A):</strong> Deliver a clear spoken description to another pair using the 5-Step Framework below, ending with your verified EASA rule citation. Your partner then asks two operational follow-up questions.</li>
+    </ol>
+  </div>
   <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">B2 Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
-    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
-      <div style="font-size: 8.1pt; line-height: 1.4;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Subcontractor Accountability</div>
-        <div>When EASA says an operator <strong>"shall ensure that..."</strong>, the airport keeps <strong>100% legal responsibility</strong>—even if the sweeping or bird-control task is outsourced to a private contractor (<code>ADR.OR.D.010</code>).</div>
-      </div>
-      <div style="font-size: 8pt;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">ADR.OPS.B &amp; SMS Mini-Glossary</div>
-        <table style="margin-bottom: 0; font-size: 7.8pt;">
-          <tbody>
-            <tr><td><strong>Foreign Object Debris (FOD)</strong></td><td><em>Corps &eacute;trangers</em></td></tr>
-            <tr><td><strong>Runway Incursion</strong></td><td><em>Incursion sur piste</em></td></tr>
-            <tr><td><strong>Low Visibility Procedures (LVP)</strong></td><td><em>Proc&eacute;dures par faible visibilit&eacute;</em></td></tr>
-            <tr><td><strong>Wildlife Hazard Management</strong></td><td><em>Pr&eacute;vention du p&eacute;ril animalier</em></td></tr>
-            <tr><td><strong>Safety Assessment</strong></td><td><em>&Eacute;valuation de s&eacute;curit&eacute;</em></td></tr>
-            <tr><td><strong>Shall ensure that</strong></td><td><em>Veille &agrave; ce que</em> (ultimate duty)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+    <div class="extract-title">5-Step Spoken Picture Description Framework</div>
+    <ol style="margin-bottom: 0;">
+      <li><strong>Scene Overview &amp; Setting:</strong> State what the image shows overall, the exact airport/aircraft zone, and the phase of operations (security screening, turnaround servicing, cruise, or climb).</li>
+      <li><strong>Foreground &amp; Spatial Layout:</strong> Locate people, vehicles, and equipment using precise prepositions (<em>in the foreground, adjacent to the fuselage, beneath the starboard wing, on the centre pedestal</em>).</li>
+      <li><strong>Ongoing Actions (Present Continuous):</strong> Describe what staff, passengers, or crew are actively doing right now (e.g., <em>scanning trays, connecting a fuel hose, administering oxygen, donning smoke goggles</em>).</li>
+      <li><strong>EASA Rule &amp; Modal Analysis (<code>shall / should / may</code>):</strong> State what personnel <em>shall</em> do by law, what they <em>should</em> follow as best practice, or what action the commander/supervisor <em>may</em> authorize, citing the exact EASA clause you searched.</li>
+      <li style="margin-bottom: 0;"><strong>Immediate Operational Decision:</strong> Conclude with the next required safety or security action to keep the operation safe.</li>
+    </ol>
   </div>
 
-  <!-- ACTIVITY 1 -->
-  <div class="box">
-    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: Spot the Subcontractor Loophole (Pairs)</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 4px;">
-      <strong>Scenario:</strong> An airport outsources runway sweeping to a private company. A loose bolt is missed and ingested by a jet engine. The airport manager says: <em>"Blame the contractor — it's their truck!"</em> Under <code>ADR.OR.D.010</code> (Contracted activities) and <em>"shall ensure that"</em>, why is the manager wrong?
-    </p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
+  <div class="page-break"></div>
 
-  <!-- ACTIVITY 2 -->
-  <h2><span class="part-num">ACTIVITY 2</span> Guided Practice: Legal-to-Plain-English Checklist Translation (Pairs)</h2>
+  <h3>Section 2B: Four Aeronautical Picture Scenarios, EASA Search Tasks &amp; Model Answers</h3>
 
-  <div class="extract-box">
-    <div class="extract-title">EASA Extract • ADR.OPS.B.015 (Surface Inspection) &amp; ADR.OPS.B.020 (Wildlife)</div>
-    <p><strong>ADR.OPS.B.015 / AMC1 (Monitoring &amp; FOD):</strong> The aerodrome operator <strong>shall ensure that</strong> the condition of the movement area is monitored and inspections are carried out at least twice daily (including dawn/dusk), and immediately whenever FOD or surface damage is suspected. Records of each sweep <strong>should</strong> be logged with time, area, and findings.<br>
-    <strong>ADR.OPS.B.020 (Wildlife Hazard Reduction):</strong> The aerodrome operator <strong>shall</strong> assess wildlife strike risk, record all wildlife sightings and strikes, and take active measures to disperse hazardous birds/mammals, especially during seasonal migration.</p>
-  </div>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Convert the Legal Text into a 5-Point Duty Operations Checklist</h3>
-    <p style="font-size: 8.1pt; margin-bottom: 4px;">Strip away legal phrasing and write 5 short, direct action bullets for a duty operations officer:</p>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>1. Routine Sweeps:</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>2. Unscheduled FOD Check:</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>3. Inspection Logs:</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>4. Wildlife Sightings &amp; Strikes:</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>5. Seasonal Migration Action:</strong></p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
-
-  <!-- ACTIVITY 3 -->
-  <h2><span class="part-num">ACTIVITY 3</span> Production: Operational Briefing Simulation (Pairs)</h2>
-
-  <div class="grid-2">
-    <div class="role-card">
-      <strong style="color: #0284c7;">Student A: Aerodrome Safety Manager</strong>
-      <ul>
-        <li>Using only your 5-point checklist, explain how your airport manages seasonal bird migration and FOD risks.</li>
-        <li>State clearly who holds legal responsibility even when tasks are subcontracted.</li>
-      </ul>
-    </div>
-    <div class="role-card">
-      <strong style="color: #0284c7;">Student B: TSEEAC Inspector</strong>
-      <ul>
-        <li>Ask two follow-up questions checking for missing conditions (e.g., <em>"Where are your sweep logs stored?"</em> / <em>"What happens when migration peaks?"</em>).</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Partner Checklist</h3>
-    <div class="grid-2" style="margin-bottom: 0; font-size: 8.1pt;">
+  <div class="pic-card">
+    <div class="extract-title">Picture 1: Airport Security Checkpoint (Terminal Screening Photograph)</div>
+    <div class="pic-grid">
+      <img src="../images/s3_s3_pic1_security_checkpoint.jpg" alt="Airport Security Checkpoint" class="pic-img" />
       <div>
-        <div class="check-row"><div class="check-box"></div><span>Turned dense legal prose into clear, actionable checklist steps.</span></div>
-        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Explained <em>"shall ensure that"</em> (no contractor loophole).</span></div>
+        <p><strong>Visual Scene:</strong> Passengers placing laptops, liquids, and coats into plastic trays on a roller conveyor belt; a security screener watching an X-ray monitor displaying a dense metallic object inside a carry-on bag; a second officer guiding a passenger through a walk-through metal detector (WTMD) toward a secondary hand-wand search area.</p>
+        <p style="margin-bottom: 0;"><strong>EASA / EU Security Rule Search (Student Laptop Task):</strong> Search EU Aviation Security Regulation (EC) No 300/2008 (Article 4 &amp; Annex &mdash; Screening of passengers and cabin baggage) or (EU) 2015/1998 (Chapter 4). Find one mandatory <code>shall</code> rule governing suspicious cabin baggage before a passenger enters the Security Restricted Area (SRA).</p>
       </div>
+    </div>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Model Spoken Description &amp; Search Answer (Picture 1)</div>
+    &ldquo;This photograph shows an airport terminal security checkpoint during busy departure screening. In the foreground, passengers are loading personal items into trays on the conveyor belt while an officer monitors the X-ray image on the right. Because the X-ray screen shows an unidentified dense object inside a bag, the screener <strong>shall</strong> isolate the bag and resolve the alarm by hand search or re-screening before the passenger <strong>may</strong> enter the security restricted area (Reg. (EC) No 300/2008, Annex 4.1).&rdquo;
+  </div>
+
+  <div class="page-break"></div>
+
+  <div class="pic-card">
+    <div class="extract-title">Picture 2: Aircraft Turnaround on the Apron (Airside Ramp Photograph)</div>
+    <div class="pic-grid">
+      <img src="../images/s3_s3_pic2_apron_turnaround.jpg" alt="Aircraft Turnaround on the Apron" class="pic-img" />
       <div>
-        <div class="check-row"><div class="check-box"></div><span>Used key terms accurately (<em>FOD, wildlife hazard, LVP, safety assessment</em>).</span></div>
-        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Answered both TSEEAC follow-up questions calmly.</span></div>
+        <p><strong>Visual Scene:</strong> A narrow-body airliner parked on stand with wheel chocks in place and red safety cones placed around the engine intakes and wingtips; a fuel bowser connected beneath the right wing; a belt loader unloading baggage at the rear cargo hold; a catering high-loader raised to the forward right door while ground staff wear high-visibility vests.</p>
+        <p style="margin-bottom: 0;"><strong>EASA Rule Search (Student Laptop Task):</strong> Open <em>Easy Access Rules for Aerodromes</em> (Reg. 139/2014) and search <code>ADR.OPS.B.015</code> (Monitoring of aerodrome) and <code>ADR.OPS.B.025</code> (Aircraft fuelling) + <code>AMC1 ADR.OPS.B.025</code>. What <code>shall</code> / <code>should</code> rules protect apron staff and passengers during simultaneous fuelling and turnaround?</p>
       </div>
     </div>
   </div>
-
-  <div class="orientation-note" style="margin-bottom: 0;">
-    <strong>PDF Navigation Tip &amp; Transition to Part 2:</strong> Watch for conditional clauses starting with <em>"Where..."</em>, <em>"Whenever..."</em>, or <em>"Unless..."</em>&mdash;they often hide exceptions for smaller aerodromes. <strong>Next up (Part 2 — Hour 2):</strong> Apply operational obligation analysis in teams to 4 real runway-safety case studies.
+  <div class="answer-box">
+    <div class="answer-label">Model Spoken Description &amp; Search Answer (Picture 2)</div>
+    &ldquo;This airside photo shows an aircraft turnaround on a terminal stand. In the foreground, ground handlers wearing high-visibility PPE are unloading bags via a belt loader while a fuel bowser refuels the starboard wing and a catering truck services the forward galley. Under <code>ADR.OPS.B.025</code> and <code>AMC1 ADR.OPS.B.025</code>, the aerodrome operator <strong>shall</strong> enforce safe fuelling procedures, keeping escape routes and emergency exits clear of ground equipment and ensuring fire-extinguishing equipment is immediately available.&rdquo;
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PART 2 (HOUR 2): AVIATION CASE STUDY WORKSHOP (4 TEAMS)             -->
-  <!-- =================================================================== -->
-  <section style="break-before: page;">
-    <h2><span class="part-num">PART 2</span> Hour 2 — Aviation Case Study Workshop (4 Teams • 4 Distinct Incidents)</h2>
+  <div class="page-break"></div>
 
-    <div class="orientation-note" style="margin-bottom: 10px;">
-      <strong>Shared Briefing Structure (Every Team):</strong> <strong>1) Key Facts</strong> (flight, aircraft, date, location, what happened) &bull; <strong>2) Root Causes</strong> (use <em>provided that, due to, in order to, in lieu of, unless</em>) &bull; <strong>3) Safety Fixes</strong> (concrete changes preventing a repeat).
+  <div class="pic-card">
+    <div class="extract-title">Picture 3: Sick Passenger in the Cabin (Non-Routine Incident Illustration)</div>
+    <div class="pic-grid">
+      <img src="../images/s3_s3_pic3_cabin_medical.jpg" alt="Sick Passenger in the Cabin" class="pic-img" />
+      <div>
+        <p><strong>Visual Scene:</strong> An adult passenger slumped in an aisle seat clutching their chest; a cabin crew member kneeling in the aisle administering portable therapeutic oxygen via a mask; a second flight attendant speaking on the cabin interphone to alert the flight deck while nearby passengers remain seated with seatbelts fastened.</p>
+        <p style="margin-bottom: 0;"><strong>EASA Rule Search (Student Laptop Task):</strong> Open <em>Easy Access Rules for Air Operations</em> (Part-CAT, Reg. 965/2012) and search <code>CAT.IDE.A.220</code> (First-aid kit) / <code>CAT.OP.MPA.175</code>, plus <code>SERA.11000</code> / ICAO urgency calls. What <code>shall</code> the operator carry on board, and what priority call <code>may</code> the pilot transmit to ATC?</p>
+      </div>
     </div>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Model Spoken Description &amp; Search Answer (Picture 3)</div>
+    &ldquo;This drawing illustrates an in-flight medical emergency inside the passenger cabin. In the centre aisle, a flight attendant is kneeling beside an incapacitated passenger to administer portable oxygen while a colleague reports the situation to the cockpit on the interphone. Under <code>CAT.IDE.A.220</code>, commercial aircraft <strong>shall</strong> carry accessible first-aid and emergency medical equipment, and the captain <strong>may</strong> transmit an urgency call (<code>PAN-PAN</code>) to ATC to request priority vectors and an immediate medical diversion.&rdquo;
+  </div>
 
-    <!-- TEAM 1 -->
-    <div class="box">
-      <div class="scenario-label">Team 1 Case Dossier • Singapore Airlines Flight 006 (SIA006)</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Boeing 747-412 (9V-SPK) • 31 October 2000 • Taipei (RCTP) RWY 05R</strong> — <em>Typhoon Visibility, Closed Runway Works &amp; Wrong-Runway Takeoff</em>
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc A (Weather, NOTAM &amp; Construction):</strong> Typhoon Xangsane (METAR 15:00Z): wind <code>020° 28G50KT</code>, visibility 500 m, RVR 450 m in driving rain. NOTAM A0606/00: <strong>RWY 05R CLOSED</strong> for drainage/pavement works (concrete Jersey barriers, 2 excavators, steel plates ~1,200 m down runway). RWY 05R edge lights were OFF, but green taxiway centreline lights led straight onto 05R with <strong>no physical barrier or lighted "X"</strong> blocking Taxiway N1.
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC &amp; FDR):</strong> 15:12Z cleared to hold short of 05L via Sierra-Sierra. 15:15:22Z crew turns onto closed 05R at N1 (215 m short of 05L). 15:16:00Z cleared for takeoff 05L (no Surface Movement Radar). 15:17:36Z at ~131 kt, 747 strikes barriers and excavators (83 fatalities, 96 survivors).
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 4px;">
-        <strong>Doc C (CVR &amp; Safety Fixes):</strong> Cockpit PVD &amp; ILS localizer showed aircraft OFFSET right of 05L—crew didn't reject lineup. Fixes: physical barriers &amp; lighted "X" closure markers at closed runway entries; Surface Movement Radar (ASDE-X) &amp; Runway Status Lights (RWSL).
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 1 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
+  <div class="page-break"></div>
+
+  <div class="pic-card">
+    <div class="extract-title">Picture 4: Fire or Smoke in the Cockpit (Non-Routine Incident Illustration)</div>
+    <div class="pic-grid">
+      <img src="../images/s3_s3_pic4_cockpit_smoke.jpg" alt="Fire or Smoke in the Cockpit" class="pic-img" />
+      <div>
+        <p><strong>Visual Scene:</strong> Thick grey smoke rising from the lower avionics pedestal; red master warning lights illuminated on the glareshield; both pilots wearing quick-donning oxygen masks and smoke goggles; the First Officer holding open the paper Quick Reference Handbook (QRH) while the Captain maintains manual aircraft control.</p>
+        <p style="margin-bottom: 0;"><strong>EASA Rule Search (Student Laptop Task):</strong> Open <em>Easy Access Rules for Air Operations</em> (Part-CAT) and search <code>CAT.IDE.A.235</code> (Supplemental oxygen &mdash; non-pressurised / pressurised aeroplanes) or <code>CAT.OP.MPA.290</code> (Abnormal procedures) and <code>SERA.11000</code>. What <code>shall</code> flight crew members do immediately when cockpit smoke or fumes appear?</p>
+      </div>
     </div>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Model Spoken Description &amp; Search Answer (Picture 4)</div>
+    &ldquo;This illustration depicts a critical smoke and fire event on the flight deck. Thick grey smoke is rising from the centre pedestal, and both pilots are wearing quick-donning oxygen masks and smoke goggles while the First Officer reads the Quick Reference Handbook. Under Part-CAT abnormal procedures and <code>CAT.IDE.A.235</code>, flight crew <strong>shall</strong> have immediate access to protective breathing/oxygen equipment, establish crew communication, declare a <code>MAYDAY</code> distress emergency under <code>SERA.11000</code>, and land at the nearest suitable aerodrome.&rdquo;
+  </div>
 
-    <!-- TEAM 2 -->
-    <div class="box">
-      <div class="scenario-label">Team 2 Case Dossier • Comair Flight 5191 (COM5191)</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Bombardier CRJ-100 (N431CA) • 27 August 2006 • Lexington (KLEX) RWY 26</strong> — <em>Overnight Repaving, Outdated Chart &amp; Short Runway</em>
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc A (Construction &amp; Staffing):</strong> Pre-dawn departure (10:00Z / 06:00L). Main RWY 22: 7,003 ft (lit). Intersecting GA RWY 26: 3,500 ft (UNLIT). Taxiway Alpha had been repaved 7 days earlier (crews now crossed RWY 26 to reach RWY 22), but onboard Jeppesen diagram was <strong>outdated</strong>. Tower had <strong>one lone controller</strong> doing clearance, ground, and tower who turned away for paperwork after clearing takeoff.
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC &amp; FDR):</strong> 10:02:23Z cleared taxi to RWY 22. 10:04:50Z crew stops at RWY 26 hold-short line, then turns onto RWY 26 (heading 264°) instead of crossing to RWY 22 (224°). 10:05:30Z cleared for takeoff RWY 22. 10:06:15Z jet runs off end of unlit 3,500-ft RWY 26 at ~137 kt (49 fatalities, 1 survivor).
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 4px;">
-        <strong>Doc C (CVR &amp; NTSB Fixes):</strong> FO: <em>"That is weird with no lights."</em> Capt: <em>"Yeah."</em> (Missed 40° heading check; sterile cockpit breach during taxi). Fixes: banned single-controller midnight shifts; mandated verbal Heading/Runway Verification callouts before entering any runway.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 2 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
+  <h2><span class="part-num">SECTION 4</span> Student Vocabulary Glossary (Plain English)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Term</th>
+        <th style="width: 72%;">Plain-English Aviation Definition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>AltMoC</strong></td><td>Alternative Means of Compliance; a formal, regulator-approved alternative method to satisfy a rule instead of following the standard AMC.</td></tr>
+      <tr><td><strong>Assessor Endorsement</strong></td><td>An official qualification on an ATCO licence authorizing the holder to conduct practical exams for unit or rating endorsements.</td></tr>
+      <tr><td><strong>Belt Loader / High-Loader</strong></td><td>Motorized ground support equipment (GSE) used during turnaround to move baggage or cargo containers into aircraft holds.</td></tr>
+      <tr><td><strong>Class 3 Medical Certificate</strong></td><td>The mandatory aviation medical fitness certificate required for Air Traffic Controllers exercising live operational licence privileges.</td></tr>
+      <tr><td><strong>ELP (Level 4&ndash;6)</strong></td><td>English Language Proficiency endorsement; Level 4 (Operational) requires re-evaluation every 3 years to keep licence privileges valid.</td></tr>
+      <tr><td><strong>Implementing Rule (IR)</strong></td><td>Binding EU aviation legislation (Hard Law) using <em>shall</em>; non-compliance constitutes a direct legal violation.</td></tr>
+      <tr><td><strong>OJTI</strong></td><td>On-the-Job Training Instructor; a licensed controller endorsed to supervise and instruct trainees on live air traffic positions.</td></tr>
+      <tr><td><strong>PAN-PAN / MAYDAY</strong></td><td>Standard international radiotelephony calls: <code>PAN-PAN</code> indicates an urgency condition (such as a sick passenger); <code>MAYDAY</code> indicates immediate distress (such as cockpit fire).</td></tr>
+      <tr><td><strong>PPE (High-Visibility)</strong></td><td>Personal Protective Equipment (reflective vests, ear defenders, safety footwear) required for all personnel working airside.</td></tr>
+      <tr><td><strong>QRH</strong></td><td>Quick Reference Handbook; the cockpit manual containing abnormal and emergency checklists (such as smoke and fire drills).</td></tr>
+      <tr><td><strong>Quick-Donning Mask</strong></td><td>A flight-deck oxygen mask designed to be put on with one hand within 5 seconds during smoke, fumes, or depressurization events.</td></tr>
+      <tr><td><strong>SRA</strong></td><td>Security Restricted Area; the sterile airside zone of an airport beyond passenger and baggage security screening checkpoints.</td></tr>
+      <tr><td><strong>STDI</strong></td><td>Synthetic Training Device Instructor; an instructor qualified to train students exclusively inside a simulator rather than on live traffic.</td></tr>
+      <tr><td><strong>Turnaround</strong></td><td>The time between an aircraft arriving on stand and departing on its next flight, covering disembarkation, cleaning, fuelling, and loading.</td></tr>
+      <tr><td><strong>WTMD</strong></td><td>Walk-Through Metal Detector; the archway scanner used at airport security checkpoints to detect concealed metallic items.</td></tr>
+    </tbody>
+  </table>
 
-    <!-- TEAM 3 -->
-    <div class="box">
-      <div class="scenario-label">Team 3 Case Dossier • Southwest Airlines Flight 1248 (SWA1248)</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Boeing 737-7H4 (N471WN) • 8 December 2005 • Chicago Midway (KMDW) RWY 31C</strong> — <em>Constrained RESA, Snow &amp; Delayed Reverse Thrust</em>
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc A (Runway, Weather &amp; Braking):</strong> RWY 31C length: 6,522 ft (1,988 m) surrounded by city streets with only <strong>~82 ft overrun</strong> before perimeter fence. METAR 01:00Z: wind <code>090° 11 kt</code> (<strong>8-kt tailwind</strong> on 31C!), ½ mile visibility in heavy snow, 1 inch wet snow. Preceding reports: "FAIR" first half, "POOR" second half; onboard laptop used "FAIR" only (~30–40 ft margin).
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC &amp; FDR):</strong> 01:14:48Z touches down ~1,250 ft past threshold (~5,270 ft remaining); autobrake MAX. 01:15:06Z thrust reversers <strong>not deployed until 18 seconds after touchdown</strong> (crew focused on manual pedals). 01:15:22Z crashes through fence at ~53 kt onto Central Ave (1 child fatality on street; all 103 aboard survived).
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 4px;">
-        <strong>Doc C (NTSB Fixes):</strong> Immediate reverse thrust priority on touchdown; FAA mandated minimum <strong>+15% landing distance safety margin</strong> on contaminated runways; <strong>EMAS</strong> (crushable concrete arresting beds) installed at constrained-RESA airports worldwide.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 3 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 4 -->
-    <div class="box">
-      <div class="scenario-label">Team 4 Case Dossier • Air Canada Flight 759 (ACA759)</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A320-211 (C-FKCK) • 7 July 2017 • San Francisco (KSFO)</strong> — <em>Closed Runway Construction NOTAM &amp; Night Taxiway Alignment</em>
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc A (NOTAM &amp; Night Visual Illusion):</strong> 23:50L. Parallel RWY 28L CLOSED for overnight construction (all lights OFF/dark). Only two lit strips visible: active RWY 28R (white/green) and parallel Taxiway Charlie (blue edge lights, holding 4 queued widebody jets: UAL 787, PAL A340, UAL 737, UAL 787). Captain awake ~19 h.
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC &amp; FDR):</strong> 06:46:20Z cleared visual approach 28R. Crew mistakes 28R for closed 28L and aligns with Taxiway Charlie! 06:55:46Z ACA759 asks about lights on runway; Tower confirms 28R clear. 06:56:01Z UAL1: <em>"Where is this guy going?! He's on the taxiway!"</em> 06:56:05Z Tower orders go-around; A320 descends to 59 ft AGL, clearing PAL A340 tail by just <strong>14 feet</strong>.
-      </p>
-      <p style="font-size: 8.2pt; margin-bottom: 4px;">
-        <strong>Doc C (NTSB Fixes):</strong> Closure buried on page 8 of 27-page NOTAM packet; crew didn't tune ILS/RNAV backup. Fixes: high-intensity flashing "X" markers on closed parallel runways; mandatory ILS/RNAV lateral tuning on night visual approaches; modernized graphical NOTAMs.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 4 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <div class="box-tint" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Peer Q&amp;A Tracker &amp; 3-2-1 Reflection</h3>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">Jot down 1 question to ask another team, plus 3 words you learned and 2 connecting phrases you used out loud today:</p>
-      <div class="write-line"></div>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-  </section>
-
-  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
-  <section class="annex-section">
-    <header class="annex-header">
-      <div class="kicker">Reference Document • Additional Material • EASA/ADR-EXEMP/2024-009</div>
-      <h2 class="annex-title">Operational Exemption &amp; Safety Case: Urgent Runway Rehabilitation with Displaced Threshold &amp; Reduced RESA</h2>
-      <p class="subtitle">Issued 04 November 2024 • Regulation (EU) 2018/1139 Article 71(1) • Toulouse-Blagnac (LFBO) Runway 08/26</p>
-    </header>
-
-    <div class="scenario-box" style="margin-bottom: 8px;">
-      <div class="scenario-label">Statutory Jurisdiction, Reference Publications &amp; Applicability</div>
-      <ul class="annex-list" style="margin-bottom: 4px;">
-        <li><strong>Regulation (EU) 2018/1139 (Basic Regulation):</strong> Article 71(1) (Flexibility Provisions &amp; Urgent Operational Exemptions).</li>
-        <li><strong>Regulation (EU) No 139/2014:</strong> Annex III Point ADR.OR.B.040 (Changes requiring prior approval) &amp; Annex IV Point ADR.OPS.B.070 (Aerodrome Works Safety).</li>
-        <li><strong>CS-ADR-DSN &amp; ICAO Doc 9981:</strong> CS-ADR-DSN.B.035 (RESA), CS-ADR-DSN.B.075 (Threshold Displacement &amp; Markings), and PANS-Aerodromes Part II, Ch. 3.</li>
-        <li><strong>Applicability:</strong> National Competent Authorities (DSAC), Certified Aerodrome Operators, ANSPs / Control Towers, and Airline Flight Operations.</li>
-      </ul>
-    </div>
-
-    <h2><span class="part-num">SEC 1–3</span> Purpose, Article 71 Basis &amp; Infrastructure Defect</h2>
-    <ul class="annex-list">
-      <li><strong>1. Operational Purpose:</strong> Establishes mandatory regulatory conditions, recalculated declared distances, and compensatory safety controls demonstrating an <strong>Equivalent Level of Safety (ELOS)</strong> during urgent subterranean drainage rehabilitation beneath the Runway 26 strip.</li>
-      <li><strong>2. Article 71(1) Statutory Conditions:</strong> Temporary exemptions are permitted for unforeseen urgent operational needs provided that: (a) ELOS is achieved via validated compensatory measures; (b) duration does not exceed <strong>60 calendar days (2 months)</strong> without Commission review; (c) commercial discrimination between operators is prevented; and (d) an AIP Supplement and trigger NOTAM are promulgated internationally.</li>
-      <li><strong>3. Infrastructure Defect:</strong> Ground-penetrating radar (GPR) and visual inspections revealed subterranean subsidence affecting a reinforced concrete stormwater culvert at chainage 2,240 m from Threshold 08, compromising PCN load-bearing capacity in the western overrun zone.</li>
+  <h2><span class="part-num">SECTION 5</span> End-of-Session Self-Check &amp; Wrap-Up</h2>
+  <div class="box-tint">
+    <p>Complete this printable checklist before leaving the classroom:</p>
+    <ul style="list-style: none; padding-left: 2px; margin-bottom: 0;">
+      <li>&#9744; I can search an EASA <em>Easy Access Rules</em> PDF and explain the legal difference between <code>shall</code> (Hard Law IR), <code>should</code> (Soft Law AMC), and <code>may</code> (discretionary option).</li>
+      <li>&#9744; I can explain why an organisation cannot ignore an AMC without an approved Alternative Means of Compliance (<code>AltMoC</code>).</li>
+      <li>&#9744; I can cite exact Part-ATCO and ATM/ANS clauses to justify whether a workplace shortcut is legal or an immediate Level 1 finding.</li>
+      <li style="margin-bottom: 0;">&#9744; I can deliver a structured 90-second spoken description of an airport security, turnaround, or non-routine emergency image and back it up with a verified EASA rule search.</li>
     </ul>
-
-    <h2><span class="part-num">SEC 4</span> Physical Geometry &amp; Recalculated Declared Distances</h2>
-    <ul class="annex-list">
-      <li><strong>Displaced Landing Threshold (RWY 26):</strong> Moved forward by <strong>320 metres</strong> so arriving aircraft touch down beyond the excavation zone.</li>
-      <li><strong>Temporary RESA:</strong> In lieu of the 240 m recommended RESA, a temporary certified RESA of <strong>120 m length × 90 m width</strong> is established (compliant with ICAO Code 4 minimum 90 m).</li>
-      <li><strong>Excavation Buffer:</strong> Enclosed by a continuous frangible barrier line located 60 m west of the temporary threshold.</li>
-    </ul>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Runway Designator</th>
-          <th>TORA</th>
-          <th>TODA</th>
-          <th>ASDA</th>
-          <th>LDA</th>
-          <th>Operational Remarks</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>RWY 26 (Standard)</strong></td>
-          <td>3,000 m</td>
-          <td>3,150 m</td>
-          <td>3,000 m</td>
-          <td>3,000 m</td>
-          <td>Normal unrestricted operations</td>
-        </tr>
-        <tr>
-          <td><strong>RWY 26 (Temporary)</strong></td>
-          <td>2,680 m</td>
-          <td>2,830 m</td>
-          <td>2,680 m</td>
-          <td>2,680 m</td>
-          <td>Displaced by 320 m; reduced LDA</td>
-        </tr>
-        <tr>
-          <td><strong>RWY 08 (Standard)</strong></td>
-          <td>3,000 m</td>
-          <td>3,150 m</td>
-          <td>3,000 m</td>
-          <td>3,000 m</td>
-          <td>Normal unrestricted operations</td>
-        </tr>
-        <tr>
-          <td><strong>RWY 08 (Temporary)</strong></td>
-          <td>3,000 m</td>
-          <td>3,000 m</td>
-          <td>2,680 m</td>
-          <td>2,680 m</td>
-          <td>Overrun protection; reduced ASDA</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <h2><span class="part-num">SEC 5</span> Hazard Identification &amp; Risk Assessment (HIRA)</h2>
-    <table>
-      <thead>
-        <tr>
-          <th style="width: 18%;">Identified Hazard</th>
-          <th style="width: 24%;">Potential Consequence</th>
-          <th style="width: 12%;">Initial Risk</th>
-          <th>Mandated Mitigation</th>
-          <th style="width: 11%;">Residual</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Landing Overrun (RWY 26)</strong></td>
-          <td>Aircraft exits reduced LDA into excavation zone.</td>
-          <td>High (4A)</td>
-          <td>Dry runway only; max 15 kt crosswind; 120 m certified RESA.</td>
-          <td>Low (1B)</td>
-        </tr>
-        <tr>
-          <td><strong>Landing Undershoot (RWY 26)</strong></td>
-          <td>Aircraft touches down short of displaced threshold.</td>
-          <td>High (4B)</td>
-          <td>PAPI realigned to 3.0°; visual chevrons &amp; green threshold lights.</td>
-          <td>Low (1A)</td>
-        </tr>
-        <tr>
-          <td><strong>Foreign Object Debris (FOD)</strong></td>
-          <td>Construction debris ingested by jet engines.</td>
-          <td>Medium (3B)</td>
-          <td>Broom-clean standard; suction sweeper patrols every 3 h; sealed barriers.</td>
-          <td>Low (1A)</td>
-        </tr>
-        <tr>
-          <td><strong>Visual Confusion at Night</strong></td>
-          <td>Crew mistakes closed pavement for active runway.</td>
-          <td>Medium (3C)</td>
-          <td>Unserviceability crosses (X); yellow flashing beacons; centreline lights off.</td>
-          <td>Low (1A)</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <h2><span class="part-num">SEC 6–7</span> Mandatory Compensatory Measures &amp; Legal Connectors</h2>
-    <div class="callout-green">
-      <ul class="annex-list" style="margin: 0;">
-        <li><strong>Condition 1 — Dry Runway Only:</strong> Landings on RWY 26 permitted <em>provided that</em> surface is certified DRY (nil standing water, slush, or ice). If wet or braking action drops below 'Good', suspend landings immediately.</li>
-        <li><strong>Condition 2 — Max Crosswind 15 Knots:</strong> Capped at <strong>15 knots (including gusts)</strong> regardless of higher aircraft manufacturer limits.</li>
-        <li><strong>Condition 3 — RFFS Standby:</strong> One heavy RFFS Category 7 Rapid Intervention Vehicle (RIV) on standby at Taxiway Bravo Holding Point (&lt; 60 s response to both runway ends).</li>
-        <li><strong>Condition 4 — PAPI &amp; Visual Aids:</strong> 4-unit PAPI flight-checked and recalibrated to 3.0° for the displaced threshold; closed 320 m section marked with yellow chevrons and unserviceability crosses.</li>
-        <li><strong>Condition 5 — Frangibility &amp; Sweeper Patrols:</strong> Dry-sand-ballasted frangible barriers with red/white flags and 40-candela omnidirectional yellow beacons; motorized suction sweeper inspection every 3 hours (100% broom-clean).</li>
-      </ul>
-    </div>
-    <p style="font-size: 8.5pt;">
-      <strong>Linguistic Protocol:</strong> <em>Provided that</em> (inescapable prerequisite) • <em>Subject to</em> (subordinate to regulatory oversight) • <em>In lieu of</em> (approved substitute) • <em>Notwithstanding</em> (overrides general rules in exceptional cases).
-    </p>
-
-    <h2><span class="part-num">SEC 8–9</span> Aeronautical Notification, Audit Schedule &amp; Expiry</h2>
-    <ul class="annex-list">
-      <li><strong>AIP Supplement &amp; Trigger NOTAM:</strong> Temporary AIP SUP 014/24 published 28 days prior, paired with Class 1 trigger NOTAM <code>A1482/24</code> (<code>LFBO</code>, <code>2411040600–2412191800</code>, <code>RWY 26 THR DISPLACED BY 320M</code>, <code>TORA 2680M / TODA 2830M / ASDA 2680M / LDA 2680M</code>, <code>TEMPORARY RESA 120M</code>, <code>PAPI 26 REALIGNED TO 3.0 DEG</code>, <code>DRY RWY ONLY, MAX XWIND 15KT</code>).</li>
-      <li><strong>Airline Dispatch Briefing:</strong> Dispatchers must issue the Runway 26 Works Safety Briefing Package prior to flight release.</li>
-      <li><strong>Validity &amp; Enforcement:</strong> Valid strictly <strong>04 Nov 2024 (06:00 UTC) – 19 Dec 2024 (18:00 UTC)</strong> (45 calendar days). Joint inspections by Ops Supervisor, ATC Watch Manager, and Resident Civil Engineer at <strong>05:00 UTC and 17:00 UTC daily</strong>. Zero-tolerance revocation on any excursion, surface breach, or lighting failure.</li>
-    </ul>
-
-    <div class="annex-meta">
-      <span>Validation Ref: EASA.ADR.2024-EXEMP-009-S3 • Approved &amp; Signed 04 Nov 2024</span>
-      <span>Doc Ref: EASA/ADR-EXEMP/2024-009 • Technical English Dataset</span>
-    </div>
-  </section>
-
+  </div>
 </body>
 </html>

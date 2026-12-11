@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 2: Safety Alerts &amp; Ramp Briefings — GSEA Semester 3</title>
+  <title>Session 2: Decoding the EASA Alphanumeric Matrix &amp; Real-World Case Application — GSEA Semester 3</title>
   <style>
     @font-face {
       font-family: "IBM Plex Sans";
@@ -60,7 +60,7 @@
         vertical-align: top;
       }
       @bottom-center {
-        content: "Session 2 — Safety Alerts & Ramp Briefings";
+        content: "Session 2 — Decoding the EASA Alphanumeric Matrix & Real-World Case Application";
         font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
         color: #64748b;
@@ -89,15 +89,14 @@
       margin: 0;
       padding: 0;
       font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 9.5pt;
-      line-height: 1.45;
+      font-size: 9.2pt;
+      line-height: 1.44;
       color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
 
-    /* Page 1 Header */
     .doc-header {
       display: flex;
       justify-content: space-between;
@@ -107,10 +106,7 @@
       margin-bottom: 12px;
       border-bottom: 2px solid #009FE3;
     }
-    .header-left {
-      flex: 1;
-      min-width: 0;
-    }
+    .header-left { flex: 1; min-width: 0; }
     .kicker {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
       font-size: 7.5pt;
@@ -122,32 +118,22 @@
     }
     h1 {
       margin: 0 0 3px;
-      font-size: 17pt;
+      font-size: 16pt;
       font-weight: 700;
       color: #0f172a;
       letter-spacing: -0.02em;
       line-height: 1.15;
     }
-    .subtitle {
-      margin: 0;
-      font-size: 9.5pt;
-      color: #475569;
-    }
-    .header-logo {
-      height: 36px;
-      width: auto;
-      display: block;
-      flex-shrink: 0;
-    }
+    .subtitle { margin: 0; font-size: 9.2pt; color: #475569; }
+    .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
 
-    /* Orientation & Scenario Notes */
     .orientation-note {
       background: #f0f9ff;
       border: 1px solid #bae6fd;
       border-left: 3px solid #009FE3;
       padding: 8px 11px;
-      margin-bottom: 12px;
-      font-size: 8.8pt;
+      margin-bottom: 11px;
+      font-size: 8.6pt;
       color: #0f172a;
       break-inside: avoid;
     }
@@ -156,7 +142,7 @@
       border: 1px solid #e2e8f0;
       border-left: 3px solid #009FE3;
       padding: 9px 12px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       break-inside: avoid;
     }
     .scenario-label {
@@ -169,12 +155,11 @@
       margin-bottom: 3px;
     }
 
-    /* Headings */
     h2 {
-      margin: 16px 0 7px;
+      margin: 15px 0 7px;
       padding-bottom: 4px;
       border-bottom: 1px solid #cbd5e1;
-      font-size: 11.5pt;
+      font-size: 11.2pt;
       font-weight: 700;
       color: #0284c7;
       letter-spacing: -0.01em;
@@ -185,23 +170,29 @@
     }
     .part-num {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 9pt;
+      font-size: 8.8pt;
       font-weight: 600;
       color: #009FE3;
     }
     h3 {
-      margin: 10px 0 5px;
-      font-size: 9.5pt;
+      margin: 9px 0 5px;
+      font-size: 9.3pt;
       font-weight: 700;
       color: #0f172a;
       break-after: avoid;
     }
-    p {
-      margin: 0 0 7px;
-      color: #334155;
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
     }
 
-    /* Content Blocks */
     .box {
       background: #ffffff;
       border: 1px solid #cbd5e1;
@@ -216,785 +207,329 @@
       margin-bottom: 10px;
       break-inside: avoid;
     }
-    .task-steps {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #009FE3;
-      padding: 7px 11px;
+    .answer-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 8px 11px;
       margin-bottom: 10px;
-      font-size: 8.8pt;
+      font-size: 8.5pt;
+      color: #0f172a;
       break-inside: avoid;
     }
-    .task-steps ul, .task-steps ol {
-      margin: 4px 0 0;
-      padding-left: 16px;
+    .answer-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.3pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 4px;
     }
-    .task-steps li {
-      margin-bottom: 2px;
-      color: #334155;
-    }
-
-    /* Regulatory Extract Box */
     .extract-box {
       background: #ffffff;
       border: 1px solid #cbd5e1;
       border-left: 3px solid #009FE3;
-      padding: 9px 12px;
-      margin-bottom: 10px;
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.8pt;
+      padding: 8px 11px;
+      margin-bottom: 8px;
+      font-size: 8.6pt;
       line-height: 1.45;
       color: #1e293b;
       break-inside: avoid;
     }
     .extract-title {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
       font-weight: 600;
       color: #0284c7;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
-    .extract-box p {
-      margin: 0 0 5px;
-      color: #1e293b;
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    .rule-match {
+      margin-top: 7px;
+      padding-top: 6px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 8.4pt;
+      color: #0f172a;
     }
-    .extract-box p:last-child {
-      margin-bottom: 0;
+    pre.diagram {
+      margin: 6px 0;
+      padding: 8px 10px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8pt;
+      line-height: 1.38;
+      color: #0f172a;
+      white-space: pre;
     }
 
-    /* Tables */
     table {
       width: 100%;
       border-collapse: collapse;
       margin-bottom: 10px;
-      font-size: 8.5pt;
-      break-inside: avoid;
-    }
-    thead {
-      display: table-header-group;
-    }
-    th {
-      background: #f0f9ff;
-      color: #0f172a;
-      font-weight: 600;
-      text-align: left;
-      padding: 5px 8px;
-      border: 1px solid #cbd5e1;
-    }
-    td {
-      padding: 5px 8px;
-      border: 1px solid #cbd5e1;
-      vertical-align: top;
-      color: #334155;
-    }
-    .mono-tag {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 8pt;
-      font-weight: 600;
-      color: #0284c7;
-    }
-    .danger-tag {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 8pt;
-      font-weight: 600;
-      color: #b91c1c;
-    }
-    .ok-tag {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 8pt;
-      font-weight: 600;
-      color: #047857;
-    }
-
-    /* Grids */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .role-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-top: 2px solid #009FE3;
-      padding: 8px 9px;
       font-size: 8.3pt;
     }
-    .role-card ul {
-      margin: 4px 0 0;
-      padding-left: 14px;
-    }
-    .role-card li {
-      margin-bottom: 2px;
-      color: #334155;
-    }
-
-    /* Student Write-in Lines & Checkboxes */
-    .write-line {
-      border-bottom: 1px solid #cbd5e1;
-      height: 18px;
-      margin-bottom: 4px;
-    }
-    .check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 7px;
-      font-size: 8.5pt;
-      margin-bottom: 5px;
-    }
-    .check-box {
-      width: 11px;
-      height: 11px;
-      border: 1.5px solid #0284c7;
-      margin-top: 2px;
-      flex-shrink: 0;
-    }
-    .diagram-wrap {
+    th, td {
       border: 1px solid #cbd5e1;
-      background: #ffffff;
-      padding: 8px 10px;
-      margin-bottom: 10px;
-      break-inside: avoid;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
     }
-    .diagram-caption {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-bottom: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    /* Reference Document / Additional Material Annex */
-    .annex-section {
-      break-before: page;
-    }
-    .annex-header {
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #009FE3;
-    }
-    .annex-header h2.annex-title {
-      margin: 0 0 2px;
-      padding: 0;
-      border: 0;
-      font-size: 14pt;
-      font-weight: 700;
-      color: #0f172a;
-      display: block;
-    }
-    .rule-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin: 8px 0 4px;
-      break-after: avoid;
-    }
-    .rule-title {
-      font-size: 9.2pt;
+    th {
+      background: #f1f5f9;
       font-weight: 700;
       color: #0f172a;
     }
-    .rule-tag {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 1.5px 6px;
-      border: 1px solid;
-    }
-    .rule-tag-hard {
-      color: #b91c1c;
-      background: #fef2f2;
-      border-color: #fecaca;
-    }
-    .rule-tag-amc {
-      color: #0284c7;
-      background: #f0f9ff;
-      border-color: #bae6fd;
-    }
-    .rule-tag-gm {
-      color: #475569;
-      background: #f8fafc;
-      border-color: #cbd5e1;
-    }
-    .annex-list {
-      margin: 3px 0 7px;
-      padding-left: 16px;
-      font-size: 8.7pt;
-      color: #334155;
-    }
-    .annex-list li {
-      margin-bottom: 3px;
-    }
-    .annex-sublist {
-      margin: 3px 0 3px;
-      padding-left: 16px;
-    }
-    .callout-green {
-      background: #f0fdf4;
-      border: 1px solid #bbf7d0;
-      border-left: 3px solid #15803d;
-      padding: 7px 10px;
-      margin: 7px 0 10px;
-      font-size: 8.5pt;
-      color: #0f172a;
-      break-inside: avoid;
-    }
-    .callout-warn {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      border-left: 3px solid #b45309;
-      padding: 7px 10px;
-      margin: 7px 0 10px;
-      font-size: 8.5pt;
-      color: #0f172a;
-      break-inside: avoid;
-    }
-    .annex-meta {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-top: 8px;
-      padding-top: 6px;
-      border-top: 1px solid #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      break-inside: avoid;
-    }
+    tr { break-inside: avoid; }
+    .page-break { page-break-before: always; }
   </style>
 </head>
 <body>
-
-  <!-- Page 1 Header -->
   <header class="doc-header">
     <div class="header-left">
-      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
-      <h1>Session 2: Safety Alerts &amp; Ramp Briefings</h1>
-      <p class="subtitle">EASA SIB 2024-09, direct action commands, and 90-second stand-up briefings</p>
+      <div class="kicker">ENAC GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 2</div>
+      <h1>Session 2: Decoding the EASA Alphanumeric Matrix &amp; Real-World Case Application</h1>
+      <p class="subtitle">Integrated Student Worksheet, Real EASA Document Lookups, MTF News Texts &amp; Complete Answer Key</p>
     </div>
     <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
   </header>
 
+  <h2><span class="part-num">SECTION 1</span> How Hour 1 and Hour 2 Connect (Workflow Overview)</h2>
+  <p>In this two-hour session, you move from <strong>reading regulatory coordinates</strong> to <strong>applying real EASA provisions to operational incidents</strong>:</p>
+  <div class="box-tint">
+    <ul>
+      <li><strong>Hour 1 &mdash; Learn the Coordinate System &amp; Look Up Real Rules:</strong> You decode EASA alphanumeric references (<code>.AR.</code>, <code>.OR.</code>, <code>.OPS.</code>, and <code>SERA</code>) and search the official EASA <em>Easy Access Rules</em> PDFs to solve six real-world operational questions.</li>
+      <li style="margin-bottom: 0;"><strong>Hour 2 &mdash; Apply the Rules to Real Aviation News (MTF Practice):</strong> Working in teams, you analyze four real aeronautical incident reports (3 paragraphs, 3 gaps each), deliver a spoken MTF summary, and use your Hour 1 lookup skills to identify the exact EASA rule breached or triggered in each incident.</li>
+    </ul>
+  </div>
+
   <div class="orientation-note">
-    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
+    <strong>What You Need Open on Your Pair Laptop (3 Official EASA PDFs):</strong>
+    <ul style="margin-bottom: 0;">
+      <li><strong>PDF 1:</strong> <em>Easy Access Rules for Aerodromes</em> &mdash; Regulation (EU) No 139/2014 (<code>ADR</code>)</li>
+      <li><strong>PDF 2:</strong> <em>Easy Access Rules for Standardised European Rules of the Air</em> &mdash; Regulation (EU) No 923/2012 (<code>SERA</code>)</li>
+      <li style="margin-bottom: 0;"><strong>PDF 3:</strong> <em>Easy Access Rules for Air Traffic Management / Air Navigation Services</em> &mdash; Regulation (EU) 2017/373 (<code>ATM/ANS</code>) or <em>Part-ATCO</em> &mdash; Regulation (EU) 2015/340 (<code>ATCO</code>)</li>
+    </ul>
   </div>
 
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; Decoding the EASA Alphanumeric Matrix (60 Min)</h2>
+
+  <h3>Section 1A: Session Objectives &amp; Teacher Playbook</h3>
+  <div class="box">
+    <ul>
+      <li>Deconstruct any EASA regulatory reference string into its composite administrative and operational layers.</li>
+      <li>Navigate seamlessly between standard modular structures (<code>AR</code>, <code>OR</code>, <code>OPS</code>) and international harmonized structures (<code>SERA</code>).</li>
+      <li>Locate real provisions inside EASA <em>Easy Access Rules</em> PDFs and translate technical thresholds into plain English.</li>
+    </ul>
+    <p><strong>Teacher Analogy (Postal Codes / GPS Coordinates):</strong> Before reading a single word of legal text, an EASA code tells you the operational world (<code>WHERE</code>), the target entity (<code>WHO</code>), and the managerial layer (<code>SUBPART</code>).</p>
+    <pre class="diagram">     ADR       .     OR      .      D      .    015(a)
+   [WHERE]         [WHO]        [SUBPART]     [RULE #]
+  Aerodrome     Organisation    Management     Item #
+----------------------------------------------------------
+  .AR.  = The Regulator / DSAC (Authority Requirements)
+  .OR.  = The Company / DSNA / Airport (Organisation Req)
+  .OPS. = People on Shift / Front-line Staff (Ops Execution)</pre>
+  </div>
+
+  <div class="orientation-note">
+    <strong>Exact Opening Script &amp; Hook (00:00&ndash;00:03):</strong> <em>&ldquo;Before anyone touches a keyboard today, look at the two middle letters: AR, OR, or OPS. Tell me in five words who gets punished if this rule is broken&mdash;the regulator, the company boss, or the person on shift? That 2-second scan is how professional aviation officers navigate thousands of pages without drowning.&rdquo;</em>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h3>Section 1B: Step-by-Step Classroom Sequence</h3>
+  <div class="box-tint">
+    <ol style="margin-bottom: 0;">
+      <li><strong>Step 1 &mdash; Blind Code Challenge (Laptops Closed, 00:00&ndash;00:10):</strong> Look at the 6 naked codes in Section 1D (Column 1) without opening your laptop. With your partner, write your prediction in Column 2: <em>Who is responsible (Pilot, Controller, Aerodrome Operator, ANSP, or DSAC) and what is the topic?</em></li>
+      <li><strong>Step 2 &mdash; EASA Coordinate Briefing (00:10&ndash;00:22):</strong> Review the Coordinate Decoder table (Section 1C) comparing modular rules (<code>[Domain].[AR/OR/OPS].[Subpart].[Rule]</code>) against ICAO-aligned <code>SERA</code> four-digit sections.</li>
+      <li><strong>Step 3 &mdash; Guided Real-World EASA PDF Lookup (Laptops Open, 00:22&ndash;00:42):</strong> Open your EASA PDFs and solve the 6 real-world operational questions in Section 1D. <strong>Rule:</strong> For the first 5 minutes, <code>Ctrl+F</code> is banned&mdash;navigate using the PDF Bookmark Tree so you learn where rules live. Record the official rule title and exact answer in Columns 3 and 4.</li>
+      <li><strong>Step 4 &mdash; Speaking Roleplay: The 45-Second Shift Handover (00:42&ndash;00:52):</strong> Student A acts as a new TSEEAC trainee taking over the desk; Student B has 45 seconds to explain two assigned rules from Section 1D in plain English (who must act and what operational risk is prevented) without reading legal text.</li>
+      <li style="margin-bottom: 0;"><strong>Step 5 &mdash; Spoken Synthesis Check (00:52&ndash;01:00):</strong> Rapid oral quiz: the instructor calls a code and a student has 15 seconds to name the target entity, domain, and real-world threshold.</li>
+    </ol>
+  </div>
+
+  <h3>Section 1C: Student Reference &mdash; EASA Coordinate Decoder</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 18%;">Designator Type</th>
+        <th style="width: 16%;">Code / Number</th>
+        <th style="width: 38%;">Target Domain or Scope</th>
+        <th style="width: 28%;">Official EASA PDF File</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Domain Designator</td><td><code>ADR</code></td><td>Aerodromes (Design, Operations, Certification)</td><td>Easy Access Rules for Aerodromes (Reg. 139/2014)</td></tr>
+      <tr><td>Domain Designator</td><td><code>SERA</code></td><td>Standardised European Rules of the Air</td><td>Easy Access Rules for SERA (Reg. 923/2012)</td></tr>
+      <tr><td>Domain Designator</td><td><code>ATM/ANS</code></td><td>Air Traffic Management / Air Navigation Services</td><td>Easy Access Rules for ATM/ANS (Reg. 2017/373)</td></tr>
+      <tr><td>Domain Designator</td><td><code>ATCO</code></td><td>Air Traffic Controller Licensing &amp; Medicals</td><td>Easy Access Rules for Part-ATCO (Reg. 2015/340)</td></tr>
+      <tr><td>Entity / Layer</td><td><code>.AR.</code></td><td>Authority Requirements (Competent Authority / DSAC)</td><td>Found in ADR, ATM/ANS, ATCO</td></tr>
+      <tr><td>Entity / Layer</td><td><code>.OR.</code></td><td>Organisation Requirements (ANSP, Airport Operator)</td><td>Found in ADR, ATM/ANS, ATCO</td></tr>
+      <tr><td>Entity / Layer</td><td><code>.OPS.</code></td><td>Operational Requirements (Front-line Shift Execution)</td><td>Found in ADR, Air OPS</td></tr>
+      <tr><td>SERA Sections</td><td><code>SERA.3000&ndash;11000</code></td><td>3000: General / Right-of-Way | 5000: VFR | 6000: IFR | 8000: ATC Service | 11000: Emergencies</td><td>Easy Access Rules for SERA (Reg. 923/2012)</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Section 1D: Guided EASA Lookup Worksheet (Student Questions &amp; Answer Key)</h3>
+  <p><strong>Student Instructions:</strong> First predict the target entity (Step 1), then open the specified EASA PDF (Step 3) to locate the exact clause and answer the operational scenario question.</p>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 16%;">Code &amp; PDF</th>
+        <th style="width: 38%;">Real-World Scenario Question (Student Task)</th>
+        <th style="width: 46%;">Verified Answer Key &amp; Official Title</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>SERA.3210</code><br><span style="font-size:7.6pt;color:#475569;">(SERA PDF)</span></td>
+        <td><strong>Scenario:</strong> A glider and a powered commercial jet are converging at the same altitude. Who must give way, and what is the order of priority?</td>
+        <td><strong>Title:</strong> <em>Right-of-way.</em><br><strong>Answer:</strong> The powered jet must give way to the glider. Priority order: (1) balloons, (2) gliders, (3) airships, (4) power-driven heavier-than-air aircraft.</td>
+      </tr>
+      <tr>
+        <td><code>SERA.5005(a)</code><br><span style="font-size:7.6pt;color:#475569;">(SERA PDF)</span></td>
+        <td><strong>Scenario:</strong> A VFR pilot plans to fly at 4,000 ft AMSL in Class D controlled airspace. What minimum flight visibility and distance from clouds are required?</td>
+        <td><strong>Title:</strong> <em>Visual flight rules (VMC visibility and distance from cloud minima).</em><br><strong>Answer:</strong> Below 10,000 ft AMSL: minimum <strong>5 km</strong> flight visibility; <strong>1,500 m</strong> horizontally and <strong>300 m (1,000 ft)</strong> vertically from clouds.</td>
+      </tr>
+      <tr>
+        <td><code>SERA.8015(a)</code><br><span style="font-size:7.6pt;color:#475569;">(SERA PDF)</span></td>
+        <td><strong>Scenario:</strong> A tower controller clears an aircraft to cross or enter a runway. Does an ATC clearance give a pilot permission to break another safety rule?</td>
+        <td><strong>Title:</strong> <em>Air traffic control clearances.</em><br><strong>Answer: No.</strong> An ATC clearance is solely for preventing collisions and expediting traffic; it is <em>not</em> authority to violate any applicable rule or regulation.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.AR.B.005</code><br><span style="font-size:7.6pt;color:#475569;">(ADR PDF)</span></td>
+        <td><strong>Scenario:</strong> Who is regulated by this clause&mdash;the airport company or DSAC? Name two things their management system must maintain.</td>
+        <td><strong>Title:</strong> <em>Management system (Authority Requirements).</em><br><strong>Answer:</strong> Regulates the <strong>Competent Authority (DSAC)</strong>. Must maintain documented policies/procedures, sufficient qualified inspectors, and compliance monitoring.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.OR.D.015</code><br><span style="font-size:7.6pt;color:#475569;">(ADR PDF)</span></td>
+        <td><strong>Scenario:</strong> Heavy rain erodes taxiway markings and damages apron edge lights. Who is legally responsible for maintaining them?</td>
+        <td><strong>Title:</strong> <em>Facility and infrastructure maintenance.</em><br><strong>Answer:</strong> The <strong>Aerodrome Operator</strong> (<code>.OR.</code>) must establish a maintenance programme to keep surfaces, visual aids, and markings serviceable.</td>
+      </tr>
+      <tr>
+        <td><code>ADR.OPS.B.010</code><br><span style="font-size:7.6pt;color:#475569;">(ADR PDF)</span></td>
+        <td><strong>Scenario:</strong> During an audit test, RFFS trucks take 4 min 30 sec to reach the far end of the runway in good visibility. Did they meet the EASA limit?</td>
+        <td><strong>Title:</strong> <em>Rescue and firefighting services (RFFS).</em><br><strong>Answer: No (Non-compliant).</strong> Under <code>AMC1 ADR.OPS.B.010</code>, response time to any point of each operational runway in optimum visibility must not exceed <strong>3 minutes</strong>.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Aeronautical Incidents &amp; News Texts for MTF Practice (60 Min)</h2>
+
+  <h3>Section 2A: Student Instructions &amp; Practical MTF Tips</h3>
   <div class="scenario-box">
-    <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 0;">
-      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, resolve legal definitions in <strong>Annex I</strong> and trace internal cross-references in <code>ADR.AR</code> / <code>ADR.OR</code> without losing context. In <strong>Part 2 (Hour 2)</strong>, apply EASA SIB 2024-09 to apron speed zones and stand-up ramp safety briefings.
-    </p>
+    <div class="scenario-label">3-Step Team Instructions</div>
+    <ol style="margin-bottom: 0;">
+      <li><strong>Step 1 &mdash; Team Assignment &amp; Preparation (5 Mins):</strong> Form 4 teams. Each team receives one 3-paragraph incident report containing 3 numbered gaps (<code>1</code>, <code>2</code>, <code>3</code>) plus one <strong>EASA Rule Match</strong> task. Deduce the missing words from context and prepare a 60-to-90-second plain-English summary without reading word-for-word.</li>
+      <li><strong>Step 2 &mdash; EASA Rule Lookup (3 Mins):</strong> Open the EASA PDF listed at the bottom of your text card, verify the exact rule, and prepare a 1-sentence answer explaining how that rule connects to the incident.</li>
+      <li style="margin-bottom: 0;"><strong>Step 3 &mdash; Peer Exchange &amp; Challenge:</strong> Deliver your spoken MTF summary to classmates, read or project the 3 gapped sentences for peers to fill in, and conclude with your EASA Rule Match explanation.</li>
+    </ol>
   </div>
-
-  <!-- PART 1 (HOUR 1) -->
-  <h2><span class="part-num">PART 1</span> Hour 1 — Definitions, Boundaries &amp; Cross-Referencing</h2>
-
-  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: Annex I Airfield Boundaries <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(Reg. (EU) 139/2014 Annex I — context only)</span></h3>
-  <table>
-    <thead>
-      <tr>
-        <th style="width: 24%;">Defined Area</th>
-        <th style="width: 38%;">What It Includes</th>
-        <th style="width: 38%;">Control &amp; Rule Impact</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong style="color: #0284c7;">Movement Area</strong></td>
-        <td><strong>Maneuvering Area + Apron(s)</strong> — the entire operational airside surface.</td>
-        <td>All surface operations, FOD checks, and vehicle permits apply here.</td>
-      </tr>
-      <tr>
-        <td><strong style="color: #b91c1c;">Maneuvering Area</strong></td>
-        <td><strong>Runways + Taxiways</strong> (excludes aprons).</td>
-        <td>Strictly controlled by <strong>ATC</strong>; requires runway/taxiway clearance.</td>
-      </tr>
-      <tr>
-        <td><strong style="color: #0f172a;">Apron</strong></td>
-        <td>Defined area for loading, unloading, fuelling, parking, or maintenance.</td>
-        <td>Managed under apron safety &amp; GSE speed rules (typically outside ATC control).</td>
-      </tr>
-    </tbody>
-  </table>
-
   <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">B2 Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
-    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
-      <div style="font-size: 8.1pt; line-height: 1.4;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">The "Split-Screen" Cross-Reference Method</div>
-        <div><strong>1. Keep Annex I open:</strong> Open <em>Annex I (Definitions)</em> in a second PDF tab whenever reading <code>ADR.OR</code> or <code>ADR.OPS</code>.</div>
-        <div><strong>2. Spot hidden traps:</strong> Underline repeated noun phrases (like <em>manoeuvring area</em> or <em>change</em>) to check their strict legal meaning.</div>
-        <div><strong>3. Follow the chain:</strong> Trace cited article numbers step by step instead of guessing.</div>
-      </div>
-      <div style="font-size: 8pt;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Annex I &amp; ADR.OR Mini-Glossary</div>
-        <table style="margin-bottom: 0; font-size: 7.8pt;">
-          <tbody>
-            <tr><td><strong>Movement Area</strong></td><td><em>Aire de mouvement</em></td></tr>
-            <tr><td><strong>Maneuvering Area</strong></td><td><em>Aire de man&oelig;uvre</em></td></tr>
-            <tr><td><strong>Apron</strong></td><td><em>Aire de trafic</em></td></tr>
-            <tr><td><strong>Obstacle Limitation Surfaces (OLS)</strong></td><td><em>Surfaces de limitation d'obstacles</em></td></tr>
-            <tr><td><strong>Accountable Manager</strong></td><td><em>Dirigeant responsable</em></td></tr>
-            <tr><td><strong>Without prejudice to</strong></td><td><em>Sans pr&eacute;judice de</em> (applies alongside)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+    <ul style="margin-bottom: 0;">
+      <li><strong>Useful Tip 1 (Context Clues):</strong> Check articles (<em>a/an/the</em>), prepositions, and auxiliary verbs around each gap to identify whether you need a singular/plural noun, past participle, or technical adjective.</li>
+      <li><strong>Useful Tip 2 (4-Part MTF Summary Frame):</strong> Structure your oral summary in four crisp steps: (1) Aircraft &amp; Location, (2) Trigger Event, (3) Crew / ATC Response, and (4) Safety Outcome &amp; EASA Rule Connection.</li>
+      <li style="margin-bottom: 0;"><strong>Useful Tip 3 (Active Operational Verbs):</strong> Paraphrase formal news prose into direct aviation actions (<em>aborted the takeoff, diverted, shut down, entered without clearance</em>).</li>
+    </ul>
   </div>
 
-  <!-- ACTIVITY 1 -->
-  <div class="box">
-    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: The Boundary Trap (Pairs)</h3>
-    <div class="diagram-wrap" style="margin-bottom: 6px; padding: 6px;">
-      <div class="diagram-caption">Figure 0 • Top-Down Aerodrome Boundary Schematic (Not to Scale)</div>
-      <svg viewBox="0 0 680 95" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Airport schematic showing runway, taxiway, apron, and terminal">
-        <rect x="15" y="10" width="650" height="75" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
-        <rect x="30" y="18" width="420" height="18" fill="#0f172a"/>
-        <text x="240" y="30" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#ffffff" text-anchor="middle" font-weight="600">RUNWAY (MANEUVERING AREA • ATC)</text>
-        <rect x="110" y="36" width="24" height="20" fill="#334155"/>
-        <rect x="340" y="36" width="24" height="20" fill="#334155"/>
-        <text x="235" y="50" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#334155" text-anchor="middle">TAXIWAYS (MANEUVERING)</text>
-        <rect x="60" y="56" width="360" height="22" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
-        <text x="240" y="70" font-family="IBM Plex Mono, monospace" font-size="8" fill="#0284c7" text-anchor="middle" font-weight="600">APRON / STANDS (NON-ATC)</text>
-        <rect x="470" y="18" width="180" height="60" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
-        <text x="560" y="45" font-family="IBM Plex Mono, monospace" font-size="8" fill="#475569" text-anchor="middle" font-weight="600">TERMINAL &amp; LANDSIDE</text>
-        <text x="560" y="58" font-family="IBM Plex Sans, sans-serif" font-size="7.5" fill="#64748b" text-anchor="middle">Outside Movement Area</text>
-      </svg>
-    </div>
-    <p style="font-size: 8.2pt; margin-bottom: 3px;">
-      <strong>Scenario:</strong> A catering truck collides with a parked aircraft on Stand 14. Did this happen on the <strong>maneuvering area</strong> or the <strong>movement area</strong>? Why does this change which EASA rules and ATC duties apply?
-    </p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
-
-  <!-- ACTIVITY 2 -->
-  <h2><span class="part-num">ACTIVITY 2</span> Guided Practice: Jigsaw Cross-Referencing (Groups of 3)</h2>
+  <h3>Section 2B: Four Aeronautical Incident &amp; News Texts + EASA Rule Match</h3>
 
   <div class="extract-box">
-    <div class="extract-title">Extracted Provisions • ADR.OR.B.015 &amp; ADR.OR.B.040 (Summary)</div>
-    <p><strong>ADR.OR.B.015 (Application):</strong> Without prejudice to national rules, the operator shall submit an application with its Aerodrome Manual and Safety Management System documentation.<br>
-    <strong>ADR.OR.B.040 (Changes):</strong> Any change affecting the certificate or safety-critical infrastructure <strong>requires prior approval</strong> from the Competent Authority. The operator shall submit a <strong>safety assessment</strong> and notify the authority <strong>before</strong> implementing the change.</p>
+    <div class="extract-title">Text 1: Runway Incursion During Night-Time Airfield Works (Melbourne Airport, February 2026)</div>
+    <p>During night-time maintenance operations at Melbourne Airport in February 2026, an experienced airside safety officer drove a utility vehicle onto an active runway while a Boeing 737 was accelerating on its takeoff roll. The officer misidentified the position in the dark, believing the vehicle was crossing a parallel taxiway rather than entering the active <strong>(1) __________</strong>.</p>
+    <p>Investigation findings revealed that the layout of temporary unserviceability lights had been altered the previous night as resurfacing works progressed. Because the pre-shift briefing failed to review the updated works plan, the driver lacked awareness of the revised boundaries, while visual cues did not clearly separate active pavement from closed <strong>(2) __________</strong>.</p>
+    <p style="margin-bottom: 0;">Fortunately, the vehicle was equipped with an active transponder that triggered an immediate surface movement alert in the control tower. The air traffic controller instructed the flight crew to execute a rejected takeoff, and the vehicle cleared the intersection roughly 400 metres ahead of the slowing aircraft, preventing a catastrophic <strong>(3) __________</strong>.</p>
+    <div class="rule-match"><strong>EASA Rule Match (Student Laptop Task):</strong> Look up <code>ADR.OPS.B.015</code> (<em>Aerodromes PDF</em>) and <code>SERA.8015</code> (<em>SERA PDF</em>). What two operational safeguards failed before the controller intervened?</div>
   </div>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Map the Cross-Reference Chain (Each Student Traces One Box)</h3>
-    <div class="grid-3" style="margin-bottom: 0;">
-      <div class="role-card">
-        <strong style="color: #0284c7;">1. Trigger (ADR.OR.B.040)</strong>
-        <p style="font-size: 7.9pt; margin: 3px 0 3px;">What kind of change requires prior approval?</p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-      <div class="role-card">
-        <strong style="color: #0284c7;">2. Safety Check (SMS)</strong>
-        <p style="font-size: 7.9pt; margin: 3px 0 3px;">What document must be completed before approval?</p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-      <div class="role-card">
-        <strong style="color: #0284c7;">3. Authority Step (DSAC)</strong>
-        <p style="font-size: 7.9pt; margin: 3px 0 3px;">When must the Competent Authority be notified?</p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-    </div>
+  <div class="answer-box">
+    <div class="answer-label">Answer Key (Text 1)</div>
+    <strong>(1)</strong> runway / intersection &nbsp;|&nbsp; <strong>(2)</strong> taxiways / areas / zones &nbsp;|&nbsp; <strong>(3)</strong> collision<br>
+    <strong>EASA Lookup Answer:</strong> Under <code>ADR.OPS.B.015</code> (Apron and ground vehicle operations / aerodrome works safety), the operator failed to brief drivers on altered work-zone lighting and visual markings; under <code>SERA.8015</code>, active runway entry requires explicit ATC clearance.
   </div>
-
-  <!-- ACTIVITY 3 -->
-  <h2><span class="part-num">ACTIVITY 3</span> Production: "Define the Incident" Peer Quiz (Pairs)</h2>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Classify Each Incident Using Annex I (Area + Rule Impact), Then Swap &amp; Check</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>1.</strong> A grass-cutting tractor enters a taxiway strip without radio clearance.</p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>2.</strong> A baggage cart speeds at 38 km/h behind a parked aircraft at Gate 4.</p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>3.</strong> A temporary 45 m crane penetrates the approach surface 900 m from Runway 27.</p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>4.</strong> A delivery van reverses into a terminal baggage belt inside the landside loading bay.</p>
-    <div class="write-line" style="margin-bottom: 6px;"></div>
-
-    <div class="grid-2" style="margin-bottom: 0; border-top: 1px solid #e2e8f0; padding-top: 6px; font-size: 8.1pt;">
-      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Used exact Annex I terms (<em>movement / maneuvering / apron / OLS</em>).</span></div></div>
-      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Explained clearly whether ATC or operator rules apply.</span></div></div>
-    </div>
-  </div>
-
-  <div class="orientation-note" style="margin-bottom: 0;">
-    <strong>PDF Navigation Tip &amp; Transition to Part 2:</strong> Use <code>Ctrl+F</code> with quotation marks (e.g. <code>"manoeuvring area"</code> &mdash; note British English spelling in EASA texts) to jump straight to exact phrase matches. <strong>Next up (Part 2 — Hour 2):</strong> Apply these apron boundary concepts to EASA SIB 2024-09 and stand-up ramp safety briefings.
-  </div>
-
-  <!-- =================================================================== -->
-  <!-- PART 2 (HOUR 2): APPLIED PRACTICE — SIB 2024-09 & RAMP BRIEFINGS    -->
-  <!-- =================================================================== -->
-  <section style="break-before: page;">
-    <h2><span class="part-num">PART 2</span> Hour 2 — Applied Practice: EASA SIB 2024-09 &amp; Ramp Safety Briefings</h2>
-
-    <div class="orientation-note" style="margin-bottom: 10px;">
-      On European airport aprons, ground support equipment (GSE) works inches from aircraft under tight 25- to 30-minute turnarounds. Below, scan <strong>EASA SIB 2024-09</strong>, practise direct action commands, and run a crisp stand-up ramp briefing.
-    </div>
-
-  <!-- PART 01 -->
-  <h2><span class="part-num">01</span> Warm-Up: Modal Quick-Fire &amp; Apron Danger Zones</h2>
-
-  <div class="task-steps">
-    <strong>Pair Warm-Up:</strong> Discuss these two questions before we look at the bulletin.
-    <ol>
-      <li>Why is the airport apron often called <em>"the most dangerous 500 metres in aviation"</em>?</li>
-      <li>When a 4-page safety alert lands at 06:30, why doesn't handing out a PDF work for ramp crews?</li>
-    </ol>
-  </div>
-
-  <p><strong>Retrieval Quick-Fire:</strong> For each rule below, circle the modal verb and note whether it is <em>Hard Law (shall)</em>, <em>Strict Ban (shall not)</em>, <em>Best Practice (should)</em>, or <em>Permission (may)</em>.</p>
-
-  <table>
-    <thead>
-      <tr>
-        <th style="width: 24px;">#</th>
-        <th>Apron Rule Statement</th>
-        <th style="width: 110px;">Modal Verb</th>
-        <th style="width: 24%;">Legal Strength</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>1</strong></td>
-        <td>"Aerodrome operators shall ensure that vehicles on aprons have high-visibility markings."</td>
-        <td></td>
-        <td></td>
-      </tr>
-      <tr>
-        <td><strong>2</strong></td>
-        <td>"Ground crews should inspect fuel hydrants every morning before departure waves."</td>
-        <td></td>
-        <td></td>
-      </tr>
-      <tr>
-        <td><strong>3</strong></td>
-        <td>"The authority may grant temporary exemptions during severe winter operations."</td>
-        <td></td>
-        <td></td>
-      </tr>
-      <tr>
-        <td><strong>4</strong></td>
-        <td>"De-icing drainage containment systems shall not discharge directly into surface waters."</td>
-        <td></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-
-  <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">B2 Vocabulary Quick Reference — Apron Safety &amp; Just Culture</h3>
-    <div class="grid-2" style="margin-bottom: 0; font-size: 8.1pt; line-height: 1.4;">
-      <div>
-        <div><strong>GSE:</strong> Ground Support Equipment (tugs, belt loaders, fuel trucks).</div>
-        <div><strong>Radome / cowling:</strong> aircraft nose cone / engine outer cover.</div>
-        <div><strong>Geofencing:</strong> GPS boundary that automatically caps vehicle speed.</div>
-      </div>
-      <div>
-        <div><strong>ADA:</strong> Apron Driving Authorisation (required airside permit).</div>
-        <div><strong>ESA / ECA:</strong> Equipment Staging Area / Equipment Clearance Area.</div>
-        <div><strong>Just Culture:</strong> non-punitive reporting so damage is inspected safely.</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- PART 02 -->
-  <h2><span class="part-num">02</span> Reading EASA SIB No. 2024-09 &amp; Apron Speed Zones</h2>
 
   <div class="extract-box">
-    <div class="extract-title">EASA SIB No. 2024-09 (14 October 2024) — Key Operational Extract</div>
-    <p><strong>1. Safety Concern:</strong> High turnaround pressure, congested staging areas, and excessive speed lead to GSE striking fuselages, engine cowlings, and radomes. Minor impacts have gone unreported due to fear of disciplinary action, risking undetected structural damage in flight.</p>
-    <p><strong>2. Differentiated Apron Speed Regimes:</strong> Main apron roadways: max 25–30 km/h. Aircraft stands &amp; vicinity of aircraft: strictly walking pace (5–10 km/h). Baggage make-up areas &amp; enclosed tunnels: max 10–15 km/h.</p>
-    <p><strong>3. Telematics &amp; Geofencing:</strong> Operators and GHSPs should fit physical or electronic speed governors on motorized GSE and deploy GPS geofencing that automatically caps speed upon entering stand perimeters.</p>
-    <p><strong>4. Authorisation &amp; Just Culture:</strong> Airside drivers must hold a valid Apron Driving Authorisation (ADA) under ADR.OR.D.017. A non-punitive Just Culture ensures staff report any aircraft contact right away so engineers can inspect it before flight release.</p>
+    <div class="extract-title">Text 2: Uncommanded Engine Shutdowns Prompt Airbus Fire-Switch Review (2025&ndash;2026)</div>
+    <p>Aviation accident investigators in New Zealand urged European safety regulators in December 2026 to mandate the replacement of faulty engine fire switches fitted across more than 13,600 Airbus jets. The recommendation followed an incident in which an Airbus A320neo flying from Wellington to Sydney experienced an uncommanded in-flight engine <strong>(1) __________</strong> at 36,000 feet.</p>
+    <p>Post-flight examination showed that the cockpit fire switch had released on its own without crew input, automatically cutting off the fuel supply to the right engine. Investigators noted seven similar occurrences across A320, A321, and A350 aircraft, including a February 2026 event where an internal retaining pin was bent despite no visible external <strong>(2) __________</strong>.</p>
+    <p style="margin-bottom: 0;">Although the flight crew declared an emergency and diverted safely to Auckland with no injuries, investigators warned that visual checks of the exterior cockpit panel cannot detect hidden mechanical wear. Consequently, regulators were called upon to require proactive component replacement rather than relying solely on routine exterior <strong>(3) __________</strong>.</p>
+    <div class="rule-match"><strong>EASA Rule Match (Student Laptop Task):</strong> Compare an EASA <strong>Airworthiness Directive (AD)</strong> (<code>Part-21 / 21.A.3B</code>) against a <strong>Safety Information Bulletin (SIB)</strong>. Why did investigators ask EASA for a mandatory replacement rule rather than a recommendation?</div>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Answer Key (Text 2)</div>
+    <strong>(1)</strong> shutdown &nbsp;|&nbsp; <strong>(2)</strong> damage &nbsp;|&nbsp; <strong>(3)</strong> inspections / checks<br>
+    <strong>EASA Lookup Answer:</strong> An EASA <strong>AD</strong> is binding Hard Law requiring mandatory corrective action within a strict compliance deadline when an unsafe condition exists, whereas an <strong>SIB</strong> is non-binding guidance that operators are not legally forced to perform.
   </div>
 
-  <!-- Lightweight Vector SVG Diagram -->
-  <div class="diagram-wrap">
-    <div class="diagram-caption">Figure 1 • Apron Speed Zones &amp; Stand Clearance Layout (Not to Scale)</div>
-    <svg viewBox="0 0 680 135" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apron speed zones, Equipment Staging Area, Equipment Clearance Area, and GPS geofence">
-      <!-- Main Apron Roadway -->
-      <rect x="16" y="16" width="648" height="28" fill="#f0f9ff" stroke="#009FE3" stroke-width="1.2" />
-      <text x="340" y="34" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#0284c7" text-anchor="middle" font-weight="600">MAIN APRON ROADWAY • MAX 25–30 KM/H (Radar &amp; Telematics)</text>
+  <div class="page-break"></div>
 
-      <!-- Baggage Tunnel / Make-up -->
-      <rect x="16" y="54" width="175" height="64" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
-      <text x="103" y="79" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="600">BAGGAGE TUNNEL</text>
-      <text x="103" y="96" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#0284c7" text-anchor="middle">10–15 km/h + Mirrors</text>
-
-      <!-- ESA Box -->
-      <rect x="206" y="54" width="140" height="64" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
-      <text x="276" y="76" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#0f172a" text-anchor="middle" font-weight="600">STAGING BOX (ESA)</text>
-      <text x="276" y="92" font-family="IBM Plex Sans, sans-serif" font-size="8" fill="#475569" text-anchor="middle">Hold until engines &amp;</text>
-      <text x="276" y="104" font-family="IBM Plex Sans, sans-serif" font-size="8" fill="#475569" text-anchor="middle">beacons are OFF</text>
-
-      <!-- Aircraft Stand / ECA + GPS Geofence -->
-      <rect x="362" y="54" width="302" height="64" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5,3" />
-      <text x="513" y="74" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#b91c1c" text-anchor="middle" font-weight="600">AIRCRAFT STAND / ECA • GPS GEOFENCE</text>
-      <text x="513" y="90" font-family="IBM Plex Mono, monospace" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="600">5–10 KM/H (WALKING PACE)</text>
-      <text x="513" y="105" font-family="IBM Plex Sans, sans-serif" font-size="8" fill="#475569" text-anchor="middle">Report ANY contact immediately (Just Culture)</text>
-    </svg>
+  <div class="extract-box">
+    <div class="extract-title">Text 3: ATC Staffing Pressures and Runway Confliction Events (Sydney Airport, 2026)</div>
+    <p>Transport safety investigators opened a systemic probe in late 2026 after four separate runway and taxiway confliction events occurred at Sydney Airport within a two-month period. In one serious August occurrence, a departing Boeing 737 was forced to abort its takeoff roll after another aircraft was cleared to cross the active runway directly in <strong>(1) __________</strong> of it.</p>
+    <p>Preliminary findings pointed toward air traffic control procedural errors compounded by roster shortages and high controller workload. Analysts noted that ground incidents linked to communication and coordination lapses had risen significantly, prompting warnings that controllers were operating under sustained cognitive <strong>(2) __________</strong>.</p>
+    <p style="margin-bottom: 0;">To mitigate the risk of runway incursions during peak traffic waves, aviation authorities emphasized strict readback discipline, clearer verbal runway-crossing announcements, and closer monitoring of tower staffing levels. Investigators stressed that preserving positive separation on the ground is just as vital as maintaining safe spacing in controlled <strong>(3) __________</strong>.</p>
+    <div class="rule-match"><strong>EASA Rule Match (Student Laptop Task):</strong> Look up <code>ATS.OR.315</code> (<em>ATM/ANS PDF</em>) and <code>SERA.8015(a)</code> (<em>SERA PDF</em>). Which layer (<code>.AR.</code>, <code>.OR.</code>, or <code>.OPS.</code>) covers ANSP fatigue/rostering management versus live ATC separation?</div>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Answer Key (Text 3)</div>
+    <strong>(1)</strong> front &nbsp;|&nbsp; <strong>(2)</strong> pressure / load / fatigue &nbsp;|&nbsp; <strong>(3)</strong> airspace<br>
+    <strong>EASA Lookup Answer:</strong> <code>ATS.OR.315</code> (<code>.OR.</code> layer) requires the Air Navigation Service Provider (ANSP) to manage controller fatigue and rostering systems, while <code>SERA.8015(a)</code> governs live tactical separation clearances on the runway and in controlled airspace.
   </div>
 
-  <div class="box">
-    <h3 style="margin-top: 0;">Scan &amp; Check (Answer in Pairs)</h3>
-    <div class="grid-2" style="margin-bottom: 0;">
-      <div>
-        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>1. What is the real danger of an unreported minor GSE bump?</strong></p>
-        <div class="write-line"></div>
-        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>2. Why does GPS geofencing work better than signs alone?</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-      <div>
-        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>3. What is the difference between a Safety Directive (SD) and an SIB?</strong></p>
-        <div class="write-line"></div>
-        <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>4. How does Just Culture protect flight safety on the ramp?</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-    </div>
+  <div class="extract-box">
+    <div class="extract-title">Text 4: Airspace Closures Force Long-Haul Rerouting and Fuel Planning Adjustments (2026)</div>
+    <p>Widespread airspace closures and conflict-zone restrictions across the Middle East between March and October 2026 forced commercial and charter airlines onto significantly longer alternative routes. Industry data indicated that carriers flew more than 73 million additional kilometres during the disruption, adding nearly 69,000 extra flight <strong>(1) __________</strong>.</p>
+    <p>Dispatchers and flight crews had to recalculate trip fuel reserves, alternate airport availability, and crew duty time limits on short notice as flight corridors narrowed. Operating along congested detour tracks also increased air traffic flow-management delays and placed extra strain on regional jet fuel <strong>(2) __________</strong>.</p>
+    <p style="margin-bottom: 0;">Safety agencies reminded operators to monitor conflict-zone information bulletins closely before every dispatch and ensure pilots carry adequate contingency fuel for unexpected holding or diversions. Effective coordination between flight dispatch, air navigation service providers, and pilots proved essential to keeping long-haul operations safe despite complex geopolitical <strong>(3) __________</strong>.</p>
+    <div class="rule-match"><strong>EASA Rule Match (Student Laptop Task):</strong> Look up <code>SERA.4001</code> (<em>SERA PDF &mdash; Submission of a flight plan</em>) and EASA <strong>Conflict Zone Information Bulletins (CZIBs)</strong>. What must an operator submit and check before departing on a rerouted international flight?</div>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Answer Key (Text 4)</div>
+    <strong>(1)</strong> hours &nbsp;|&nbsp; <strong>(2)</strong> supplies / inventories / stocks &nbsp;|&nbsp; <strong>(3)</strong> restrictions / disruptions / conditions<br>
+    <strong>EASA Lookup Answer:</strong> Under <code>SERA.4001</code>, an ATS flight plan must be submitted before any flight across international borders or controlled airspace, and operators must check active EASA <strong>CZIBs</strong> and NOTAMs to ensure safe routing and adequate contingency fuel.
   </div>
 
-  <!-- PART 03 -->
-  <h2><span class="part-num">03</span> Language Practice: Direct Action Commands &amp; Rhythm</h2>
-
-  <p>Turn each heavy written rule into a short, direct spoken order for a ground crew (put the person first and use a clear action verb):</p>
-
-  <div class="box-tint">
-    <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>1.</strong> <em>"The execution of continuous surveillance of vehicle speeds on apron roadways shall be conducted by safety officers."</em></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>2.</strong> <em>"Prior to the entry of GSE into the Equipment Clearance Area, complete cessation of aircraft movement must be verified."</em></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.4pt; margin-bottom: 2px;"><strong>3.</strong> <em>"Immediate mandatory notification of any vehicle contact with aircraft structure shall be submitted by ground staff."</em></p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
-
-  <div class="grid-2">
-    <div class="box" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">The 3-Bullet Rule (Max 12 Words Each)</h3>
-      <p style="font-size: 8.2pt; margin-bottom: 5px;">Summarise SIB 2024-09 into 3 spoken commands starting with strong verbs (e.g. <em>Enforce, Fit, Report</em>):</p>
-      <div class="write-line"></div>
-      <div class="write-line"></div>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <div class="box" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Speaking Practice: Pauses (|) &amp; Key Words</h3>
-      <p style="font-size: 8.2pt; margin-bottom: 5px;">Read aloud with clear pauses (<strong>|</strong>) and stress the <strong>bold</strong> words:</p>
-      <p style="font-family: 'IBM Plex Mono', monospace; font-size: 7.8pt; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 8px; margin-bottom: 0; line-height: 1.45;">
-        "When <strong>driving</strong> GSE near <strong>parked aircraft</strong> | drivers must keep to <strong>walking pace</strong> | and <strong>report any contact</strong> right away | to the <strong>safety supervisor</strong>."
-      </p>
-    </div>
-  </div>
-
-  <!-- PART 04 -->
-  <h2><span class="part-num">04</span> Stand-Up Mingle: Ramp Safety Briefings</h2>
-
-  <div class="task-steps">
-    <strong>How the Stand-Up Mingle Works:</strong>
-    <ol>
-      <li>Pair up, stand facing each other as if you're on the morning ramp, and pick a scenario below (<strong>Student A = Airside Safety Officer</strong>, <strong>Student B = Ground Supervisor</strong>).</li>
-      <li>Student A delivers a crisp stand-up briefing without reading from a script, using signposts like: <em>"Good morning team..."</em>, <em>"Our top priority today is..."</em>, <em>"Under Just Culture..."</em>, <em>"Never exceed walking pace..."</em>.</li>
-      <li>Student B asks the two challenge questions, gives brief coaching feedback, then swap roles and mingle with a new partner for the next scenario.</li>
-    </ol>
-  </div>
-
-  <div class="grid-3">
-    <div class="role-card">
-      <strong style="color: #0284c7;">Scenario 1: Speeding &amp; Geofencing</strong>
-      <ul>
-        <li><strong>Briefing:</strong> 6 tugs clocked over 35 km/h yesterday. Limits: 25–30 km/h roadway, 5–10 km/h on stand. GPS geofencing goes live Monday; repeat speeding suspends ADA.</li>
-        <li><strong>Pushback Q1:</strong> "If geofencing slows tugs to 5 km/h, how do we hit 25-min turnarounds?"</li>
-        <li><strong>Pushback Q2:</strong> "Who pays for governors on older diesel tugs?"</li>
-      </ul>
-    </div>
-    <div class="role-card">
-      <strong style="color: #0284c7;">Scenario 2: Unreported Dent &amp; Just Culture</strong>
-      <ul>
-        <li><strong>Briefing:</strong> 15 cm dent found on A320 cargo door—never reported. Hidden CFRP/fuselage damage risks inflight failure. Just Culture = zero penalty if reported; hiding a strike = permit revoked.</li>
-        <li><strong>Pushback Q1:</strong> "My crew fear losing their bonuses or jobs. Can you guarantee they're safe?"</li>
-        <li><strong>Pushback Q2:</strong> "How long does an engineering check delay departure?"</li>
-      </ul>
-    </div>
-    <div class="role-card">
-      <strong style="color: #0284c7;">Scenario 3: Staging Box (ESA) Congestion</strong>
-      <ul>
-        <li><strong>Briefing:</strong> GSE is parking inside red ECA lines before aircraft stop, blocking VDGS. Hold inside ESA boxes until engines and beacons are off.</li>
-        <li><strong>Pushback Q1:</strong> "Staging boxes are too small for widebody catering trucks—where do we wait?"</li>
-        <li><strong>Pushback Q2:</strong> "What if VDGS fails and a marshaller signals differently?"</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Student B: Peer Feedback Checklist</h3>
-    <div class="grid-2" style="margin-bottom: 0;">
-      <div>
-        <div class="check-row"><div class="check-box"></div><span><strong>Direct Action Verbs:</strong> Spoke naturally without reading a script.</span></div>
-        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span><strong>Crisp Pacing:</strong> Stayed clear, focused, and concise.</span></div>
-      </div>
-      <div>
-        <div class="check-row"><div class="check-box"></div><span><strong>Clear Signposting:</strong> Guided the crew with strong transitions.</span></div>
-        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span><strong>Handled Pushback:</strong> Answered both questions calmly under Just Culture.</span></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- PART 05 -->
-  <h2><span class="part-num">05</span> Safety Check, Wrap-Up &amp; Action Notes</h2>
-
+  <h2><span class="part-num">SECTION 4</span> Student Vocabulary Glossary (Plain English)</h2>
   <table>
     <thead>
       <tr>
-        <th style="width: 28%;">Safety Check Dimension</th>
-        <th>Your Team's Agreed Evaluation (EASA SIB 2024-09)</th>
+        <th style="width: 28%;">Term</th>
+        <th style="width: 72%;">Plain-English Aviation Definition</th>
       </tr>
     </thead>
     <tbody>
-      <tr>
-        <td><strong>1. The Apron Hazard</strong></td>
-        <td style="height: 26px;"></td>
-      </tr>
-      <tr>
-        <td><strong>2. The Hidden Risk</strong></td>
-        <td style="height: 26px;"></td>
-      </tr>
-      <tr>
-        <td><strong>3. Agreed Controls</strong></td>
-        <td style="height: 30px;"></td>
-      </tr>
-      <tr>
-        <td><strong>4. Ramp Decision</strong></td>
-        <td style="height: 26px;"></td>
-      </tr>
+      <tr><td><strong>Airworthiness Directive (AD)</strong></td><td>A legally mandatory EASA order requiring aircraft owners to inspect, repair, or replace a defective part to keep an aircraft airworthy.</td></tr>
+      <tr><td><strong>Alphanumeric Code</strong></td><td>A structured reference string combining letters and digits (e.g., <code>ADR.OR.D.015</code>) used to locate an EASA rule.</td></tr>
+      <tr><td><strong>ANSP</strong></td><td>Air Navigation Service Provider; the certified organization operating air traffic services (e.g., DSNA in France).</td></tr>
+      <tr><td><strong>Bookmark Tree</strong></td><td>The clickable table-of-contents sidebar in EASA <em>Easy Access Rules</em> PDFs used to navigate regulatory subparts structurally.</td></tr>
+      <tr><td><strong>Cognitive Load / Fatigue</strong></td><td>Mental strain caused by heavy traffic, complex coordination, or shift shortages that increases the risk of human error.</td></tr>
+      <tr><td><strong>Contingency Fuel</strong></td><td>Extra fuel carried beyond standard trip fuel to absorb unexpected routing changes, headwinds, or ATC holding.</td></tr>
+      <tr><td><strong>CZIB</strong></td><td>Conflict Zone Information Bulletin; an official EASA warning advising airlines of security risks in airspace over conflict zones.</td></tr>
+      <tr><td><strong>DSAC</strong></td><td><em>Direction de la S&eacute;curit&eacute; de l&rsquo;Aviation Civile</em>; France&rsquo;s national civil aviation authority (Competent Authority).</td></tr>
+      <tr><td><strong>Readback Discipline</strong></td><td>The mandatory voice procedure where pilots or drivers repeat critical ATC instructions word-for-word for verification.</td></tr>
+      <tr><td><strong>Rejected Takeoff (RTO)</strong></td><td>Stopping an aircraft on the runway during the takeoff roll after a fault, warning, or runway obstruction occurs.</td></tr>
+      <tr><td><strong>Retaining Pin</strong></td><td>A small internal mechanical fastener that holds a cockpit switch or component securely in its normal position.</td></tr>
+      <tr><td><strong>Runway Incursion</strong></td><td>Any unauthorized presence of an aircraft, vehicle, or person within the protected area of an active runway.</td></tr>
+      <tr><td><strong>SERA</strong></td><td>Standardised European Rules of the Air (EU Reg. 923/2012), harmonizing flight rules and ATC clearances across Europe.</td></tr>
+      <tr><td><strong>Transponder</strong></td><td>An onboard or vehicle electronic device that transmits position and identification signals to ATC radar and surface screens.</td></tr>
+      <tr><td><strong>Unserviceability Lights</strong></td><td>Red or flashing warning lights placed on an airfield to mark closed taxiways, construction zones, or damaged surfaces.</td></tr>
+      <tr><td><strong>VMC</strong></td><td>Visual Meteorological Conditions; weather clearance thresholds permitting flight under Visual Flight Rules (VFR).</td></tr>
     </tbody>
   </table>
 
-  <div class="orientation-note" style="margin-bottom: 10px;">
-    <strong>Pair Wrap-Up:</strong> Explain in your own words: <strong>1)</strong> the main takeaway from SIB 2024-09, <strong>2)</strong> why crews sometimes speed or hide minor scrapes, and <strong>3)</strong> how a short stand-up briefing prevents an accident.
+  <h2><span class="part-num">SECTION 5</span> End-of-Session Self-Check &amp; Wrap-Up</h2>
+  <div class="box-tint">
+    <p>Complete this printable checklist before leaving the classroom:</p>
+    <ul style="list-style: none; padding-left: 2px; margin-bottom: 0;">
+      <li>&#9744; I can identify whether an EASA rule applies to the regulator (<code>.AR.</code>), the organization (<code>.OR.</code>), or front-line shift staff (<code>.OPS.</code>).</li>
+      <li>&#9744; I can open the right EASA <em>Easy Access Rules</em> PDF (<code>ADR</code>, <code>SERA</code>, <code>ATM/ANS</code>, or <code>ATCO</code>) and locate a specific rule to answer a real operational question.</li>
+      <li>&#9744; I can deliver a 45-second plain-English shift handover explaining who must act and what operational risk is controlled.</li>
+      <li style="margin-bottom: 0;">&#9744; I can deduce missing aviation vocabulary from context in 3-paragraph incident news texts, deliver a structured MTF summary, and match the story to its governing EASA rule.</li>
+    </ul>
   </div>
-
-  <div class="box" style="margin-bottom: 0;">
-    <h3 style="margin-top: 0;">Operational Notes &amp; Corrective Action Record</h3>
-    <div class="write-line"></div>
-    <div class="write-line"></div>
-    <div class="write-line" style="margin-bottom: 0;"></div>
-  </div>
-  </section>
-
-  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
-  <section class="annex-section">
-    <header class="annex-header">
-      <div class="kicker">Reference Document • Additional Material • EASA SIB No. 2024-09</div>
-      <h2 class="annex-title">EASA Safety Information Bulletin 2024-09: Mitigation of Ramp Collision Risks &amp; Ground Vehicle Speed Management</h2>
-      <p class="subtitle">Issued 14 October 2024 • European Central Repository (ECR) Occurrence Analysis • Aerodrome Ground Operations Safety</p>
-    </header>
-
-    <div class="scenario-box" style="margin-bottom: 10px;">
-      <div class="scenario-label">Reference Publications &amp; Target Applicability</div>
-      <ul class="annex-list" style="margin-bottom: 5px;">
-        <li><strong>Regulation (EU) No 139/2014 (Aerodromes Regulation):</strong> Annex III (Part-ADR.OR: Points ADR.OR.D.017 Personnel Training &amp; ADR.OR.D.027 Safety Reporting) and Annex IV (Part-ADR.OPS: Points ADR.OPS.B.025 Operation of Vehicles, ADR.OPS.B.030 Surface Movement &amp; ADR.OPS.B.070 Works Safety).</li>
-        <li><strong>Regulation (EU) No 376/2014:</strong> Reporting, analysis, and follow-up of occurrences in civil aviation.</li>
-        <li><strong>ICAO Doc 9137 (Airport Services Manual), Part 8:</strong> Airport Operational Services • <strong>EPAS:</strong> Priority Ground Safety / Apron Operations.</li>
-        <li><strong>Target Applicability:</strong> National Competent Authorities (NCAs / CAAs / DSAC), Certified Aerodrome Operators, Ground Handling Service Providers (GHSPs), Apron Management Service (AMS) units, and ATS providers.</li>
-      </ul>
-    </div>
-
-    <h2><span class="part-num">SEC 1</span> Description &amp; Contributing Factors</h2>
-    <p style="font-size: 8.7pt;">
-      Analysis of aviation safety data reported to the European Central Repository (ECR) under Regulation (EU) No 376/2014 shows a persistent trend of ground collisions and high-risk near-misses on European aprons involving Ground Support Equipment (GSE) colliding with parked or taxiing aircraft, passenger boarding bridges, mobile fuelling tankers, and other servicing equipment.
-    </p>
-    <ul class="annex-list">
-      <li><strong>Excessive Driving Speed:</strong> Ground vehicles frequently exceed authorized ramp speed limits, severely extending braking distances on wet, contaminated, or rubberized pavement surfaces.</li>
-      <li><strong>Turnaround Scheduling Pressures:</strong> Tight 25- to 35-minute commercial turnarounds incentivize drivers to take unauthorized shortcuts through designated Equipment Clearance Areas (ECA).</li>
-      <li><strong>Restricted Visual Scan Patterns:</strong> High driver workload, blind spots around widebody fuselages and engine nacelles, and degraded visibility at night or in winter are primary precursors to aircraft structural impact.</li>
-    </ul>
-
-    <h2><span class="part-num">SEC 2</span> Safety Concern &amp; Hidden Composite Damage</h2>
-    <ul class="annex-list">
-      <li><strong>Unreported Aircraft Structural Damage:</strong> High-speed GSE impacts with fuselages, composite radomes, engine cowlings, or flight control surfaces (flaps, ailerons) have gone undetected or deliberately unreported due to fear of disciplinary action, resulting in aircraft departing with compromised structural integrity and in-flight decompression or controllability hazards.</li>
-      <li><strong>Apron Incursions into Active Taxiways:</strong> Speeding ground vehicles have repeatedly failed to stop before entering active taxi lanes or taxiways, compromising separation with taxiing aircraft.</li>
-      <li><strong>Personnel Hazards &amp; Ramp Injuries:</strong> Elevated speeds inside congested Equipment Clearance Areas (ECA) and Equipment Staging Areas (ESA) correlate directly with severe staff injuries and fatalities during pushback, baggage handling, and fuelling.</li>
-    </ul>
-
-    <div class="callout-warn">
-      <strong style="color: #b45309;">Operational Warning — Hidden Composite Damage:</strong> Modern aircraft with carbon-fiber reinforced polymer (CFRP) fuselages (such as the Airbus A350 and Boeing 787) can suffer severe internal delamination from low-speed vehicle contact without visible exterior scratches. Any vehicle contact, regardless of speed, must trigger immediate structural inspection before flight release.
-    </div>
-
-    <h2><span class="part-num">SEC 3</span> Regulatory Baseline (Part-ADR.OPS.B.025)</h2>
-    <div class="rule-head">
-      <span class="rule-title">Point ADR.OPS.B.025 — Operation of Vehicles</span>
-      <span class="rule-tag rule-tag-hard">Implementing Rule • Hard Law</span>
-    </div>
-    <ol class="annex-list">
-      <li><strong>Apron Driving Authorisation (ADA) Scheme:</strong> All airside drivers must hold a valid ADA issued following certified theoretical instruction, practical airside driving exams, and regular refresher training under Point ADR.OR.D.017.</li>
-      <li><strong>Vehicle Roadworthiness &amp; Safety Checks:</strong> The operator must enforce scheduled maintenance inspections, mandatory brake efficiency testing, and lighting checks on all tenant GSE entering movement areas.</li>
-      <li><strong>Formal Enforcement &amp; Sanctions:</strong> The Aerodrome Manual must contain a clear points-based penalty system, including temporary driving suspensions and permanent permit revocations for speeding or dangerous manoeuvring.</li>
-    </ol>
-
-    <h2><span class="part-num">SEC 4</span> EASA Recommendations</h2>
-    <div class="rule-head">
-      <span class="rule-title">A. Infrastructure Design, Speed Limits &amp; Zoning</span>
-      <span class="rule-tag rule-tag-amc">SIB Recommendations</span>
-    </div>
-    <ol class="annex-list">
-      <li><strong>Differentiated Speed Regimes:</strong>
-        <ul class="annex-sublist">
-          <li>General Apron Roadways: Maximum speed typically not exceeding <strong>25–30 km/h</strong>.</li>
-          <li>Aircraft Stand / Servicing Footprint: Strictly limited to <strong>5–10 km/h (walking pace)</strong> near parked aircraft.</li>
-          <li>Baggage Make-up Facilities &amp; Tunnels: Capped at <strong>10–15 km/h</strong> with mandatory convex blind-corner mirrors.</li>
-        </ul>
-      </li>
-      <li><strong>Visual Markings &amp; Road Signage:</strong> Audit movement area road markings so speed limit roundels, stop bars, yield markings, and pedestrian crossings conform strictly to CS-ADR-DSN visual standards.</li>
-      <li><strong>Telematics &amp; Electronic Speed Limiting:</strong> Promote physical or electronic speed governors on motorized GSE, plus GPS geofencing that automatically restricts maximum vehicle speed when crossing into active stand perimeters.</li>
-    </ol>
-
-    <div class="rule-head">
-      <span class="rule-title">B. Training, Authorisation &amp; "Just Culture" Enforcement</span>
-      <span class="rule-tag rule-tag-amc">SIB Recommendations</span>
-    </div>
-    <ol class="annex-list">
-      <li><strong>Rigorous ADA Practical Assessments:</strong> Update driver syllabi (ADR.OR.D.017) with mandatory practical tests on emergency stopping distances of loaded tractor-trailer trains in wet conditions and blind-spot geometry around widebody engines and wingtips.</li>
-      <li><strong>Radar &amp; Telematics Speed Surveillance:</strong> Deploy active speed-detection devices (portable radar guns, fixed speed cameras, or automated fleet telematics) on major apron corridors.</li>
-      <li><strong>Transparent Non-Punitive Reporting Culture:</strong> Reiterate across all handling teams that low-speed contacts (even superficial paint scuffs) must be reported immediately without fear of punishment so certified maintenance inspections occur before departure.</li>
-    </ol>
-
-    <div class="callout-green">
-      <strong style="color: #15803d;">Just Culture Principle (Regulation (EU) No 376/2014):</strong> Frontline ground staff who report an occurrence or ground collision in accordance with published internal reporting procedures shall not be subject to any prejudice or punitive measures by their employer, except in cases of gross negligence or willful misconduct.
-    </div>
-
-    <div class="rule-head">
-      <span class="rule-title">C. Stakeholder Coordination via the Ramp Safety Committee (RSC)</span>
-      <span class="rule-tag rule-tag-gm">Coordination</span>
-    </div>
-    <ol class="annex-list">
-      <li><strong>Regular Committee Convening:</strong> Convene monthly Airport Ramp Safety Committee (RSC) sessions uniting the aerodrome operator, airlines, ground handlers, and ATC to review radar metrics, telematics exceedances, and ramp incident reports.</li>
-      <li><strong>Joint Safety Audits:</strong> Conduct joint surveillance audits between the aerodrome operator and tenant GHSPs so third-party contractors follow Aerodrome Manual speed rules.</li>
-      <li><strong>Collaborative Hazard Mitigation:</strong> Coordinate immediate infrastructure fixes (relocating staging areas, installing barrier bollards, improving floodlighting) when near-miss clustering is identified on specific stands.</li>
-    </ol>
-
-    <h2><span class="part-num">SEC 5</span> Status &amp; Administrative Provisions</h2>
-    <ul class="annex-list">
-      <li>This Safety Information Bulletin (SIB) is <strong>informative and non-mandatory</strong>; it does not constitute a formal EU regulation, Implementing Rule, or Certification Specification, nor does it currently warrant an urgent Safety Directive (SD) under ADR.AR.A.040.</li>
-      <li>However, National Competent Authorities (NCAs) are strongly encouraged to verify adoption of these speed management controls during annual aerodrome oversight audits.</li>
-    </ul>
-
-    <div class="annex-meta">
-      <span>EASA Safety Intelligence &amp; Performance Dept • Cologne, Germany (ADR@easa.europa.eu)</span>
-      <span>Doc Ref: EASA SIB No. 2024-09 • Technical English Dataset</span>
-    </div>
-  </section>
-
 </body>
 </html>
