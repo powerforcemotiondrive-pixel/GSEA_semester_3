@@ -2824,12 +2824,12 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       noticeboardEl.innerHTML = `
         <!-- 1. Arrival Banner (Variation A: Vertical Promotion ID + Right Cyan Line) -->
         <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0B1426]">
-          <div class="relative w-full h-36 sm:h-44 md:h-48">
+          <div class="relative w-full min-h-[160px] sm:h-44 md:h-48">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="absolute inset-0 w-full h-full object-cover object-center select-none" />
-            <img src="images/enac_logo_white.png" alt="ENAC" class="absolute top-3.5 left-4 sm:top-4 sm:left-5 h-7 sm:h-8 w-auto opacity-90 select-none pointer-events-none z-30" />
+            <img src="images/enac_logo_white.png" alt="ENAC" class="hidden md:block absolute top-4 left-5 h-8 w-auto opacity-90 select-none pointer-events-none z-30" />
             <div class="absolute inset-0 z-10" style="background: linear-gradient(to top, rgba(11, 20, 38, 0.86) 0%, rgba(11, 20, 38, 0.25) 60%, transparent 100%), linear-gradient(to right, transparent 58%, rgba(11, 20, 38, 0.85) 84%, rgba(11, 20, 38, 0.96) 100%);"></div>
-            <div class="absolute inset-0 z-20 flex items-stretch justify-between gap-4 p-4 sm:p-5">
-              <div class="flex flex-col justify-end min-w-0 max-w-2xl space-y-1 pt-8">
+            <div class="relative sm:absolute sm:inset-0 z-20 flex items-stretch justify-between gap-4 p-4 sm:p-5">
+              <div class="flex flex-col justify-end min-w-0 max-w-2xl space-y-1 pt-1 md:pt-8">
                 <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
                   ${heroBadge}
                 </span>
