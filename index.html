@@ -297,7 +297,7 @@
             <img src="images/enac_rf_logo.png" alt="République Française • ENAC" class="h-7 sm:h-8 w-auto object-contain block">
           </a>
           <div class="border-l border-white/20 pl-3 flex items-center gap-3 min-w-0">
-            <h1 id="deck-main-title" class="text-base sm:text-lg font-semibold tracking-tight text-white font-sans truncate">GSEA Semester 3 AT</h1>
+            <h1 id="deck-main-title" class="text-base sm:text-lg font-semibold tracking-tight text-white font-sans truncate">GSEA Semester 3</h1>
             <span id="deck-course-code" class="font-mono text-xs leading-tight uppercase tracking-wider text-slate-300 bg-white/10 border border-slate-500/40 px-2 py-0.5 rounded-none shrink-0">LV125E</span>
           </div>
         </div>
@@ -1355,7 +1355,7 @@
     function updateHeaderIconAndFooter() {
       const mainTitle = document.getElementById('deck-main-title');
       if (mainTitle) {
-        mainTitle.textContent = 'GSEA Semester 3 AT';
+        mainTitle.textContent = 'GSEA Semester 3';
       }
       const courseCode = document.getElementById('deck-course-code');
       if (courseCode) {
@@ -1547,7 +1547,7 @@
     function applyTheme(mod) {
       const mainTitle = document.getElementById('deck-main-title');
       if (mainTitle) {
-        mainTitle.textContent = 'GSEA Semester 3 AT';
+        mainTitle.textContent = 'GSEA Semester 3';
       }
 
       const subtitle = document.getElementById('deck-subtitle');
@@ -3896,23 +3896,31 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       const heroImage = "images/noticeboard_banner.jpg";
       const heroBadge = "TECHNICAL ENGLISH (LV125E) • SEMESTER 3 NOTICEBOARD";
       const heroSubtitle = "Welcome to Semester 3 Technical English! Here is your home bulletin for weekly lessons, EASA regulations, MTF ICAO Level 4 exam preparation, study resources, and course announcements.";
+      const promoCode = (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.promoName) ? ADMIN_PROMO_CONFIG.promoName : 'GSEA25A';
 
       noticeboardEl.innerHTML = `
-        <!-- 1. Arrival Banner -->
-        <div class="relative overflow-hidden rounded-none border border-slate-200 bg-slate-800">
+        <!-- 1. Arrival Banner (Option 3: Soft Right Fade + Cyan Vertical Divider) -->
+        <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0B1426]">
           <div class="relative w-full h-36 sm:h-44 md:h-48">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="w-full h-full object-cover object-center select-none" />
-            <img src="images/enac_logo_white.png" alt="ENAC" class="absolute top-3.5 left-4 sm:top-4 sm:left-5 h-7 sm:h-8 w-auto opacity-90 select-none pointer-events-none z-10" />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent flex flex-col justify-end p-4 sm:p-5 space-y-1">
+            <img src="images/enac_logo_white.png" alt="ENAC" class="absolute top-3.5 left-4 sm:top-4 sm:left-5 h-7 sm:h-8 w-auto opacity-90 select-none pointer-events-none z-20" />
+            <div class="absolute inset-0 z-10" style="background: linear-gradient(to top, rgba(11, 20, 38, 0.86) 0%, rgba(11, 20, 38, 0.25) 60%, transparent 100%), linear-gradient(to right, transparent 42%, rgba(11, 20, 38, 0.88) 72%, rgba(11, 20, 38, 0.96) 100%);"></div>
+            <div class="relative z-15 h-full flex flex-col justify-end p-4 sm:p-5 sm:pr-64 space-y-1">
               <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
                 ${heroBadge}
               </span>
               <h2 class="text-xl sm:text-2xl font-bold text-white leading-tight tracking-tight">
                 Student Noticeboard
               </h2>
-              <p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-2xl">
+              <p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed max-w-xl">
                 ${heroSubtitle}
               </p>
+            </div>
+            <div class="hidden sm:flex flex-col justify-center items-start absolute top-4 bottom-4 right-0 w-60 lg:w-64 border-l-2 border-l-[#009FE3] px-5 z-20">
+              <span class="border border-slate-700 bg-slate-900/70 text-[#7dd3fc] font-mono text-[9.5px] font-bold uppercase tracking-[0.12em] px-2 py-0.5 mb-2">ENAC &bull; LV125E</span>
+              <div class="text-2xl lg:text-[26px] font-black tracking-tight leading-none text-white mb-2">${promoCode}</div>
+              <span class="bg-[#009FE3] text-white font-mono text-[10px] font-bold uppercase tracking-[0.12em] px-2.5 py-1">SEMESTER 3</span>
+              <div class="mt-2 font-mono text-[9.5px] tracking-[0.1em] text-slate-400 uppercase">TECHNICAL ENGLISH &bull; AT</div>
             </div>
           </div>
         </div>
