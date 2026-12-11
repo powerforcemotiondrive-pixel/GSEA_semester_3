@@ -21,35 +21,31 @@ function renderSessionBriefingBanner(sessionInput, theme) {
   const objs = (sessionData.objectives?.items || []).slice(0, 4);
   const rawParts = sessionData.lessonPlan?.items || sessionData.lessonPlan?.parts || sessionData.lessonPlan?.structure || [];
   const heroTitle = sessionData.lessonContent?.hero?.title || sessionData.title || sessionData.session || 'Session Overview';
-  const primaryColor = (theme && theme.primary) || '#0284c7';
+  const primaryColor = (theme && theme.primary) || '#1d4ed8';
 
   return `
-      <!-- Session Briefing & Operational Context -->
-      <div class="space-y-3">
-        <!-- Session Context & Pedagogical Roadmap Grid -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5">
-          <!-- Left: Operational Context & Spoken Goals -->
-          <div class="lg:col-span-7 bg-white border border-slate-200 rounded-none p-4 sm:p-5 flex flex-col justify-between space-y-3.5">
-            <div class="space-y-2">
+      <!-- Session Context & Pedagogical Roadmap Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5">
+        <!-- Left: Operational Context & Spoken Goals -->
+        <div class="lg:col-span-7 bg-white border border-slate-200 rounded-none p-4 sm:p-5 flex flex-col justify-between space-y-3.5">
+            <div class="space-y-1.5">
               <div class="flex items-center gap-2">
-                <span class="text-[10.5px] font-semibold font-mono uppercase tracking-wider text-slate-500">SESSION BRIEFING • OPERATIONAL CONTEXT</span>
+                <span class="text-[10.5px] font-bold font-mono uppercase tracking-wider text-slate-500">SESSION BRIEFING • OPERATIONAL CONTEXT</span>
               </div>
-              <h4 class="text-sm sm:text-base font-bold text-slate-900">${heroTitle}</h4>
+              <h4 class="text-sm sm:text-base font-black text-slate-900">${heroTitle}</h4>
               ${intro ? `<p class="text-xs sm:text-[12.5px] text-slate-600 leading-relaxed">${intro}</p>` : ''}
-              <div class="p-3 bg-sky-50 border border-sky-200 border-l-2 border-l-[#009FE3] text-xs text-slate-800 leading-relaxed">
-                <strong class="text-slate-900">How we work each lesson:</strong> In each class, we will go through the Lesson Worksheet (PDF), practise the recommended Vocabulary, and explore the Additional Materials.
-              </div>
             </div>
 
             ${objs.length > 0 ? `
-              <div class="pt-2.5 border-t border-slate-200 space-y-1.5">
+              <div class="pt-2.5 border-t border-slate-100 space-y-1.5">
                 <div class="flex items-center gap-2">
-                  <span class="text-[10px] font-semibold font-mono uppercase tracking-wider text-slate-700">Core Spoken Objectives (B2 Standards)</span>
+                  <span class="text-xs"></span>
+                  <span class="text-[10px] font-black uppercase tracking-wider text-slate-700">Core Spoken Objectives (B2 Standards)</span>
                 </div>
                 <ul class="space-y-1 text-xs text-slate-700">
                   ${objs.map(obj => `
                     <li class="flex items-start gap-1.5">
-                      <span class="text-[#0284c7] font-bold mt-0.5">&bull;</span>
+                      <span class="text-blue-600 font-bold mt-0.5">•</span>
                       <span><strong class="text-slate-900">${obj.title || ('Objective ' + obj.num)}:</strong> ${obj.description || ''}</span>
                     </li>
                   `).join('')}
@@ -62,11 +58,12 @@ function renderSessionBriefingBanner(sessionInput, theme) {
           <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5 flex flex-col justify-between space-y-3">
             <div class="space-y-2">
               <div class="flex items-center gap-2">
-                <span class="text-[10.5px] font-semibold font-mono uppercase tracking-wider text-slate-500">How This Session Works</span>
+                <span class="text-xs"></span>
+                <span class="text-[10.5px] font-black uppercase tracking-wider text-slate-500">How This Session Works</span>
               </div>
-              <div class="p-2.5 bg-sky-50 border border-sky-200 rounded-none text-xs text-slate-800 space-y-1">
-                <div class="flex items-center gap-1.5 font-semibold text-slate-900">
-                  <svg width="13" height="13" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+              <div class="p-2.5 bg-sky-50/70 border border-sky-200 rounded-none text-xs text-slate-900 space-y-1">
+                <div class="flex items-center gap-1.5 font-bold text-[#0284c7]">
+                  <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
                   <span>Spoken Focus &amp; Teacher Pacing</span>
                 </div>
                 <p class="text-[11px] text-slate-700 leading-relaxed">
@@ -78,8 +75,8 @@ function renderSessionBriefingBanner(sessionInput, theme) {
             ${rawParts.length > 0 ? `
               <div class="space-y-1.5">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9.5px] font-semibold font-mono uppercase tracking-wider text-slate-500">Stage Progression</span>
-                  <span class="text-[9.5px] font-semibold text-slate-500">${rawParts.length} Stages</span>
+                  <span class="text-[9.5px] font-black uppercase tracking-wider text-slate-500">Stage Progression</span>
+                  <span class="text-[9.5px] font-semibold text-slate-400">${rawParts.length} Stages</span>
                 </div>
                 <div class="space-y-1 max-h-48 overflow-y-auto pr-1">
                   ${rawParts.map((p, idx) => {
@@ -90,10 +87,10 @@ function renderSessionBriefingBanner(sessionInput, theme) {
                     const rawTitle = p.title || p.part || p.focus || '';
                     const cleanTitle = rawTitle.replace(/^Part\s*\d+[A-Z]?\s*:\s*/i, '');
                     return `
-                      <div class="flex items-center justify-between text-[10.5px] p-1.5 bg-white border border-slate-200 rounded-none">
+                      <div class="flex items-center justify-between text-[10.5px] p-1.5 bg-white border border-slate-200/80 rounded-none">
                         <div class="flex items-center gap-1.5 min-w-0">
-                          <span class="text-[9px] font-mono font-semibold px-1.5 py-0.5 rounded-none text-white bg-[#009FE3] shrink-0">${partLabel}</span>
-                          <span class="font-semibold text-slate-800 truncate">${cleanTitle || rawTitle}</span>
+                          <span class="text-[9px] font-black px-1.5 py-0.5 rounded-none text-white shrink-0" style="background-color: ${primaryColor};">${partLabel}</span>
+                          <span class="font-bold text-slate-800 truncate">${cleanTitle || rawTitle}</span>
                         </div>
                       </div>
                     `;
@@ -102,647 +99,382 @@ function renderSessionBriefingBanner(sessionInput, theme) {
               </div>
             ` : ''}
           </div>
-        </div>
-      </div>`;
+        </div>`;
 }
 
 function renderLessonContentTabSession1(sessionData, theme) {
       const bodyEl = document.getElementById('modal-body');
       if (!bodyEl) return;
-      const content = sessionData.lessonContent || {};
-      const hero = content.hero || {};
-      const opening = content.openingSession || {};
-      const doc = content.documentExtract || {};
-      const rules = content.rulesPractice || {};
-      const spoken = content.spokenActivity || {};
-      const safety = content.safetyCheck || {};
+      const primary = (theme && theme.primary) || '#009FE3';
+      const title = 'EASA Document Architecture & Regulatory Hierarchy';
+      const subtitle = 'Mapping the 4-Tier Legal Stack, Live EASA PDF Navigation, Hard Law vs. Soft Law & AltMoC';
+      const easaBase = 'https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/';
+
+      const easaLibrary = [
+        { code: 'PRIMARY FOR S1', name: 'ATM/ANS (Reg. 2017/373)', file: 'EASA_EAR_ATM-ANS.pdf', primary: true },
+        { code: 'PART-SERA', name: 'Rules of the Air (923/2012)', file: 'EASA_EAR_SERA.pdf', primary: false },
+        { code: 'PART-ADR', name: 'Aerodromes (139/2014)', file: 'EASA_EAR_Aerodromes_139-2014_Apr2022.pdf', primary: false },
+        { code: 'PART-ATCO', name: 'ATCO Licensing (2015/340)', file: 'EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf', primary: false },
+        { code: 'REG. 376/2014', name: 'Occurrence Reporting', file: 'EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf', primary: false }
+      ];
+
+      const bluffStatements = [
+        {
+          id: 1,
+          lookup: 'Annex IV (Part-ATS) → ATS.OR.315 & AMC1; Annex III → ATM/ANS.OR.A.015',
+          quote: '"We don\'t have to follow EASA\'s night-shift fatigue limits (00:00 to 05:59) because they are written in an AMC, not in the hard law."',
+          verdict: 'HALF-RIGHT / BLUFF',
+          badgeCls: 'bg-amber-50 text-amber-800 border-amber-200',
+          explanation: 'AMC1 ATS.OR.315(a) is soft law, but under ATM/ANS.OR.A.015 the ANSP must either follow the AMC or obtain prior DSAC approval for a formal Alternative Means of Compliance (AltMoC) with a full safety risk assessment.'
+        },
+        {
+          id: 2,
+          lookup: 'Cover Regulation Articles (Art. 1 to Art. 10, before Annex I)',
+          quote: '"The Cover Regulation Articles at the start of Regulation (EU) 2017/373 only apply to politicians in Brussels, not to operational air navigation units."',
+          verdict: 'BLUFF (FALSE)',
+          badgeCls: 'bg-rose-50 text-rose-800 border-rose-200',
+          explanation: 'Cover Regulation Articles 1 to 10 are Hard Law establishing binding applicability dates, transition rules, and oversight duties for Member States, DSAC, and service providers.'
+        },
+        {
+          id: 3,
+          lookup: 'Page 2–3 Disclaimer at the front of any Easy Access Rules PDF',
+          quote: '"If there is ever a contradiction between the EASA Easy Access Rules PDF on my laptop and the Official Journal of the European Union, the EASA PDF wins because it is newer."',
+          verdict: 'BLUFF (FALSE)',
+          badgeCls: 'bg-rose-50 text-rose-800 border-rose-200',
+          explanation: 'The Page 3 Disclaimer explicitly states Easy Access Rules are a consolidated convenience tool with no official legal standing; the Official Journal of the European Union (OJEU) always prevails.'
+        },
+        {
+          id: 4,
+          lookup: 'Annex III (Part-ATM/ANS.OR) → ATM/ANS.OR.A.045(a)(1)–(2)',
+          quote: '"Before we deploy a major software update to our radar data processor, we are legally required to notify the competent authority (DSAC) and provide a safety assessment if requested."',
+          verdict: 'TRUTH',
+          badgeCls: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+          explanation: 'Explicit Hard Law requirement under ATM/ANS.OR.A.045(a)(1)–(2) (Changes to a Functional System).'
+        }
+      ];
+
+      const scavengerCases = [
+        {
+          id: 1,
+          lookup: 'Reg. (EU) 2017/373 → Cover Regulation (Art. 1–10) vs. Annexes',
+          title: 'Case 1: The Binding Nature of Cover Regulations',
+          task: 'Open Regulation (EU) 2017/373 and navigate to the introductory pages before Annex I. What is the precise legal difference between the "Articles" (e.g., Article 1, Article 4) and the Annexes?',
+          answer: 'Cover Regulation Articles establish direct legal obligations for Member States and National Competent Authorities (NCAs/DSAC), transition periods, and applicability dates. The Annexes contain technical requirements (Part-ATS, Part-CNS, etc.) applicable to service providers and personnel. Both are Hard Law.'
+        },
+        {
+          id: 2,
+          lookup: 'Reg. (EU) 2017/373 → Annex III (Part-ATM/ANS.OR) → ATM/ANS.OR.A.015',
+          title: 'Case 2: Deviating from an AMC via AltMoC',
+          task: 'Locate ATM/ANS.OR.A.015 in Annex III of Regulation (EU) 2017/373. Can an ANSP (like DSNA) legally use a technical procedure that does not follow an EASA AMC? If so, what are the two administrative steps required?',
+          answer: 'Yes, via an Alternative Means of Compliance (AltMoC). Under ATM/ANS.OR.A.015, the ANSP must: (1) submit a full risk assessment showing the alternative meets the essential requirements of the Basic Regulation and Implementing Rule; and (2) obtain prior approval from the Competent Authority (DSAC in France) before implementation (EASA must also be notified).'
+        },
+        {
+          id: 3,
+          lookup: 'Reg. (EU) 2017/373 → Bookmarks Panel (F4) → Part-CNS',
+          title: 'Case 3: Locating CNS Technical Requirements',
+          task: 'Use the PDF Bookmarks panel to identify which Annex in Regulation (EU) 2017/373 governs Communication, Navigation, and Surveillance (CNS) providers, and locate the rule governing Technical and Operational Competence.',
+          answer: 'Annex VIII (Part-CNS). The core rule governing technical and operational competence and capability is CNS.OR.100.'
+        },
+        {
+          id: 4,
+          lookup: 'Any EASA Easy Access Rules PDF → Page 2 or Page 3',
+          title: 'Case 4: Deciphering the Legal Disclaimer on Easy Access Rules',
+          task: 'Look at page 2 or 3 of any EASA Easy Access Rules PDF. What does EASA explicitly state about the official legal standing of the Easy Access Rules publication?',
+          answer: 'Easy Access Rules are consolidated publications compiled by EASA for convenience only; they have no official legal standing. In any legal dispute or discrepancy, the official consolidated text published in the Official Journal of the European Union (OJEU) on EUR-Lex prevails.'
+        }
+      ];
 
       bodyEl.innerHTML = `
-        <div class="space-y-6 printable-lesson-container">
+        <div class="space-y-5 printable-lesson-container">
           <!-- V2 White Editorial Lesson Header -->
           <div class="bg-white border border-slate-200 rounded-none">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
               <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 • Session 1</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'EASA Rules & Modal Precision'}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Navigating Airport Regulations, Modal Authority & Safeguarding in Plain English'}</p>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 &bull; Session 1</span>
+                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${title}</h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${subtitle}</p>
               </div>
               <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S1_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 1)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
+                <a href="${DOCS_BASE_URL}GSEA_S3_M1_S1_Lesson_Worksheet.pdf" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Worksheet</span><span aria-hidden="true">&rarr;</span></a>
+                <button type="button" onclick="var el=document.getElementById('easa-docs-panel-s1'); if(el){el.scrollIntoView({behavior:'smooth', block:'start'});}" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>EASA Docs</span><span aria-hidden="true">&rarr;</span></button>
                 <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
               </div>
             </div>
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
+                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B2</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-semibold text-slate-800">Role Context:</span>
                 <span class="text-slate-600">GSEA / TSEEAC</span>
               </div>
               <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Total Duration:</span>
-                <span class="font-mono font-semibold text-slate-900">120 Minutes</span>
-              </div>
-            </div>
-          </div>
-            <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-              <div class="flex items-center gap-2">
-                <span class="font-bold text-slate-800">Target Level:</span>
-                <span class="bg-sky-100 text-slate-800 font-bold px-2 py-0.5 rounded-none">${hero.targetLevel || 'CEFR B1–B2'}</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-bold text-slate-800">Audience:</span>
-                <span class="text-slate-600">${hero.roleContext || 'GSEA Student Training (TSEEAC Airside & Safeguarding Focus)'}</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="font-bold text-slate-800">Total Duration:</span>
-                <span class="font-bold text-slate-900">${hero.duration || '120 Minutes'}</span>
+                <span class="font-semibold text-slate-800">Format:</span>
+                <span class="font-mono font-semibold text-slate-900">Hour 1 EASA Docs &bull; Hour 2 MTF Speaking</span>
               </div>
             </div>
           </div>
 
           ${renderSessionBriefingBanner(sessionData, theme)}
 
-          <!-- Activity 1: Warm-up & The Modal Spectrum -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Warm-up & The Modal Spectrum'}</h4>
-                  <p class="text-[11px] text-slate-500">${opening.summary || 'Discuss document reading hurdles, test diagnostic entry knowledge, and explore the modal commitment ladder.'}</p>
-                </div>
+          <!-- Live EASA Document Library & Split-Screen Setup -->
+          <div id="easa-docs-panel-s1" class="no-print p-4 bg-white border border-slate-200 border-l-4 border-l-[#009FE3] rounded-none space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+              <div>
+                <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7]">Live Reference Library &bull; Direct PDF Access</span>
+                <h4 class="text-sm font-bold text-slate-900">Real-World EASA Easy Access Rules PDFs</h4>
               </div>
-              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Opening Warm-Up</span>
+              <a href="https://eur-lex.europa.eu" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] font-semibold text-[#0284c7] hover:underline no-underline">Verify Hard Law on EUR-Lex &rarr;</a>
             </div>
-
-            ${renderActivityInstructions(opening, theme)}
-
-            <!-- Pair Discussion Prompts with Revealable Example Answers -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
-              <div class="flex items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
-                <div class="flex items-center gap-2">
-                  <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-amber-950">Pair Discussion: Questions &amp; Example Answers to Consider</h5>
-                </div>
-                <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider">Spoken Ideas</span>
-              </div>
-              <div class="space-y-2.5">
-                ${(opening.newsPrompts || []).map((p, idx) => {
-                  const pId = typeof p === 'object' ? (p.id || idx + 1) : idx + 1;
-                  const qText = typeof p === 'object' ? p.question : p;
-                  const answers = typeof p === 'object' && Array.isArray(p.exampleAnswers) ? p.exampleAnswers : [];
-                  return `
-                    <div class="p-3 bg-white border border-amber-200/90 rounded-none space-y-2">
-                      <div class="flex items-start gap-2">
-                        <span class="text-amber-800 font-bold text-xs shrink-0 mt-0.5">0${pId}.</span>
-                        <p class="text-xs font-bold text-slate-800 leading-snug">${qText}</p>
-                      </div>
-                      ${answers.length > 0 ? `
-                        <div class="pt-1">
-                          <button type="button" onclick="const box=document.getElementById('disc-ans-s1-${pId}'); box.classList.toggle('hidden'); this.querySelector('span').innerText = box.classList.contains('hidden') ? 'View Example Ideas &amp; Answers' : 'Hide Example Ideas';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-amber-700 hover:text-amber-900 cursor-pointer">
-                            <span>View Example Ideas &amp; Answers</span> &rarr;
-                          </button>
-                          <div id="disc-ans-s1-${pId}" class="hidden mt-2 p-2.5 bg-amber-50/90 border border-amber-200 rounded-none text-[11px] text-slate-700 space-y-1.5">
-                            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-900 block mb-1">Example Student Answers &amp; Talking Points:</span>
-                            ${answers.map(ans => `
-                              <div class="flex items-start gap-2">
-                                <span class="text-amber-600 font-bold shrink-0 mt-0.5">&bull;</span>
-                                <span class="italic text-slate-800 leading-relaxed">&ldquo;${ans}&rdquo;</span>
-                              </div>
-                            `).join('')}
-                          </div>
-                        </div>
-                      ` : ''}
-                    </div>
-                  `;
-                }).join('')}
-              </div>
-            </div>
-
-            <!-- Spot-Check Questions Grid -->
-            <div class="space-y-3 pt-1">
-              <div class="flex items-center justify-between">
-                <h5 class="text-xs sm:text-sm font-bold text-slate-800">${(opening.diagnostic && opening.diagnostic.title) || 'Airport Rules Entry Spot-Check'}</h5>
-                <span class="text-[11px] text-slate-500">${(opening.diagnostic && opening.diagnostic.instructions) || ''}</span>
-              </div>
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-                ${((opening.diagnostic && opening.diagnostic.questions) || []).map(q => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
-                    <div>
-                      <div class="flex items-center justify-between gap-2">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
-                        <span class="w-2 h-2 rounded-none" style="background-color: ${theme.primary};"></span>
-                      </div>
-                      <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
-                    </div>
-                    <div>
-                      <div id="diagnostic-ans-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
-                        <span class="font-bold text-slate-900">Plain English Answer:</span> ${q.answer}
-                      </div>
-                      <button type="button" onclick="const el=document.getElementById('diagnostic-ans-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600 hover:text-slate-900 cursor-pointer">
-                        <span>Reveal Answer</span> &rarr;
-                      </button>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-
-            <!-- Modal Commitment Spectrum Table (Bolstered Component) -->
-            <div class="mt-4 p-4 bg-slate-50 border border-slate-200 rounded-none space-y-3">
-              <div class="flex items-center justify-between gap-2 border-b border-slate-200 pb-2">
-                <div class="flex items-center gap-2">
-                  <span class="text-xs font-bold px-2 py-0.5 rounded-none bg-sky-100 text-slate-800">LANGUAGE MATRIX</span>
-                  <h5 class="text-xs sm:text-sm font-bold text-slate-900">The Modal Authority Spectrum in Airport Operations</h5>
-                </div>
-                <span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Spoken Authority & Commitment</span>
-              </div>
-              <p class="text-xs text-slate-600 leading-relaxed">In European aerodrome rules (EASA / ICAO), modal verbs convey strict legal authority. Notice how authority steps down from 100% mandatory law to optional recommendations and discretionary guidance:</p>
-              <div class="overflow-x-auto rounded-none border border-slate-200">
-                <table class="w-full text-xs text-left">
-                  <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
-                    <tr>
-                      <th class="p-2.5">Modal Level</th>
-                      <th class="p-2.5">Commitment Level</th>
-                      <th class="p-2.5">Regulatory Meaning & Rule Type</th>
-                      <th class="p-2.5">Tone in Spoken Commands</th>
-                    </tr>
-                  </thead>
-                  <tbody class="divide-y divide-slate-200 bg-white">
-                    ${(opening.modalSpectrum || []).map(m => {
-                      const badgeBg = m.color === 'rose' ? 'bg-rose-100 text-rose-800 border-rose-200' :
-                                      m.color === 'red' ? 'bg-red-100 text-red-800 border-red-200' :
-                                      m.color === 'amber' ? 'bg-amber-100 text-amber-800 border-amber-200' :
-                                      'bg-emerald-100 text-emerald-800 border-emerald-200';
-                      return `
-                        <tr class="hover:bg-slate-50">
-                          <td class="p-2.5 font-bold font-mono">
-                            <span class="px-2 py-0.5 rounded-none text-[11px] font-bold border ${badgeBg}">${m.level}</span>
-                          </td>
-                          <td class="p-2.5 font-bold text-slate-800">${m.commitment}</td>
-                          <td class="p-2.5 text-slate-600">${m.desc}</td>
-                          <td class="p-2.5 font-medium italic text-slate-700">${m.tone}</td>
-                        </tr>
-                      `;
-                    }).join('')}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-
-          <!-- Activity 2: Reading the EASA Crane Rule & Jargon Buster -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${doc.title || 'Activity 2: Reading the EASA Crane Rule & Jargon Buster'}</h4>
-                  <p class="text-[11px] text-slate-500">${doc.summary || 'Scan the authentic EASA CS-ADR-DSN extract and decode bureaucratic legal expressions into plain operational English.'}</p>
-                </div>
-              </div>
-              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Authentic EASA Document</span>
-            </div>
-
-            ${renderActivityInstructions(doc, theme)}
-
-            <!-- Document Viewer Box -->
-            <div class="rounded-none border border-blue-200 bg-white text-slate-900 overflow-hidden">
-              <div class="bg-blue-950 px-4 py-2.5 border-b border-blue-800/80 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-2 font-mono font-bold text-blue-200">
-                  <svg width="15" height="15" class="text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                  <span>${doc.docRef || 'EASA CS-ADR-DSN • Subpart H'}</span>
-                </div>
-                <span class="bg-blue-800 text-blue-100 text-[10px] font-bold px-2 py-0.5 rounded-none">AUTHENTIC EASA EXTRACT</span>
-              </div>
-              <div class="p-4 font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-800 bg-slate-50 max-h-96 overflow-y-auto select-text">${doc.docText || ''}</div>
-            </div>
-
-            <!-- Reading Questions Grid -->
-            <div class="space-y-3 pt-1">
-              <h5 class="text-xs sm:text-sm font-bold text-slate-800">Reading Comprehension Check (Scan the text above):</h5>
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-                ${((doc.questions) || []).map(q => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
-                    <div>
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">Check ${q.id}</span>
-                      <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
-                    </div>
-                    <div>
-                      <div id="read-ans-s1-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
-                        <span class="font-bold text-emerald-800">Answer:</span> ${q.answer}
-                      </div>
-                      <button type="button" onclick="const el=document.getElementById('read-ans-s1-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-blue-600 hover:text-blue-800 cursor-pointer">
-                        <span>Reveal Answer</span> &rarr;
-                      </button>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-
-            <!-- Jargon Buster: Bureaucratic Legal English to Plain Operational English (Bolstered Component) -->
-            <div class="mt-4 p-4 bg-blue-50/70 border border-blue-200 rounded-none space-y-3">
-              <div class="flex items-center justify-between gap-2 border-b border-blue-200/80 pb-2">
-                <div class="flex items-center gap-2">
-                  <svg width="16" height="16" class="text-blue-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-blue-950">Jargon Buster: Decoding Dense Regulatory English</h5>
-                </div>
-                <span class="text-[10px] font-bold text-blue-700 uppercase tracking-wider">Paraphrasing Clinic</span>
-              </div>
-              <p class="text-xs text-blue-900 leading-relaxed">Official EASA and DGAC documents use heavy legalistic boilerplate. Practice translating these 8 formal expressions into clear, natural plain English:</p>
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
-                ${(doc.jargonBuster || []).map(jb => `
-                  <div class="p-3 bg-white border border-blue-200 rounded-none space-y-2 flex flex-col justify-between">
-                    <div>
-                      <div class="flex items-center justify-between gap-2">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-600">Formal Phrase 0${jb.id}</span>
-                        <span class="text-[10px] font-bold text-slate-400 bg-slate-100 px-1.5 py-0.5 rounded-none">${jb.note}</span>
-                      </div>
-                      <p class="text-xs font-bold font-mono text-slate-800 mt-1">&ldquo;${jb.formal}&rdquo;</p>
-                    </div>
-                    <div>
-                      <div id="jargon-ans-s1-${jb.id}" class="hidden p-2 bg-emerald-50 border border-emerald-200 rounded-none text-xs text-emerald-950 font-bold mb-1.5">
-                        <span class="text-emerald-700 text-[10px] font-bold uppercase block">Plain English Equivalent:</span>
-                        ${jb.plain}
-                      </div>
-                      <button type="button" onclick="const el=document.getElementById('jargon-ans-s1-${jb.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Decode to Plain English' : 'Hide Translation';" class="no-print inline-flex items-center gap-1 text-[11px] font-bold text-blue-600 hover:text-blue-900 cursor-pointer">
-                        <span>Decode to Plain English</span> &rarr;
-                      </button>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-          </div>
-
-          <!-- Activity 3: Language Clinic: Words for Rules & Direct Phrasing -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${rules.title || 'Activity 3: Language Clinic: Words for Rules & Direct Phrasing'}</h4>
-                  <p class="text-[11px] text-slate-500">${rules.summary || 'Master modal commitment through practical drills and transform heavy nominalizations into direct ramp instructions.'}</p>
-                </div>
-              </div>
-              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Language Focus</span>
-            </div>
-
-            ${renderActivityInstructions(rules, theme)}
-
-            <!-- Rules Explanation Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
-              <table class="w-full text-xs text-left">
-                <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
-                  <tr>
-                    <th class="p-2.5">Rule Word</th>
-                    <th class="p-2.5">Meaning</th>
-                    <th class="p-2.5">Real Airport Example</th>
-                    <th class="p-2.5">Memory Tip</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-slate-200 text-slate-700 bg-white">
-                  ${(rules.rulesTable || []).map(r => `
-                    <tr class="hover:bg-slate-50">
-                      <td class="p-2.5 font-bold text-blue-900">${r.word}</td>
-                      <td class="p-2.5 font-semibold text-slate-800">${r.meaning}</td>
-                      <td class="p-2.5 italic text-slate-600">&ldquo;${r.example}&rdquo;</td>
-                      <td class="p-2.5 text-[11px] text-slate-500">${r.tip}</td>
-                    </tr>
-                  `).join('')}
-                </tbody>
-              </table>
-            </div>
-
-            <!-- 5 Interactive Drills -->
-            <div class="space-y-3 pt-1">
-              <h5 class="text-xs sm:text-sm font-bold text-slate-800">Practice Drills: Choose the correct rule word</h5>
-              <div class="space-y-2.5">
-                ${(rules.drills || []).map(d => `
-                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-2">
-                    <p class="text-xs font-bold text-slate-900">${d.id}. ${d.sentence}</p>
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                      <div class="flex items-center gap-2">
-                        ${d.options.map(opt => `
-                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s1-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-slate-300 rounded-none text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
-                        `).join('')}
-                      </div>
-                      <div id="drill-ans-s1-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded-none border border-emerald-200">
-                        &check; Correct: ${d.correct} (${d.rationale})
-                      </div>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-
-            <!-- De-Nominalization Clinic (Bolstered Component) -->
-            <div class="mt-4 p-4 bg-sky-50/70 border border-sky-200 rounded-none space-y-3">
-              <div class="flex items-center justify-between gap-2 border-b border-sky-200/80 pb-2">
-                <div class="flex items-center gap-2">
-                  <svg width="16" height="16" class="text-sky-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-slate-800">Speaking Clinic: Turning Heavy Words into Direct Action Commands</h5>
-                </div>
-                <span class="text-[10px] font-bold text-sky-700 uppercase tracking-wider">Spoken Clarity</span>
-              </div>
-              <p class="text-xs text-slate-800 leading-relaxed">Regulations love long nouns (<em>implementation, notification, cessation, placement</em>). On the ramp, pilots, handlers, and airside drivers need direct, active verbs. Transform these 3 heavy regulatory extracts into direct spoken instructions:</p>
-              <div class="space-y-3">
-                ${(rules.denominalizationClinic || []).map(item => `
-                  <div class="p-3.5 bg-white border border-sky-200 rounded-none space-y-2.5">
-                    <div class="space-y-1">
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-sky-700">Case 0${item.id} • Heavy Written Regulation:</span>
-                      <p class="text-xs font-mono text-slate-700 bg-slate-50 p-2.5 rounded-none border border-slate-200 leading-relaxed">&ldquo;${item.legal}&rdquo;</p>
-                    </div>
-                    <div id="denom-ans-s1-${item.id}" class="hidden p-3 bg-emerald-50 border border-emerald-200 rounded-none text-xs space-y-1">
-                      <div class="flex items-center gap-2">
-                        <span class="text-emerald-800 font-bold uppercase text-[10px] tracking-wider">&check; Direct Spoken Ramp Phrasing:</span>
-                      </div>
-                      <p class="font-bold text-emerald-950 text-xs sm:text-sm">&ldquo;${item.direct}&rdquo;</p>
-                      <p class="text-[11px] text-emerald-800/90 pt-1 font-medium">${item.explanation}</p>
-                    </div>
-                    <button type="button" onclick="const el=document.getElementById('denom-ans-s1-${item.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Direct Ramp Phrasing' : 'Hide Ramp Phrasing';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-sky-700 hover:text-slate-800 cursor-pointer">
-                      <span>Reveal Direct Ramp Phrasing</span> &rarr;
-                    </button>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-          </div>
-
-          <!-- Activity 4A: Spot the Safety Bug (Partner Listening Game) -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4A</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${(spoken.spotTheBug && spoken.spotTheBug.title) || 'Activity 4A: Spot the Safety Bug (Partner Listening Game)'}</h4>
-                  <p class="text-[11px] text-slate-500">${(spoken.spotTheBug && spoken.spotTheBug.summary) || 'Practice catching errors in modal commitment, numbers, and deadlines as your partner reads authentic EASA rules.'}</p>
-                </div>
-              </div>
-              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Listening &amp; Speaking Game</span>
-            </div>
-
-            ${renderActivityInstructions(spoken.spotTheBug || {
-              modeBadges: ["Pairs (2 students)", "Listening & Speaking Game"],
-              instructions: [
-                "Form pairs: Student A (Reader) and Student B (Detector).",
-                "Student A reads the official copy aloud at a normal speaking pace.",
-                "Student B follows their bugged copy and interrupts immediately using checking phrases when they hear an error.",
-                "Click 'Reveal 3 Intentional Bugs' to check your answers, then switch roles."
-              ],
-              deliverable: "Identified all 3 compliance bugs across the chosen scenario."
-            }, theme)}
-
-            <!-- Interactive Listening Barrier Game: Spot the Safety Bug -->
-            <div class="p-4 bg-sky-50/70 border border-sky-200 rounded-none space-y-3">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-sky-200/80 pb-2">
-                <div class="flex items-center gap-2">
-                  <svg width="18" height="18" class="text-sky-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
-                  <div>
-                    <h5 class="text-xs sm:text-sm font-bold text-slate-800">Partner Listening Game: Spot the Safety Bug</h5>
-                    <p class="text-[11px] text-slate-800">Student A reads aloud. Student B listens to catch errors in modal tone, numbers, or deadlines.</p>
-                  </div>
-                </div>
-                <span class="text-[10px] font-bold text-slate-800 bg-sky-100 px-2 py-0.5 rounded-none border border-sky-200 shrink-0">Partner Listening Game</span>
-              </div>
-
-              <!-- Checking & Interruption Phrases -->
-              <div class="p-3 bg-white border border-sky-200 rounded-none space-y-1.5">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-800 block">Target Spoken Interruption Phrases (Use these as soon as you hear a bug):</span>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  ${((spoken.spotTheBug && spoken.spotTheBug.checkingPhrases) || [
-                    "Hold on a second, did you say SHALL or SHOULD?",
-                    "Wait, let me double check that number—did you say 5 km or 15 km?",
-                    "Stop there—that sounds optional, but isn't it mandatory?",
-                    "Wait, did you say 24 hours or 72 hours?"
-                  ]).map(ph => `
-                    <div class="p-2 bg-sky-50/60 border border-sky-100 rounded-none text-[11px] font-semibold text-slate-800 flex items-center gap-2">
-                      <span class="text-sky-700 font-bold">&bull;</span>
-                      <span>&ldquo;${ph}&rdquo;</span>
-                    </div>
-                  `).join('')}
-                </div>
-              </div>
-
-              <!-- Interactive Pair Scenario Cards -->
-              <div class="space-y-3 pt-1">
-                ${((spoken.spotTheBug && spoken.spotTheBug.pairs) || []).map(pair => `
-                  <div class="p-3.5 bg-white border border-sky-200/90 rounded-none space-y-3">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-sky-100 pb-2">
-                      <span class="text-xs font-bold text-slate-800">Scenario ${pair.id}: ${pair.topic}</span>
-                      <div class="flex items-center gap-1.5 no-print">
-                        <button type="button" onclick="document.getElementById('bug-view-a-${pair.id}').classList.remove('hidden'); document.getElementById('bug-view-b-${pair.id}').classList.add('hidden'); this.className='px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-700 text-white cursor-pointer'; this.nextElementSibling.className='px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-100 text-slate-800 hover:bg-sky-200 cursor-pointer';" class="px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-700 text-white cursor-pointer">Student A (Reader)</button>
-                        <button type="button" onclick="document.getElementById('bug-view-b-${pair.id}').classList.remove('hidden'); document.getElementById('bug-view-a-${pair.id}').classList.add('hidden'); this.className='px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-700 text-white cursor-pointer'; this.previousElementSibling.className='px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-100 text-slate-800 hover:bg-sky-200 cursor-pointer';" class="px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-100 text-slate-800 hover:bg-sky-200 cursor-pointer">Student B (Detector)</button>
-                      </div>
-                    </div>
-
-                    <!-- Student A View (Clean Official Copy) -->
-                    <div id="bug-view-a-${pair.id}" class="space-y-2">
-                      <div class="flex items-center justify-between">
-                        <span class="text-[10px] font-bold uppercase text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-none border border-emerald-200">Student A • Official Text (Read aloud at normal pace):</span>
-                      </div>
-                      <div class="p-3 bg-slate-50 border border-slate-200 rounded-none font-mono text-xs text-slate-800 leading-relaxed select-text">
-                        ${pair.studentA}
-                      </div>
-                    </div>
-
-                    <!-- Student B View (Bugged Copy) -->
-                    <div id="bug-view-b-${pair.id}" class="hidden space-y-2">
-                      <div class="flex items-center justify-between">
-                        <span class="text-[10px] font-bold uppercase text-rose-800 bg-rose-100 px-2 py-0.5 rounded-none border border-rose-200">Student B • Bugged Copy (Listen to Partner &amp; Catch Errors):</span>
-                      </div>
-                      <div class="p-3 bg-rose-50/50 border border-rose-200 rounded-none font-mono text-xs text-slate-800 leading-relaxed select-text">
-                        ${pair.studentB}
-                      </div>
-                      <div>
-                        <div id="bug-reveal-${pair.id}" class="hidden p-3 bg-sky-50 border border-sky-200 rounded-none text-xs space-y-1.5 mt-2">
-                          <span class="text-[10px] font-bold uppercase tracking-wider text-slate-800 block">Bugs Placed in Student B's Text:</span>
-                          <ul class="list-disc pl-4 space-y-1 text-[11px] text-slate-800 font-medium">
-                            ${pair.bugs.map(b => `<li>${b}</li>`).join('')}
-                          </ul>
-                        </div>
-                        <button type="button" onclick="const el=document.getElementById('bug-reveal-${pair.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal 3 Intentional Bugs' : 'Hide Bugs';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-sky-700 hover:text-slate-800 cursor-pointer mt-1">
-                          <span>Reveal 3 Intentional Bugs</span> &rarr;
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-          </div>
-
-          <!-- Activity 4B: Speaking Role-Play: Talking to the Builder -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4B</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${(spoken.roleplay && spoken.roleplay.title) || 'Activity 4B: Speaking Role-Play: Talking to the Builder'}</h4>
-                  <p class="text-[11px] text-slate-500">${(spoken.roleplay && spoken.roleplay.summary) || 'Role-play a polite, professional negotiation between a GSEA safety officer, a construction contractor, and an observer.'}</p>
-                </div>
-              </div>
-              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Spoken Negotiation</span>
-            </div>
-
-            ${renderActivityInstructions(spoken.roleplay || spoken, theme)}
-
-            <!-- Scenario Box -->
-            <div class="p-4 bg-sky-50/80 border border-sky-200 rounded-none space-y-2 text-xs">
-              <div class="flex items-center gap-2 text-sky-950 font-bold">
-                <svg width="16" height="16" class="text-sky-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span>The Operational Scenario: Runway 09 Crane Safeguarding Negotiation</span>
-              </div>
-              <p class="text-sky-900 leading-relaxed font-medium">${(spoken.roleplay && spoken.roleplay.scenario) || spoken.scenario || ''}</p>
-            </div>
-
-            <!-- Role Cards -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
-              ${((spoken.roleplay && spoken.roleplay.roles) || spoken.roles || []).map(r => `
-                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2 flex flex-col justify-between">
-                  <div>
-                    <div class="flex items-center justify-between gap-1 border-b border-slate-200 pb-1.5">
-                      <h5 class="text-xs font-bold text-slate-900">${r.title}</h5>
-                      <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-none bg-white text-slate-600 border border-slate-200">${r.badge}</span>
-                    </div>
-                    <ul class="mt-2 space-y-1.5 pl-4 list-disc text-[11px] text-slate-700 leading-relaxed">
-                      ${r.bullets.map(b => `<li>${b}</li>`).join('')}
-                    </ul>
-                  </div>
-                </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2">
+              ${easaLibrary.map(doc => `
+                <a href="${easaBase}${doc.file}" target="_blank" rel="noopener noreferrer" class="p-2.5 border rounded-none flex flex-col justify-between gap-1 no-underline transition-colors ${doc.primary ? 'bg-sky-50 border-[#009FE3] hover:bg-sky-100/70' : 'bg-slate-50 border-slate-200 hover:border-[#009FE3]'}">
+                  <span class="font-mono text-[9.5px] font-semibold uppercase ${doc.primary ? 'text-[#0284c7]' : 'text-slate-500'}">${doc.code}</span>
+                  <span class="text-xs font-bold text-slate-900 leading-snug">${doc.name}</span>
+                  <span class="font-mono text-[10px] font-semibold text-[#0284c7]">Open PDF &rarr;</span>
+                </a>
               `).join('')}
             </div>
+            <div class="p-2.5 bg-slate-50 border border-slate-200 text-[11.5px] text-slate-700 flex flex-wrap items-center gap-x-4 gap-y-1">
+              <span><strong>Workstation Setup:</strong> Place the EASA PDF on the left half of your screen (50%) and this worksheet on the right (50%).</span>
+              <span><strong>Bookmarks (<kbd class="px-1 py-0.5 bg-white border border-slate-300 font-mono text-[10px]">F4</kbd>):</strong> 4&times; faster than <kbd class="px-1 py-0.5 bg-white border border-slate-300 font-mono text-[10px]">Ctrl+F</kbd>; use <kbd class="px-1 py-0.5 bg-white border border-slate-300 font-mono text-[10px]">Ctrl+Shift+F</kbd> for exact phrase search.</span>
+            </div>
+          </div>
 
-            <!-- Useful Phrases Box -->
-            <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-none space-y-2 text-xs">
-              <h5 class="font-bold text-emerald-950 flex items-center gap-2">
-                <svg width="15" height="15" class="text-emerald-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
-                <span>Useful Conversational Phrases (Use these during the role-play):</span>
-              </h5>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-slate-800">
-                ${((spoken.roleplay && spoken.roleplay.usefulPhrases) || spoken.usefulPhrases || []).map(ph => `
-                  <div class="p-2 bg-white border border-emerald-200 rounded-none text-[11px] italic text-emerald-950 font-medium">
-                    &ldquo;${ph}&rdquo;
+          <!-- HOUR 1: EASA Document Architecture & Regulatory Hierarchy -->
+          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-none space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
+              <div class="flex items-center gap-2.5">
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${primary};">Hour 1</span>
+                <div>
+                  <h4 class="text-sm sm:text-base font-bold text-slate-900">EASA Document Architecture &amp; Regulatory Hierarchy</h4>
+                  <p class="text-[11px] text-slate-500">Map the 4-tier European aviation legal chain, navigate Reg. (EU) 2017/373 live, and explain AltMoC procedures.</p>
+                </div>
+              </div>
+              <span class="font-mono text-[10.5px] font-semibold text-[#0284c7] uppercase tracking-wider shrink-0">Core PDF: Reg. (EU) 2017/373</span>
+            </div>
+
+            <!-- 1A. Opening Hook & 4-Tier EASA Stack -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+              <div class="lg:col-span-7 bg-slate-50 border border-slate-200 p-4 rounded-none space-y-2.5">
+                <div class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7]">Stage 1 &bull; The 4-Tier EASA Legal Stack</div>
+                <div class="space-y-2 text-xs">
+                  <div class="p-2.5 bg-white border border-slate-200 border-l-4 border-l-slate-900 flex items-center justify-between gap-2">
+                    <div><strong class="text-slate-900">[LEVEL 1] Basic Regulation (EU) 2018/1139</strong><div class="text-[11px] text-slate-600">Parent law passed by EU Parliament &amp; Council (&ldquo;National Constitution&rdquo;)</div></div>
+                    <span class="font-mono text-[10px] font-semibold px-2 py-0.5 bg-slate-100 text-slate-800 border border-slate-300 shrink-0">FOUNDATION</span>
+                  </div>
+                  <div class="p-2.5 bg-white border border-slate-200 border-l-4 border-l-[#009FE3] flex items-center justify-between gap-2">
+                    <div><strong class="text-slate-900">[LEVEL 2] Implementing Rules (IR)</strong><div class="text-[11px] text-slate-600">Binding Commission rules across all EU Member States (&ldquo;Highway Traffic Code&rdquo;)</div></div>
+                    <span class="font-mono text-[10px] font-semibold px-2 py-0.5 bg-sky-50 text-[#0284c7] border border-sky-200 shrink-0">HARD LAW / SHALL</span>
+                  </div>
+                  <div class="p-2.5 bg-white border border-slate-200 border-l-4 border-l-amber-500 flex items-center justify-between gap-2">
+                    <div><strong class="text-slate-900">[LEVEL 3] Acceptable Means of Compliance (AMC)</strong><div class="text-[11px] text-slate-600">Official standard recipe; deviation requires prior AltMoC (&ldquo;Driving School Manual&rdquo;)</div></div>
+                    <span class="font-mono text-[10px] font-semibold px-2 py-0.5 bg-amber-50 text-amber-800 border border-amber-200 shrink-0">RECIPE / SHOULD</span>
+                  </div>
+                  <div class="p-2.5 bg-white border border-slate-200 border-l-4 border-l-slate-400 flex items-center justify-between gap-2">
+                    <div><strong class="text-slate-900">[LEVEL 4] Guidance Material (GM)</strong><div class="text-[11px] text-slate-600">Explanatory notes and examples with zero legal penalties (&ldquo;Road Trip Tips&rdquo;)</div></div>
+                    <span class="font-mono text-[10px] font-semibold px-2 py-0.5 bg-slate-50 text-slate-600 border border-slate-200 shrink-0">ADVICE / MAY</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 bg-sky-50/70 border border-sky-200 border-l-4 border-l-[#009FE3] p-4 rounded-none flex flex-col justify-between space-y-3">
+                <div class="space-y-2">
+                  <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7]">Opening Pair Discussion</span>
+                  <h5 class="text-sm font-bold text-slate-900">Night Shift at Bordeaux Airport</h5>
+                  <p class="text-xs text-slate-700 leading-relaxed">
+                    Imagine you are a TSEEAC technician on night shift at Bordeaux airport and you skip a step in a maintenance manual. Which of the four levels gets your unit shut down by a visiting DSAC safety inspector, and which one is only friendly advice? Discuss with your partner before checking below.
+                  </p>
+                </div>
+                <details class="bg-white border border-sky-200 p-2.5 text-[11px] text-slate-700">
+                  <summary class="font-semibold text-[#0284c7] cursor-pointer select-none">Check Opening Answer &rarr;</summary>
+                  <p class="mt-1.5 leading-relaxed"><strong>Level 2 (IR)</strong> shuts you down immediately (illegal non-compliance). <strong>Level 3 (AMC)</strong> is standard baseline practice — deviating requires an approved <strong>AltMoC</strong>. <strong>Level 4 (GM)</strong> is helpful advice with no legal penalty.</p>
+                </details>
+              </div>
+            </div>
+
+            <!-- 1B. Guided Live PDF Walkthrough -->
+            <div class="p-4 bg-slate-50 border border-slate-200 rounded-none space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <div>
+                  <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7]">Stage 2 &bull; Hands-On PDF Practice</span>
+                  <h5 class="text-sm font-bold text-slate-900">Guided Live Walkthrough: Inside Reg. (EU) 2017/373</h5>
+                </div>
+                <a href="${easaBase}EASA_EAR_ATM-ANS.pdf" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] font-semibold text-[#0284c7] hover:underline no-underline">Open ATM/ANS PDF &rarr;</a>
+              </div>
+              <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs text-slate-700">
+                <li class="p-2.5 bg-white border border-slate-200"><strong class="text-slate-900 block mb-0.5">Step 1: Open Bookmarks</strong>Open <em>Easy Access Rules for ATM/ANS</em> and press <kbd class="px-1 bg-slate-100 border border-slate-300 font-mono text-[10px]">F4</kbd> to view the Bookmarks tree.</li>
+                <li class="p-2.5 bg-white border border-slate-200"><strong class="text-slate-900 block mb-0.5">Step 2: Cover Regs vs. Annexes</strong>Locate <strong>Cover Regulation Articles 1–10</strong> before Annex I, then compare with Technical Annexes I–XIII.</li>
+                <li class="p-2.5 bg-white border border-slate-200"><strong class="text-slate-900 block mb-0.5">Step 3: Find an IR (Hard Law)</strong>Jump to <strong>Annex IV (Part-ATS) &rarr; ATS.OR.315</strong>. Notice the blue/bold Implementing Rule banner and the verb <em>shall</em>.</li>
+                <li class="p-2.5 bg-white border border-slate-200"><strong class="text-slate-900 block mb-0.5">Step 4: Spot AMC &amp; GM</strong>Read directly beneath it: <strong>AMC1 ATS.OR.315(a)</strong> (yellow/grey block, <em>should</em>) and any associated <strong>GM</strong>.</li>
+              </ol>
+            </div>
+
+            <!-- 1C. Student Reference Extracts (Boxes 1A, 1B, 1C + Extract B) -->
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-slate-600">Reference Extracts &bull; Easy Access Rules for ATM/ANS (Reg. (EU) 2017/373)</span>
+                <span class="text-[11px] text-slate-500">Use alongside your live split-screen PDF</span>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-1.5">
+                  <div class="font-mono text-[10px] font-semibold text-[#0284c7] uppercase">Box 1A &bull; Easy Access Rules Disclaimer (Page 3)</div>
+                  <p class="text-[11.5px] text-slate-700 italic leading-relaxed">&ldquo;This document is an unofficial consolidated publication produced by EASA for informational and operational convenience only. It has no legal status. The only authentic European Union law is that published in the Official Journal of the European Union (OJEU). In the event of any discrepancies between this publication and the official texts published in the Official Journal, the latter shall prevail.&rdquo;</p>
+                </div>
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-1.5">
+                  <div class="font-mono text-[10px] font-semibold text-[#0284c7] uppercase">Box 1B &bull; Cover Regulation Scope (Art. 1 — Hard Law)</div>
+                  <p class="text-[11.5px] text-slate-700 leading-relaxed"><strong>1. This Regulation lays down detailed rules concerning:</strong> (a) common requirements for the provision of air traffic management and air navigation services (ATM/ANS) for general air traffic; (b) the certification and oversight of service providers by competent authorities; (c) conditions for issuing, maintaining, amending, limiting, suspending or revoking service provider certificates across all EU Member States.</p>
+                </div>
+                <div class="p-3.5 bg-white border border-slate-200 rounded-none space-y-2 md:col-span-2">
+                  <div class="font-mono text-[10px] font-semibold text-[#0284c7] uppercase">Box 1C &bull; Implementing Rule vs. AMC vs. AltMoC (Annexes III &amp; IV)</div>
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-[11.5px]">
+                    <div class="p-2.5 bg-sky-50/70 border border-sky-200">
+                      <div class="font-mono text-[10px] font-semibold text-[#0284c7]">[IR — HARD LAW] ATS.OR.315</div>
+                      <p class="text-slate-700 mt-1">&ldquo;An air traffic services provider <strong>shall</strong> develop, implement and monitor a fatigue management policy in order to manage the risks related to fatigue of air traffic controllers.&rdquo;</p>
+                    </div>
+                    <div class="p-2.5 bg-amber-50/70 border border-amber-200">
+                      <div class="font-mono text-[10px] font-semibold text-amber-800">[AMC — SOFT LAW] AMC1 ATS.OR.315(a)</div>
+                      <p class="text-slate-700 mt-1">&ldquo;The fatigue management policy <strong>should</strong> address the specific operational context, including night-time operations occurring between 00:00 and 05:59 local time.&rdquo;</p>
+                    </div>
+                    <div class="p-2.5 bg-slate-50 border border-slate-200">
+                      <div class="font-mono text-[10px] font-semibold text-slate-800">[IR — HARD LAW] ATM/ANS.OR.A.015</div>
+                      <p class="text-slate-700 mt-1">&ldquo;When a service provider wishes to use an AltMoC, it <strong>shall</strong>, prior to implementing it, provide the competent authority with a full description of the alternative means of compliance and demonstrate that compliance with the IR is achieved.&rdquo;</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-1 md:col-span-2">
+                  <div class="font-mono text-[10px] font-semibold text-slate-600 uppercase">Extract B &bull; Changes to a Functional System (ATM/ANS.OR.A.045 &amp; GM1)</div>
+                  <p class="text-[11.5px] text-slate-700 leading-relaxed"><strong>[IR] ATM/ANS.OR.A.045:</strong> &ldquo;A service provider planning a change to its functional system <strong>shall</strong>: (1) notify the competent authority; (2) provide the competent authority with the safety assessment...&rdquo; &mdash; <strong>[GM1]:</strong> &ldquo;A change to a functional system may be software, hardware, operational procedures, human resources, or a combination thereof.&rdquo;</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 1D. Activity 1: Bluff the Auditor + Oral Clash -->
+            <div class="p-4 bg-slate-50 border border-slate-200 rounded-none space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <div>
+                  <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7]">Activity 1 &bull; Paired Game &amp; Roleplay</span>
+                  <h5 class="text-sm font-bold text-slate-900">The &ldquo;Bluff the Auditor&rdquo; Game &amp; Oral Clash</h5>
+                </div>
+                <button type="button" onclick="document.querySelectorAll('.bluff-ans-s1').forEach(function(el){el.classList.toggle('hidden');});" class="no-print px-2.5 py-1 bg-white hover:bg-slate-100 border border-slate-300 text-[11px] font-semibold text-slate-800 cursor-pointer">Show / Hide All Verdicts</button>
+              </div>
+              <div class="p-3 bg-white border border-slate-200 text-xs text-slate-700 space-y-1">
+                <div class="font-mono text-[10px] font-semibold uppercase text-[#0284c7]">Student Instructions (1 Laptop + Scrap Paper per Pair)</div>
+                <ol class="list-decimal pl-4 space-y-0.5">
+                  <li><strong>Read &amp; Raid:</strong> Check each tower-manager claim directly inside the live <em>Easy Access Rules for ATM/ANS (Reg. 2017/373)</em> PDF using the lookup hint.</li>
+                  <li><strong>Record Verdict:</strong> Write down <strong>TRUTH</strong>, <strong>BLUFF</strong>, or <strong>HALF-RIGHT</strong> plus the exact Implementing Rule or AMC code.</li>
+                  <li><strong>Oral Clash (Laptops Turned Away):</strong> Pair A plays the Corner-Cutting Ops Manager trying to save money by skipping an AMC; Pair B plays the visiting DSAC Inspector and shuts down the excuse in plain English using <strong>ATM/ANS.OR.A.015</strong>.</li>
+                </ol>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                ${bluffStatements.map(st => `
+                  <div class="p-3.5 bg-white border border-slate-200 rounded-none flex flex-col justify-between gap-2.5">
+                    <div class="space-y-1.5">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-[10px] font-semibold text-[#0284c7]">STATEMENT 0${st.id}</span>
+                        <span class="font-mono text-[9.5px] text-slate-500">Check: ${st.lookup}</span>
+                      </div>
+                      <p class="text-xs font-medium text-slate-800 leading-relaxed">${st.quote}</p>
+                    </div>
+                    <div>
+                      <button type="button" onclick="const el=document.getElementById('bluff-ans-s1-${st.id}'); el.classList.toggle('hidden');" class="no-print text-[11px] font-semibold text-[#0284c7] hover:underline cursor-pointer">Toggle Verdict &amp; Rule Reference &rarr;</button>
+                      <div id="bluff-ans-s1-${st.id}" class="bluff-ans-s1 hidden mt-2 p-2.5 bg-slate-50 border border-slate-200 text-[11px] space-y-1">
+                        <span class="inline-block font-mono text-[10px] font-semibold px-2 py-0.5 border ${st.badgeCls}">${st.verdict}</span>
+                        <p class="text-slate-700 leading-relaxed">${st.explanation}</p>
+                      </div>
+                    </div>
                   </div>
                 `).join('')}
               </div>
             </div>
 
-            <!-- Student C Interactive Peer Feedback Checklist -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
-                <div class="flex items-center gap-2">
-                  <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-amber-950">Student C: Observer &amp; Peer Feedback Checklist</h5>
+            <!-- 1E. Activity 2: Paired Scavenger Hunt -->
+            <div class="p-4 bg-white border border-slate-200 rounded-none space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                <div>
+                  <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7]">Activity 2 &bull; Live PDF Lookup</span>
+                  <h5 class="text-sm font-bold text-slate-900">Paired Scavenger Hunt (4 Challenges)</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Interactive Peer Evaluation</span>
+                <button type="button" onclick="document.querySelectorAll('.scav-ans-s1').forEach(function(el){el.classList.toggle('hidden');});" class="no-print px-2.5 py-1 bg-slate-50 hover:bg-slate-100 border border-slate-300 text-[11px] font-semibold text-slate-800 cursor-pointer">Show / Hide All Answers</button>
               </div>
-              <p class="text-xs text-amber-900 leading-relaxed">During the 6-minute negotiation, Student C evaluates both speakers and checks off these 4 criteria before giving 2 minutes of spoken feedback:</p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                ${((spoken.roleplay && spoken.roleplay.peerChecklist) || [
-                  { id: 1, label: "Did Student A use correct rule words (shall, must, should, may) without hesitating?" },
-                  { id: 2, label: "Did Student B express the commercial deadlines and equipment costs clearly?" },
-                  { id: 3, label: "Was the conversation polite, professional, and diplomatic throughout?" },
-                  { id: 4, label: "Did both speakers reach a realistic safety compromise (night work, lower boom, red warning lights)?" }
-                ]).map(item => `
-                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-none cursor-pointer hover:bg-amber-50/50 transition-all select-none">
-                    <input type="checkbox" class="mt-0.5 rounded-none border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
-                    <span class="text-[11px] text-slate-800 leading-snug font-medium">${item.label}</span>
-                  </label>
+              <div class="p-3 bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-1">
+                <div class="font-mono text-[10px] font-semibold uppercase text-[#0284c7]">Student Instructions</div>
+                <p><strong>1.</strong> Open the live EASA PDF in split-screen. <strong>2.</strong> Use the Bookmarks panel (<kbd class="px-1 bg-white border border-slate-300 font-mono text-[10px]">F4</kbd>) to locate each answer. <strong>3.</strong> Note the exact Article/Rule code and prepare to explain it in your own words without reading from the screen.</p>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                ${scavengerCases.map(c => `
+                  <div class="p-3.5 bg-slate-50/70 border border-slate-200 rounded-none flex flex-col justify-between gap-2">
+                    <div class="space-y-1">
+                      <div class="text-xs font-bold text-slate-900">${c.title}</div>
+                      <div class="font-mono text-[10px] text-[#0284c7]">Where to look: ${c.lookup}</div>
+                      <p class="text-[11.5px] text-slate-700 leading-relaxed">${c.task}</p>
+                    </div>
+                    <div>
+                      <button type="button" onclick="const el=document.getElementById('scav-ans-s1-${c.id}'); el.classList.toggle('hidden');" class="no-print text-[11px] font-semibold text-[#0284c7] hover:underline cursor-pointer">Show Answer Key &rarr;</button>
+                      <div id="scav-ans-s1-${c.id}" class="scav-ans-s1 hidden mt-2 p-2.5 bg-white border border-slate-200 text-[11px] text-slate-700 leading-relaxed">
+                        <strong class="text-slate-900">Answer Key:</strong> ${c.answer}
+                      </div>
+                    </div>
+                  </div>
                 `).join('')}
               </div>
             </div>
-          </div>
-          <!-- Activity 5: Safety Check & Rules to Reality -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Safety Check: What Could Go Wrong?'}</h4>
-                  <p class="text-[11px] text-slate-500">${safety.summary || 'Collaborative 4-step safety check and 60-second unscripted ramp reality explanation.'}</p>
-                </div>
-              </div>
-              <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Safety Analysis</span>
-            </div>
 
-            ${renderActivityInstructions(safety, theme)}
-
-            <!-- Clean Plain English Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
-              <table class="w-full text-xs text-left">
-                <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
-                  <tr>
-                    <th class="p-3 w-1/3">Simple Safety Question</th>
-                    <th class="p-3 w-2/3">Agreed Class Answer</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-slate-200 text-slate-700 bg-white">
-                  ${(safety.rows || []).map(row => `
-                    <tr class="hover:bg-slate-50">
-                      <td class="p-3 font-bold text-slate-900 bg-slate-50/50">${row.question}</td>
-                      <td class="p-3 text-[11px] leading-relaxed text-slate-800">${row.answer}</td>
-                    </tr>
-                  `).join('')}
-                </tbody>
-              </table>
-            </div>
-
-            <!-- Rules to Reality Wrap-Up (Bolstered Component) -->
-            <div class="mt-4 p-4 bg-amber-50/80 border border-amber-200 rounded-none space-y-2.5">
-              <div class="flex items-center justify-between gap-2 border-b border-amber-200 pb-2">
-                <div class="flex items-center gap-2">
-                  <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-amber-950">${(safety.rulesToReality && safety.rulesToReality.title) || 'Rules to Reality: 60-Second Pair Spoken Wrap-Up'}</h5>
-                </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Spoken Fluency</span>
-              </div>
-              <p class="text-xs text-amber-900 leading-relaxed font-medium">${(safety.rulesToReality && safety.rulesToReality.prompt) || 'Pick one operational rule from today (crane height, FOD, apron speed, refuelling in lightning, or glycol runoff). In pairs, deliver an unscripted 60-second operational summary explaining: 1) What is the exact rule? 2) Why do ground teams sometimes ignore it? 3) What is the real-world safety consequence on the ramp?'}</p>
-            </div>
-          </div>
-
-          <!-- Activity 6: Operational Notes & Safeguarding Decision -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
-              <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-semibold px-2.5 py-1 rounded-none bg-[#009FE3]">NOTES</span>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">Activity 6: Operational Notes &amp; Safeguarding Decision</h4>
-                  <p class="text-[11px] text-slate-500">Record your team's role-play conclusions and safeguarding decisions for the crane. Auto-saved in browser.</p>
-                </div>
-              </div>
-              <div class="flex items-center gap-2 text-[11px]">
-                <span id="notes-status-s1" class="font-bold text-emerald-600 flex items-center gap-1">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
-                  <span>Auto-saved locally</span>
+            <!-- Collapsible Full Teacher Playbook, Glossary, Scripts & Answer Guide -->
+            <details class="no-print group border border-slate-200 bg-slate-50 p-3.5 rounded-none text-xs">
+              <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer select-none">
+                <span class="flex items-center gap-2">
+                  <span class="font-mono text-[10px] font-semibold uppercase px-2 py-0.5 bg-white border border-slate-300 text-[#0284c7]">Teacher Guide</span>
+                  <span>Full Non-Specialist Playbook, Opening Script, Glossary &amp; Floor Prompts</span>
                 </span>
-                <button type="button" onclick="window.clearLessonNotes('1')" class="text-slate-400 hover:text-rose-600 underline cursor-pointer no-print ml-2 font-medium">Clear</button>
-              </div>
-            </div>
+                <span class="text-slate-600 group-open:rotate-180 transition-transform">&#9662;</span>
+              </summary>
+              <div class="mt-3 pt-3 border-t border-slate-200 space-y-3 text-slate-700">
+                <div class="bg-white border border-slate-200 p-3 space-y-1.5">
+                  <div class="font-mono text-[10px] font-semibold uppercase text-[#0284c7]">Teacher Analogy &amp; Exact Opening Script</div>
+                  <p class="text-[11px]"><strong>Analogy:</strong> <strong>National Constitution</strong> (Basic Reg) &rarr; <strong>Highway Traffic Code</strong> (IR: breaking it is illegal) &rarr; <strong>Official Driving School Manual</strong> (AMC: standard recipe) &rarr; <strong>Road Trip Tips</strong> (GM: helpful advice, zero penalties).</p>
+                  <p class="text-[11px] italic bg-slate-50 p-2 border border-slate-200">&ldquo;Don&rsquo;t copy this down yet. Imagine you are a TSEEAC technician on night shift at Bordeaux airport and you skip a step in a maintenance manual. Which of these four levels gets your unit shut down by a visiting DSAC safety inspector, and which one is just friendly advice? Discuss with your partner.&rdquo;</p>
+                </div>
 
-            <div class="space-y-4">
-              <div class="notes-textarea-container">
-                <label class="block text-xs font-bold text-slate-800 mb-1 flex items-center justify-between">
-                  <span>1. Negotiation Outcome with Building Contractor:</span>
-                  <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
-                </label>
-                <textarea id="notes-roleplay-s1" oninput="window.saveLessonNote('1', 'roleplay', this.value)" rows="3" placeholder="e.g., Agreed conditions with contractor: 28-day notice confirmed, boom must be lowered below 35m during active flight hours (06h00–22h00), red obstacle warning lights installed at crane tip..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('1', 'roleplay') : ''}</textarea>
-                <div id="print-notes-roleplay-s1" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('1', 'roleplay') : '') || '[No negotiation notes recorded]'}</div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <div class="bg-white border border-slate-200 p-3 space-y-1.5">
+                    <div class="font-mono text-[10px] font-semibold uppercase text-[#0284c7]">60-Second Teacher Glossary (No Aviation Degree Needed)</div>
+                    <ul class="space-y-1 text-[11px]">
+                      <li><strong>ANSP:</strong> Air navigation company (in France: <strong>DSNA</strong>).</li>
+                      <li><strong>Competent Authority / NCA:</strong> National safety regulator (in France: <strong>DSAC</strong>).</li>
+                      <li><strong>Hard Law (IR):</strong> Binding EU law using <em>shall</em>; triggers a safety finding if broken.</li>
+                      <li><strong>Soft Law (AMC / GM):</strong> AMC (<em>should</em>) = standard recipe; GM = non-binding notes.</li>
+                      <li><strong>AltMoC:</strong> Formal DSAC-approved alternative to an AMC with risk assessment.</li>
+                      <li><strong>Functional System:</strong> Hardware + Software + Procedures + People (ATM/ANS.OR.A.045).</li>
+                      <li><strong>AIRAC vs. NOTAM:</strong> 28-day scheduled map/procedure cycle vs. urgent temporary alert.</li>
+                      <li><strong>LVP:</strong> Low Visibility Procedures (fog/visibility below 550m).</li>
+                    </ul>
+                  </div>
+                  <div class="bg-white border border-slate-200 p-3 space-y-2">
+                    <div>
+                      <div class="font-mono text-[10px] font-semibold uppercase text-[#0284c7]">&ldquo;If You Get Stuck&rdquo; — Three Infallible Questions</div>
+                      <ol class="list-decimal pl-4 space-y-0.5 text-[11px] mt-1">
+                        <li><strong>&ldquo;Show me the code.&rdquo;</strong> (e.g., ATM/ANS.OR.A.045(a)(2))</li>
+                        <li><strong>&ldquo;What is the governing verb?&rdquo;</strong> (<em>shall</em>, <em>should</em>, or <em>may</em>)</li>
+                        <li><strong>&ldquo;Say it without the screen.&rdquo;</strong> (Half-close laptop; plain English impact + action)</li>
+                      </ol>
+                    </div>
+                    <div class="pt-2 border-t border-slate-200">
+                      <div class="font-mono text-[10px] font-semibold uppercase text-[#0284c7]">Ready-to-Use Floor Prompts</div>
+                      <ul class="space-y-1 text-[11px] mt-1">
+                        <li><strong>No Reading Aloud:</strong> &ldquo;Close the screen half-way. Five words: what must the technician physically do?&rdquo;</li>
+                        <li><strong>Push Deeper in PDF:</strong> &ldquo;Put away Ctrl+F. Open Bookmarks — which Annex covers this?&rdquo;</li>
+                        <li><strong>Oral Clash Spark:</strong> &ldquo;Manager, tell the inspector why you skipped this AMC to save 20,000 euros. Inspector, explain why that shuts down their tower.&rdquo;</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
               </div>
-
-              <div class="notes-textarea-container">
-                <label class="block text-xs font-bold text-slate-800 mb-1 flex items-center justify-between">
-                  <span>2. Safeguarding Record &amp; NOTAM Decision:</span>
-                  <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
-                </label>
-                <textarea id="notes-safety-s1" oninput="window.saveLessonNote('1', 'safety', this.value)" rows="3" placeholder="e.g., OLS approach surface protected (gradient 2%). Issue NOTAM 48 hours prior to crane erection stating temporary obstacle 48m AGL at 2,200m from Runway 09 threshold..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('1', 'safety') : ''}</textarea>
-                <div id="print-notes-safety-s1" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('1', 'safety') : '') || '[No safeguarding decision recorded]'}</div>
-              </div>
-            </div>
+            </details>
           </div>
+
+          <!-- HOUR 2: Shared MTF Speaking Studio -->
+          ${typeof window.renderHour2MtfStudio === 'function' ? window.renderHour2MtfStudio(1, theme) : ''}
         </div>
       `;
     }
@@ -760,38 +492,36 @@ function renderLessonContentTabSession2(sessionData, theme) {
 
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
-          <!-- V2 White Editorial Lesson Header -->
-          <div class="bg-white border border-slate-200 rounded-none">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
-              <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 • Session 2</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'Safety Alerts & Ramp Briefings'}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Operational Text Simplification, Chunking & 90-Second Stand-Up Briefings'}</p>
+          <!-- Printable Action Bar -->
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">DIGITAL WORKSHEET</span>
+                <span class="text-xs font-bold text-slate-700">AT Module 1 • Session 2</span>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S2_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 2)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'Safety Alerts & Ramp Briefings'}</h3>
             </div>
-            <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-semibold text-slate-800">Role Context:</span>
-                <span class="text-slate-600">GSEA / TSEEAC</span>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Total Duration:</span>
-                <span class="font-mono font-semibold text-slate-900">120 Minutes</span>
-              </div>
-            </div>
+            <a href="docs/GSEA_S3_M1_S2_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Lesson Worksheet (PDF)</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
+
+          <!-- Hero Banner & Context -->
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
+            <div class="relative bg-slate-900">
+              <img src="${hero.image || 'images/s3_m1_session2_audit.jpg'}" alt="${hero.title || 'Safety Alerts'}" class="w-full h-48 sm:h-64 object-cover object-top" style="object-position: center 12%;" onerror="this.onerror=null;this.src='images/s3_m1_session2_audit.jpg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-4 sm:p-5">
+                <span class="text-[11px] font-bold text-amber-300 uppercase tracking-wider">Technical English • Module 1</span>
+                <h3 class="text-lg sm:text-2xl font-black text-white mt-0.5">${hero.title || 'Safety Alerts & Ramp Briefings'}</h3>
+                <p class="text-xs sm:text-sm text-slate-200 mt-1 line-clamp-2">${hero.subtitle || 'Operational Text Simplification, Chunking & 90-Second Stand-Up Briefings'}</p>
+              </div>
+            </div>
             <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex items-center gap-2">
                 <span class="font-bold text-slate-800">Target Level:</span>
-                <span class="bg-sky-100 text-slate-800 font-bold px-2 py-0.5 rounded-none">${hero.targetLevel || 'CEFR B1–B2'}</span>
+                <span class="bg-indigo-100 text-indigo-800 font-bold px-2 py-0.5 rounded">${hero.targetLevel || 'CEFR B1–B2'}</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-bold text-slate-800">Audience:</span>
                 <span class="text-slate-600">${hero.roleContext || 'GSEA Student Training (TSEEAC Airside Safety & Ground Operations Focus)'}</span>
@@ -806,12 +536,12 @@ function renderLessonContentTabSession2(sessionData, theme) {
           ${renderSessionBriefingBanner(sessionData, theme)}
 
           <!-- Activity 1: Warm-up: Modal Quick-Fire & Ramp Hazard Scan -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 1</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Warm-up: Modal Quick-Fire & Ramp Hazard Scan'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${opening.title || 'Activity 1: Warm-up: Modal Quick-Fire & Ramp Hazard Scan'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.summary || 'Rapid retrieval sprint checking modal categories and pair brainstorming on apron danger zones.'}</p>
                 </div>
               </div>
@@ -821,10 +551,10 @@ function renderLessonContentTabSession2(sessionData, theme) {
             ${renderActivityInstructions(opening, theme)}
 
             <!-- Modal Quick-Fire Sprint (Bolstered Component) -->
-            <div class="p-4 bg-blue-50/70 border border-blue-200 rounded-none space-y-3">
+            <div class="p-4 bg-blue-50/70 border border-blue-200 rounded-xl space-y-3">
               <div class="flex items-center justify-between gap-2 border-b border-blue-200/80 pb-2">
                 <div class="flex items-center gap-2">
-                  <span class="text-xs font-bold px-2 py-0.5 rounded-none bg-blue-200 text-blue-900">REVIEW SPRINT</span>
+                  <span class="text-xs font-black px-2 py-0.5 rounded bg-blue-200 text-blue-900">REVIEW SPRINT</span>
                   <h5 class="text-xs sm:text-sm font-bold text-blue-950">Modal Quick-Fire: Hard Law (IR) vs. AMC vs. GM / Permission</h5>
                 </div>
                 <span class="text-[10px] font-bold text-blue-700 uppercase tracking-wider">Session 1 Retrieval</span>
@@ -832,10 +562,10 @@ function renderLessonContentTabSession2(sessionData, theme) {
               <p class="text-xs text-blue-900 leading-relaxed">Identify whether each operational statement represents <strong>Hard Law (IR)</strong>, an <strong>Acceptable Means of Compliance (AMC)</strong>, or <strong>Guidance Material / Statutory Permission (GM)</strong>. Look for the modal anchor:</p>
               <div class="space-y-2.5">
                 ${(opening.reviewSprint || []).map(item => `
-                  <div class="p-3 bg-white border border-blue-200/90 rounded-none space-y-2">
+                  <div class="p-3 bg-white border border-blue-200/90 rounded-lg shadow-2xs space-y-2">
                     <div class="flex items-start justify-between gap-2">
                       <div class="flex items-start gap-2">
-                        <span class="text-blue-800 font-bold text-xs shrink-0 mt-0.5">0${item.id}.</span>
+                        <span class="text-blue-800 font-black text-xs shrink-0 mt-0.5">0${item.id}.</span>
                         <p class="text-xs font-medium text-slate-800 leading-snug">&ldquo;${item.statement}&rdquo;</p>
                       </div>
                     </div>
@@ -843,9 +573,9 @@ function renderLessonContentTabSession2(sessionData, theme) {
                       <button type="button" onclick="const el=document.getElementById('sprint-ans-s2-${item.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Check Category &amp; Rationale' : 'Hide Rationale';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-blue-700 hover:text-blue-950 cursor-pointer">
                         <span>Check Category &amp; Rationale</span> &rarr;
                       </button>
-                      <div id="sprint-ans-s2-${item.id}" class="hidden p-2.5 bg-blue-50 border border-blue-200 rounded-none text-[11px] text-blue-950 w-full space-y-1">
+                      <div id="sprint-ans-s2-${item.id}" class="hidden p-2.5 bg-blue-50 border border-blue-200 rounded-md text-[11px] text-blue-950 w-full space-y-1">
                         <div class="flex items-center gap-2">
-                          <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase ${item.badgeColor === 'rose' ? 'bg-rose-100 text-rose-800 border border-rose-200' : (item.badgeColor === 'amber' ? 'bg-amber-100 text-amber-800 border border-amber-200' : 'bg-emerald-100 text-emerald-800 border border-emerald-200')}">${item.type}</span>
+                          <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase ${item.badgeColor === 'rose' ? 'bg-rose-100 text-rose-800 border border-rose-200' : (item.badgeColor === 'amber' ? 'bg-amber-100 text-amber-800 border border-amber-200' : 'bg-emerald-100 text-emerald-800 border border-emerald-200')}">${item.type}</span>
                           <span class="text-[10px] font-bold text-slate-500 font-mono">Anchor: ${item.anchor}</span>
                         </div>
                         <p class="leading-relaxed font-medium">${item.explanation}</p>
@@ -857,7 +587,7 @@ function renderLessonContentTabSession2(sessionData, theme) {
             </div>
 
             <!-- Pair Discussion Prompts with Revealable Example Answers -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
@@ -871,9 +601,9 @@ function renderLessonContentTabSession2(sessionData, theme) {
                   const qText = typeof p === 'object' ? p.question : p;
                   const answers = typeof p === 'object' && Array.isArray(p.exampleAnswers) ? p.exampleAnswers : [];
                   return `
-                    <div class="p-3 bg-white border border-amber-200/90 rounded-none space-y-2">
+                    <div class="p-3 bg-white border border-amber-200/90 rounded-lg shadow-2xs space-y-2">
                       <div class="flex items-start gap-2">
-                        <span class="text-amber-800 font-bold text-xs shrink-0 mt-0.5">0${pId}.</span>
+                        <span class="text-amber-800 font-black text-xs shrink-0 mt-0.5">0${pId}.</span>
                         <p class="text-xs font-bold text-slate-800 leading-snug">${qText}</p>
                       </div>
                       ${answers.length > 0 ? `
@@ -881,7 +611,7 @@ function renderLessonContentTabSession2(sessionData, theme) {
                           <button type="button" onclick="const box=document.getElementById('disc-ans-s2-${pId}'); box.classList.toggle('hidden'); this.querySelector('span').innerText = box.classList.contains('hidden') ? 'View Example Ideas &amp; Answers' : 'Hide Example Ideas';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-amber-700 hover:text-amber-900 cursor-pointer">
                             <span>View Example Ideas &amp; Answers</span> &rarr;
                           </button>
-                          <div id="disc-ans-s2-${pId}" class="hidden mt-2 p-2.5 bg-amber-50/90 border border-amber-200 rounded-none text-[11px] text-slate-700 space-y-1.5">
+                          <div id="disc-ans-s2-${pId}" class="hidden mt-2 p-2.5 bg-amber-50/90 border border-amber-200 rounded-md text-[11px] text-slate-700 space-y-1.5">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-amber-900 block mb-1">Example Student Answers &amp; Talking Points:</span>
                             ${answers.map(ans => `
                               <div class="flex items-start gap-2">
@@ -906,16 +636,16 @@ function renderLessonContentTabSession2(sessionData, theme) {
               </div>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                 ${((opening.diagnostic && opening.diagnostic.questions) || []).map(q => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
+                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2.5 flex flex-col justify-between">
                     <div>
                       <div class="flex items-center justify-between gap-2">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
-                        <span class="w-2 h-2 rounded-none" style="background-color: ${theme.primary};"></span>
+                        <span class="text-[10px] font-black uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
+                        <span class="w-2 h-2 rounded-full" style="background-color: ${theme.primary};"></span>
                       </div>
                       <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                     </div>
                     <div>
-                      <div id="diagnostic-ans-s2-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
+                      <div id="diagnostic-ans-s2-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 leading-relaxed shadow-xs mb-2">
                         <span class="font-bold text-slate-900">Plain English Answer:</span> ${q.answer}
                       </div>
                       <button type="button" onclick="const el=document.getElementById('diagnostic-ans-s2-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600 hover:text-slate-900 cursor-pointer">
@@ -929,12 +659,12 @@ function renderLessonContentTabSession2(sessionData, theme) {
           </div>
 
           <!-- Activity 2: Reading Authentic Safety Bulletins -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 2</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${doc.title || 'Activity 2: Reading Authentic Safety Bulletins'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${doc.title || 'Activity 2: Reading Authentic Safety Bulletins'}</h4>
                   <p class="text-[11px] text-slate-500">${doc.summary || ''}</p>
                 </div>
               </div>
@@ -944,15 +674,15 @@ function renderLessonContentTabSession2(sessionData, theme) {
             ${renderActivityInstructions(doc, theme)}
 
             <!-- SIB Viewer -->
-            <div class="rounded-none border border-amber-300 bg-white text-slate-900 overflow-hidden">
-              <div class="bg-amber-50 text-amber-800 px-4 py-2.5 border-b border-amber-200 flex items-center justify-between text-xs">
-                <div class="flex items-center gap-2 font-mono font-bold text-amber-800">
-                  <svg width="15" height="15" class="text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+            <div class="rounded-xl border border-amber-300 bg-slate-900 text-slate-100 overflow-hidden shadow-sm">
+              <div class="bg-amber-950 px-4 py-2.5 border-b border-amber-800/80 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-2 font-mono font-bold text-amber-200">
+                  <svg width="15" height="15" class="text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
                   <span>${doc.docRef || 'EASA SIB No. 2023-08'}</span>
                 </div>
-                <span class="bg-white text-amber-800 border border-amber-300 text-[10px] font-bold px-2 py-0.5 rounded-none">AUTHENTIC EASA EXTRACT</span>
+                <span class="bg-amber-800 text-amber-100 text-[10px] font-bold px-2 py-0.5 rounded">AUTHENTIC EASA EXTRACT</span>
               </div>
-              <div class="p-4 font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-800 bg-slate-50 max-h-96 overflow-y-auto select-text">${doc.docText || ''}</div>
+              <div class="p-4 font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-200 bg-slate-900/95 max-h-96 overflow-y-auto select-text">${doc.docText || ''}</div>
             </div>
 
             <!-- Reading Questions -->
@@ -960,13 +690,13 @@ function renderLessonContentTabSession2(sessionData, theme) {
               <h5 class="text-xs sm:text-sm font-bold text-slate-800">Reading Comprehension Check (Scan the text above):</h5>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                 ${((doc.questions) || []).map(q => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
+                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2.5 flex flex-col justify-between">
                     <div>
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-amber-600">Check ${q.id}</span>
+                      <span class="text-[10px] font-black uppercase tracking-wider text-amber-600">Check ${q.id}</span>
                       <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                     </div>
                     <div>
-                      <div id="read-ans-s2-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
+                      <div id="read-ans-s2-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 leading-relaxed shadow-xs mb-2">
                         <span class="font-bold text-emerald-800">Answer:</span> ${q.answer}
                       </div>
                       <button type="button" onclick="const el=document.getElementById('read-ans-s2-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-amber-700 hover:text-amber-900 cursor-pointer">
@@ -980,12 +710,12 @@ function renderLessonContentTabSession2(sessionData, theme) {
           </div>
 
           <!-- Activity 3: The Simplification Engine, 3-Bullet Rule & Chunking Clinic -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 3</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${rules.title || 'Activity 3: The Simplification Engine, 3-Bullet Rule & Chunking Clinic'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${rules.title || 'Activity 3: The Simplification Engine, 3-Bullet Rule & Chunking Clinic'}</h4>
                   <p class="text-[11px] text-slate-500">${rules.summary || ''}</p>
                 </div>
               </div>
@@ -995,40 +725,40 @@ function renderLessonContentTabSession2(sessionData, theme) {
             ${renderActivityInstructions(rules, theme)}
 
             <!-- The Simplification Engine Box -->
-            <div class="p-4 bg-sky-50/70 border border-sky-200 rounded-none space-y-3">
-              <div class="flex items-center justify-between gap-2 border-b border-sky-200/80 pb-2">
+            <div class="p-4 bg-indigo-50/70 border border-indigo-200 rounded-xl space-y-3">
+              <div class="flex items-center justify-between gap-2 border-b border-indigo-200/80 pb-2">
                 <div class="flex items-center gap-2">
-                  <svg width="16" height="16" class="text-sky-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-slate-800">Speaking Clinic: Turning Official Regulations into Clear Action Commands</h5>
+                  <svg width="16" height="16" class="text-indigo-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                  <h5 class="text-xs sm:text-sm font-bold text-indigo-950">Speaking Clinic: Turning Official Regulations into Clear Action Commands</h5>
                 </div>
-                <span class="text-[10px] font-bold text-sky-700 uppercase tracking-wider">Methodology</span>
+                <span class="text-[10px] font-bold text-indigo-700 uppercase tracking-wider">Methodology</span>
               </div>
               <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
                 ${((rules.simplificationEngine && rules.simplificationEngine.steps) || []).map(s => `
-                  <div class="p-3 bg-white border border-sky-200 rounded-none space-y-1.5">
-                    <span class="text-[10px] font-bold uppercase text-slate-800 bg-sky-100 px-1.5 py-0.5 rounded-none">Step 0${s.num}</span>
+                  <div class="p-3 bg-white border border-indigo-200 rounded-lg shadow-2xs space-y-1.5">
+                    <span class="text-[10px] font-black uppercase text-indigo-800 bg-indigo-100 px-1.5 py-0.5 rounded">Step 0${s.num}</span>
                     <h6 class="font-bold text-slate-900 text-xs leading-snug">${s.title}</h6>
-                    <p class="text-[11px] font-mono text-slate-600 italic bg-slate-50 p-1.5 rounded-none border border-slate-100">${s.example}</p>
+                    <p class="text-[11px] font-mono text-slate-600 italic bg-slate-50 p-1.5 rounded border border-slate-100">${s.example}</p>
                   </div>
                 `).join('')}
               </div>
 
               <!-- Task A Conversion Drills -->
               <div class="space-y-3 pt-2">
-                <h6 class="text-xs font-bold text-slate-800">Task A: Convert Heavy Regulatory Statements into Active Commands</h6>
+                <h6 class="text-xs font-bold text-indigo-950">Task A: Convert Heavy Regulatory Statements into Active Commands</h6>
                 <div class="space-y-3">
                   ${((rules.simplificationEngine && rules.simplificationEngine.taskA) || []).map(t => `
-                    <div class="p-3.5 bg-white border border-sky-200/90 rounded-none space-y-2.5">
+                    <div class="p-3.5 bg-white border border-indigo-200/90 rounded-xl space-y-2.5 shadow-2xs">
                       <div>
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-sky-700">SIB Regulatory Formulation 0${t.id}:</span>
-                        <p class="text-xs font-mono text-slate-700 bg-slate-50 p-2.5 rounded-none border border-slate-200 leading-relaxed mt-1">&ldquo;${t.sibText}&rdquo;</p>
+                        <span class="text-[10px] font-black uppercase tracking-wider text-indigo-700">SIB Regulatory Formulation 0${t.id}:</span>
+                        <p class="text-xs font-mono text-slate-700 bg-slate-50 p-2.5 rounded border border-slate-200 leading-relaxed mt-1">&ldquo;${t.sibText}&rdquo;</p>
                       </div>
-                      <div id="taska-ans-s2-${t.id}" class="hidden p-3 bg-emerald-50 border border-emerald-200 rounded-none text-xs space-y-1">
-                        <span class="text-[10px] font-bold uppercase text-emerald-800 block">&check; Operational Active Command:</span>
+                      <div id="taska-ans-s2-${t.id}" class="hidden p-3 bg-emerald-50 border border-emerald-200 rounded-lg text-xs space-y-1">
+                        <span class="text-[10px] font-black uppercase text-emerald-800 block">&check; Operational Active Command:</span>
                         <p class="font-bold text-emerald-950 text-xs sm:text-sm">&ldquo;${t.activeCommand}&rdquo;</p>
                         <p class="text-[11px] text-emerald-800/90 pt-1 font-medium">${t.rationale}</p>
                       </div>
-                      <button type="button" onclick="const el=document.getElementById('taska-ans-s2-${t.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Active Command' : 'Hide Command';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-sky-700 hover:text-slate-800 cursor-pointer">
+                      <button type="button" onclick="const el=document.getElementById('taska-ans-s2-${t.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Active Command' : 'Hide Command';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-indigo-700 hover:text-indigo-950 cursor-pointer">
                         <span>Reveal Active Command</span> &rarr;
                       </button>
                     </div>
@@ -1038,16 +768,16 @@ function renderLessonContentTabSession2(sessionData, theme) {
             </div>
 
             <!-- The Executive 3-Bullet Rule Challenge -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
-                  <span class="text-xs font-bold px-2 py-0.5 rounded-none bg-amber-200 text-amber-900">EXECUTIVE CHALLENGE</span>
+                  <span class="text-xs font-black px-2 py-0.5 rounded bg-amber-200 text-amber-900">EXECUTIVE CHALLENGE</span>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">The "Executive 3-Bullet Rule" Challenge (EASA SIB No. 2024-09)</h5>
                 </div>
                 <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider">Actionable Directives</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed">Under operational pressure, ground handlers only remember concise commands. Reduce the dense ramp collision bulletin to 3 bullets under strict constraints:</p>
-              <div class="p-3 bg-white border border-amber-200 rounded-none space-y-1.5 text-xs text-slate-800 font-medium">
+              <div class="p-3 bg-white border border-amber-200 rounded-lg space-y-1.5 text-xs text-slate-800 font-medium">
                 ${((rules.threeBulletRule && rules.threeBulletRule.constraints) || []).map(c => `
                   <div class="flex items-center gap-2">
                     <span class="text-amber-600 font-bold">&bull;</span>
@@ -1059,15 +789,15 @@ function renderLessonContentTabSession2(sessionData, theme) {
                 <button type="button" onclick="const el=document.getElementById('three-bullet-ans-s2'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'View Model 3-Bullet Summary' : 'Hide Model Summary';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-amber-800 hover:text-amber-950 cursor-pointer mt-1">
                   <span>View Model 3-Bullet Summary</span> &rarr;
                 </button>
-                <div id="three-bullet-ans-s2" class="hidden mt-2 p-3 bg-white border border-amber-300 rounded-none text-xs space-y-2">
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-amber-900 block">Model Answers (All under 12 words with strong action verbs):</span>
+                <div id="three-bullet-ans-s2" class="hidden mt-2 p-3 bg-white border border-amber-300 rounded-lg text-xs space-y-2">
+                  <span class="text-[10px] font-black uppercase tracking-wider text-amber-900 block">Model Answers (All under 12 words with strong action verbs):</span>
                   ${((rules.threeBulletRule && rules.threeBulletRule.modelAnswers) || []).map(m => `
-                    <div class="p-2.5 bg-amber-50/70 border border-amber-200 rounded-none flex items-start justify-between gap-2">
+                    <div class="p-2.5 bg-amber-50/70 border border-amber-200 rounded flex items-start justify-between gap-2">
                       <div class="flex items-start gap-2">
-                        <span class="text-amber-800 font-bold text-xs shrink-0 mt-0.5">0${m.bullet}.</span>
+                        <span class="text-amber-800 font-black text-xs shrink-0 mt-0.5">0${m.bullet}.</span>
                         <p class="text-xs font-bold text-slate-900">&ldquo;${m.text}&rdquo;</p>
                       </div>
-                      <span class="text-[10px] font-mono font-bold bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded-none shrink-0">${m.wordCount} words</span>
+                      <span class="text-[10px] font-mono font-bold bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded shrink-0">${m.wordCount} words</span>
                     </div>
                   `).join('')}
                 </div>
@@ -1075,40 +805,40 @@ function renderLessonContentTabSession2(sessionData, theme) {
             </div>
 
             <!-- Speaking Clinic: Natural Rhythm & Keyword Stress -->
-            <div class="p-4 bg-sky-50/70 border border-sky-200 rounded-none space-y-3">
-              <div class="flex items-center justify-between gap-2 border-b border-sky-200/80 pb-2">
+            <div class="p-4 bg-purple-50/70 border border-purple-200 rounded-xl space-y-3">
+              <div class="flex items-center justify-between gap-2 border-b border-purple-200/80 pb-2">
                 <div class="flex items-center gap-2">
-                  <svg width="18" height="18" class="text-sky-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
-                  <h5 class="text-xs sm:text-sm font-bold text-slate-800">${(rules.chunkingClinic && rules.chunkingClinic.title) || 'Speaking Clinic: Natural Rhythm & Keyword Stress'}</h5>
+                  <svg width="18" height="18" class="text-purple-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+                  <h5 class="text-xs sm:text-sm font-black text-purple-950">${(rules.chunkingClinic && rules.chunkingClinic.title) || 'Speaking Clinic: Natural Rhythm & Keyword Stress'}</h5>
                 </div>
-                <span class="text-[10px] font-bold text-slate-800 bg-sky-100 px-2 py-0.5 rounded-none border border-sky-200">Natural Rhythm &amp; Stress</span>
+                <span class="text-[10px] font-bold text-purple-800 bg-purple-100 px-2 py-0.5 rounded border border-purple-200">Natural Rhythm &amp; Stress</span>
               </div>
-              <p class="text-xs text-slate-800 leading-relaxed">${(rules.chunkingClinic && rules.chunkingClinic.explanation) || 'In fast-paced ramp operations, speaking in a flat monotone causes listeners to tune out. Breaking instructions into natural phrase chunks (|) and putting vocal weight on key action words guides the listener\'s attention immediately.'}</p>
+              <p class="text-xs text-purple-900 leading-relaxed">${(rules.chunkingClinic && rules.chunkingClinic.explanation) || 'In fast-paced ramp operations, speaking in a flat monotone causes listeners to tune out. Breaking instructions into natural phrase chunks (|) and putting vocal weight on key action words guides the listener\'s attention immediately.'}</p>
 
               <!-- Example Chunk -->
-              <div class="p-3 bg-white border border-sky-200 rounded-none space-y-1.5 text-xs">
-                <span class="text-[10px] font-bold uppercase text-slate-800 block">Example Sentence with Pause Lines (|):</span>
-                <p class="font-mono text-slate-800 font-bold bg-sky-50 p-2 rounded-none border border-sky-100 text-xs sm:text-sm">&ldquo;${(rules.chunkingClinic && rules.chunkingClinic.example && rules.chunkingClinic.example.chunked) || ''}&rdquo;</p>
+              <div class="p-3 bg-white border border-purple-200 rounded-lg space-y-1.5 text-xs">
+                <span class="text-[10px] font-black uppercase text-purple-800 block">Example Sentence with Pause Lines (|):</span>
+                <p class="font-mono text-purple-950 font-bold bg-purple-50 p-2 rounded border border-purple-100 text-xs sm:text-sm">&ldquo;${(rules.chunkingClinic && rules.chunkingClinic.example && rules.chunkingClinic.example.chunked) || ''}&rdquo;</p>
               </div>
 
               <!-- Drill Sentence -->
-              <div class="p-3.5 bg-white border border-sky-200 rounded-none space-y-2 text-xs">
-                <span class="text-[10px] font-bold uppercase text-slate-800 block">Drill Sentence (Practice reading aloud with pauses and vocal stress):</span>
-                <p class="font-mono text-slate-800 leading-relaxed bg-slate-50 p-2.5 rounded-none border border-slate-200">&ldquo;${(rules.chunkingClinic && rules.chunkingClinic.drill && rules.chunkingClinic.drill.raw) || ''}&rdquo;</p>
+              <div class="p-3.5 bg-white border border-purple-200 rounded-xl space-y-2 text-xs">
+                <span class="text-[10px] font-black uppercase text-purple-800 block">Drill Sentence (Practice reading aloud with pauses and vocal stress):</span>
+                <p class="font-mono text-slate-800 leading-relaxed bg-slate-50 p-2.5 rounded border border-slate-200">&ldquo;${(rules.chunkingClinic && rules.chunkingClinic.drill && rules.chunkingClinic.drill.raw) || ''}&rdquo;</p>
                 <div>
-                  <button type="button" onclick="const el=document.getElementById('chunk-ans-s2'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Rhythmic Chunking &amp; Stressed Words' : 'Hide Rhythm Guide';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-sky-700 hover:text-slate-800 cursor-pointer mt-1">
+                  <button type="button" onclick="const el=document.getElementById('chunk-ans-s2'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Rhythmic Chunking &amp; Stressed Words' : 'Hide Rhythm Guide';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-purple-700 hover:text-purple-950 cursor-pointer mt-1">
                     <span>Reveal Rhythmic Chunking &amp; Stressed Words</span> &rarr;
                   </button>
-                  <div id="chunk-ans-s2" class="hidden mt-2 p-3 bg-sky-50 border border-sky-200 rounded-none space-y-2 text-xs">
+                  <div id="chunk-ans-s2" class="hidden mt-2 p-3 bg-purple-50 border border-purple-200 rounded-lg space-y-2 text-xs">
                     <div>
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-slate-800 block">Chunking Pattern (| = breath pause):</span>
-                      <p class="font-mono font-bold text-slate-800 text-xs sm:text-sm mt-0.5">&ldquo;${(rules.chunkingClinic && rules.chunkingClinic.drill && rules.chunkingClinic.drill.chunked) || ''}&rdquo;</p>
+                      <span class="text-[10px] font-black uppercase tracking-wider text-purple-900 block">Chunking Pattern (| = breath pause):</span>
+                      <p class="font-mono font-bold text-purple-950 text-xs sm:text-sm mt-0.5">&ldquo;${(rules.chunkingClinic && rules.chunkingClinic.drill && rules.chunkingClinic.drill.chunked) || ''}&rdquo;</p>
                     </div>
                     <div>
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-slate-800 block">Operative Stressed Words (Apply vocal emphasis):</span>
+                      <span class="text-[10px] font-black uppercase tracking-wider text-purple-900 block">Operative Stressed Words (Apply vocal emphasis):</span>
                       <div class="flex flex-wrap gap-1.5 mt-1">
                         ${((rules.chunkingClinic && rules.chunkingClinic.drill && rules.chunkingClinic.drill.stressed) || []).map(w => `
-                          <span class="px-2 py-0.5 rounded-none text-[11px] font-bold bg-sky-200 text-slate-800 border border-sky-200">${w}</span>
+                          <span class="px-2 py-0.5 rounded text-[11px] font-black bg-purple-200 text-purple-900 border border-purple-300">${w}</span>
                         `).join('')}
                       </div>
                     </div>
@@ -1119,12 +849,12 @@ function renderLessonContentTabSession2(sessionData, theme) {
           </div>
 
           <!-- Activity 4: Spoken Simulation: The 90-Second Stand-Up -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 4</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${spoken.title || 'Activity 4: Spoken Simulation: The 90-Second Stand-Up'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${spoken.title || 'Activity 4: Spoken Simulation: The 90-Second Stand-Up'}</h4>
                   <p class="text-[11px] text-slate-500">${spoken.summary || 'Pair simulation delivering a 90-second morning briefing as TSEEAC Airside Safety Officer, with mandatory clarifying questions.'}</p>
                 </div>
               </div>
@@ -1134,7 +864,7 @@ function renderLessonContentTabSession2(sessionData, theme) {
             ${renderActivityInstructions(spoken, theme)}
 
             <!-- Operational Context Box -->
-            <div class="p-4 bg-sky-50/80 border border-sky-200 rounded-none space-y-2 text-xs">
+            <div class="p-4 bg-sky-50/80 border border-sky-200 rounded-xl space-y-2 text-xs">
               <div class="flex items-center gap-2 text-sky-950 font-bold">
                 <svg width="16" height="16" class="text-sky-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span>Operational Context (06:45 AM Departure Wave):</span>
@@ -1143,14 +873,14 @@ function renderLessonContentTabSession2(sessionData, theme) {
             </div>
 
             <!-- Target Signposts Box -->
-            <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-none space-y-2 text-xs">
+            <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-xl space-y-2 text-xs">
               <h5 class="font-bold text-emerald-950 flex items-center gap-2">
                 <svg width="15" height="15" class="text-emerald-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
                 <span>Target Briefing Signposts (Use these transitions during your 90-second briefing):</span>
               </h5>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-slate-800">
                 ${(spoken.targetSignposts || []).map(ph => `
-                  <div class="p-2 bg-white border border-emerald-200 rounded-none text-[11px] italic text-emerald-950 font-medium">
+                  <div class="p-2 bg-white border border-emerald-200 rounded-lg text-[11px] italic text-emerald-950 font-medium shadow-2xs">
                     &ldquo;${ph}&rdquo;
                   </div>
                 `).join('')}
@@ -1165,33 +895,33 @@ function renderLessonContentTabSession2(sessionData, theme) {
               </div>
 
               ${(spoken.scenarios || []).map((sc, scIdx) => `
-                <div class="p-4 bg-white border border-slate-200 rounded-none space-y-3">
+                <div class="p-4 bg-white border border-slate-200 rounded-xl space-y-3 shadow-2xs">
                   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-slate-100 pb-2">
                     <div class="flex items-center gap-2">
-                      <span class="text-xs font-bold text-slate-900">${sc.title}</span>
+                      <span class="text-xs font-black text-slate-900">${sc.title}</span>
                     </div>
                     <div class="flex items-center gap-1.5 no-print">
-                      <button type="button" onclick="document.getElementById('sc-speaker-${sc.id}').classList.remove('hidden'); document.getElementById('sc-interlocutor-${sc.id}').classList.add('hidden'); this.className='px-2.5 py-1 rounded-none text-[10px] font-bold bg-sky-700 text-white cursor-pointer'; this.nextElementSibling.className='px-2.5 py-1 rounded-none text-[10px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';" class="px-2.5 py-1 rounded-none text-[10px] font-bold bg-sky-700 text-white cursor-pointer">Student A (Speaker Briefing)</button>
-                      <button type="button" onclick="document.getElementById('sc-interlocutor-${sc.id}').classList.remove('hidden'); document.getElementById('sc-speaker-${sc.id}').classList.add('hidden'); this.className='px-2.5 py-1 rounded-none text-[10px] font-bold bg-sky-700 text-white cursor-pointer'; this.previousElementSibling.className='px-2.5 py-1 rounded-none text-[10px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';" class="px-2.5 py-1 rounded-none text-[10px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">Student B (Interlocutor Questions)</button>
+                      <button type="button" onclick="document.getElementById('sc-speaker-${sc.id}').classList.remove('hidden'); document.getElementById('sc-interlocutor-${sc.id}').classList.add('hidden'); this.className='px-2.5 py-1 rounded text-[10px] font-bold bg-indigo-700 text-white cursor-pointer'; this.nextElementSibling.className='px-2.5 py-1 rounded text-[10px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';" class="px-2.5 py-1 rounded text-[10px] font-bold bg-indigo-700 text-white cursor-pointer">Student A (Speaker Briefing)</button>
+                      <button type="button" onclick="document.getElementById('sc-interlocutor-${sc.id}').classList.remove('hidden'); document.getElementById('sc-speaker-${sc.id}').classList.add('hidden'); this.className='px-2.5 py-1 rounded text-[10px] font-bold bg-indigo-700 text-white cursor-pointer'; this.previousElementSibling.className='px-2.5 py-1 rounded text-[10px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';" class="px-2.5 py-1 rounded text-[10px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">Student B (Interlocutor Questions)</button>
                     </div>
                   </div>
 
                   <!-- Student A: The Speaker -->
                   <div id="sc-speaker-${sc.id}" class="space-y-3">
                     <div class="flex items-center justify-between">
-                      <span class="text-[10px] font-bold uppercase text-slate-800 bg-sky-100 px-2 py-0.5 rounded-none border border-sky-200">${sc.speaker.role}</span>
+                      <span class="text-[10px] font-black uppercase text-indigo-800 bg-indigo-100 px-2 py-0.5 rounded border border-indigo-200">${sc.speaker.role}</span>
                       <span class="text-[11px] text-slate-500 font-medium">Mission: ${sc.speaker.mission}</span>
                     </div>
-                    <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-2">
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-slate-700 block">Core Information to Convey (Translate into active spoken commands):</span>
+                    <div class="p-3 bg-slate-50 border border-slate-200 rounded-lg space-y-2">
+                      <span class="text-[10px] font-black uppercase tracking-wider text-slate-700 block">Core Information to Convey (Translate into active spoken commands):</span>
                       <ul class="list-disc pl-4 space-y-1.5 text-xs text-slate-800 leading-relaxed">
                         ${sc.speaker.points.map(pt => `<li>${pt}</li>`).join('')}
                       </ul>
                     </div>
-                    <div class="p-2.5 bg-sky-50/60 border border-sky-100 rounded-none text-xs space-y-1">
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-slate-800 block">Recommended Signposts:</span>
+                    <div class="p-2.5 bg-indigo-50/60 border border-indigo-100 rounded-lg text-xs space-y-1">
+                      <span class="text-[10px] font-black uppercase tracking-wider text-indigo-900 block">Recommended Signposts:</span>
                       <div class="flex flex-wrap gap-1.5">
-                        ${sc.speaker.targetSignposts.map(sp => `<span class="italic font-bold text-slate-800 text-[11px]">&ldquo;${sp}&rdquo;</span>`).join(' • ')}
+                        ${sc.speaker.targetSignposts.map(sp => `<span class="italic font-bold text-indigo-950 text-[11px]">&ldquo;${sp}&rdquo;</span>`).join(' • ')}
                       </div>
                     </div>
                   </div>
@@ -1199,17 +929,17 @@ function renderLessonContentTabSession2(sessionData, theme) {
                   <!-- Student B: The Interlocutor -->
                   <div id="sc-interlocutor-${sc.id}" class="hidden space-y-3">
                     <div class="flex items-center justify-between">
-                      <span class="text-[10px] font-bold uppercase text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">${sc.interlocutor.role}</span>
+                      <span class="text-[10px] font-black uppercase text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">${sc.interlocutor.role}</span>
                       <span class="text-[11px] text-slate-500 font-medium">${sc.interlocutor.context}</span>
                     </div>
-                    <div class="p-3.5 bg-amber-50/70 border border-amber-200 rounded-none space-y-2">
+                    <div class="p-3.5 bg-amber-50/70 border border-amber-200 rounded-lg space-y-2">
                       <div class="flex items-center gap-2">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-900 block">Mandatory Clarifying Questions to Ask (Wait until Student A finishes speaking!):</span>
+                        <span class="text-[10px] font-black uppercase tracking-wider text-amber-900 block">Mandatory Clarifying Questions to Ask (Wait until Student A finishes speaking!):</span>
                       </div>
                       <div class="space-y-2 pt-1">
                         ${sc.interlocutor.mandatoryQuestions.map((q, qIdx) => `
-                          <div class="p-2.5 bg-white border border-amber-200 rounded-none flex items-start gap-2">
-                            <span class="text-amber-800 font-bold text-xs shrink-0 mt-0.5">Q${qIdx + 1}.</span>
+                          <div class="p-2.5 bg-white border border-amber-200 rounded-md shadow-2xs flex items-start gap-2">
+                            <span class="text-amber-800 font-black text-xs shrink-0 mt-0.5">Q${qIdx + 1}.</span>
                             <p class="text-xs font-bold text-slate-900 leading-snug">&ldquo;${q}&rdquo;</p>
                           </div>
                         `).join('')}
@@ -1221,13 +951,13 @@ function renderLessonContentTabSession2(sessionData, theme) {
             </div>
 
             <!-- Student B Interactive Peer Feedback Checklist -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">Student B: Interlocutor &amp; Peer Feedback Checklist</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Interactive Peer Evaluation</span>
+                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">Interactive Peer Evaluation</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed">During the 90-second briefing, Student B evaluates Student A and checks off these 4 criteria before asking challenge questions and giving feedback:</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -1237,8 +967,8 @@ function renderLessonContentTabSession2(sessionData, theme) {
                   { id: 3, label: "Did Student A use professional signposts (\"Good morning team...\", \"The primary takeaway is...\")?" },
                   { id: 4, label: "Did Student A give a confident, safety-focused answer to both operational challenge questions?" }
                 ]).map(item => `
-                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-none cursor-pointer hover:bg-amber-50/50 transition-all select-none">
-                    <input type="checkbox" class="mt-0.5 rounded-none border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
+                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-lg shadow-2xs cursor-pointer hover:bg-amber-50/50 transition-all select-none">
+                    <input type="checkbox" class="mt-0.5 rounded border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
                     <span class="text-[11px] text-slate-800 leading-snug font-medium">${item.label}</span>
                   </label>
                 `).join('')}
@@ -1247,12 +977,12 @@ function renderLessonContentTabSession2(sessionData, theme) {
           </div>
 
           <!-- Activity 5: Safety Check & Reality Wrap-Up -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 5</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Safety Check: What Could Go Wrong?'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${safety.title || 'Activity 5: Safety Check: What Could Go Wrong?'}</h4>
                   <p class="text-[11px] text-slate-500">${safety.summary || ''}</p>
                 </div>
               </div>
@@ -1262,7 +992,7 @@ function renderLessonContentTabSession2(sessionData, theme) {
             ${renderActivityInstructions(safety, theme)}
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -1282,25 +1012,25 @@ function renderLessonContentTabSession2(sessionData, theme) {
             </div>
 
             <!-- Rules to Reality Wrap-Up Box -->
-            <div class="mt-4 p-4 bg-amber-50/80 border border-amber-200 rounded-none space-y-2.5">
+            <div class="mt-4 p-4 bg-amber-50/80 border border-amber-200 rounded-xl space-y-2.5">
               <div class="flex items-center justify-between gap-2 border-b border-amber-200 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">${(safety.rulesToReality && safety.rulesToReality.title) || 'Rules to Reality: 60-Second Stand-Up Spoken Wrap-Up'}</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Spoken Fluency</span>
+                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">Spoken Fluency</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed font-medium">${(safety.rulesToReality && safety.rulesToReality.prompt) || 'In pairs, deliver an unscripted 60-second operational summary.'}</p>
             </div>
           </div>
 
           <!-- Activity 6: Operational Notes & Ramp Safety Decision -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-semibold px-2.5 py-1 rounded-none bg-[#009FE3]">NOTES</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-slate-800">NOTES</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">Activity 6: Operational Notes &amp; Ramp Safety Decision</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">Activity 6: Operational Notes &amp; Ramp Safety Decision</h4>
                   <p class="text-[11px] text-slate-500">Record your team's audit findings and corrective actions for apron vehicles. Auto-saved in browser.</p>
                 </div>
               </div>
@@ -1319,7 +1049,7 @@ function renderLessonContentTabSession2(sessionData, theme) {
                   <span>1. Stand-Up Briefing Takeaways &amp; Operational Solutions:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-roleplay-s2" oninput="window.saveLessonNote('2', 'roleplay', this.value)" rows="3" placeholder="e.g., Main apron roadway speed capped at 25–30 km/h; stand speed strictly 5–10 km/h walking pace. Geofencing activates Monday on stands 10–24. Target signposts used: 'Our top priority today is...', 'Reporting minor contacts is strictly non-punitive under Just Culture'..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('2', 'roleplay') : ''}</textarea>
+                <textarea id="notes-roleplay-s2" oninput="window.saveLessonNote('2', 'roleplay', this.value)" rows="3" placeholder="e.g., Main apron roadway speed capped at 25–30 km/h; stand speed strictly 5–10 km/h walking pace. Geofencing activates Monday on stands 10–24. Target signposts used: 'Our top priority today is...', 'Reporting minor contacts is strictly non-punitive under Just Culture'..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('2', 'roleplay') : ''}</textarea>
                 <div id="print-notes-roleplay-s2" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('2', 'roleplay') : '') || '[No briefing notes recorded]'}</div>
               </div>
 
@@ -1328,7 +1058,7 @@ function renderLessonContentTabSession2(sessionData, theme) {
                   <span>2. Corrective Action Plan (CAP) &amp; Notification Record:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-safety-s2" oninput="window.saveLessonNote('2', 'safety', this.value)" rows="3" placeholder="e.g., Logged SIB briefing completion on DSAC safety portal. Issued 14-day CAP to ground handling provider: verify high-visibility markings, fit speed limiters, conduct daily morning toolbox talks before scheduled departure waves..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('2', 'safety') : ''}</textarea>
+                <textarea id="notes-safety-s2" oninput="window.saveLessonNote('2', 'safety', this.value)" rows="3" placeholder="e.g., Logged SIB briefing completion on DSAC safety portal. Issued 14-day CAP to ground handling provider: verify high-visibility markings, fit speed limiters, conduct daily morning toolbox talks before scheduled departure waves..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('2', 'safety') : ''}</textarea>
                 <div id="print-notes-safety-s2" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('2', 'safety') : '') || '[No CAP decision recorded]'}</div>
               </div>
             </div>
@@ -1350,38 +1080,36 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
-          <!-- V2 White Editorial Lesson Header -->
-          <div class="bg-white border border-slate-200 rounded-none">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
-              <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 • Session 3</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'Special Requests & Runway Safety Cases'}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Temporary Works, Connecting Words & Airline Operational Briefings'}</p>
+          <!-- Printable Action Bar -->
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">DIGITAL WORKSHEET</span>
+                <span class="text-xs font-bold text-slate-700">AT Module 1 • Session 3</span>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S3_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 3)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'Special Requests & Runway Safety Cases'}</h3>
             </div>
-            <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-semibold text-slate-800">Role Context:</span>
-                <span class="text-slate-600">GSEA / TSEEAC</span>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Total Duration:</span>
-                <span class="font-mono font-semibold text-slate-900">120 Minutes</span>
-              </div>
-            </div>
+            <a href="docs/GSEA_S3_M1_S3_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Lesson Worksheet (PDF)</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
+
+          <!-- Hero Banner & Context -->
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
+            <div class="relative bg-slate-900">
+              <img src="${hero.image || 'images/s3_m1_session3_derogation.jpg'}" alt="${hero.title || 'Special Requests'}" class="w-full h-48 sm:h-64 object-cover" onerror="this.onerror=null;this.src='images/s3_m1_session3_derogation.jpg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-4 sm:p-5">
+                <span class="text-[11px] font-bold text-amber-300 uppercase tracking-wider">Technical English • Module 1</span>
+                <h3 class="text-lg sm:text-2xl font-black text-white mt-0.5">${hero.title || 'Special Requests & Runway Safety Cases'}</h3>
+                <p class="text-xs sm:text-sm text-slate-200 mt-1 line-clamp-2">${hero.subtitle || 'Temporary Works, Connecting Words & Airline Operational Briefings'}</p>
+              </div>
+            </div>
             <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex items-center gap-2">
                 <span class="font-bold text-slate-800">Target Level:</span>
-                <span class="bg-sky-100 text-slate-800 font-bold px-2 py-0.5 rounded-none">${hero.targetLevel || 'CEFR B1–B2'}</span>
+                <span class="bg-indigo-100 text-indigo-800 font-bold px-2 py-0.5 rounded">${hero.targetLevel || 'CEFR B1–B2'}</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-bold text-slate-800">Audience:</span>
                 <span class="text-slate-600">${hero.roleContext || 'GSEA Student Training'}</span>
@@ -1396,12 +1124,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           ${renderSessionBriefingBanner(sessionData, theme)}
 
           <!-- Activity 1: Keeping Airports Open During Repairs -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 1</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Warm-up: Keeping Airports Open During Repairs'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${opening.title || 'Activity 1: Warm-up: Keeping Airports Open During Repairs'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.summary || ''}</p>
                 </div>
               </div>
@@ -1411,7 +1139,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             ${renderActivityInstructions(opening, theme)}
 
             <!-- Pair Discussion Prompts with Revealable Example Answers -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
@@ -1425,9 +1153,9 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   const qText = typeof p === 'object' ? p.question : p;
                   const answers = typeof p === 'object' && Array.isArray(p.exampleAnswers) ? p.exampleAnswers : [];
                   return `
-                    <div class="p-3 bg-white border border-amber-200/90 rounded-none space-y-2">
+                    <div class="p-3 bg-white border border-amber-200/90 rounded-lg shadow-2xs space-y-2">
                       <div class="flex items-start gap-2">
-                        <span class="text-amber-800 font-bold text-xs shrink-0 mt-0.5">0${pId}.</span>
+                        <span class="text-amber-800 font-black text-xs shrink-0 mt-0.5">0${pId}.</span>
                         <p class="text-xs font-bold text-slate-800 leading-snug">${qText}</p>
                       </div>
                       ${answers.length > 0 ? `
@@ -1435,7 +1163,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                           <button type="button" onclick="const box=document.getElementById('disc-ans-s3-${pId}'); box.classList.toggle('hidden'); this.querySelector('span').innerText = box.classList.contains('hidden') ? 'View Example Ideas &amp; Answers' : 'Hide Example Ideas';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-amber-700 hover:text-amber-900 cursor-pointer">
                             <span>View Example Ideas &amp; Answers</span> &rarr;
                           </button>
-                          <div id="disc-ans-s3-${pId}" class="hidden mt-2 p-2.5 bg-amber-50/90 border border-amber-200 rounded-none text-[11px] text-slate-700 space-y-1.5">
+                          <div id="disc-ans-s3-${pId}" class="hidden mt-2 p-2.5 bg-amber-50/90 border border-amber-200 rounded-md text-[11px] text-slate-700 space-y-1.5">
                             <span class="text-[10px] font-bold uppercase tracking-wider text-amber-900 block mb-1">Example Student Answers &amp; Talking Points:</span>
                             ${answers.map(ans => `
                               <div class="flex items-start gap-2">
@@ -1460,16 +1188,16 @@ function renderLessonContentTabSession3(sessionData, theme) {
               </div>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                 ${((opening.diagnostic && opening.diagnostic.questions) || []).map(q => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
+                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2.5 flex flex-col justify-between">
                     <div>
                       <div class="flex items-center justify-between gap-2">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
-                        <span class="w-2 h-2 rounded-none" style="background-color: ${theme.primary};"></span>
+                        <span class="text-[10px] font-black uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
+                        <span class="w-2 h-2 rounded-full" style="background-color: ${theme.primary};"></span>
                       </div>
                       <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                     </div>
                     <div>
-                      <div id="diagnostic-ans-s3-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
+                      <div id="diagnostic-ans-s3-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 leading-relaxed shadow-xs mb-2">
                         <span class="font-bold text-slate-900">Plain English Answer:</span> ${q.answer}
                       </div>
                       <button type="button" id="diagnostic-btn-s3-${q.id}" onclick="const el=document.getElementById('diagnostic-ans-s3-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600 hover:text-slate-900 cursor-pointer">
@@ -1483,12 +1211,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 2: Reading the Runway Work Request -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 2</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${doc.title || 'Activity 2: Reading the Runway Work Request'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${doc.title || 'Activity 2: Reading the Runway Work Request'}</h4>
                   <p class="text-[11px] text-slate-500">${doc.summary || ''}</p>
                 </div>
               </div>
@@ -1498,15 +1226,15 @@ function renderLessonContentTabSession3(sessionData, theme) {
             ${renderActivityInstructions(doc, theme)}
 
             <!-- Exemption File Viewer -->
-            <div class="rounded-none border border-sky-200 bg-white text-slate-900 overflow-hidden">
-              <div class="bg-slate-100 px-4 py-2.5 border-b border-slate-200 flex items-center justify-between text-xs text-slate-900">
-                <div class="flex items-center gap-2 font-mono font-bold text-sky-800">
-                  <svg width="15" height="15" class="text-sky-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <div class="rounded-xl border border-indigo-300 bg-slate-900 text-slate-100 overflow-hidden shadow-sm">
+              <div class="bg-indigo-950 px-4 py-2.5 border-b border-indigo-800/80 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-2 font-mono font-bold text-indigo-200">
+                  <svg width="15" height="15" class="text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                   <span>${doc.docRef || 'EASA/ADR-EXEMP/2024-009'}</span>
                 </div>
-                <span class="bg-sky-50 text-[#0284c7] border border-sky-200 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-none">AUTHENTIC EASA EXTRACT</span>
+                <span class="bg-indigo-800 text-indigo-100 text-[10px] font-bold px-2 py-0.5 rounded">AUTHENTIC EASA EXTRACT</span>
               </div>
-              <div class="p-4 font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-800 bg-slate-50 max-h-96 overflow-y-auto select-text">${doc.docText || ''}</div>
+              <div class="p-4 font-mono text-[11px] leading-relaxed whitespace-pre-wrap text-slate-200 bg-slate-900/95 max-h-96 overflow-y-auto select-text">${doc.docText || ''}</div>
             </div>
 
             <!-- Reading Questions -->
@@ -1514,16 +1242,16 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <h5 class="text-xs sm:text-sm font-bold text-slate-800">Reading Comprehension Check:</h5>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                 ${((doc.questions) || []).map(q => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
+                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2.5 flex flex-col justify-between">
                     <div>
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-sky-700">Check ${q.id}</span>
+                      <span class="text-[10px] font-black uppercase tracking-wider text-indigo-600">Check ${q.id}</span>
                       <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                     </div>
                     <div>
-                      <div id="read-ans-s3-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
+                      <div id="read-ans-s3-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 leading-relaxed shadow-xs mb-2">
                         <span class="font-bold text-emerald-800">Answer:</span> ${q.answer}
                       </div>
-                      <button type="button" onclick="const el=document.getElementById('read-ans-s3-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-sky-700 hover:text-slate-800 cursor-pointer">
+                      <button type="button" onclick="const el=document.getElementById('read-ans-s3-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-indigo-700 hover:text-indigo-900 cursor-pointer">
                         <span>Reveal Answer</span> &rarr;
                       </button>
                     </div>
@@ -1534,12 +1262,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 3: Connecting Words -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 3</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${rules.title || 'Activity 3: Connecting Words: Giving Reasons & Explaining Conditions'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${rules.title || 'Activity 3: Connecting Words: Giving Reasons & Explaining Conditions'}</h4>
                   <p class="text-[11px] text-slate-500">${rules.summary || ''}</p>
                 </div>
               </div>
@@ -1549,7 +1277,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             ${renderActivityInstructions(rules, theme)}
 
             <!-- Connecting Words Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -1562,7 +1290,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 <tbody class="divide-y divide-slate-200 text-slate-700 bg-white">
                   ${(rules.rulesTable || []).map(r => `
                     <tr class="hover:bg-slate-50">
-                      <td class="p-2.5 font-bold text-slate-800">${r.word}</td>
+                      <td class="p-2.5 font-bold text-indigo-900">${r.word}</td>
                       <td class="p-2.5 font-semibold text-slate-800">${r.meaning}</td>
                       <td class="p-2.5 italic text-slate-600">${r.example}</td>
                       <td class="p-2.5 text-[11px] text-slate-500">${r.tip}</td>
@@ -1577,15 +1305,15 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <h5 class="text-xs sm:text-sm font-bold text-slate-800">Gap-Fill Drills: Choose the correct connecting word</h5>
               <div class="space-y-2.5">
                 ${(rules.drills || []).map(d => `
-                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-2">
+                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
                     <p class="text-xs font-bold text-slate-900">${d.id}. ${d.sentence}</p>
                     <div class="flex flex-wrap items-center justify-between gap-2">
                       <div class="flex items-center gap-2">
                         ${d.options.map(opt => `
-                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s3-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-sky-50 border border-slate-300 rounded-none text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
+                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s3-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-indigo-50 border border-slate-300 rounded text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
                         `).join('')}
                       </div>
-                      <div id="drill-ans-s3-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded-none border border-emerald-200">
+                      <div id="drill-ans-s3-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
                         &check; Correct: ${d.correct} (${d.rationale})
                       </div>
                     </div>
@@ -1596,12 +1324,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 4: Spoken Briefing to Airline Pilots -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 4</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${spoken.title || 'Activity 4: Spoken Briefing: Explaining the Plan to Airline Pilots'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${spoken.title || 'Activity 4: Spoken Briefing: Explaining the Plan to Airline Pilots'}</h4>
                   <p class="text-[11px] text-slate-500">${spoken.summary || ''}</p>
                 </div>
               </div>
@@ -1611,22 +1339,22 @@ function renderLessonContentTabSession3(sessionData, theme) {
             ${renderActivityInstructions(spoken, theme)}
 
             <!-- Scenario -->
-            <div class="p-4 bg-sky-50/80 border border-sky-200 rounded-none space-y-2 text-xs">
-              <div class="flex items-center gap-2 text-slate-800 font-bold">
-                <svg width="16" height="16" class="text-sky-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div class="p-4 bg-indigo-50/80 border border-indigo-200 rounded-xl space-y-2 text-xs">
+              <div class="flex items-center gap-2 text-indigo-950 font-bold">
+                <svg width="16" height="16" class="text-indigo-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span>The Operational Briefing Scenario:</span>
               </div>
-              <p class="text-slate-800 leading-relaxed font-medium">${spoken.scenario || ''}</p>
+              <p class="text-indigo-900 leading-relaxed font-medium">${spoken.scenario || ''}</p>
             </div>
 
             <!-- Role Cards -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
               ${(spoken.roles || []).map(r => `
-                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2 flex flex-col justify-between">
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2 flex flex-col justify-between">
                   <div>
                     <div class="flex items-center justify-between gap-1 border-b border-slate-200 pb-1.5">
                       <h5 class="text-xs font-bold text-slate-900">${r.title}</h5>
-                      <span class="text-[10px] font-bold px-1.5 py-0.5 rounded-none bg-white text-slate-600 border border-slate-200">${r.badge}</span>
+                      <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white text-slate-600 border border-slate-200 shadow-2xs">${r.badge}</span>
                     </div>
                     <ul class="mt-2 space-y-1.5 pl-4 list-disc text-[11px] text-slate-700 leading-relaxed">
                       ${r.bullets.map(b => `<li>${b}</li>`).join('')}
@@ -1637,14 +1365,14 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Useful Phrases Box -->
-            <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-none space-y-2 text-xs">
+            <div class="p-4 bg-emerald-50/70 border border-emerald-200 rounded-xl space-y-2 text-xs">
               <h5 class="font-bold text-emerald-950 flex items-center gap-2">
                 <svg width="15" height="15" class="text-emerald-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
                 <span>Useful Briefing Phrases (Clear &amp; Reassuring):</span>
               </h5>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-slate-800">
                 ${(spoken.usefulPhrases || []).map(ph => `
-                  <div class="p-2 bg-white border border-emerald-200 rounded-none text-[11px] italic text-emerald-950 font-medium">
+                  <div class="p-2 bg-white border border-emerald-200 rounded-lg text-[11px] italic text-emerald-950 font-medium shadow-2xs">
                     &ldquo;${ph}&rdquo;
                   </div>
                 `).join('')}
@@ -1652,13 +1380,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Student C Interactive Peer Feedback Checklist -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">Student C: Observer &amp; Peer Feedback Checklist</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Interactive Peer Evaluation</span>
+                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">Interactive Peer Evaluation</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed">During the 6-minute simulation, Student C evaluates both speakers and checks off these 4 criteria before giving 2 minutes of spoken feedback:</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -1668,8 +1396,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   { id: 3, label: "Was the spoken briefing concise, reassuring, and delivered within the 3-minute limit?" },
                   { id: 4, label: "Did Student A answer the airline pilot's safety questions with confidence and calm authority?" }
                 ]).map(item => `
-                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-none cursor-pointer hover:bg-amber-50/50 transition-all select-none">
-                    <input type="checkbox" class="mt-0.5 rounded-none border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
+                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-lg shadow-2xs cursor-pointer hover:bg-amber-50/50 transition-all select-none">
+                    <input type="checkbox" class="mt-0.5 rounded border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
                     <span class="text-slate-800 font-medium leading-snug">${item.label}</span>
                   </label>
                 `).join('')}
@@ -1678,12 +1406,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 5: Safety Check -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 5</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Safety Check: Is it Safe to Land?'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${safety.title || 'Activity 5: Safety Check: Is it Safe to Land?'}</h4>
                   <p class="text-[11px] text-slate-500">${safety.summary || ''}</p>
                 </div>
               </div>
@@ -1693,7 +1421,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             ${renderActivityInstructions(safety, theme)}
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -1714,12 +1442,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 6: Operational Notes & Runway Works Decision -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-semibold px-2.5 py-1 rounded-none bg-[#009FE3]">NOTES</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-slate-800">NOTES</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">Activity 6: Operational Notes & Runway Works Decision</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">Activity 6: Operational Notes & Runway Works Decision</h4>
                   <p class="text-[11px] text-slate-500">Record your team's airline briefing points and Article 71 compensatory measures. Auto-saved in browser.</p>
                 </div>
               </div>
@@ -1738,7 +1466,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>1. Flight Operations & Airline Briefing Talking Points:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-roleplay-s3" oninput="window.saveLessonNote('3', 'roleplay', this.value)" rows="3" placeholder="e.g., Runway 26 threshold temporarily displaced by 180m. Landing Distance Available (LDA) reduced to 2,820m. Take-Off Run Available (TORA) unchanged at 3,000m from Holding Point B2..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('3', 'roleplay') : ''}</textarea>
+                <textarea id="notes-roleplay-s3" oninput="window.saveLessonNote('3', 'roleplay', this.value)" rows="3" placeholder="e.g., Runway 26 threshold temporarily displaced by 180m. Landing Distance Available (LDA) reduced to 2,820m. Take-Off Run Available (TORA) unchanged at 3,000m from Holding Point B2..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('3', 'roleplay') : ''}</textarea>
                 <div id="print-notes-roleplay-s3" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('3', 'roleplay') : '') || '[No flight ops briefing notes recorded]'}</div>
               </div>
 
@@ -1747,7 +1475,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>2. Article 71 Exemption & Compensatory Measures Decision:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-safety-s3" oninput="window.saveLessonNote('3', 'safety', this.value)" rows="3" placeholder="e.g., Granted under Article 71 for 45 days. Compensatory measures: wet runway operations strictly prohibited, crosswind limit lowered to 15 kts, temporary 55m RESA with decelerating overrun bed, RFFS fire crew on standby at taxiway B during operations..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('3', 'safety') : ''}</textarea>
+                <textarea id="notes-safety-s3" oninput="window.saveLessonNote('3', 'safety', this.value)" rows="3" placeholder="e.g., Granted under Article 71 for 45 days. Compensatory measures: wet runway operations strictly prohibited, crosswind limit lowered to 15 kts, temporary 55m RESA with decelerating overrun bed, RFFS fire crew on standby at taxiway B during operations..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('3', 'safety') : ''}</textarea>
                 <div id="print-notes-safety-s3" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('3', 'safety') : '') || '[No compensatory measures recorded]'}</div>
               </div>
             </div>
@@ -1769,38 +1497,36 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
-          <!-- V2 White Editorial Lesson Header -->
-          <div class="bg-white border border-slate-200 rounded-none">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
-              <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 • Session 4</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'Ground Inspection & Audit Findings'}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Translating Airfield Non-Conformities into Spoken Technical Debriefs'}</p>
+          <!-- Printable Action Bar -->
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">DIGITAL WORKSHEET</span>
+                <span class="text-xs font-bold text-slate-700">AT Module 1 • Session 4</span>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 4)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'Ground Inspection & Audit Findings'}</h3>
             </div>
-            <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-semibold text-slate-800">Role Context:</span>
-                <span class="text-slate-600">GSEA / TSEEAC</span>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Total Duration:</span>
-                <span class="font-mono font-semibold text-slate-900">120 Minutes</span>
-              </div>
-            </div>
+            <a href="docs/GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Lesson Worksheet (PDF)</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
+
+          <!-- Hero Banner & Context -->
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
+            <div class="relative bg-slate-900">
+              <img src="${hero.image || 'images/s3_m1_session4_aerodrome.jpg'}" alt="${hero.title || 'Ground Inspection & Audit Findings'}" class="w-full h-48 sm:h-64 object-cover" onerror="this.onerror=null;this.src='images/s3_m1_session4_aerodrome.jpg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-4 sm:p-5">
+                <span class="text-[11px] font-bold text-amber-300 uppercase tracking-wider">Technical English • Module 1</span>
+                <h3 class="text-lg sm:text-2xl font-black text-white mt-0.5">${hero.title || 'Ground Inspection & Audit Findings (Field to Report)'}</h3>
+                <p class="text-xs sm:text-sm text-slate-200 mt-1 line-clamp-2">${hero.subtitle || 'Translating Airfield Non-Conformities into Spoken Technical Debriefs'}</p>
+              </div>
+            </div>
             <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex items-center gap-2">
                 <span class="font-bold text-slate-800">Target Level:</span>
-                <span class="bg-sky-100 text-slate-800 font-bold px-2 py-0.5 rounded-none">${hero.targetLevel || 'CEFR B1–B2'}</span>
+                <span class="bg-indigo-100 text-indigo-800 font-bold px-2 py-0.5 rounded">${hero.targetLevel || 'CEFR B1–B2'}</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-bold text-slate-800">Audience:</span>
                 <span class="text-slate-600">${hero.roleContext || 'Airside Safety Inspector / Auditor'}</span>
@@ -1815,7 +1541,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
           ${renderSessionBriefingBanner(sessionData, theme)}
 
           <!-- Context Alert Box -->
-          <div class="p-4 rounded-none bg-blue-50/80 border border-blue-200 text-blue-950 text-xs sm:text-[13px] leading-relaxed space-y-1.5">
+          <div class="p-4 rounded-xl bg-blue-50/80 border border-blue-200 text-blue-950 text-xs sm:text-[13px] leading-relaxed shadow-2xs space-y-1.5">
             <div class="flex items-center gap-2 font-bold text-blue-900 uppercase tracking-wider text-[11px]">
               <svg class="w-4 h-4 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
               <span>Operational Field Context: Point ADR.AR.C.055</span>
@@ -1824,11 +1550,11 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Opening Session: Quick Warm-Up & Vocabulary Recall -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Stage 1: Field Warm-Up</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Opening Warm-Up • Field Observations to Formal Reports'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${opening.title || 'Opening Warm-Up • Field Observations to Formal Reports'}</h4>
               </div>
               <span class="text-xs font-bold text-slate-500">Pairs / Trios</span>
             </div>
@@ -1836,9 +1562,9 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
               ${(opening.questions || []).map(q => `
-                <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 flex flex-col justify-between space-y-2">
+                <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200/80 flex flex-col justify-between space-y-2">
                   <div>
-                    <span class="inline-block px-1.5 py-0.5 rounded-none text-[10px] font-bold bg-slate-200 text-slate-700 mb-1">Question ${q.num}</span>
+                    <span class="inline-block px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-200 text-slate-700 mb-1">Question ${q.num}</span>
                     <p class="text-xs font-semibold text-slate-900 leading-snug">${q.q}</p>
                   </div>
                   <p class="text-[11px] text-slate-500 italic border-t border-slate-200/60 pt-2"><span class="font-bold text-amber-600 font-mono text-[10px]">HINT:</span> ${q.hint}</p>
@@ -1847,23 +1573,23 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             ${opening.teacherPrompt ? `
-              <div class="p-3 rounded-none bg-amber-50/80 border border-amber-200 text-amber-950 text-xs">
+              <div class="p-3 rounded-lg bg-amber-50/80 border border-amber-200 text-amber-950 text-xs">
                 <strong>Teacher Tip:</strong> ${opening.teacherPrompt}
               </div>
             ` : ''}
           </div>
 
           <!-- Activity 1: Authentic EASA Audit Dossier & Field Inspection Exhibits -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <div>
-                <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-none bg-blue-100 text-blue-900 text-[10px] font-bold uppercase tracking-wider mb-1">
+                <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-blue-100 text-blue-900 text-[10px] font-bold uppercase tracking-wider mb-1">
                   <span>Part 2: Evidence Review</span>
                 </div>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${doc.title || 'Activity 1: EASA Field Audit Dossier & Inspection Exhibits'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${doc.title || 'Activity 1: EASA Field Audit Dossier & Inspection Exhibits'}</h4>
                 <p class="text-xs text-slate-500">${doc.badge || 'Official Oversight Record • EASA/ADR-INSP/2024-012'}</p>
               </div>
-              <a href="${docUrl('GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf')}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white bg-[#009FE3] hover:bg-[#0284c7] transition-all cursor-pointer shrink-0">
+              <a href="docs/GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf" target="_blank" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 shadow-xs transition-all cursor-pointer shrink-0">
                 <span>View Full Inspection PDF &rarr;</span>
               </a>
             </div>
@@ -1871,12 +1597,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <p class="text-xs text-slate-600">${doc.summary || 'Review the three field audit exhibits documented during the comprehensive airside inspection of St. Exupéry International Aerodrome (LFSE):'}</p>
 
             <!-- Exhibits Tab Switcher -->
-            <div class="border border-slate-200 rounded-none overflow-hidden bg-slate-50">
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
               <div class="flex flex-wrap border-b border-slate-200 bg-white" id="exhibit-tab-header">
                 ${(doc.exhibits || []).map((ex, exIdx) => `
                   <button type="button" onclick="window.switchExhibitTab('${ex.id}')" data-exhibit-tab="${ex.id}" class="exhibit-tab-btn px-3 sm:px-4 py-2.5 text-xs font-bold border-b-2 transition-all cursor-pointer flex items-center gap-1.5 ${exIdx === 0 ? 'border-blue-600 text-blue-700 bg-blue-50/50' : 'border-transparent text-slate-500 hover:text-slate-800'}">
                     <span>${ex.id}: ${ex.title.split(' ')[0]}</span>
-                    <span class="text-[10px] font-mono px-1 py-0.2 rounded-none ${ex.level.includes('Level 1') ? 'bg-red-100 text-red-800' : (ex.level.includes('Level 2') ? 'bg-amber-100 text-amber-800' : 'bg-slate-200 text-slate-700')}">${ex.level.includes('Level 1') ? 'L1' : (ex.level.includes('Level 2') ? 'L2' : 'Obs')}</span>
+                    <span class="text-[10px] font-mono px-1 py-0.2 rounded ${ex.level.includes('Level 1') ? 'bg-red-100 text-red-800' : (ex.level.includes('Level 2') ? 'bg-amber-100 text-amber-800' : 'bg-slate-200 text-slate-700')}">${ex.level.includes('Level 1') ? 'L1' : (ex.level.includes('Level 2') ? 'L2' : 'Obs')}</span>
                   </button>
                 `).join('')}
                 <button type="button" onclick="window.switchExhibitTab('all')" data-exhibit-tab="all" class="exhibit-tab-btn px-3 sm:px-4 py-2.5 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 transition-all cursor-pointer flex items-center gap-1.5">
@@ -1887,17 +1613,17 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <!-- Exhibit Panes -->
               <div class="p-4 bg-white space-y-3" id="exhibit-tab-content">
                 ${(doc.exhibits || []).map((ex, exIdx) => `
-                  <div id="exhibit-pane-${ex.id}" class="exhibit-pane p-4 rounded-none border border-slate-200 bg-slate-50/60 hover:bg-slate-50 transition-colors space-y-2.5 ${exIdx === 0 ? '' : 'hidden'}">
+                  <div id="exhibit-pane-${ex.id}" class="exhibit-pane p-4 rounded-xl border border-slate-200 bg-slate-50/60 hover:bg-slate-50 transition-colors space-y-2.5 ${exIdx === 0 ? '' : 'hidden'}">
                     <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/80 pb-2">
                       <div class="flex items-center gap-2">
-                        <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider ${ex.levelClass}">${ex.level}</span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider ${ex.levelClass}">${ex.level}</span>
                         <strong class="text-xs font-bold text-slate-900">${ex.id} &bull; ${ex.location}</strong>
                       </div>
                       <span class="text-[11px] font-mono text-slate-500">${ex.rule}</span>
                     </div>
-                    <h5 class="text-xs font-bold text-slate-800">${ex.title}</h5>
+                    <h5 class="text-xs font-black text-slate-800">${ex.title}</h5>
                     <p class="text-xs text-slate-700 leading-relaxed">${ex.facts}</p>
-                    <div class="p-2.5 rounded-none bg-white border border-slate-200 text-[11px] text-slate-800 font-medium">
+                    <div class="p-2.5 rounded-lg bg-white border border-slate-200 text-[11px] text-slate-800 font-medium">
                       <strong class="text-slate-900">Enforcement Action:</strong> ${ex.enforcement}
                     </div>
                   </div>
@@ -1907,24 +1633,24 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 2: Grammar Clinic • Past Modal Deductions -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="border-b border-slate-100 pb-3">
               <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 3: Language for Technical Reasoning</span>
-              <h4 class="text-sm sm:text-base font-bold text-slate-900 mt-0.5">${rules.title || 'Activity 2: Grammar Clinic • Past Modal Deductions for Root Cause Analysis'}</h4>
+              <h4 class="text-sm sm:text-base font-black text-slate-900 mt-0.5">${rules.title || 'Activity 2: Grammar Clinic • Past Modal Deductions for Root Cause Analysis'}</h4>
               <p class="text-xs text-slate-500">${rules.summary || 'When investigating how an airfield deficiency occurred, aviation safety specialists use past modals to deduce causes based on physical evidence:'}</p>
             </div>
 
             <!-- Pattern Banner -->
-            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none text-center">
-              <span class="text-[11px] font-bold text-slate-800 uppercase tracking-wider block mb-1">Standard Sentence Formula</span>
-              <code class="text-xs sm:text-sm font-bold text-slate-800 font-mono">${rules.formula || "Modal Verb (must / could / should / can't) + HAVE + Past Participle (V3)"}</code>
+            <div class="p-3 bg-indigo-50 border border-indigo-200 rounded-xl text-center">
+              <span class="text-[11px] font-bold text-indigo-900 uppercase tracking-wider block mb-1">Standard Sentence Formula</span>
+              <code class="text-xs sm:text-sm font-black text-indigo-950 font-mono">${rules.formula || "Modal Verb (must / could / should / can't) + HAVE + Past Participle (V3)"}</code>
             </div>
 
             <!-- Rules Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               ${(rules.rules || []).map(r => `
-                <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1.5">
-                  <div class="inline-block px-2 py-0.5 rounded-none text-[11px] font-mono font-bold bg-white border border-slate-300 text-slate-800">${r.modal}</div>
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
+                  <div class="inline-block px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-white border border-slate-300 text-slate-800">${r.modal}</div>
                   <p class="text-xs text-slate-600 font-medium">${r.meaning}</p>
                   <p class="text-xs text-slate-800 italic pt-1 border-t border-slate-200/60">${r.example}</p>
                 </div>
@@ -1932,8 +1658,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             ${rules.trap ? `
-              <div class="p-3 rounded-none bg-amber-50 border border-amber-200 text-amber-950 text-xs flex items-center gap-2">
-                <span class="px-1.5 py-0.5 rounded-none text-[9.5px] font-mono font-bold bg-slate-800 text-amber-300">CAUTION</span>
+              <div class="p-3 rounded-lg bg-amber-50 border border-amber-200 text-amber-950 text-xs flex items-center gap-2">
+                <span class="px-1.5 py-0.5 rounded text-[9.5px] font-mono font-bold bg-slate-900 text-amber-300">CAUTION</span>
                 <span>${rules.trap}</span>
               </div>
             ` : ''}
@@ -1942,9 +1668,9 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <div class="space-y-2 pt-2 border-t border-slate-100">
               <div class="text-xs font-bold text-slate-800 uppercase tracking-wider">Practice: Deduce the Past Cause</div>
               ${(rules.practiceItems || []).map((item, idx) => `
-                <div class="p-3 rounded-none bg-slate-50 border border-slate-200/80 space-y-1.5 text-xs">
+                <div class="p-3 rounded-lg bg-slate-50 border border-slate-200/80 space-y-1.5 text-xs">
                   <p class="text-slate-800 font-medium">${item.prompt}</p>
-                  <div class="p-2 bg-emerald-50 border border-emerald-200 rounded-none text-emerald-950 font-medium">
+                  <div class="p-2 bg-emerald-50 border border-emerald-200 rounded text-emerald-950 font-medium">
                     <span class="font-bold text-emerald-900">Model Spoken Deduction:</span> ${item.model}
                   </div>
                 </div>
@@ -1953,40 +1679,40 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 3: Spoken Team Challenge • The 3-Photo Ramp Description Workshop -->
-          <div class="p-4 sm:p-5 rounded-none bg-emerald-50/80 border border-emerald-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-emerald-50/80 border border-emerald-200 shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-emerald-200/80 pb-3">
               <div>
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-none bg-emerald-700 text-white font-bold text-[10px] uppercase tracking-wider mb-1">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-700 text-white font-black text-[10px] uppercase tracking-wider mb-1">
                   Part 4: Spoken Picture Description Workshop
                 </span>
-                <h4 class="text-sm sm:text-base font-bold text-emerald-950">Activity 3: Spoken Team Challenge • The 3-Photo Ramp Description Workshop</h4>
+                <h4 class="text-sm sm:text-base font-black text-emerald-950">Activity 3: Spoken Team Challenge • The 3-Photo Ramp Description Workshop</h4>
                 <p class="text-xs text-emerald-800 font-medium">Pairs / Trios Speaking Challenge • Detailed Scene Description &amp; Past Modal Deductions</p>
               </div>
-              <span class="inline-flex items-center text-[11px] font-semibold text-emerald-800 bg-white px-2.5 py-1 rounded-none border border-emerald-200 shrink-0">
+              <span class="inline-flex items-center text-[11px] font-semibold text-emerald-800 bg-white px-2.5 py-1 rounded-md border border-emerald-200 shrink-0">
                 3 Authentic Ramp Exhibits
               </span>
             </div>
 
             <!-- 4-Step Description Method -->
-            <div class="p-3.5 bg-white border border-emerald-300 rounded-none space-y-2">
+            <div class="p-3.5 bg-white border border-emerald-300 rounded-xl space-y-2">
               <div class="flex items-center gap-2 text-emerald-950 font-bold text-xs uppercase tracking-wider">
-                <span class="w-2 h-2 rounded-none bg-emerald-700"></span>
+                <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
                 <span>The 4-Step Picture Description Method for Pairs &amp; Trios</span>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 text-xs text-emerald-950 font-medium">
-                <div class="p-2 rounded-none bg-emerald-50/80 border border-emerald-100">
+                <div class="p-2 rounded-lg bg-emerald-50/80 border border-emerald-100">
                   <strong class="text-emerald-900 block mb-0.5">Step 1: Set the Scene</strong>
                   <span class="text-[11px] text-emerald-800">Foreground, background, aircraft type, equipment, weather.</span>
                 </div>
-                <div class="p-2 rounded-none bg-emerald-50/80 border border-emerald-100">
+                <div class="p-2 rounded-lg bg-emerald-50/80 border border-emerald-100">
                   <strong class="text-emerald-900 block mb-0.5">Step 2: Ongoing Actions</strong>
                   <span class="text-[11px] text-emerald-800">Use Present Continuous (is driving, are inspecting, is leaking).</span>
                 </div>
-                <div class="p-2 rounded-none bg-emerald-50/80 border border-emerald-100">
+                <div class="p-2 rounded-lg bg-emerald-50/80 border border-emerald-100">
                   <strong class="text-emerald-900 block mb-0.5">Step 3: Spot the Hazard</strong>
                   <span class="text-[11px] text-emerald-800">Identify the physical non-conformance or safety threat.</span>
                 </div>
-                <div class="p-2 rounded-none bg-emerald-50/80 border border-emerald-100">
+                <div class="p-2 rounded-lg bg-emerald-50/80 border border-emerald-100">
                   <strong class="text-emerald-900 block mb-0.5">Step 4: Past Modals</strong>
                   <span class="text-[11px] text-emerald-800">Formulate 2 deductions: must have, could have, should have + V3.</span>
                 </div>
@@ -1997,66 +1723,66 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 pt-1">
               
               <!-- Photo 1: Fuel Spill -->
-              <div class="p-3.5 bg-white border border-emerald-200 rounded-none space-y-3 flex flex-col justify-between">
+              <div class="p-3.5 bg-white border border-emerald-200 rounded-xl shadow-xs space-y-3 flex flex-col justify-between">
                 <div class="space-y-2">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-red-100 text-red-800 border border-red-200">Group 1 • Fuel Servicing</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider bg-red-100 text-red-800 border border-red-200">Group 1 • Fuel Servicing</span>
                     <span class="text-[10px] font-bold text-slate-400">Level 1 Finding</span>
                   </div>
-                  <div class="relative rounded-none overflow-hidden border border-slate-200 group cursor-pointer" onclick="window.openImageLightbox('images/s3_s4_ramp_fuel_spill.jpg', 'Exhibit 01 • Ramp Fuel Servicing & Spillage Incident')">
+                  <div class="relative rounded-lg overflow-hidden border border-slate-200 group cursor-pointer" onclick="window.openImageLightbox('images/s3_s4_ramp_fuel_spill.jpg', 'Exhibit 01 • Ramp Fuel Servicing & Spillage Incident')">
                     <img src="images/s3_s4_ramp_fuel_spill.jpg" alt="Ramp Fuel Servicing Spill" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-none flex items-center gap-1">
+                    <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded flex items-center gap-1 backdrop-blur-xs">
                       <span>Enlarge</span>
                     </div>
                   </div>
-                  <h5 class="text-xs font-bold text-slate-900">Exhibit 01: Fuel Hydrant Spill & Drain Hazard</h5>
+                  <h5 class="text-xs font-black text-slate-900">Exhibit 01: Fuel Hydrant Spill & Drain Hazard</h5>
                   <p class="text-[11.5px] text-slate-600 leading-snug">Two ground handlers in neon vests assess an uncontained fuel spill spreading near the hydrant dispenser and an active storm drain.</p>
                 </div>
-                <div class="p-2.5 rounded-none bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
+                <div class="p-2.5 rounded-lg bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
                   <strong>Model Spoken Description:</strong>
                   <p>&ldquo;In the foreground, a dark puddle of kerosene is spreading across the concrete. Two handlers are observing it. The bowser operator <strong>must have failed to latch</strong> the hose, and the spill <strong>could have entered</strong> the storm drain.&rdquo;</p>
                 </div>
               </div>
 
               <!-- Photo 2: GSE Congestion -->
-              <div class="p-3.5 bg-white border border-emerald-200 rounded-none space-y-3 flex flex-col justify-between">
+              <div class="p-3.5 bg-white border border-emerald-200 rounded-xl shadow-xs space-y-3 flex flex-col justify-between">
                 <div class="space-y-2">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">Group 2 • Airside Traffic</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">Group 2 • Airside Traffic</span>
                     <span class="text-[10px] font-bold text-slate-400">Speed & Clearance</span>
                   </div>
-                  <div class="relative rounded-none overflow-hidden border border-slate-200 group cursor-pointer" onclick="window.openImageLightbox('images/s3_s4_ramp_gse_congestion.jpg', 'Exhibit 02 • Airside Traffic & GSE Congestion')">
+                  <div class="relative rounded-lg overflow-hidden border border-slate-200 group cursor-pointer" onclick="window.openImageLightbox('images/s3_s4_ramp_gse_congestion.jpg', 'Exhibit 02 • Airside Traffic & GSE Congestion')">
                     <img src="images/s3_s4_ramp_gse_congestion.jpg" alt="Airside Traffic & GSE Congestion" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-none flex items-center gap-1">
+                    <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded flex items-center gap-1 backdrop-blur-xs">
                       <span>Enlarge</span>
                     </div>
                   </div>
-                  <h5 class="text-xs font-bold text-slate-900">Exhibit 02: High-Density GSE Turnaround Traffic</h5>
+                  <h5 class="text-xs font-black text-slate-900">Exhibit 02: High-Density GSE Turnaround Traffic</h5>
                   <p class="text-[11.5px] text-slate-600 leading-snug">A baggage tug pulling luggage carts maneuvers near a belt loader and elevated catering truck within narrow aircraft wing clearances.</p>
                 </div>
-                <div class="p-2.5 rounded-none bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
+                <div class="p-2.5 rounded-lg bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
                   <strong>Model Spoken Description:</strong>
                   <p>&ldquo;In the foreground, a baggage tug is pulling three luggage carts very close to the wing. The drivers <strong>must have been rushing</strong> under turnaround pressure, and a vehicle <strong>could have struck</strong> the engine cowl.&rdquo;</p>
                 </div>
               </div>
 
               <!-- Photo 3: FOD Inspection -->
-              <div class="p-3.5 bg-white border border-emerald-200 rounded-none space-y-3 flex flex-col justify-between">
+              <div class="p-3.5 bg-white border border-emerald-200 rounded-xl shadow-xs space-y-3 flex flex-col justify-between">
                 <div class="space-y-2">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">Group 3 • FOD Control</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-200">Group 3 • FOD Control</span>
                     <span class="text-[10px] font-bold text-slate-400">Engine Ingestion</span>
                   </div>
-                  <div class="relative rounded-none overflow-hidden border border-slate-200 group cursor-pointer" onclick="window.openImageLightbox('images/s3_s4_ramp_fod_inspection.jpg', 'Exhibit 03 • Ramp FOD Walkdown & Debris Scatter')">
+                  <div class="relative rounded-lg overflow-hidden border border-slate-200 group cursor-pointer" onclick="window.openImageLightbox('images/s3_s4_ramp_fod_inspection.jpg', 'Exhibit 03 • Ramp FOD Walkdown & Debris Scatter')">
                     <img src="images/s3_s4_ramp_fod_inspection.jpg" alt="Ramp FOD Walkdown" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-none flex items-center gap-1">
+                    <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded flex items-center gap-1 backdrop-blur-xs">
                       <span>Enlarge</span>
                     </div>
                   </div>
-                  <h5 class="text-xs font-bold text-slate-900">Exhibit 03: Ramp Walkdown & Lockwire Scatter</h5>
+                  <h5 class="text-xs font-black text-slate-900">Exhibit 03: Ramp Walkdown & Lockwire Scatter</h5>
                   <p class="text-[11.5px] text-slate-600 leading-snug">Two inspectors conduct a walkdown on the concrete stand. One kneels to examine metallic lockwire offcuts and tags near the engine intake path.</p>
                 </div>
-                <div class="p-2.5 rounded-none bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
+                <div class="p-2.5 rounded-lg bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
                   <strong>Model Spoken Description:</strong>
                   <p>&ldquo;Here an inspector is kneeling to point at metallic wire on the apron. A technician <strong>must have clipped the lockwire</strong> without a collection pouch, and the jet engine <strong>could have ingested</strong> it.&rdquo;</p>
                 </div>
@@ -2065,22 +1791,22 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Partner B Checking Prompts -->
-            <div class="p-3.5 bg-white border border-emerald-300 rounded-none space-y-2">
+            <div class="p-3.5 bg-white border border-emerald-300 rounded-xl space-y-2">
               <span class="text-[11px] font-bold text-emerald-900 uppercase tracking-wider block">Partner B Role: Active Checking &amp; Questioning Prompts</span>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-emerald-950 italic">
-                <div class="p-2 bg-emerald-50/60 rounded-none border border-emerald-100 flex items-start gap-1.5">
+                <div class="p-2 bg-emerald-50/60 rounded border border-emerald-100 flex items-start gap-1.5">
                   <span class="text-emerald-600 font-bold shrink-0">&ldquo;</span>
                   <span>Can you point to the exact location of the hazard in the photograph?&rdquo;</span>
                 </div>
-                <div class="p-2 bg-emerald-50/60 rounded-none border border-emerald-100 flex items-start gap-1.5">
+                <div class="p-2 bg-emerald-50/60 rounded border border-emerald-100 flex items-start gap-1.5">
                   <span class="text-emerald-600 font-bold shrink-0">&ldquo;</span>
                   <span>Why do you say the ground handler must have failed to monitor the hose?&rdquo;</span>
                 </div>
-                <div class="p-2 bg-emerald-50/60 rounded-none border border-emerald-100 flex items-start gap-1.5">
+                <div class="p-2 bg-emerald-50/60 rounded border border-emerald-100 flex items-start gap-1.5">
                   <span class="text-emerald-600 font-bold shrink-0">&ldquo;</span>
                   <span>What could have happened if the flight crew started the auxiliary power unit?&rdquo;</span>
                 </div>
-                <div class="p-2 bg-emerald-50/60 rounded-none border border-emerald-100 flex items-start gap-1.5">
+                <div class="p-2 bg-emerald-50/60 rounded border border-emerald-100 flex items-start gap-1.5">
                   <span class="text-emerald-600 font-bold shrink-0">&ldquo;</span>
                   <span>How does your photo justify classifying this as a Level 1 or Level 2 finding?&rdquo;</span>
                 </div>
@@ -2089,19 +1815,19 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 4: Operational Debrief • Delivering the 3-Bullet Notice -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="border-b border-slate-100 pb-3">
               <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 4: Executive Delivery</span>
-              <h4 class="text-sm sm:text-base font-bold text-slate-900 mt-0.5">${safety.title || 'Activity 4: Operational Debrief • Delivering the 3-Bullet Audit Notice'}</h4>
+              <h4 class="text-sm sm:text-base font-black text-slate-900 mt-0.5">${safety.title || 'Activity 4: Operational Debrief • Delivering the 3-Bullet Audit Notice'}</h4>
               <p class="text-xs text-slate-500">${safety.instructions || "Synthesize your group's findings and deliver a crisp, 2-minute oral audit debrief addressing the Airport Director. Use this professional 3-bullet template:"}</p>
             </div>
 
             <!-- Template Structure -->
-            <div class="p-3.5 bg-slate-50 border border-slate-200 text-slate-900 rounded-none space-y-2">
-              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700">Executive Spoken Template</span>
-              <div class="space-y-1.5 text-xs text-slate-800 font-medium">
+            <div class="p-3.5 bg-slate-900 text-white rounded-xl space-y-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Executive Spoken Template</span>
+              <div class="space-y-1.5 text-xs text-slate-200 font-medium">
                 ${(safety.template || []).map(tpl => `
-                  <div class="p-2 bg-white rounded-none border border-slate-200">
+                  <div class="p-2 bg-slate-800 rounded border border-slate-700">
                     ${tpl}
                   </div>
                 `).join('')}
@@ -2110,7 +1836,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <!-- Model Response -->
             ${safety.modelResponse ? `
-              <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-1.5">
+              <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-1.5">
                 <span class="text-[11px] font-bold text-slate-700 uppercase tracking-wider block">Model 2-Minute Oral Debrief</span>
                 <p class="text-xs sm:text-[12.5px] text-slate-800 italic leading-relaxed">
                   &ldquo;${safety.modelResponse}&rdquo;
@@ -2119,13 +1845,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
             ` : ''}
 
             <!-- Student B Peer Evaluation Checklist -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">Student B: Airport Director / Peer Evaluator Checklist</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Interactive Peer Evaluation</span>
+                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">Interactive Peer Evaluation</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed">During the 2-minute oral debrief, Student B evaluates the presentation on these 4 criteria before giving 1 minute of oral coaching:</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -2135,8 +1861,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   { id: 3, label: "Was the 3-bullet executive structure maintained concisely within the 2-minute time limit?" },
                   { id: 4, label: "Did the speaker propose decisive immediate operational restrictions or clear corrective actions?" }
                 ]).map(item => `
-                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-none cursor-pointer hover:bg-amber-50/50 transition-all select-none">
-                    <input type="checkbox" class="mt-0.5 rounded-none border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
+                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-lg shadow-2xs cursor-pointer hover:bg-amber-50/50 transition-all select-none">
+                    <input type="checkbox" class="mt-0.5 rounded border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
                     <span class="text-slate-800 font-medium leading-snug">${item.label}</span>
                   </label>
                 `).join('')}
@@ -2145,12 +1871,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 5: Safety Check: What is the Airfield Risk? -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 5</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">Activity 5: Safety Check: What is the Airfield Risk?</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">Activity 5: Safety Check: What is the Airfield Risk?</h4>
                   <p class="text-[11px] text-slate-500">Review the 4 questions in the Safety Check table to evaluate audit findings and enforcement decisions.</p>
                 </div>
               </div>
@@ -2158,7 +1884,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -2184,12 +1910,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 6: Operational Notes & Corrective Action Plan (CAP) -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-semibold px-2.5 py-1 rounded-none bg-[#009FE3]">NOTES</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-slate-800">NOTES</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">Activity 6: Operational Notes &amp; Corrective Action Plan (CAP)</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">Activity 6: Operational Notes &amp; Corrective Action Plan (CAP)</h4>
                   <p class="text-[11px] text-slate-500">Record your team's 3-bullet debrief and CAP enforcement decisions. Auto-saved in browser.</p>
                 </div>
               </div>
@@ -2208,7 +1934,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>1. Executive 3-Bullet Oral Audit Notice:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-roleplay-s4" oninput="window.saveLessonNote('4', 'roleplay', this.value)" rows="3" placeholder="e.g., Director, our audit team recorded a Level 1 non-conformance on Stand 14. Refueling crew must have jammed the deadman valve, which could have polluted local storm drainage. Stand 14 is closed immediately until hydrant recertification..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('4', 'roleplay') : ''}</textarea>
+                <textarea id="notes-roleplay-s4" oninput="window.saveLessonNote('4', 'roleplay', this.value)" rows="3" placeholder="e.g., Director, our audit team recorded a Level 1 non-conformance on Stand 14. Refueling crew must have jammed the deadman valve, which could have polluted local storm drainage. Stand 14 is closed immediately until hydrant recertification..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('4', 'roleplay') : ''}</textarea>
                 <div id="print-notes-roleplay-s4" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('4', 'roleplay') : '') || '[No executive debrief recorded]'}</div>
               </div>
 
@@ -2217,7 +1943,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>2. Level 1 &amp; Level 2 Corrective Action Plan Decisions:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-safety-s4" oninput="window.saveLessonNote('4', 'safety', this.value)" rows="3" placeholder="e.g., Stand 14: Immediate operational closure and absorbent boom containment. Taxiway B2: Groundskeeping cutting scheduled within 24 hours. Stand 12: 30-day CAP issued for permanent magnetic FOD stations..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('4', 'safety') : ''}</textarea>
+                <textarea id="notes-safety-s4" oninput="window.saveLessonNote('4', 'safety', this.value)" rows="3" placeholder="e.g., Stand 14: Immediate operational closure and absorbent boom containment. Taxiway B2: Groundskeeping cutting scheduled within 24 hours. Stand 12: 30-day CAP issued for permanent magnetic FOD stations..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('4', 'safety') : ''}</textarea>
                 <div id="print-notes-safety-s4" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('4', 'safety') : '') || '[No CAP decisions recorded]'}</div>
               </div>
             </div>
@@ -2242,38 +1968,36 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
-          <!-- V2 White Editorial Lesson Header -->
-          <div class="bg-white border border-slate-200 rounded-none">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
-              <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 &bull; Session 5</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'Multi-Source Incident Investigation & Root Cause Analysis'}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || 'Reconstructing Airfield Ground Occurrences & Applying the Swiss Cheese Model'}</p>
+          <!-- Printable Action Bar -->
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">DIGITAL WORKSHEET</span>
+                <span class="text-xs font-bold text-slate-700">AT Module 1 &bull; Session 5</span>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S5_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 5)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'Multi-Source Incident Investigation & Root Cause Analysis'}</h3>
             </div>
-            <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-semibold text-slate-800">Role Context:</span>
-                <span class="text-slate-600">GSEA / TSEEAC</span>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Total Duration:</span>
-                <span class="font-mono font-semibold text-slate-900">120 Minutes</span>
-              </div>
-            </div>
+            <a href="docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Lesson Worksheet (PDF)</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
+
+          <!-- Hero Banner & Context -->
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
+            <div class="relative bg-slate-900">
+              <img src="${hero.image || 'images/s3_m1_session5_investigation.jpg'}" alt="${hero.title || 'Multi-Source Incident Investigation'}" class="w-full h-48 sm:h-64 object-cover" onerror="this.onerror=null;this.src='images/s3_m1_session5_investigation.jpg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-4 sm:p-5">
+                <span class="text-[11px] font-bold text-amber-300 uppercase tracking-wider">Technical English • Module 1</span>
+                <h3 class="text-lg sm:text-2xl font-black text-white mt-0.5">${hero.title || 'Multi-Source Incident Investigation & Root Cause Analysis'}</h3>
+                <p class="text-xs sm:text-sm text-slate-200 mt-1 line-clamp-2">${hero.subtitle || 'Reconstructing Airfield Ground Occurrences & Applying the Swiss Cheese Model'}</p>
+              </div>
+            </div>
             <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex items-center gap-2">
                 <span class="font-bold text-slate-800">Target Level:</span>
-                <span class="bg-sky-100 text-slate-800 font-bold px-2 py-0.5 rounded-none">${hero.targetLevel || 'CEFR B1–B2'}</span>
+                <span class="bg-indigo-100 text-indigo-800 font-bold px-2 py-0.5 rounded">${hero.targetLevel || 'CEFR B1–B2'}</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-bold text-slate-800">Audience:</span>
                 <span class="text-slate-600">${hero.roleContext || 'Airside Safety Investigators & Operations'}</span>
@@ -2288,40 +2012,40 @@ function renderLessonContentTabSession3(sessionData, theme) {
           ${renderSessionBriefingBanner(sessionData, theme)}
 
           <!-- Context Alert Box -->
-          <div class="p-4 rounded-none bg-blue-50/80 border border-blue-200 text-blue-950 text-xs sm:text-[13px] leading-relaxed space-y-2">
+          <div class="p-4 rounded-xl bg-blue-50/80 border border-blue-200 text-blue-950 text-xs sm:text-[13px] leading-relaxed shadow-2xs space-y-2">
             <div class="flex items-center gap-2 font-bold text-blue-900 uppercase tracking-wider text-[11px]">
               <svg class="w-4 h-4 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
               <span>Operational Investigation Context: Occurrence Dossier BEA/EASA-2024-089</span>
             </div>
             <p>Airside occurrences rarely result from a single failure. When an airliner experiences a pushback shear pin fracture or a contaminated runway excursion, safety investigators synthesize fragmented records—ATC voice logs, METAR storm decodes, deferred maintenance logs, and pilot occurrence reports. By applying the Swiss Cheese Model, investigators uncover latent organizational flaws behind active frontline slips.</p>
-            <div class="p-3 bg-white/80 rounded-none border border-blue-200 text-xs text-blue-950 space-y-1">
+            <div class="p-3 bg-white/80 rounded-lg border border-blue-200 text-xs text-blue-950 space-y-1">
               <strong class="text-blue-900 block text-[11px] uppercase tracking-wider">Key Operational Baseline:</strong>
               <p>Under Regulation (EU) 376/2014, all mandatory occurrence reports (MORs) <strong>must be submitted within 72 hours</strong>. On the ramp, towbar shear pins are intentional sacrificial devices designed to fracture cleanly under abnormal towing loads in order to protect the nose landing gear from severe structural failure. On the runway, standing water <strong>exceeding 3 mm over more than 25% of the assessed surface area</strong> officially classifies the runway as <em>contaminated</em> under EASA rules. In James Reason's Swiss Cheese Model, dormant organizational defects (like turnaround pressure or deferred repairs) are <strong>latent conditions</strong>, whereas human mistakes at the operational sharp end are <strong>active failures</strong>.</p>
             </div>
           </div>
 
           <!-- Opening Diagnostic Spot-Check -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-3">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-3">
             <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Entry Diagnostic</span>
-                <h4 class="text-xs sm:text-sm font-bold text-slate-900">${(opening.diagnostic && opening.diagnostic.title) || 'Incident Investigation Entry Spot-Check'}</h4>
+                <h4 class="text-xs sm:text-sm font-black text-slate-900">${(opening.diagnostic && opening.diagnostic.title) || 'Incident Investigation Entry Spot-Check'}</h4>
               </div>
-              <span class="text-[10px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-none">4 Quick Questions</span>
+              <span class="text-[10px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-full">4 Quick Questions</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">${(opening.diagnostic && opening.diagnostic.instructions) || 'Discuss these 4 essential investigation principles with your partner, then reveal the model answers.'}</p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
               ${((opening.diagnostic && opening.diagnostic.questions) || []).map(q => `
-                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2.5 flex flex-col justify-between">
                   <div>
                     <div class="flex items-center justify-between gap-2">
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
-                      <span class="w-2 h-2 rounded-none" style="background-color: ${theme.primary};"></span>
+                      <span class="text-[10px] font-black uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
+                      <span class="w-2 h-2 rounded-full" style="background-color: ${theme.primary};"></span>
                     </div>
                     <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                   </div>
                   <div>
-                    <div id="diagnostic-ans-s5-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
+                    <div id="diagnostic-ans-s5-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 leading-relaxed shadow-xs mb-2">
                       <span class="font-bold text-slate-900">Plain English Answer:</span> ${q.answer}
                     </div>
                     <button type="button" onclick="const el=document.getElementById('diagnostic-ans-s5-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600 hover:text-slate-900 cursor-pointer">
@@ -2334,13 +2058,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Stage 1: Visual Evidence & Photo Description Challenge -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 1: Visual Evidence</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">Occurrence Photo Description Challenge &bull; Reconstructing Physical Causal Chains</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">Occurrence Photo Description Challenge &bull; Reconstructing Physical Causal Chains</h4>
               </div>
-              <span class="text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-none">Interactive Photos</span>
+              <span class="text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">Interactive Photos</span>
             </div>
 
             <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
@@ -2350,22 +2074,22 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <!-- 3 Rich Interactive Photo Description Cards -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 pt-1">
               ${photoExhibits.map((photo, pIdx) => `
-                <div class="p-3.5 bg-white border border-emerald-200 rounded-none space-y-3 flex flex-col justify-between">
+                <div class="p-3.5 bg-white border border-emerald-200 rounded-xl shadow-xs space-y-3 flex flex-col justify-between">
                   <div class="space-y-2">
                     <div class="flex items-center justify-between gap-2">
-                      <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-sky-100 text-sky-900 border border-sky-200">${photo.badge || `Exhibit 0${pIdx + 1}`}</span>
+                      <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider bg-sky-100 text-sky-900 border border-sky-200">${photo.badge || `Exhibit 0${pIdx + 1}`}</span>
                       <span class="text-[10px] font-bold text-slate-400">Physical Evidence</span>
                     </div>
-                    <div class="relative rounded-none overflow-hidden border border-slate-200 group cursor-pointer bg-slate-800" onclick="window.openImageLightbox('${photo.image}', '${photo.title}')">
+                    <div class="relative rounded-lg overflow-hidden border border-slate-200 group cursor-pointer bg-slate-900" onclick="window.openImageLightbox('${photo.image}', '${photo.title}')">
                       <img src="${photo.image}" alt="${photo.title}" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='images/s3_m1_session5_investigation.jpg'">
-                      <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-none flex items-center gap-1">
+                      <div class="absolute bottom-1.5 right-1.5 bg-black/75 text-white text-[9px] font-bold px-1.5 py-0.5 rounded flex items-center gap-1 backdrop-blur-xs">
                         <span>Enlarge</span>
                       </div>
                     </div>
-                    <h5 class="text-xs font-bold text-slate-900">${photo.title}</h5>
+                    <h5 class="text-xs font-black text-slate-900">${photo.title}</h5>
                     <p class="text-[11.5px] text-slate-600 leading-snug">${photo.caption}</p>
                   </div>
-                  <div class="p-2.5 rounded-none bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
+                  <div class="p-2.5 rounded-lg bg-emerald-50/60 border border-emerald-100 text-[11px] text-emerald-950 italic space-y-1">
                     <strong>Model Spoken Causal Description:</strong>
                     <p>&ldquo;${photo.modelSpoken}&rdquo;</p>
                   </div>
@@ -2374,22 +2098,22 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Spoken Practice Prompts -->
-            <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2">
+            <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
               <span class="text-[11px] font-bold text-slate-700 uppercase tracking-wider block">Useful Spoken Connectors for Photo Description:</span>
               <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 text-xs text-slate-800">
-                <div class="p-2 bg-white rounded-none border border-slate-200">
+                <div class="p-2 bg-white rounded border border-slate-200">
                   <strong class="text-rose-700 block">STEM FROM</strong>
                   <span class="text-[11px] text-slate-500">Points backward to background origin</span>
                 </div>
-                <div class="p-2 bg-white rounded-none border border-slate-200">
+                <div class="p-2 bg-white rounded border border-slate-200">
                   <strong class="text-amber-700 block">TRIGGERED BY</strong>
                   <span class="text-[11px] text-slate-500">Identifies the immediate active spark</span>
                 </div>
-                <div class="p-2 bg-white rounded-none border border-slate-200">
+                <div class="p-2 bg-white rounded border border-slate-200">
                   <strong class="text-blue-700 block">RESULTING IN</strong>
                   <span class="text-[11px] text-slate-500">Connects directly to physical outcome</span>
                 </div>
-                <div class="p-2 bg-white rounded-none border border-slate-200">
+                <div class="p-2 bg-white rounded border border-slate-200">
                   <strong class="text-emerald-700 block">ATTRIBUTABLE TO</strong>
                   <span class="text-[11px] text-slate-500">Assigns operational responsibility</span>
                 </div>
@@ -2398,13 +2122,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Stage 2: The Multi-Source Incident Dossier -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 2: Evidence Synthesis</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${dossier.title || 'BEA/EASA Technical Incident Dossier &bull; Occurrence Dossier 2024-089'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${dossier.title || 'BEA/EASA Technical Incident Dossier &bull; Occurrence Dossier 2024-089'}</h4>
               </div>
-              <span class="text-xs font-bold text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-none">4-Source Dossier</span>
+              <span class="text-xs font-bold text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-full">4-Source Dossier</span>
             </div>
 
             <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
@@ -2412,7 +2136,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </p>
 
             <!-- Dossier Tabs -->
-            <div class="border border-slate-200 rounded-none overflow-hidden bg-slate-50">
+            <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
               <div class="flex flex-wrap border-b border-slate-200 bg-white" id="dossier-tab-header">
                 ${(dossier.tabs || []).map((t, tIdx) => `
                   <button type="button" onclick="window.switchDossierTab('${t.id}')" class="dossier-tab-btn px-4 py-2.5 text-xs font-bold border-b-2 transition-all cursor-pointer flex items-center gap-2 ${tIdx === 0 ? 'border-sky-600 text-sky-700 bg-sky-50/50' : 'border-transparent text-slate-500 hover:text-slate-800'}" data-dossier-tab="${t.id}">
@@ -2426,12 +2150,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 ${(dossier.tabs || []).map((t, tIdx) => `
                   <div id="dossier-pane-${t.id}" class="dossier-pane space-y-3 ${tIdx === 0 ? '' : 'hidden'}">
                     <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-2">
-                      <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200">${t.badge || 'Record'}</span>
+                      <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200">${t.badge || 'Record'}</span>
                       <span class="text-[11px] text-slate-500">Occurrence BEA/EASA-2024-089</span>
                     </div>
-                    <div class="p-3 bg-slate-50 rounded-none border border-slate-200 font-mono text-xs text-slate-800 space-y-1.5 leading-relaxed select-text">
+                    <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 font-mono text-xs text-slate-800 space-y-1.5 leading-relaxed select-text">
                       ${t.content.map(line => `
-                        <div class="${line.startsWith('14:') ? 'text-blue-900 font-semibold' : (line.startsWith('METAR') || line.startsWith('SPECI') ? 'text-amber-950 font-bold bg-amber-50/80 p-1.5 rounded' : (line.startsWith('Item') ? 'text-rose-950 font-bold' : (line.startsWith('Statement') ? 'text-slate-800 font-bold border-t border-slate-200 pt-1 mt-1' : 'text-slate-700 pl-2')))}">
+                        <div class="${line.startsWith('14:') ? 'text-blue-900 font-semibold' : (line.startsWith('METAR') || line.startsWith('SPECI') ? 'text-amber-950 font-bold bg-amber-50/80 p-1.5 rounded' : (line.startsWith('Item') ? 'text-rose-950 font-bold' : (line.startsWith('Statement') ? 'text-indigo-950 font-bold border-t border-slate-200 pt-1 mt-1' : 'text-slate-700 pl-2')))}">
                           ${line}
                         </div>
                       `).join('')}
@@ -2443,13 +2167,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Part 3: Language Clinic: Cause-and-Effect Connectors -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 3: Language Clinic</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${languageClinic.title || 'Cause-and-Effect Connectors for Incident Investigation'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${languageClinic.title || 'Cause-and-Effect Connectors for Incident Investigation'}</h4>
               </div>
-              <span class="text-xs font-bold text-slate-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-none">Language Precision</span>
+              <span class="text-xs font-bold text-indigo-800 bg-indigo-50 border border-indigo-200 px-2.5 py-1 rounded-full">Language Precision</span>
             </div>
 
             <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
@@ -2457,7 +2181,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </p>
 
             <!-- Table of Connectors -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -2485,15 +2209,15 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <h5 class="text-xs sm:text-sm font-bold text-slate-800">Practice Drills: Choose the correct cause-and-effect connector</h5>
               <div class="space-y-2.5">
                 ${(languageClinic.drills || []).map(d => `
-                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-2">
+                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
                     <p class="text-xs font-bold text-slate-900">${d.prompt}</p>
                     <div class="flex flex-wrap items-center justify-between gap-2">
                       <div class="flex items-center gap-2">
                         ${d.options.map(opt => `
-                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s5-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-slate-300 rounded-none text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
+                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s5-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-slate-300 rounded text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
                         `).join('')}
                       </div>
-                      <div id="drill-ans-s5-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded-none border border-emerald-200">
+                      <div id="drill-ans-s5-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
                         &check; Correct: ${d.correct} (${d.rationale})
                       </div>
                     </div>
@@ -2504,13 +2228,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Part 4: The Swiss Cheese Model Synthesis -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 4: Causal Modeling</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${swissCheese.title || 'The Swiss Cheese Model: Root Cause Synthesis Matrix'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${swissCheese.title || 'The Swiss Cheese Model: Root Cause Synthesis Matrix'}</h4>
               </div>
-              <span class="text-xs font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-none">Systemic Safety</span>
+              <span class="text-xs font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-full">Systemic Safety</span>
             </div>
 
             <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
@@ -2520,10 +2244,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <!-- 4 Swiss Cheese Layers Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">
               ${(swissCheese.layers || []).map((layer, lIdx) => `
-                <div class="p-4 rounded-none border ${lIdx === 0 ? 'bg-rose-50/60 border-rose-200' : (lIdx === 1 ? 'bg-amber-50/60 border-amber-200' : (lIdx === 2 ? 'bg-blue-50/60 border-blue-200' : 'bg-emerald-50/60 border-emerald-200'))} space-y-2.5">
+                <div class="p-4 rounded-xl border ${lIdx === 0 ? 'bg-rose-50/60 border-rose-200' : (lIdx === 1 ? 'bg-amber-50/60 border-amber-200' : (lIdx === 2 ? 'bg-blue-50/60 border-blue-200' : 'bg-emerald-50/60 border-emerald-200'))} space-y-2.5">
                   <div class="flex items-center justify-between gap-2 border-b pb-2 ${lIdx === 0 ? 'border-rose-200 text-rose-950' : (lIdx === 1 ? 'border-amber-200 text-amber-950' : (lIdx === 2 ? 'border-blue-200 text-blue-950' : 'border-emerald-200 text-emerald-950'))}">
-                    <h5 class="text-xs font-bold">${layer.category}</h5>
-                    <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-none bg-white/80 border">${layer.badge}</span>
+                    <h5 class="text-xs font-black">${layer.category}</h5>
+                    <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-white/80 border">${layer.badge}</span>
                   </div>
                   <ul class="space-y-1.5 text-xs text-slate-700 leading-snug">
                     ${layer.items.map(it => `
@@ -2539,32 +2263,32 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Stage 4 (cont): Oral Technical Debriefing & Peer Checklist -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 4: Executive Presentation</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${debrief.title || 'Executive Debriefing to the Airport Safety Directorate'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${debrief.title || 'Executive Debriefing to the Airport Safety Directorate'}</h4>
               </div>
-              <span class="text-xs font-bold text-slate-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-none">Spoken Simulation</span>
+              <span class="text-xs font-bold text-indigo-800 bg-indigo-50 border border-indigo-200 px-2.5 py-1 rounded-full">Spoken Simulation</span>
             </div>
 
             <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
               ${debrief.leadPrompt || 'Working with your partner, prepare a concise 2-minute oral presentation summarizing findings, root causes, and safety recommendations.'}
             </p>
 
-            <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-1.5 text-xs text-slate-700">
+            <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-1.5 text-xs text-slate-700">
               <strong class="text-slate-900 block font-bold text-[11px] uppercase tracking-wider">Recommended Debriefing Structure:</strong>
               ${(debrief.structureSteps || []).map(step => `<div class="text-[11.5px]">&bull; ${step}</div>`).join('')}
             </div>
 
             <!-- Student B Peer Evaluation Checklist -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">Student B: Safety Directorate Peer Evaluator Checklist</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Interactive Peer Evaluation</span>
+                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">Interactive Peer Evaluation</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed">During the 2-minute oral presentation, Student B evaluates the briefing against these 4 technical criteria before providing 1 minute of oral coaching:</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -2574,8 +2298,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   { id: 3, label: "Did the debrief cite relevant regulatory standards (Regulation EU 376/2014 and EU 139/2014)?" },
                   { id: 4, label: "Did the speaker propose 2 concrete, realistic safety recommendations rather than merely assigning frontline blame?" }
                 ]).map(item => `
-                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-none cursor-pointer hover:bg-amber-50/50 transition-all select-none">
-                    <input type="checkbox" class="mt-0.5 rounded-none border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
+                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-lg shadow-2xs cursor-pointer hover:bg-amber-50/50 transition-all select-none">
+                    <input type="checkbox" class="mt-0.5 rounded border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
                     <span class="text-slate-800 font-medium leading-snug">${item.label}</span>
                   </label>
                 `).join('')}
@@ -2584,10 +2308,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <!-- 1-Minute Peer Coaching Protocol -->
               <div class="pt-2 border-t border-amber-200/80 space-y-1.5 text-xs">
                 <span class="font-bold text-amber-950 block">1-Minute Peer Coaching Dialogue:</span>
-                <p class="text-slate-800 italic bg-white p-2.5 rounded-none border border-amber-200 leading-relaxed">
+                <p class="text-slate-800 italic bg-white p-2.5 rounded-lg border border-amber-200 leading-relaxed">
                   <strong>Student B (Evaluator):</strong> &ldquo;Your explanation of the shear pin fracture and runway excursion was very clear and well-paced. However, remember to emphasize the latent organizational condition regarding the deferred anti-skid valve under MEL, and cite Regulation EU 376/2014 when presenting mandatory dispatch limits.&rdquo;
                 </p>
-                <p class="text-slate-800 italic bg-white p-2.5 rounded-none border border-amber-200 leading-relaxed">
+                <p class="text-slate-800 italic bg-white p-2.5 rounded-lg border border-amber-200 leading-relaxed">
                   <strong>Student A (Investigator):</strong> &ldquo;Thank you for that feedback. I will make sure to link the logistics delay directly to the latent failure layer and reference EU 376/2014 in our final recommendations.&rdquo;
                 </p>
               </div>
@@ -2595,16 +2319,16 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <!-- Revealable Model Debriefing Script -->
             <div class="pt-2">
-              <button type="button" onclick="const p = document.getElementById('model-s5-script'); p.classList.toggle('hidden');" class="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-sky-900 bg-sky-50 hover:bg-sky-100 border border-sky-200 px-3.5 py-2 rounded-none transition-colors cursor-pointer">
+              <button type="button" onclick="const p = document.getElementById('model-s5-script'); p.classList.toggle('hidden');" class="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-sky-900 bg-sky-50 hover:bg-sky-100 border border-sky-200 px-3.5 py-2 rounded-lg transition-colors cursor-pointer">
                 <span>Reveal Model Executive Briefing Script</span>
                 <span>&darr;</span>
               </button>
-              <div id="model-s5-script" class="hidden mt-3 p-4 bg-slate-50 text-slate-800 rounded-none space-y-2 border border-slate-200 text-xs sm:text-[12.5px] leading-relaxed">
-                <div class="flex items-center justify-between text-sky-700 border-b border-slate-200 pb-2">
+              <div id="model-s5-script" class="hidden mt-3 p-4 bg-slate-900 text-white rounded-xl space-y-2 border border-slate-800 text-xs sm:text-[12.5px] leading-relaxed shadow-lg">
+                <div class="flex items-center justify-between text-sky-400 border-b border-slate-800 pb-2">
                   <span class="font-bold uppercase tracking-wider text-[10px]">Model Spoken Briefing (Audio Transcript)</span>
-                  <button type="button" onclick="if(window.speakText) window.speakText(document.getElementById('s5-model-text').innerText)" class="px-2.5 py-1 bg-sky-600 hover:bg-sky-500 text-white rounded-none text-[10px] font-bold cursor-pointer">Read Aloud</button>
+                  <button type="button" onclick="if(window.speakText) window.speakText(document.getElementById('s5-model-text').innerText)" class="px-2.5 py-1 bg-sky-600 hover:bg-sky-500 text-white rounded text-[10px] font-bold cursor-pointer">Read Aloud</button>
                 </div>
-                <div id="s5-model-text" class="text-slate-800 whitespace-pre-line pt-1">
+                <div id="s5-model-text" class="text-slate-200 whitespace-pre-line pt-1">
                   ${debrief.modelDebriefScript || ''}
                 </div>
               </div>
@@ -2612,12 +2336,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 5: Safety Check: What is the Systemic Risk? -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 5</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Safety Check: What is the Systemic Risk?'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${safety.title || 'Activity 5: Safety Check: What is the Systemic Risk?'}</h4>
                   <p class="text-[11px] text-slate-500">${safety.summary || 'Review the 4 questions in the Safety Check table to synthesize incident findings and systemic safety decisions.'}</p>
                 </div>
               </div>
@@ -2625,7 +2349,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -2651,12 +2375,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 6: Operational Notes & Safety Recommendations -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-semibold px-2.5 py-1 rounded-none bg-[#009FE3]">NOTES</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-slate-800">NOTES</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">Activity 6: Operational Notes &amp; Safety Recommendations</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">Activity 6: Operational Notes &amp; Safety Recommendations</h4>
                   <p class="text-[11px] text-slate-500">Record your team's executive debrief and final safety recommendations. Auto-saved in browser.</p>
                 </div>
               </div>
@@ -2675,7 +2399,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>1. Executive Oral Debriefing Notes:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-roleplay-s5" oninput="window.saveLessonNote('5', 'roleplay', this.value)" rows="3" placeholder="Draft your team debriefing here: The initial shear pin fracture was triggered by sudden braking, stemming from apron congestion. The runway excursion resulted from 4mm standing water, compounded by deferred anti-skid..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('5', 'roleplay') : ''}</textarea>
+                <textarea id="notes-roleplay-s5" oninput="window.saveLessonNote('5', 'roleplay', this.value)" rows="3" placeholder="Draft your team debriefing here: The initial shear pin fracture was triggered by sudden braking, stemming from apron congestion. The runway excursion resulted from 4mm standing water, compounded by deferred anti-skid..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('5', 'roleplay') : ''}</textarea>
                 <div id="print-notes-roleplay-s5" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('5', 'roleplay') : '') || '[No oral debrief recorded]'}</div>
               </div>
 
@@ -2684,20 +2408,20 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>2. Directorate Safety Recommendations &amp; CAP Enforcement:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-safety-s5" oninput="window.saveLessonNote('5', 'safety', this.value)" rows="3" placeholder="e.g., Mandatory cross-checks prohibiting dispatch with deferred braking components when contaminated runways are forecast; mandate GPS apron tracking on all ground support vehicles under EU 139/2014..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('5', 'safety') : ''}</textarea>
+                <textarea id="notes-safety-s5" oninput="window.saveLessonNote('5', 'safety', this.value)" rows="3" placeholder="e.g., Mandatory cross-checks prohibiting dispatch with deferred braking components when contaminated runways are forecast; mandate GPS apron tracking on all ground support vehicles under EU 139/2014..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('5', 'safety') : ''}</textarea>
                 <div id="print-notes-safety-s5" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('5', 'safety') : '') || '[No safety recommendations recorded]'}</div>
               </div>
             </div>
           </div>
 
           <!-- Rules to Reality Wrap-Up -->
-          <div class="p-4 rounded-none bg-slate-50 border border-slate-200 text-slate-900 space-y-2">
+          <div class="p-4 rounded-xl bg-slate-900 text-white space-y-2 shadow-xs">
             <div class="flex items-center justify-between">
-              <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider">60-Second Pair Wrap-Up</span>
-              <span class="text-[10px] font-bold text-slate-500">Rules to Reality</span>
+              <span class="text-[10px] font-bold text-amber-400 uppercase tracking-wider">60-Second Pair Wrap-Up</span>
+              <span class="text-[10px] font-bold text-slate-400">Rules to Reality</span>
             </div>
-            <h5 class="text-xs sm:text-sm font-bold text-slate-900">${rulesToReality.title || "Rules to Reality: The 60-Second Investigator's Verdict"}</h5>
-            <p class="text-xs text-slate-700 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why did AF182 end up on the grass?' You must use at least 2 cause-and-effect connectors and mention one latent failure."}</p>
+            <h5 class="text-xs sm:text-sm font-black text-white">${rulesToReality.title || "Rules to Reality: The 60-Second Investigator's Verdict"}</h5>
+            <p class="text-xs text-slate-300 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why did AF182 end up on the grass?' You must use at least 2 cause-and-effect connectors and mention one latent failure."}</p>
           </div>
         </div>
       `;
@@ -2727,40 +2451,38 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
-          <!-- V2 White Editorial Lesson Header -->
-          <div class="bg-white border border-slate-200 rounded-none">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
-              <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 &bull; Session 6</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || 'The Corrective Action Plan (CAP) &amp; Lesson 7 Prep'}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || ''}</p>
+          <!-- Printable Action Bar -->
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">DIGITAL WORKSHEET</span>
+                <span class="text-xs font-bold text-slate-700">AT Module 1 &bull; Session 6</span>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S6_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 6)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'The Corrective Action Plan (CAP) &amp; Lesson 7 Prep'}</h3>
             </div>
-            <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
-              <div class="flex flex-wrap items-center gap-2">
-                <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-semibold text-slate-800">Role Context:</span>
-                <span class="text-slate-600">GSEA / TSEEAC</span>
-              </div>
-              <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Total Duration:</span>
-                <span class="font-mono font-semibold text-slate-900">120 Minutes</span>
-              </div>
-            </div>
+            <a href="docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Lesson Worksheet (PDF)</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
+
+          <!-- Hero Banner & Context -->
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs">
+            <div class="relative bg-slate-900">
+              <img src="images/s3_m1_session6_cap.jpg" alt="EASA Corrective Action Plan Meeting" class="w-full h-48 sm:h-64 object-cover" onerror="this.onerror=null;this.src='images/s3_m1_session6_cap.jpg'">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent flex flex-col justify-end p-4 sm:p-5">
+                <span class="text-[11px] font-bold text-amber-300 uppercase tracking-wider">${hero.badge || 'EASA Part-ADR.OR.D.005'}</span>
+                <h3 class="text-lg sm:text-2xl font-black text-white mt-0.5">${hero.title || 'The Corrective Action Plan (CAP) &amp; Lesson 7 Prep'}</h3>
+                <p class="text-xs sm:text-sm text-slate-200 mt-1 line-clamp-2">${hero.subtitle || ''}</p>
+              </div>
+            </div>
             <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full">
                 ${(hero.metrics || []).map(m => `
                   <div class="border-l-2 border-blue-500 pl-2.5">
                     <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">${m.label}</span>
-                    <span class="text-xs sm:text-sm font-bold text-slate-900">${m.val}</span>
+                    <span class="text-xs sm:text-sm font-black text-slate-900">${m.val}</span>
                   </div>
                 `).join('')}
               </div>
@@ -2770,44 +2492,44 @@ function renderLessonContentTabSession3(sessionData, theme) {
           ${renderSessionBriefingBanner(sessionData, theme)}
 
           <!-- Context Briefing -->
-          <div class="p-5 bg-gradient-to-br from-blue-900 via-slate-800 to-slate-900 rounded-none text-white space-y-3">
+          <div class="p-5 bg-gradient-to-br from-blue-900 via-indigo-900 to-slate-900 rounded-xl shadow-xs text-white space-y-3">
             <div class="flex items-center justify-between">
-              <span class="bg-blue-500/20 text-blue-300 border border-blue-400/30 text-[10.5px] font-bold px-2.5 py-0.5 rounded-none uppercase tracking-wider">
+              <span class="bg-blue-500/20 text-blue-300 border border-blue-400/30 text-[10.5px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
                 ${opening.badge || 'Safety Directorate Briefing'}
               </span>
               <span class="text-xs font-mono text-slate-300">Reg (EU) No 139/2014 &bull; ADR.OR.D.005</span>
             </div>
-            <h4 class="text-base sm:text-lg font-bold text-white">${opening.title || 'Aerodrome Audit Finding Notice: The Path to Compliance'}</h4>
+            <h4 class="text-base sm:text-lg font-black text-white">${opening.title || 'Aerodrome Audit Finding Notice: The Path to Compliance'}</h4>
             <p class="text-xs sm:text-[13px] text-slate-200 leading-relaxed">${opening.desc || ''}</p>
             ${opening.callout ? `
-              <div class="p-3 bg-white/10 border border-white/15 rounded-none text-xs text-amber-200 font-medium">
+              <div class="p-3 bg-white/10 border border-white/15 rounded-lg text-xs text-amber-200 font-medium">
                 &bull; ${opening.callout}
               </div>
             ` : ''}
           </div>
 
           <!-- Opening Diagnostic Spot-Check -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-3">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-3">
             <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Entry Diagnostic</span>
-                <h4 class="text-xs sm:text-sm font-bold text-slate-900">${(opening.diagnostic && opening.diagnostic.title) || 'Audit Finding & CAP Entry Spot-Check'}</h4>
+                <h4 class="text-xs sm:text-sm font-black text-slate-900">${(opening.diagnostic && opening.diagnostic.title) || 'Audit Finding & CAP Entry Spot-Check'}</h4>
               </div>
-              <span class="text-[10px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-none">4 Quick Questions</span>
+              <span class="text-[10px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded-full">4 Quick Questions</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">${(opening.diagnostic && opening.diagnostic.instructions) || 'Discuss these 4 essential regulatory questions with your partner, then reveal the model answers.'}</p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
               ${((opening.diagnostic && opening.diagnostic.questions) || []).map(q => `
-                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2.5 flex flex-col justify-between">
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2.5 flex flex-col justify-between">
                   <div>
                     <div class="flex items-center justify-between gap-2">
-                      <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
-                      <span class="w-2 h-2 rounded-none" style="background-color: ${theme.primary};"></span>
+                      <span class="text-[10px] font-black uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
+                      <span class="w-2 h-2 rounded-full" style="background-color: ${theme.primary};"></span>
                     </div>
                     <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                   </div>
                   <div>
-                    <div id="diagnostic-ans-s6-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-none text-[11px] text-slate-700 leading-relaxed mb-2">
+                    <div id="diagnostic-ans-s6-${q.id}" class="hidden p-2.5 bg-white border border-slate-200 rounded-lg text-[11px] text-slate-700 leading-relaxed shadow-xs mb-2">
                       <span class="font-bold text-slate-900">Plain English Answer:</span> ${q.answer}
                     </div>
                     <button type="button" onclick="const el=document.getElementById('diagnostic-ans-s6-${q.id}'); el.classList.toggle('hidden'); this.querySelector('span').innerText = el.classList.contains('hidden') ? 'Reveal Answer' : 'Hide Answer';" class="no-print inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-600 hover:text-slate-900 cursor-pointer">
@@ -2823,8 +2545,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <div>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
-                  <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <h4 class="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2">
+                  <span class="text-white text-xs font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">Part 1</span>
                   <span>Physical Remediation Gallery &bull; Audit Finding Evidence</span>
                 </h4>
                 <p class="text-xs text-slate-500 mt-0.5">Click any photograph to zoom in high-resolution, examine remediation works, and inspect technical prompts.</p>
@@ -2834,34 +2556,34 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
               ${photoExhibits.map((ex, i) => `
-                <div class="bg-white border border-slate-200 rounded-none overflow-hidden transition-all flex flex-col justify-between">
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
                   <div>
-                    <div class="relative group cursor-pointer overflow-hidden bg-slate-800" onclick="window.openImageLightbox('${ex.image}', '${ex.title}')">
+                    <div class="relative group cursor-pointer overflow-hidden bg-slate-900" onclick="window.openImageLightbox('${ex.image}', '${ex.title}')">
                       <img src="${ex.image}" alt="${ex.title}" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='images/s3_m1_session6_cap.jpg'">
                       <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 text-white text-xs font-bold">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
                         <span>Click to Enlarge</span>
                       </div>
                       <div class="absolute top-2 left-2">
-                        <span class="bg-black/75 text-white text-[10px] font-bold px-2 py-0.5 rounded-none">${ex.findingRef}</span>
+                        <span class="bg-black/75 backdrop-blur-xs text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-xs">${ex.findingRef}</span>
                       </div>
                     </div>
                     <div class="p-3.5 space-y-2">
                       <div class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">${ex.location}</div>
-                      <h5 class="text-xs font-bold text-slate-900 leading-snug">${ex.title}</h5>
+                      <h5 class="text-xs font-black text-slate-900 leading-snug">${ex.title}</h5>
                       <p class="text-[11.5px] text-slate-600 leading-relaxed">${ex.caption}</p>
-                      <div class="p-2.5 bg-blue-50/70 border border-blue-200/80 rounded-none text-[11px] text-blue-950 font-medium">
+                      <div class="p-2.5 bg-blue-50/70 border border-blue-200/80 rounded-lg text-[11px] text-blue-950 font-medium">
                         <span class="font-bold text-blue-900 block mb-0.5">&bull; Speaking Prompt:</span>
                         ${ex.prompt}
                       </div>
                     </div>
                   </div>
                   <div class="p-3.5 pt-0">
-                    <button type="button" onclick="document.getElementById('model-ans-${ex.id}').classList.toggle('hidden')" class="w-full py-1.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold rounded-none transition-colors flex items-center justify-center gap-1.5 cursor-pointer">
+                    <button type="button" onclick="document.getElementById('model-ans-${ex.id}').classList.toggle('hidden')" class="w-full py-1.5 px-3 bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold rounded-lg transition-colors flex items-center justify-center gap-1.5 cursor-pointer">
                       <span>View Model Spoken Response</span>
                       <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
                     </button>
-                    <div id="model-ans-${ex.id}" class="hidden mt-2 p-2.5 bg-emerald-50 border border-emerald-200 rounded-none text-[11px] text-emerald-950 italic leading-relaxed">
+                    <div id="model-ans-${ex.id}" class="hidden mt-2 p-2.5 bg-emerald-50 border border-emerald-200 rounded-lg text-[11px] text-emerald-950 italic leading-relaxed">
                       &ldquo;${ex.modelResponse}&rdquo;
                     </div>
                   </div>
@@ -2871,26 +2593,26 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Interactive 4-Tab CAP Dossier -->
-          <div class="bg-white border border-slate-200 rounded-none overflow-hidden space-y-0">
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-xs space-y-0">
             <div class="p-4 border-b border-slate-200 bg-slate-50 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <div class="flex items-center gap-2">
-                  <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">EASA Part-ADR.OR.D.005 Corrective Action Dossier</h4>
+                  <span class="text-white text-xs font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">Part 2</span>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">EASA Part-ADR.OR.D.005 Corrective Action Dossier</h4>
                 </div>
                 <p class="text-xs text-slate-500 mt-0.5">Explore the official finding statements, SMART remediation actions, and verification milestones.</p>
               </div>
-              <div class="flex items-center gap-1 bg-white p-1 rounded-none border border-slate-200 overflow-x-auto">
-                <button type="button" onclick="window.switchCapTab('finding41')" data-cap-tab="finding41" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded-none border-b-2 border-blue-600 text-blue-700 bg-blue-50/50 cursor-pointer transition-all whitespace-nowrap">
+              <div class="flex items-center gap-1 bg-white p-1 rounded-lg border border-slate-200 shadow-2xs overflow-x-auto">
+                <button type="button" onclick="window.switchCapTab('finding41')" data-cap-tab="finding41" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded border-b-2 border-blue-600 text-blue-700 bg-blue-50/50 cursor-pointer transition-all whitespace-nowrap">
                   Finding 041 &bull; Runway Friction
                 </button>
-                <button type="button" onclick="window.switchCapTab('finding42')" data-cap-tab="finding42" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded-none border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer transition-all whitespace-nowrap">
+                <button type="button" onclick="window.switchCapTab('finding42')" data-cap-tab="finding42" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer transition-all whitespace-nowrap">
                   Finding 042 &bull; Blast Fence
                 </button>
-                <button type="button" onclick="window.switchCapTab('matrix')" data-cap-tab="matrix" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded-none border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer transition-all whitespace-nowrap">
+                <button type="button" onclick="window.switchCapTab('matrix')" data-cap-tab="matrix" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer transition-all whitespace-nowrap">
                   Root-Cause Matrix
                 </button>
-                <button type="button" onclick="window.switchCapTab('signOff')" data-cap-tab="signOff" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded-none border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer transition-all whitespace-nowrap">
+                <button type="button" onclick="window.switchCapTab('signOff')" data-cap-tab="signOff" class="cap-tab-btn px-2.5 py-1 text-xs font-bold rounded border-b-2 border-transparent text-slate-500 hover:text-slate-800 cursor-pointer transition-all whitespace-nowrap">
                   Authority Sign-Off
                 </button>
               </div>
@@ -2898,24 +2620,24 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <!-- Tab 1: Finding 041 -->
             <div id="cap-pane-finding41" class="cap-pane p-5 space-y-4">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-red-50 border border-red-200 rounded-none">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-red-50 border border-red-200 rounded-lg">
                 <div>
                   <span class="text-[10px] font-bold text-red-700 uppercase tracking-wider block">${finding41.severity}</span>
-                  <h5 class="text-xs sm:text-sm font-bold text-red-950">${finding41.title}</h5>
+                  <h5 class="text-xs sm:text-sm font-black text-red-950">${finding41.title}</h5>
                 </div>
                 <span class="text-xs font-mono text-red-800 font-semibold">${finding41.standard}</span>
               </div>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                <div class="p-3.5 bg-slate-50 rounded-none border border-slate-200 space-y-1.5">
+                <div class="p-3.5 bg-slate-50 rounded-lg border border-slate-200 space-y-1.5">
                   <span class="font-bold text-slate-800 uppercase tracking-wider text-[10.5px] block">1. Inspection &amp; Survey Data</span>
                   <p class="text-slate-700 leading-relaxed">${finding41.surveyData}</p>
                 </div>
-                <div class="p-3.5 bg-amber-50 rounded-none border border-amber-200 space-y-1.5">
+                <div class="p-3.5 bg-amber-50 rounded-lg border border-amber-200 space-y-1.5">
                   <span class="font-bold text-amber-900 uppercase tracking-wider text-[10.5px] block">2. Mandatory Interim Mitigation (NOTAM)</span>
                   <p class="text-amber-950 leading-relaxed font-mono text-[11px]">${finding41.interimMitigation}</p>
                 </div>
               </div>
-              <div class="p-3.5 bg-blue-50 rounded-none border border-blue-200 space-y-1.5 text-xs">
+              <div class="p-3.5 bg-blue-50 rounded-lg border border-blue-200 space-y-1.5 text-xs">
                 <div class="flex items-center justify-between">
                   <span class="font-bold text-blue-900 uppercase tracking-wider text-[10.5px]">3. Definitive Remediation &amp; Hydro-Blasting Plan</span>
                   <span class="text-[11px] font-bold text-blue-800 font-mono">${finding41.targetDate}</span>
@@ -2926,24 +2648,24 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <!-- Tab 2: Finding 042 -->
             <div id="cap-pane-finding42" class="cap-pane p-5 space-y-4 hidden">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-amber-50 border border-amber-200 rounded-none">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 bg-amber-50 border border-amber-200 rounded-lg">
                 <div>
                   <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider block">${finding42.severity}</span>
-                  <h5 class="text-xs sm:text-sm font-bold text-amber-950">${finding42.title}</h5>
+                  <h5 class="text-xs sm:text-sm font-black text-amber-950">${finding42.title}</h5>
                 </div>
                 <span class="text-xs font-mono text-amber-800 font-semibold">${finding42.standard}</span>
               </div>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                <div class="p-3.5 bg-slate-50 rounded-none border border-slate-200 space-y-1.5">
+                <div class="p-3.5 bg-slate-50 rounded-lg border border-slate-200 space-y-1.5">
                   <span class="font-bold text-slate-800 uppercase tracking-wider text-[10.5px] block">1. Defect Description &amp; Blast Exposure</span>
                   <p class="text-slate-700 leading-relaxed">${finding42.defectData}</p>
                 </div>
-                <div class="p-3.5 bg-amber-50 rounded-none border border-amber-200 space-y-1.5">
+                <div class="p-3.5 bg-amber-50 rounded-lg border border-amber-200 space-y-1.5">
                   <span class="font-bold text-amber-900 uppercase tracking-wider text-[10.5px] block">2. Operational Mitigation (Taxiway Papa)</span>
                   <p class="text-amber-950 leading-relaxed">${finding42.interimMitigation}</p>
                 </div>
               </div>
-              <div class="p-3.5 bg-blue-50 rounded-none border border-blue-200 space-y-1.5 text-xs">
+              <div class="p-3.5 bg-blue-50 rounded-lg border border-blue-200 space-y-1.5 text-xs">
                 <div class="flex items-center justify-between">
                   <span class="font-bold text-blue-900 uppercase tracking-wider text-[10.5px]">3. Phased Reconstruction &amp; Anchoring</span>
                   <span class="text-[11px] font-bold text-blue-800 font-mono">${finding42.targetDate}</span>
@@ -2983,25 +2705,25 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
             <!-- Tab 4: Authority Sign-Off -->
             <div id="cap-pane-signOff" class="cap-pane p-5 space-y-4 hidden">
-              <div class="p-4 bg-emerald-50 border border-emerald-300 rounded-none space-y-2">
+              <div class="p-4 bg-emerald-50 border border-emerald-300 rounded-xl space-y-2">
                 <div class="flex items-center justify-between">
                   <span class="text-[10px] font-bold text-emerald-800 uppercase tracking-wider">${signOff.authority}</span>
-                  <span class="bg-emerald-200 text-emerald-900 text-[10px] font-bold px-2 py-0.5 rounded-none">${signOff.status}</span>
+                  <span class="bg-emerald-200 text-emerald-900 text-[10px] font-black px-2 py-0.5 rounded">${signOff.status}</span>
                 </div>
-                <h5 class="text-sm font-bold text-emerald-950">${signOff.leadInspector}</h5>
+                <h5 class="text-sm font-black text-emerald-950">${signOff.leadInspector}</h5>
                 <p class="text-xs text-emerald-900 leading-relaxed">${signOff.conditions}</p>
               </div>
             </div>
           </div>
 
           <!-- Part 3: Language Clinic: Commitment Phrases for Regulatory Negotiation -->
-          <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200 space-y-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-white border border-slate-200 shadow-xs space-y-4">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Part 3: Language Clinic</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${languageClinic.title || 'Commitment Phrases for Regulatory Negotiation'}</h4>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${languageClinic.title || 'Commitment Phrases for Regulatory Negotiation'}</h4>
               </div>
-              <span class="text-xs font-bold text-slate-800 bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-none">Negotiation Precision</span>
+              <span class="text-xs font-bold text-indigo-800 bg-indigo-50 border border-indigo-200 px-2.5 py-1 rounded-full">Negotiation Precision</span>
             </div>
 
             <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
@@ -3009,7 +2731,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </p>
 
             <!-- Table of Connectors -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -3037,15 +2759,15 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <h5 class="text-xs sm:text-sm font-bold text-slate-800">Practice Drills: Choose the correct commitment phrase</h5>
               <div class="space-y-2.5">
                 ${(languageClinic.drills || []).map(d => `
-                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-2">
+                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
                     <p class="text-xs font-bold text-slate-900">${d.prompt}</p>
                     <div class="flex flex-wrap items-center justify-between gap-2">
                       <div class="flex items-center gap-2">
                         ${d.options.map(opt => `
-                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s6-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-slate-300 rounded-none text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
+                          <button type="button" onclick="const ans=document.getElementById('drill-ans-s6-${d.id}'); ans.classList.remove('hidden');" class="px-2.5 py-1 bg-white hover:bg-blue-50 border border-slate-300 rounded text-xs font-bold text-slate-700 cursor-pointer">${opt}</button>
                         `).join('')}
                       </div>
-                      <div id="drill-ans-s6-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded-none border border-emerald-200">
+                      <div id="drill-ans-s6-${d.id}" class="hidden text-xs text-emerald-800 font-bold bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
                         &check; Correct: ${d.correct} (${d.rationale})
                       </div>
                     </div>
@@ -3056,23 +2778,23 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Spoken Negotiation Simulator: Operator vs Inspector -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none" style="background-color: ${theme.primary};">Part 3 (cont)</span>
-                <h4 class="text-sm sm:text-base font-bold text-slate-900">${roleplay.title || 'Interactive Roleplay &bull; Aerodrome Operator vs Civil Aviation Inspector'}</h4>
+                <span class="text-white text-xs font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${theme.primary};">Part 3 (cont)</span>
+                <h4 class="text-sm sm:text-base font-black text-slate-900">${roleplay.title || 'Interactive Roleplay &bull; Aerodrome Operator vs Civil Aviation Inspector'}</h4>
               </div>
               <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Pair Speaking Practice</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <!-- Operator Role Card -->
-              <div class="p-4 bg-blue-50 border border-blue-200 rounded-none space-y-3">
+              <div class="p-4 bg-blue-50 border border-blue-200 rounded-xl space-y-3">
                 <div class="flex items-center justify-between">
                   <span class="text-[10.5px] font-bold text-blue-700 uppercase tracking-wider">Role A &bull; Aerodrome Operator</span>
-                  <span class="w-2.5 h-2.5 rounded-none bg-blue-500"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
                 </div>
-                <h5 class="text-xs sm:text-sm font-bold text-blue-950">${(roleplay.operatorRole || {}).role}</h5>
+                <h5 class="text-xs sm:text-sm font-black text-blue-950">${(roleplay.operatorRole || {}).role}</h5>
                 <p class="text-xs text-blue-900 leading-relaxed">${(roleplay.operatorRole || {}).goal}</p>
                 <div class="space-y-1.5 pt-2 border-t border-blue-200">
                   <span class="text-[10.5px] font-bold text-blue-900 uppercase tracking-wider block">Target Spoken Commitments:</span>
@@ -3086,12 +2808,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
               </div>
 
               <!-- Inspector Role Card -->
-              <div class="p-4 bg-slate-50 border border-slate-200 rounded-none space-y-3">
+              <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-3">
                 <div class="flex items-center justify-between">
                   <span class="text-[10.5px] font-bold text-slate-600 uppercase tracking-wider">Role B &bull; State Authority Inspector</span>
-                  <span class="w-2.5 h-2.5 rounded-none bg-slate-500"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-slate-500"></span>
                 </div>
-                <h5 class="text-xs sm:text-sm font-bold text-slate-900">${(roleplay.inspectorRole || {}).role}</h5>
+                <h5 class="text-xs sm:text-sm font-black text-slate-900">${(roleplay.inspectorRole || {}).role}</h5>
                 <p class="text-xs text-slate-700 leading-relaxed">${(roleplay.inspectorRole || {}).goal}</p>
                 <div class="space-y-1.5 pt-2 border-t border-slate-200">
                   <span class="text-[10.5px] font-bold text-slate-800 uppercase tracking-wider block">Target Inspector Phrases:</span>
@@ -3106,13 +2828,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Civil Aviation Inspector Peer Evaluation Checklist -->
-            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-none space-y-3">
+            <div class="p-4 bg-amber-50/70 border border-amber-200 rounded-xl space-y-3">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-amber-200/80 pb-2">
                 <div class="flex items-center gap-2">
                   <svg width="16" height="16" class="text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
                   <h5 class="text-xs sm:text-sm font-bold text-amber-950">Civil Aviation Inspector Peer Evaluator Checklist</h5>
                 </div>
-                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-none border border-amber-200">Interactive Peer Evaluation</span>
+                <span class="text-[10px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded border border-amber-200">Interactive Peer Evaluation</span>
               </div>
               <p class="text-xs text-amber-900 leading-relaxed">During the negotiation simulation, Partner B evaluates Partner A's compliance arguments against these 4 statutory criteria before giving 1 minute of oral coaching:</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -3122,8 +2844,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   { id: 3, label: "Did the operator propose realistic, auditable milestones and enforceable interim risk mitigations (e.g., NOTAMs)?" },
                   { id: 4, label: "Was diplomatic, assertive spoken negotiation maintained without defensive or aggressive pushback?" }
                 ]).map(item => `
-                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-none cursor-pointer hover:bg-amber-50/50 transition-all select-none">
-                    <input type="checkbox" class="mt-0.5 rounded-none border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
+                  <label class="flex items-start gap-2.5 p-2.5 bg-white border border-amber-200 rounded-lg shadow-2xs cursor-pointer hover:bg-amber-50/50 transition-all select-none">
+                    <input type="checkbox" class="mt-0.5 rounded border-amber-300 text-amber-600 focus:ring-amber-500 h-4 w-4 shrink-0">
                     <span class="text-slate-800 font-medium leading-snug">${item.label}</span>
                   </label>
                 `).join('')}
@@ -3132,10 +2854,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <!-- 1-Minute Peer Coaching Dialogue -->
               <div class="pt-2 border-t border-amber-200/80 space-y-1.5 text-xs">
                 <span class="font-bold text-amber-950 block">1-Minute Peer Coaching Dialogue:</span>
-                <p class="text-slate-800 italic bg-white p-2.5 rounded-none border border-amber-200 leading-relaxed">
+                <p class="text-slate-800 italic bg-white p-2.5 rounded-lg border border-amber-200 leading-relaxed">
                   <strong>Inspector (Evaluator):</strong> &ldquo;Your interim NOTAM strategy for Runway 14L was very thorough. However, when proposing the 30-day blast fence timeline, remember to explicitly use formulaic commitment phrases like: <em>we formally undertake to submit weekly progress photos subject to authority concurrence</em>.&rdquo;
                 </p>
-                <p class="text-slate-800 italic bg-white p-2.5 rounded-none border border-amber-200 leading-relaxed">
+                <p class="text-slate-800 italic bg-white p-2.5 rounded-lg border border-amber-200 leading-relaxed">
                   <strong>Safety Manager (Operator):</strong> &ldquo;Thank you for that observation, Inspector. We formally undertake to provide certified torque pull-out test reports every seven days, conditional upon your on-site verification.&rdquo;
                 </p>
               </div>
@@ -3143,12 +2865,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 5: Safety Check: What is the Airfield Risk? -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${theme.primary};">Part 5</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Safety Check: What is the Airfield Risk?'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${safety.title || 'Activity 5: Safety Check: What is the Airfield Risk?'}</h4>
                   <p class="text-[11px] text-slate-500">${safety.summary || 'Review the 4 questions in the Safety Check table to evaluate audit findings, corrective action plans, and regulatory enforcement decisions.'}</p>
                 </div>
               </div>
@@ -3156,7 +2878,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -3182,16 +2904,16 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Extended Workshop Studio: Session 7 Formative Evaluation Preparation -->
-          <div class="p-5 bg-white border-2 border-emerald-500/80 rounded-none space-y-5">
+          <div class="p-5 bg-white border-2 border-emerald-500/80 rounded-xl shadow-md space-y-5">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2.5">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none bg-emerald-700">Part 4</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-emerald-600">Part 4</span>
                 <div>
-                  <h4 class="text-base sm:text-lg font-bold text-slate-900">${studio.title || 'Formative Evaluation Design Studio &bull; Session 7 EASA Extract & Class Activity'}</h4>
+                  <h4 class="text-base sm:text-lg font-black text-slate-900">${studio.title || 'Formative Evaluation Design Studio &bull; Session 7 EASA Extract & Class Activity'}</h4>
                   <p class="text-xs text-slate-500 mt-0.5">${studio.instructions || ''}</p>
                 </div>
               </div>
-              <span class="bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-bold px-3 py-1 rounded-none whitespace-nowrap">
+              <span class="bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-black px-3 py-1 rounded-full whitespace-nowrap shadow-2xs">
                 ${studio.duration || '30+ Minutes Studio'}
               </span>
             </div>
@@ -3201,12 +2923,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <span class="text-xs font-bold text-slate-800 uppercase tracking-wider block">1. Structured 30-Minute Lesson Architecture for Session 7:</span>
               <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
                 ${stages.map((st, idx) => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-1">
+                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-lg space-y-1">
                     <div class="flex items-center justify-between">
                       <span class="text-[10px] font-bold text-emerald-700 uppercase tracking-wider">Step ${idx + 1}</span>
                       <span class="text-xs font-mono font-bold text-slate-700">${st.duration}</span>
                     </div>
-                    <h5 class="text-xs font-bold text-slate-900">${st.stage}</h5>
+                    <h5 class="text-xs font-black text-slate-900">${st.stage}</h5>
                     <p class="text-[11px] text-slate-600 leading-relaxed">${st.desc}</p>
                   </div>
                 `).join('')}
@@ -3218,14 +2940,14 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <span class="text-xs font-bold text-slate-800 uppercase tracking-wider block">2. Select Your Team's Aerodrome Teaching Domain:</span>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 ${domains.map(d => `
-                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-1.5 hover:border-emerald-400 transition-colors">
+                  <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-lg space-y-1.5 hover:border-emerald-400 transition-colors">
                     <div class="flex items-center justify-between">
                       <span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">${d.num}</span>
-                      
+                      <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
                     </div>
-                    <h5 class="text-xs font-bold text-slate-900">${d.title}</h5>
+                    <h5 class="text-xs font-black text-slate-900">${d.title}</h5>
                     <p class="text-[11px] text-slate-600 leading-relaxed">${d.topic}</p>
-                    <div class="p-2 bg-white rounded-none border border-slate-200 text-[10.5px] text-slate-700">
+                    <div class="p-2 bg-white rounded border border-slate-200 text-[10.5px] text-slate-700">
                       <span class="font-bold text-slate-800">Suggested Activity:</span> ${d.suggestedActivity}
                     </div>
                   </div>
@@ -3238,8 +2960,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <span class="text-xs font-bold text-slate-800 uppercase tracking-wider block">3. Team Teaching Roles (Pods of 3 to 4 Students):</span>
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 ${roles.map(r => `
-                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-none space-y-1">
-                    <span class="text-xs font-bold text-slate-900 block">${r.title}</span>
+                  <div class="p-3 bg-slate-50 border border-slate-200 rounded-lg space-y-1">
+                    <span class="text-xs font-black text-slate-900 block">${r.title}</span>
                     <p class="text-[11px] text-slate-600 leading-relaxed">${r.role}</p>
                   </div>
                 `).join('')}
@@ -3251,9 +2973,9 @@ function renderLessonContentTabSession3(sessionData, theme) {
               <span class="text-xs font-bold text-slate-800 uppercase tracking-wider block">4. Assessment Criteria &bull; 20 Points Total:</span>
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 ${rubric.map(rb => `
-                  <div class="p-3 bg-emerald-50/70 border border-emerald-200 rounded-none space-y-1">
+                  <div class="p-3 bg-emerald-50/70 border border-emerald-200 rounded-lg space-y-1">
                     <div class="flex items-center justify-between">
-                      <span class="text-xs font-bold text-emerald-950">${rb.criterion}</span>
+                      <span class="text-xs font-black text-emerald-950">${rb.criterion}</span>
                       <span class="text-[10px] font-bold text-emerald-800 font-mono">${rb.points}</span>
                     </div>
                     <p class="text-[10.5px] text-emerald-900 leading-relaxed">${rb.descriptors}</p>
@@ -3266,7 +2988,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             <div class="pt-3 border-t border-slate-200 space-y-3">
               <div class="flex items-center justify-between">
                 <div>
-                  <h5 class="text-xs font-bold text-slate-900 uppercase tracking-wider">Lesson Planning Scratchpad &bull; Auto-Saved In Browser</h5>
+                  <h5 class="text-xs font-black text-slate-900 uppercase tracking-wider">Lesson Planning Scratchpad &bull; Auto-Saved In Browser</h5>
                   <p class="text-[11px] text-slate-500">Draft your team's lesson title, core activity steps, and teaching roles below. Auto-saves as you type.</p>
                 </div>
                 <button type="button" onclick="window.clearLessonNotes('6')" class="text-slate-400 hover:text-rose-600 underline text-xs font-medium cursor-pointer no-print">Clear Scratchpad</button>
@@ -3278,7 +3000,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                     <span>1. Selected EASA Documentation Extract &amp; Spoken Breakdown Plan:</span>
                     <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                   </label>
-                  <textarea id="notes-flipped_hook-s6" oninput="window.saveLessonNote('6', 'flipped_hook', this.value)" rows="2" placeholder="e.g., Extract: EASA Part-ADR.OPS.B.030 on Surface Condition Reporting. Spoken Breakdown: Explain what causes runway friction loss and how winter contamination hazards landing aircraft in plain English..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('6', 'flipped_hook') : ''}</textarea>
+                  <textarea id="notes-flipped_hook-s6" oninput="window.saveLessonNote('6', 'flipped_hook', this.value)" rows="2" placeholder="e.g., Extract: EASA Part-ADR.OPS.B.030 on Surface Condition Reporting. Spoken Breakdown: Explain what causes runway friction loss and how winter contamination hazards landing aircraft in plain English..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('6', 'flipped_hook') : ''}</textarea>
                   <div id="print-notes-flipped_hook-s6" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('6', 'flipped_hook') : '') || '[No extract notes recorded]'}</div>
                 </div>
 
@@ -3287,7 +3009,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                     <span>2. Key Technical Words to Teach Your Classmates (3 to 5 New Terms):</span>
                     <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                   </label>
-                  <textarea id="notes-flipped_activity-s6" oninput="window.saveLessonNote('6', 'flipped_activity', this.value)" rows="3" placeholder="e.g., 1. Displaced threshold (runway start moved forward due to works). 2. Continuous Friction Measuring Equipment (CFME). 3. Hydro-blasting (ultra-high pressure water rubber removal)..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('6', 'flipped_activity') : ''}</textarea>
+                  <textarea id="notes-flipped_activity-s6" oninput="window.saveLessonNote('6', 'flipped_activity', this.value)" rows="3" placeholder="e.g., 1. Displaced threshold (runway start moved forward due to works). 2. Continuous Friction Measuring Equipment (CFME). 3. Hydro-blasting (ultra-high pressure water rubber removal)..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('6', 'flipped_activity') : ''}</textarea>
                   <div id="print-notes-flipped_activity-s6" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('6', 'flipped_activity') : '') || '[No vocabulary notes recorded]'}</div>
                 </div>
 
@@ -3296,7 +3018,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                     <span>3. Creative Classmate Exercises (Reading Comprehension / Quiz / Speaking Prompts):</span>
                     <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                   </label>
-                  <textarea id="notes-flipped_roles-s6" oninput="window.saveLessonNote('6', 'flipped_roles', this.value)" rows="2" placeholder="e.g., Distribute a 4-line incident extract. Step 1: Pairs answer 2 reading comprehension questions. Step 2: Mini true/false quiz where tables vote. Step 3: Present solutions while our group moderates..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('6', 'flipped_roles') : ''}</textarea>
+                  <textarea id="notes-flipped_roles-s6" oninput="window.saveLessonNote('6', 'flipped_roles', this.value)" rows="2" placeholder="e.g., Distribute a 4-line incident extract. Step 1: Pairs answer 2 reading comprehension questions. Step 2: Mini true/false quiz where tables vote. Step 3: Present solutions while our group moderates..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('6', 'flipped_roles') : ''}</textarea>
                   <div id="print-notes-flipped_roles-s6" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('6', 'flipped_roles') : '') || '[No exercise notes recorded]'}</div>
                 </div>
               </div>
@@ -3304,13 +3026,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Rules to Reality Wrap-Up -->
-          <div class="p-4 rounded-none bg-slate-50 border border-slate-200 text-slate-900 space-y-2">
+          <div class="p-4 rounded-xl bg-slate-900 text-white space-y-2 shadow-xs">
             <div class="flex items-center justify-between">
-              <span class="text-[10px] font-bold text-amber-700 uppercase tracking-wider">60-Second Compliance Pitch</span>
-              <span class="text-[10px] font-bold text-slate-500">Rules to Reality</span>
+              <span class="text-[10px] font-bold text-amber-400 uppercase tracking-wider">60-Second Compliance Pitch</span>
+              <span class="text-[10px] font-bold text-slate-400">Rules to Reality</span>
             </div>
-            <h5 class="text-xs sm:text-sm font-bold text-slate-900">${rulesToReality.title || "Rules to Reality: The 60-Second Compliance Pitch"}</h5>
-            <p class="text-xs text-slate-700 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why can\'t an aerodrome operator simply promise to fix a finding next year?' You must use at least 2 commitment phrases and distinguish a Level 1 hazard from a Level 2 non-compliance."}</p>
+            <h5 class="text-xs sm:text-sm font-black text-white">${rulesToReality.title || "Rules to Reality: The 60-Second Compliance Pitch"}</h5>
+            <p class="text-xs text-slate-300 leading-relaxed">${rulesToReality.prompt || "Without looking at your notes, turn to your partner and explain in 60 seconds: 'Why can\'t an aerodrome operator simply promise to fix a finding next year?' You must use at least 2 commitment phrases and distinguish a Level 1 hazard from a Level 2 non-compliance."}</p>
           </div>
         </div>
       `;
@@ -3318,8 +3040,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
     function renderLessonContentTabSession7(sessionData, theme) {
       const bodyEl = document.getElementById('modal-body');
-      const accent = theme.accent || '#009FE3';
-      const primary = theme.primary || '#1e293b';
+      const accent = theme.accent || '#2563eb';
+      const primary = theme.primary || '#1e3a8a';
       const primaryDark = theme.primaryDark || '#0f172a';
 
       const content = sessionData.lessonContent || {};
@@ -3340,48 +3062,73 @@ function renderLessonContentTabSession3(sessionData, theme) {
 
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
-          <!-- V2 White Editorial Lesson Header -->
-          <div class="bg-white border border-slate-200 rounded-none">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 sm:p-5 bg-white">
-              <div class="min-w-0 space-y-1">
-                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#009FE3] block">AT Module 1 &bull; Session 7 &bull; Formative Evaluation 1</span>
-                <h3 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900">${hero.title || "Session 7: EASA Regulatory Extract & Class Activity Evaluation"}</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${hero.subtitle || "Student teams of up to 4 take the floor to deliver an engaging 30-minute interactive session based on an authentic EASA regulatory extract."}</p>
+          <!-- Printable Action Bar -->
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${primary};">DIGITAL WORKSHEET</span>
+                <span class="text-xs font-bold text-slate-700">AT Module 1 &bull; Session 7</span>
               </div>
-              <div class="no-print flex flex-col gap-1.5 w-full sm:w-56 shrink-0">
-                <a href="${docUrl('GSEA_S3_M1_S7_Lesson_Worksheet.pdf')}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer no-underline"><span>Lesson Worksheet (PDF)</span><span aria-hidden="true">&rarr;</span></a>
-                <button type="button" onclick="openSessionOverviewModal(1, 7)" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Overview &amp; Speaking Task</span><span aria-hidden="true">&rarr;</span></button>
-                <button type="button" onclick="openVocabActivitiesModal()" class="w-full inline-flex items-center justify-between gap-2 px-3.5 py-2 rounded-none text-xs font-semibold text-white bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] transition-colors cursor-pointer"><span>Vocabulary Activities</span><span aria-hidden="true">&rarr;</span></button>
-              </div>
+              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'Session 7: EASA Regulatory Extract & Class Activity Evaluation'}</h3>
             </div>
-            <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
+            <a href="docs/GSEA_S3_M1_S7_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              <span>Lesson Worksheet (PDF)</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <!-- Hero Header Card -->
+          <div class="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-md bg-slate-900 text-white">
+            <div class="absolute inset-0 z-0">
+              <img src="images/s3_s7_peer_lesson_delivery.jpg" alt="Session 7 Peer Teaching" class="w-full h-full object-cover opacity-25 filter brightness-90">
+              <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-transparent"></div>
+            </div>
+            <div class="relative z-10 p-5 sm:p-7 space-y-3">
               <div class="flex flex-wrap items-center gap-2">
-                <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B2</span>
-                <span class="text-slate-400">&bull;</span>
-                <span class="font-semibold text-slate-800">Role Context:</span>
-                <span class="text-slate-600">GSEA / TSEEAC</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider text-amber-300 bg-amber-950/80 border border-amber-600/50">
+                  ${hero.badge || 'Formative Evaluation 1 • Technical English (AT • LV125E)'}
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider text-emerald-300 bg-emerald-950/80 border border-emerald-600/50">
+                  30-Minute Team Lessons
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider text-sky-300 bg-sky-950/80 border border-sky-600/50">
+                  Graded out of 20 Points
+                </span>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="font-semibold text-slate-800">Grading:</span>
-                <span class="font-mono font-semibold text-slate-900">20 Points (FE1)</span>
+              <div>
+                <h3 class="text-lg sm:text-2xl font-black text-white tracking-tight">${hero.title || 'Session 7: EASA Regulatory Extract & Class Activity Evaluation'}</h3>
+                <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mt-1 leading-relaxed">
+                  ${hero.subtitle || 'Student teams of up to 4 take the floor to deliver an engaging 30-minute interactive session based on an authentic EASA regulatory extract.'}
+                </p>
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-xs border-t border-slate-800/80">
+                ${(hero.metrics || [
+                  { label: "Format", val: "30-Min Lessons" },
+                  { label: "Grading", val: "20 Points (FE1)" },
+                  { label: "Teams", val: "3 to 4 Instructors" },
+                  { label: "Standard", val: "CEFR B2 Spoken" }
+                ]).map(m => `
+                  <div class="border-l-2 border-amber-400 pl-2.5">
+                    <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">${m.label}</span>
+                    <span class="text-xs sm:text-sm font-black text-amber-300">${m.val}</span>
+                  </div>
+                `).join('')}
               </div>
             </div>
           </div>
 
-          ${renderSessionBriefingBanner(sessionData, theme)}
-
           <!-- Part 1: Entry Diagnostic Spot-Check -->
-          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${primary};">Part 1</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 1</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'EASA Extract Breakdown & Interactive Class Activity Guidelines'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${opening.title || 'EASA Extract Breakdown & Interactive Class Activity Guidelines'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.desc || 'Review the 4 core steps for leading your 30-minute interactive session with your classmates.'}</p>
                 </div>
               </div>
-              <span class="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-none shrink-0">Session 7 Activity Steps</span>
+              <span class="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-full shrink-0">Session 7 Activity Steps</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
@@ -3407,9 +3154,9 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   answer: "Check answers with the class, answer questions, and summarize the key safety takeaway. In the final minutes of class, the teacher delivers constructive feedback and spoken language corrections."
                 }
               ]).map((d, dIdx) => `
-                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2">
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
                   <div class="flex items-start gap-2">
-                    <span class="w-5 h-5 rounded-none flex items-center justify-center text-white text-[11px] font-bold shrink-0" style="background-color: ${accent};">${d.num || (dIdx + 1)}</span>
+                    <span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[11px] font-black shrink-0" style="background-color: ${accent};">${d.num || (dIdx + 1)}</span>
                     <p class="text-xs font-bold text-slate-800 leading-snug">${d.question}</p>
                   </div>
                   <div class="pt-1.5 border-t border-slate-200/60">
@@ -3418,7 +3165,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                         <span>Delivery Guidelines</span>
                         <span class="group-open:rotate-180 transition-transform text-xs">&darr;</span>
                       </summary>
-                      <p class="mt-2 text-xs text-slate-700 bg-white p-2.5 rounded-none border border-slate-200 leading-relaxed font-sans">
+                      <p class="mt-2 text-xs text-slate-700 bg-white p-2.5 rounded-lg border border-slate-200 leading-relaxed font-sans">
                         ${d.answer}
                       </p>
                     </details>
@@ -3429,10 +3176,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Part 2: 4-Step 30-Minute Activity Flow -->
-          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-3">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${primary};">Part 2</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 2</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   ${arch.title || 'The 30-Minute Activity Flow (4 Steps)'}
                 </h4>
@@ -3447,10 +3194,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 { stage: "Step 3", name: "Classmate Exercises & Activity", badge: "Step 3", desc: "Classmates complete your reading comprehension questions, quiz, or speaking task in pairs or small groups." },
                 { stage: "Step 4", name: "Wrap-Up & Solution Check", badge: "Step 4", desc: "Review answers together, ask classmates what they learned, and conclude your team presentation." }
               ]).map((stg, sIdx) => `
-                <div class="p-3.5 ${sIdx === 0 ? 'bg-slate-50 border-slate-200' : (sIdx === 1 ? 'bg-amber-50/50 border-amber-200' : (sIdx === 2 ? 'bg-blue-50/50 border-blue-200' : 'bg-emerald-50/50 border-emerald-200'))} border rounded-none space-y-1.5">
+                <div class="p-3.5 ${sIdx === 0 ? 'bg-slate-50 border-slate-200' : (sIdx === 1 ? 'bg-amber-50/50 border-amber-200' : (sIdx === 2 ? 'bg-blue-50/50 border-blue-200' : 'bg-emerald-50/50 border-emerald-200'))} border rounded-xl space-y-1.5">
                   <div class="flex items-center justify-between">
-                    <span class="text-[10px] font-bold uppercase text-slate-500">${stg.stage}</span>
-                    <span class="px-2 py-0.5 rounded-none text-[10px] font-bold text-white ${sIdx === 0 ? 'bg-slate-700' : (sIdx === 1 ? 'bg-amber-50 text-amber-800' : (sIdx === 2 ? 'bg-[#0284c7]' : 'bg-emerald-700'))}">${stg.badge}</span>
+                    <span class="text-[10px] font-black uppercase text-slate-500">${stg.stage}</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-bold text-white ${sIdx === 0 ? 'bg-slate-700' : (sIdx === 1 ? 'bg-amber-700' : (sIdx === 2 ? 'bg-blue-700' : 'bg-emerald-700'))}">${stg.badge}</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800">${stg.name}</h5>
                   <p class="text-[11px] text-slate-600 leading-relaxed">${stg.desc}</p>
@@ -3460,10 +3207,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Part 3: Spoken Toolkit & Language Clinic -->
-          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-4">
+          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-4">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${primary};">Part 3</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 3</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   ${toolkit.title || 'Spoken Presentation Toolkit • Useful Phrases for Presenters'}
                 </h4>
@@ -3514,8 +3261,8 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   ]
                 }
               ]).map((cat, cIdx) => `
-                <div class="p-3.5 rounded-none border ${cIdx === 0 ? 'border-blue-200 bg-blue-50/40' : (cIdx === 1 ? 'border-amber-200 bg-amber-50/40' : (cIdx === 2 ? 'border-sky-200 bg-sky-50/40' : 'border-emerald-200 bg-emerald-50/40'))} space-y-2">
-                  <div class="flex items-center gap-1.5 font-bold ${cIdx === 0 ? 'text-blue-900' : (cIdx === 1 ? 'text-amber-900' : (cIdx === 2 ? 'text-slate-800' : 'text-emerald-900'))}">
+                <div class="p-3.5 rounded-xl border ${cIdx === 0 ? 'border-blue-200 bg-blue-50/40' : (cIdx === 1 ? 'border-amber-200 bg-amber-50/40' : (cIdx === 2 ? 'border-purple-200 bg-purple-50/40' : 'border-emerald-200 bg-emerald-50/40'))} space-y-2">
+                  <div class="flex items-center gap-1.5 font-bold ${cIdx === 0 ? 'text-blue-900' : (cIdx === 1 ? 'text-amber-900' : (cIdx === 2 ? 'text-purple-900' : 'text-emerald-900'))}">
                     <span>${cat.icon}</span>
                     <span class="uppercase tracking-wider text-[11px]">${cat.category}</span>
                   </div>
@@ -3527,13 +3274,13 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Language Clinic Drills -->
-            <div class="mt-4 p-4 rounded-none border border-sky-200 bg-sky-50/30 space-y-3">
-              <div class="flex items-center justify-between border-b border-sky-200/80 pb-2">
+            <div class="mt-4 p-4 rounded-xl border border-indigo-200 bg-indigo-50/30 space-y-3">
+              <div class="flex items-center justify-between border-b border-indigo-200/80 pb-2">
                 <div class="flex items-center gap-2">
-                  <span class="text-xs font-bold px-2 py-0.5 rounded-none text-white bg-sky-700">Language Clinic</span>
-                  <h5 class="text-xs sm:text-sm font-bold text-slate-800">${clinic.title || 'Language Clinic: Natural Presentation & Instruction Drills'}</h5>
+                  <span class="text-xs font-black px-2 py-0.5 rounded text-white bg-indigo-700 shadow-2xs">Language Clinic</span>
+                  <h5 class="text-xs sm:text-sm font-bold text-indigo-950">${clinic.title || 'Language Clinic: Natural Presentation & Instruction Drills'}</h5>
                 </div>
-                <span class="text-[11px] font-semibold text-sky-700">5 Spoken Scenarios</span>
+                <span class="text-[11px] font-semibold text-indigo-700">5 Spoken Scenarios</span>
               </div>
               <p class="text-xs text-slate-600 leading-relaxed">${clinic.desc || 'Practice transforming stiff or hesitant presentation talk into natural, confident spoken English.'}</p>
 
@@ -3545,18 +3292,18 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   { scenario: "Checking answers with the class after an activity.", hesitant: "Does someone have the answer? Anyone?", fluent: "Let us see what you found. Table 1, what did your pair conclude: is this non-compliance a Level 1 hazard or a Level 2 finding?", focus: "Direct table nomination + specific question" },
                   { scenario: "Wrapping up your team presentation before teacher debrief.", hesitant: "That is all. We are finished.", fluent: "To conclude, this EASA rule reminds us that clear reporting prevents repeat incidents. Thank you for your active participation, and we now hand over to our teacher.", focus: "Polite conclusion + professional handover" }
                 ]).map((drl, drlIdx) => `
-                  <div class="p-3 bg-white border border-slate-200 rounded-none space-y-1.5 text-xs">
+                  <div class="p-3 bg-white border border-slate-200 rounded-xl space-y-1.5 shadow-2xs text-xs">
                     <div class="flex items-center justify-between text-[11px]">
                       <span class="font-bold text-slate-800">Scenario ${drlIdx + 1}: ${drl.scenario}</span>
-                      <span class="text-[10px] font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">${drl.focus}</span>
+                      <span class="text-[10px] font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded border border-indigo-200">${drl.focus}</span>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-[11.5px]">
-                      <div class="p-2 rounded-none bg-rose-50/60 border border-rose-200 text-rose-950">
-                        <strong class="block text-[10px] font-bold uppercase text-rose-700"> Hesitant / Vague:</strong>
+                      <div class="p-2 rounded-lg bg-rose-50/60 border border-rose-200 text-rose-950">
+                        <strong class="block text-[10px] font-black uppercase text-rose-700">❌ Hesitant / Vague:</strong>
                         <em>"${drl.hesitant}"</em>
                       </div>
-                      <div class="p-2 rounded-none bg-emerald-50/60 border border-emerald-200 text-emerald-950">
-                        <strong class="block text-[10px] font-bold uppercase text-emerald-700"> Plain B2 Presentation:</strong>
+                      <div class="p-2 rounded-lg bg-emerald-50/60 border border-emerald-200 text-emerald-950">
+                        <strong class="block text-[10px] font-black uppercase text-emerald-700">✅ Plain B2 Presentation:</strong>
                         <em>"${drl.fluent}"</em>
                       </div>
                     </div>
@@ -3567,19 +3314,19 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Part 4: Official 20-Point Formative Evaluation Marking Rubric -->
-          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-4">
+          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-4">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${primary};">Part 4</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 4</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   ${rubric.title || 'Official 20-Point Formative Evaluation Marking Rubric'}
                 </h4>
               </div>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" style="background-color: ${primary};">Total: 20 Points • 4 Criteria</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-md text-white font-mono shadow-xs" style="background-color: ${primary};">Total: 20 Points • 4 Criteria</span>
             </div>
 
             <!-- Rubric Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-left border-collapse text-xs">
                 <thead>
                   <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
@@ -3597,7 +3344,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   ]).map(cr => `
                     <tr class="hover:bg-slate-50/60">
                       <td class="p-3 font-bold text-slate-800">${cr.title}</td>
-                      <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${primary};">${cr.pts}</td>
+                      <td class="p-3 text-center font-bold font-mono text-white rounded" style="background-color: ${primary};">${cr.pts}</td>
                       <td class="p-3 text-slate-600 leading-relaxed text-[11.5px]">${cr.desc}</td>
                     </tr>
                   `).join('')}
@@ -3613,10 +3360,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
                 { band: "Developing", pts: "10–13 pts", desc: "Overly lecture-based; exercises are rushed or unclear; unequal speaking time among group members; occasional reading from notes." },
                 { band: "Needs Improvement", pts: "<10 pts", desc: "Direct reading aloud from notes or slides; no interactive exercise for classmates; extract not explained clearly; lack of preparation." }
               ]).map((b, bIdx) => `
-                <div class="p-3 ${bIdx === 0 ? 'bg-emerald-50 border-emerald-200' : (bIdx === 1 ? 'bg-blue-50 border-blue-200' : (bIdx === 2 ? 'bg-amber-50 border-amber-200' : 'bg-rose-50 border-rose-200'))} border rounded-none space-y-1">
+                <div class="p-3 ${bIdx === 0 ? 'bg-emerald-50 border-emerald-200' : (bIdx === 1 ? 'bg-blue-50 border-blue-200' : (bIdx === 2 ? 'bg-amber-50 border-amber-200' : 'bg-rose-50 border-rose-200'))} border rounded-xl space-y-1">
                   <div class="flex items-center justify-between">
                     <strong class="font-bold ${bIdx === 0 ? 'text-emerald-900' : (bIdx === 1 ? 'text-blue-900' : (bIdx === 2 ? 'text-amber-900' : 'text-rose-900'))}">${b.band}</strong>
-                    <span class="text-[10px] font-mono font-bold px-1.5 py-0.2 rounded-none bg-white/80 border">${b.pts}</span>
+                    <span class="text-[10px] font-mono font-bold px-1.5 py-0.2 rounded bg-white/80 border">${b.pts}</span>
                   </div>
                   <p class="text-[11px] text-slate-600 leading-relaxed">${b.desc}</p>
                 </div>
@@ -3625,10 +3372,10 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Part 5: Peer Observer Studio & Active Observation Notes -->
-          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-3">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${primary};">Part 5</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 5</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   Classmate Observation Notes &bull; Active Peer Listening
                 </h4>
@@ -3647,7 +3394,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>1. What was their EASA extract about?</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saved</span>
                 </label>
-                <textarea id="notes-s7_strengths" oninput="window.saveLessonNote('7', 'peer_strengths', this.value)" rows="3" placeholder="e.g., Team 1 explained EASA rules on temporary displaced thresholds during runway resurfacing..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_strengths') : ''}</textarea>
+                <textarea id="notes-s7_strengths" oninput="window.saveLessonNote('7', 'peer_strengths', this.value)" rows="3" placeholder="e.g., Team 1 explained EASA rules on temporary displaced thresholds during runway resurfacing..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_strengths') : ''}</textarea>
                 <div id="print-notes-s7_strengths" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'peer_strengths') : '') || '[No extract notes recorded]'}</div>
               </div>
 
@@ -3657,7 +3404,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>2. New Technical Words Learned:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saved</span>
                 </label>
-                <textarea id="notes-s7_vocab" oninput="window.saveLessonNote('7', 'peer_vocab', this.value)" rows="3" placeholder="e.g., Declared distances (TORA, TODA, ASDA, LDA), runway safety area, stopway..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_vocab') : ''}</textarea>
+                <textarea id="notes-s7_vocab" oninput="window.saveLessonNote('7', 'peer_vocab', this.value)" rows="3" placeholder="e.g., Declared distances (TORA, TODA, ASDA, LDA), runway safety area, stopway..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_vocab') : ''}</textarea>
                 <div id="print-notes-s7_vocab" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'peer_vocab') : '') || '[No vocabulary recorded]'}</div>
               </div>
 
@@ -3667,7 +3414,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>3. What did you enjoy about their exercise?</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saved</span>
                 </label>
-                <textarea id="notes-s7_tip" oninput="window.saveLessonNote('7', 'peer_tip', this.value)" rows="3" placeholder="e.g., The mini-quiz was fun and made our pair discuss whether the runway was safe to land on..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_tip') : ''}</textarea>
+                <textarea id="notes-s7_tip" oninput="window.saveLessonNote('7', 'peer_tip', this.value)" rows="3" placeholder="e.g., The mini-quiz was fun and made our pair discuss whether the runway was safe to land on..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_tip') : ''}</textarea>
                 <div id="print-notes-s7_tip" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'peer_tip') : '') || '[No feedback recorded]'}</div>
               </div>
             </div>
@@ -3679,12 +3426,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 5: Safety Check: Clear Communication in Airfield Regulations -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${primary};">Part 6</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 6</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Simple Safety Check: Clear Communication in Airfield Regulations'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${safety.title || 'Activity 5: Simple Safety Check: Clear Communication in Airfield Regulations'}</h4>
                   <p class="text-[11px] text-slate-500">${safety.summary || 'Review the 4 questions in the table below to reflect on why reading comprehension and clear spoken explanation are essential in civil aviation oversight.'}</p>
                 </div>
               </div>
@@ -3692,7 +3439,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
             </div>
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-none border border-slate-200">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -3718,12 +3465,12 @@ function renderLessonContentTabSession3(sessionData, theme) {
           </div>
 
           <!-- Activity 6: Operational Notes & Portfolio Debriefing -->
-          <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-semibold px-2.5 py-1 rounded-none bg-[#009FE3]">NOTES</span>
+                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-slate-800">NOTES</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${debrief.title || 'Activity 6: Presentation Reflections & Teacher Feedback'}</h4>
+                  <h4 class="text-sm sm:text-base font-black text-slate-900">${debrief.title || 'Activity 6: Presentation Reflections & Teacher Feedback'}</h4>
                   <p class="text-[11px] text-slate-500">${debrief.summary || 'Record your team reflections, teacher feedback on language and pronunciation, and action points for your semester portfolio. Auto-saved in browser.'}</p>
                 </div>
               </div>
@@ -3742,7 +3489,7 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>1. Team Presentation Self-Evaluation:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-s7_delivery" oninput="window.saveLessonNote('7', 'delivery', this.value)" rows="3" placeholder="Record your team thoughts: How clearly did you explain your EASA extract? How well did classmates engage with your exercises? What went best?" class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'delivery') : ''}</textarea>
+                <textarea id="notes-s7_delivery" oninput="window.saveLessonNote('7', 'delivery', this.value)" rows="3" placeholder="Record your team thoughts: How clearly did you explain your EASA extract? How well did classmates engage with your exercises? What went best?" class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'delivery') : ''}</textarea>
                 <div id="print-notes-s7_delivery" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'delivery') : '') || '[No delivery notes recorded]'}</div>
               </div>
 
@@ -3751,20 +3498,20 @@ function renderLessonContentTabSession3(sessionData, theme) {
                   <span>2. Teacher Feedback &amp; Language Corrections:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-s7_reflection" oninput="window.saveLessonNote('7', 'reflection', this.value)" rows="3" placeholder="Record the feedback delivered by your teacher at the end of class: Spoken technical fluency highlights, pronunciation corrections, and goals for Module 2..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'reflection') : ''}</textarea>
+                <textarea id="notes-s7_reflection" oninput="window.saveLessonNote('7', 'reflection', this.value)" rows="3" placeholder="Record the feedback delivered by your teacher at the end of class: Spoken technical fluency highlights, pronunciation corrections, and goals for Module 2..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'reflection') : ''}</textarea>
                 <div id="print-notes-s7_reflection" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'reflection') : '') || '[No reflection recorded]'}</div>
               </div>
             </div>
           </div>
 
           <!-- Collaborative Reflection Exhibit -->
-          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-3">
             <div class="flex flex-col sm:flex-row items-center gap-4">
-              <div class="w-full sm:w-1/3 rounded-none overflow-hidden border border-slate-200 shrink-0">
+              <div class="w-full sm:w-1/3 rounded-xl overflow-hidden shadow-xs border border-slate-200 shrink-0">
                 <img src="images/s3_s7_peer_feedback_circle.jpg" alt="Peer Reflection Circle" class="w-full h-40 object-cover">
               </div>
               <div class="space-y-2">
-                <span class="px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100">
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100">
                   Continuous Assessment Milestone
                 </span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900">

@@ -62,6 +62,18 @@ Course administration (student lists, teacher assignments, weekly schedules, and
   - **Level 3 ("Full detail" / "Deep dive")**: Full technical breakdowns, line diffs, architectural analyses, and test logs.
   - **Explicit User Directives**: Strictly follow user directives requesting custom detail levels (e.g. *"brief"*, *"summary only"*, *"detailed"*).
 
+### Context & Token Efficiency
+- **Targeted Reads Only**: Read only files explicitly named in the prompt or directly required for the task; avoid broad workspace sweeps unless requested.
+- **Respect `.antigravityignore`**: Never read files matching `.antigravityignore` (especially `output.css`, compiled `index.html`, lockfiles, and binary/media assets). Edit human-authored sources under `src/` (including `src/input.css`) instead.
+- **Localized Edits**: Apply targeted diffs/edits rather than rewriting untouched sections of files.
+- **Concise Summaries**: Keep completion summaries under 3 bullet points with no verbose recaps.
+- **Fail-Fast Limit**: Stop after 2 failed build/command attempts and report the exact error instead of looping.
+
+### Atomic Session Overhaul Parity Rule
+- **5-Layer Sync**: Never update a session's digital worksheet without concurrently updating all 5 synced layers in the same pass: (1) `data/course-data.js` (objectives, lesson plan, materials), (2) `src/js/02-config.js` (title & overview description), (3) `src/js/05-templates-mod1.js` (digital worksheet), (4) `scripts/sX_worksheet_template.html` + regenerated PDF in `ENAC_docs/gsea/s3/m1/`, and (5) `src/js/11-admin-hub.js` + `admin.html` (calendar 1:1 title parity).
+- **Zero Silent Condensing**: When porting from a master Google Doc, carry over 100% of student steps, live PDF navigation paths, reference boxes, teacher scripts, floor prompts, and full answer keys (only simplifying academic meta-labels to plain B2 English per Rule I).
+- **Zero Heavy Dark Content Blocks**: Never place heavy dark banners, workflow bars, or dark text boxes (`bg-slate-900`, `bg-slate-800`) inside light lesson content pages. Dark slate is reserved strictly for the top navigation header and bottom footer chrome.
+
 ### E. Automated Project Backups (`backup1`–`backup3`, `backupt`, `backupg`, `backupl`, `backups` & `backup all`)
 - **`backup1` Trigger**: Whenever the user sends `backup1`, the assistant immediately runs `npm run backup1` (or `node scripts/backup.js semester1`) to bundle a full dated archive into `/Users/philparris/Documents/moodle_backups/GSEA_semester_1/` and confirms the file path and archive size.
 - **`backup2` Trigger**: Whenever the user sends `backup2`, the assistant immediately runs `npm run backup2` (or `node scripts/backup.js semester2`) to bundle a full dated archive into `/Users/philparris/Documents/moodle_backups/GSEA_semester_2/` and confirms the file path and archive size.

@@ -231,82 +231,76 @@
           }
         },
         "objectives": {
-          "title": "Session 1 Objectives - EASA Rules & Modal Precision",
-          "summary": "By the end of this session, GSEA students will be able to navigate dense airport regulations with confidence, identify the critical differences in spoken authority between mandatory rules (shall/must), recommendations (should), and permissions (may/can), decode formal bureaucratic jargon into plain English, transform heavy written passive text into clear spoken ramp instructions, actively catch compliance errors in peer speech, and successfully role-play an obstacle safety negotiation.",
+          "title": "Session 1 Objectives — EASA Document Architecture & Regulatory Hierarchy",
+          "summary": "By the end of this session, GSEA students will be able to map the 4-tier European aviation legal chain (Basic Regulation → Implementing Rules → AMC → GM), separate binding Hard Law from Soft Law, navigate real EASA Easy Access Rules PDFs using bookmarks and targeted search, explain how Alternative Means of Compliance (AltMoC) work, shut down compliance excuses in plain spoken English, and practice timed MTF spoken skills in Hour 2.",
           "items": [
             {
               "num": 1,
-              "title": "Navigating Technical Documentation (Reading Strategies & Fluency)",
-              "description": "Discuss common frustrations with 300-page official manuals and apply practical scanning techniques to locate safety-critical details quickly without getting bogged down in legal text.",
-              "part": "Part 1"
+              "title": "The 4-Tier EASA Legal Stack",
+              "description": "Map Basic Regulation (EU) 2018/1139, Implementing Rules (shall), AMC (should), and GM (may), and identify which level triggers an immediate DSAC safety finding.",
+              "part": "Part 1A"
             },
             {
               "num": 2,
-              "title": "The Modal Authority Spectrum (Language Accuracy & Tone)",
-              "description": "Master the spoken authority ladder in technical operations: 100% legal obligation (shall / must), zero tolerance prohibition (shall not), 75% standard best practice (should), and optional permission (may / can).",
-              "part": "Part 2"
+              "title": "Live EASA PDF Navigation",
+              "description": "Open Easy Access Rules for ATM/ANS (Reg. (EU) 2017/373) in split-screen, use the Bookmarks panel (F4) and Advanced Search (Ctrl+Shift+F), and contrast Cover Regulations (Art. 1–10) with Technical Annexes (Annex IV ATS.OR.315 vs. AMC1 vs. GM).",
+              "part": "Part 1B"
             },
             {
               "num": 3,
-              "title": "Jargon Buster: Decoding Formal English (Vocabulary & Paraphrasing)",
-              "description": "Translate 8 formal regulatory expressions (pursuant to, without prejudice to, derogation, competent authority, repealed with effect from) into natural, plain operational English.",
-              "part": "Part 3"
+              "title": "\"Bluff the Auditor\" & Oral Clash",
+              "description": "Verify four tower-manager claims directly in Reg. (EU) 2017/373 and challenge unapproved AMC deviations in plain spoken English with laptops turned away (ATM/ANS.OR.A.015).",
+              "part": "Part 1C"
             },
             {
               "num": 4,
-              "title": "Direct Phrasing & De-Nominalization (Clarity Clinic)",
-              "description": "Convert stiff, noun-heavy administrative sentences into direct, active spoken instructions suitable for fast-paced airside communications.",
-              "part": "Part 4"
+              "title": "Paired Regulatory Scavenger Hunt",
+              "description": "Locate and explain Cover Regulation Articles vs. Annexes, the two AltMoC approval steps (ATM/ANS.OR.A.015), Part-CNS competence (Annex VIII, CNS.OR.100), and the Page 3 OJEU legal disclaimer.",
+              "part": "Part 1D"
             },
             {
               "num": 5,
-              "title": "Auditory Discrimination: Spot the Compliance Bug (Active Listening & Interruption)",
-              "description": "Listen closely to peer read-throughs and use polite, professional interruption phrases (\"Hold on, did you say SHALL or SHOULD?\", \"Wait, is that 24 hours or 72 hours?\") to detect intentional errors in authority and factual parameters.",
-              "part": "Part 5"
-            },
-            {
-              "num": 6,
-              "title": "Collaborative Negotiation & Safety Decision (Spoken Interaction)",
-              "description": "Role-play a realistic 3-student discussion between a GSEA Safety Officer and a Construction Manager regarding a crane near Runway 09, apply EASA obstacle rules, and complete a collaborative Safety Check.",
-              "part": "Part 6"
+              "title": "MTF Spoken Practice Studio",
+              "description": "Build Module 2 MTF exam fluency through Picture Descriptions + Vocab Games, Short Aviation News Summaries + Vocab Games, or Operational Case Study Briefings.",
+              "part": "Hour 2"
             }
           ]
         },
         "lessonPlan": {
-          "title": "Session 1 Lesson Plan - EASA Rules & Modal Precision (2 Hours)",
-          "summary": "A 2-hour communicative spoken English session for GSEA students covering document scanning strategies, the modal commitment spectrum, a plain English jargon buster, de-nominalization for direct ramp speech, the interactive Spot the Compliance Bug listening game, an authentic obstacle safeguarding negotiation, and a collaborative Safety Check.",
+          "title": "Session 1 Lesson Plan — EASA Document Architecture & MTF Spoken Studio",
+          "summary": "A 2-hour practical class for GSEA students. Hour 1 builds hands-on EASA Easy Access Rules navigation, Hard Law vs. Soft Law mastery, and AltMoC roleplay using live PDFs. Hour 2 develops Module 2 MTF spoken skills (picture description, aviation news summary, or case study briefing).",
           "items": [
             {
-              "part": "Part 1",
-              "title": "Part 1: Warm-up & The Modal Spectrum",
-              "description": "Students discuss what makes 300-page official manuals hard to read in English, test entry knowledge with 4 quick spot-check questions, and explore the interactive Modal Spectrum Table (SHALL/MUST 100% -> SHOULD 75% -> MAY/CAN 0-50%), discussing how modal choice changes the tone of operational commands."
+              "part": "Hour 1 • Stage 1",
+              "title": "Opening Hook & 4-Tier EASA Stack",
+              "description": "Bordeaux night-shift scenario + Constitution / Traffic Code / Driving Manual / Road-Trip Tips ladder."
             },
             {
-              "part": "Part 2",
-              "title": "Part 2: Authentic Document Extract & Jargon Buster",
-              "description": "Students scan authentic EASA extracts (obstacle limitation rules for cranes & FOD control regulations) and complete the Jargon Buster matching clinic, translating 8 formal bureaucratic phrases into plain operational English."
+              "part": "Hour 1 • Stage 2",
+              "title": "Guided Live PDF Walkthrough",
+              "description": "Split-screen setup, Bookmarks (F4), Reg. (EU) 2017/373 Cover Regs Art. 1–10 → Annex IV Part-ATS ATS.OR.315 vs. AMC1 vs. GM."
             },
             {
-              "part": "Part 3",
-              "title": "Part 3: Language Clinic: Words for Rules & Direct Phrasing",
-              "description": "Students complete 5 modal accuracy drills and work through the De-Nominalization Clinic, practicing how to rewrite and speak heavy legal text as crisp, direct ramp instructions."
+              "part": "Hour 1 • Stage 3",
+              "title": "Activity 1 — \"Bluff the Auditor\" & Oral Clash",
+              "description": "Verify 4 manager statements in the live PDF + Pair A Ops Manager vs. Pair B DSAC Inspector roleplay with laptops closed."
             },
             {
-              "part": "Part 4",
-              "title": "Part 4: Spoken Interaction: Spot the Bug & Contractor Role-Play",
-              "description": "In pairs, students play the Spot the Compliance Bug auditory barrier game, using spoken checking and interruption phrases to catch contradictions in apron speed, lightning refuelling, occurrence reporting, and de-icing runoff. Students then transition into the 3-way Crane Negotiation Role-Play debating a 48m crane near Runway 09."
+              "part": "Hour 1 • Stage 4",
+              "title": "Activity 2 — 4-Case Scavenger Hunt & Debrief",
+              "description": "Locate Cover Regs, ATM/ANS.OR.A.015 AltMoC hurdles, Annex VIII CNS.OR.100, and Page 3 OJEU disclaimer; debrief Cases 2 & 4."
             },
             {
-              "part": "Part 5",
-              "title": "Part 5: Safety Check & Rules to Reality",
-              "description": "Students collaborate on the 4-step crane risk evaluation (hazard, flight risk, protective mitigations, final decision) and deliver an unscripted 60-second pair explanation describing what happens in reality on the ramp if rules are ignored."
+              "part": "Hour 2",
+              "title": "MTF Spoken Practice Studio",
+              "description": "Teacher/pairs select Option 1 Picture Description + Vocab Games, Option 2 Short Aviation News Summary + Vocab Games, or Option 3 Operational Case Study Presentations."
             }
           ]
         },
         "lessonContent": {
           "hero": {
-            "title": "EASA Rules & Modal Precision",
-            "subtitle": "Navigating Airport Regulations, Modal Authority & Safeguarding in Plain English",
+            "title": "EASA Document Architecture & Regulatory Hierarchy",
+            "subtitle": "Mapping the 4-Tier Legal Stack, Live EASA PDF Navigation, Hard Law vs. Soft Law & AltMoC",
             "image": "images/s3_m1_session1_easa.jpg",
             "targetLevel": "CEFR B1–B2",
             "roleContext": "GSEA Student Training (TSEEAC Airside & Safeguarding Focus)",
@@ -7668,82 +7662,76 @@
             }
           },
           "objectives": {
-            "title": "Session 1 Objectives - EASA Rules & Modal Precision",
-            "summary": "By the end of this session, GSEA students will be able to navigate dense airport regulations with confidence, identify the critical differences in spoken authority between mandatory rules (shall/must), recommendations (should), and permissions (may/can), decode formal bureaucratic jargon into plain English, transform heavy written passive text into clear spoken ramp instructions, actively catch compliance errors in peer speech, and successfully role-play an obstacle safety negotiation.",
+            "title": "Session 1 Objectives — EASA Document Architecture & Regulatory Hierarchy",
+            "summary": "By the end of this session, GSEA students will be able to map the 4-tier European aviation legal chain (Basic Regulation → Implementing Rules → AMC → GM), separate binding Hard Law from Soft Law, navigate real EASA Easy Access Rules PDFs using bookmarks and targeted search, explain how Alternative Means of Compliance (AltMoC) work, shut down compliance excuses in plain spoken English, and practice timed MTF spoken skills in Hour 2.",
             "items": [
               {
                 "num": 1,
-                "title": "Navigating Technical Documentation (Reading Strategies & Fluency)",
-                "description": "Discuss common frustrations with 300-page official manuals and apply practical scanning techniques to locate safety-critical details quickly without getting bogged down in legal text.",
-                "part": "Part 1"
+                "title": "The 4-Tier EASA Legal Stack",
+                "description": "Map Basic Regulation (EU) 2018/1139, Implementing Rules (shall), AMC (should), and GM (may), and identify which level triggers an immediate DSAC safety finding.",
+                "part": "Part 1A"
               },
               {
                 "num": 2,
-                "title": "The Modal Authority Spectrum (Language Accuracy & Tone)",
-                "description": "Master the spoken authority ladder in technical operations: 100% legal obligation (shall / must), zero tolerance prohibition (shall not), 75% standard best practice (should), and optional permission (may / can).",
-                "part": "Part 2"
+                "title": "Live EASA PDF Navigation",
+                "description": "Open Easy Access Rules for ATM/ANS (Reg. (EU) 2017/373) in split-screen, use the Bookmarks panel (F4) and Advanced Search (Ctrl+Shift+F), and contrast Cover Regulations (Art. 1–10) with Technical Annexes (Annex IV ATS.OR.315 vs. AMC1 vs. GM).",
+                "part": "Part 1B"
               },
               {
                 "num": 3,
-                "title": "Jargon Buster: Decoding Formal English (Vocabulary & Paraphrasing)",
-                "description": "Translate 8 formal regulatory expressions (pursuant to, without prejudice to, derogation, competent authority, repealed with effect from) into natural, plain operational English.",
-                "part": "Part 3"
+                "title": "\"Bluff the Auditor\" & Oral Clash",
+                "description": "Verify four tower-manager claims directly in Reg. (EU) 2017/373 and challenge unapproved AMC deviations in plain spoken English with laptops turned away (ATM/ANS.OR.A.015).",
+                "part": "Part 1C"
               },
               {
                 "num": 4,
-                "title": "Direct Phrasing & De-Nominalization (Clarity Clinic)",
-                "description": "Convert stiff, noun-heavy administrative sentences into direct, active spoken instructions suitable for fast-paced airside communications.",
-                "part": "Part 4"
+                "title": "Paired Regulatory Scavenger Hunt",
+                "description": "Locate and explain Cover Regulation Articles vs. Annexes, the two AltMoC approval steps (ATM/ANS.OR.A.015), Part-CNS competence (Annex VIII, CNS.OR.100), and the Page 3 OJEU legal disclaimer.",
+                "part": "Part 1D"
               },
               {
                 "num": 5,
-                "title": "Auditory Discrimination: Spot the Compliance Bug (Active Listening & Interruption)",
-                "description": "Listen closely to peer read-throughs and use polite, professional interruption phrases (\"Hold on, did you say SHALL or SHOULD?\", \"Wait, is that 24 hours or 72 hours?\") to detect intentional errors in authority and factual parameters.",
-                "part": "Part 5"
-              },
-              {
-                "num": 6,
-                "title": "Collaborative Negotiation & Safety Decision (Spoken Interaction)",
-                "description": "Role-play a realistic 3-student discussion between a GSEA Safety Officer and a Construction Manager regarding a crane near Runway 09, apply EASA obstacle rules, and complete a collaborative Safety Check.",
-                "part": "Part 6"
+                "title": "MTF Spoken Practice Studio",
+                "description": "Build Module 2 MTF exam fluency through Picture Descriptions + Vocab Games, Short Aviation News Summaries + Vocab Games, or Operational Case Study Briefings.",
+                "part": "Hour 2"
               }
             ]
           },
           "lessonPlan": {
-            "title": "Session 1 Lesson Plan - EASA Rules & Modal Precision (2 Hours)",
-            "summary": "A 2-hour communicative spoken English session for GSEA students covering document scanning strategies, the modal commitment spectrum, a plain English jargon buster, de-nominalization for direct ramp speech, the interactive Spot the Compliance Bug listening game, an authentic obstacle safeguarding negotiation, and a collaborative Safety Check.",
+            "title": "Session 1 Lesson Plan — EASA Document Architecture & MTF Spoken Studio",
+            "summary": "A 2-hour practical class for GSEA students. Hour 1 builds hands-on EASA Easy Access Rules navigation, Hard Law vs. Soft Law mastery, and AltMoC roleplay using live PDFs. Hour 2 develops Module 2 MTF spoken skills (picture description, aviation news summary, or case study briefing).",
             "items": [
               {
-                "part": "Part 1",
-                "title": "Part 1: Warm-up & The Modal Spectrum",
-                "description": "Students discuss what makes 300-page official manuals hard to read in English, test entry knowledge with 4 quick spot-check questions, and explore the interactive Modal Spectrum Table (SHALL/MUST 100% -> SHOULD 75% -> MAY/CAN 0-50%), discussing how modal choice changes the tone of operational commands."
+                "part": "Hour 1 • Stage 1",
+                "title": "Opening Hook & 4-Tier EASA Stack",
+                "description": "Bordeaux night-shift scenario + Constitution / Traffic Code / Driving Manual / Road-Trip Tips ladder."
               },
               {
-                "part": "Part 2",
-                "title": "Part 2: Authentic Document Extract & Jargon Buster",
-                "description": "Students scan authentic EASA extracts (obstacle limitation rules for cranes & FOD control regulations) and complete the Jargon Buster matching clinic, translating 8 formal bureaucratic phrases into plain operational English."
+                "part": "Hour 1 • Stage 2",
+                "title": "Guided Live PDF Walkthrough",
+                "description": "Split-screen setup, Bookmarks (F4), Reg. (EU) 2017/373 Cover Regs Art. 1–10 → Annex IV Part-ATS ATS.OR.315 vs. AMC1 vs. GM."
               },
               {
-                "part": "Part 3",
-                "title": "Part 3: Language Clinic: Words for Rules & Direct Phrasing",
-                "description": "Students complete 5 modal accuracy drills and work through the De-Nominalization Clinic, practicing how to rewrite and speak heavy legal text as crisp, direct ramp instructions."
+                "part": "Hour 1 • Stage 3",
+                "title": "Activity 1 — \"Bluff the Auditor\" & Oral Clash",
+                "description": "Verify 4 manager statements in the live PDF + Pair A Ops Manager vs. Pair B DSAC Inspector roleplay with laptops closed."
               },
               {
-                "part": "Part 4",
-                "title": "Part 4: Spoken Interaction: Spot the Bug & Contractor Role-Play",
-                "description": "In pairs, students play the Spot the Compliance Bug auditory barrier game, using spoken checking and interruption phrases to catch contradictions in apron speed, lightning refuelling, occurrence reporting, and de-icing runoff. Students then transition into the 3-way Crane Negotiation Role-Play debating a 48m crane near Runway 09."
+                "part": "Hour 1 • Stage 4",
+                "title": "Activity 2 — 4-Case Scavenger Hunt & Debrief",
+                "description": "Locate Cover Regs, ATM/ANS.OR.A.015 AltMoC hurdles, Annex VIII CNS.OR.100, and Page 3 OJEU disclaimer; debrief Cases 2 & 4."
               },
               {
-                "part": "Part 5",
-                "title": "Part 5: Safety Check & Rules to Reality",
-                "description": "Students collaborate on the 4-step crane risk evaluation (hazard, flight risk, protective mitigations, final decision) and deliver an unscripted 60-second pair explanation describing what happens in reality on the ramp if rules are ignored."
+                "part": "Hour 2",
+                "title": "MTF Spoken Practice Studio",
+                "description": "Teacher/pairs select Option 1 Picture Description + Vocab Games, Option 2 Short Aviation News Summary + Vocab Games, or Option 3 Operational Case Study Presentations."
               }
             ]
           },
           "lessonContent": {
             "hero": {
-              "title": "EASA Rules & Modal Precision",
-              "subtitle": "Navigating Airport Regulations, Modal Authority & Safeguarding in Plain English",
+              "title": "EASA Document Architecture & Regulatory Hierarchy",
+              "subtitle": "Mapping the 4-Tier Legal Stack, Live EASA PDF Navigation, Hard Law vs. Soft Law & AltMoC",
               "image": "images/s3_m1_session1_easa.jpg",
               "targetLevel": "CEFR B1–B2",
               "roleContext": "GSEA Student Training (TSEEAC Airside & Safeguarding Focus)",

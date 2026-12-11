@@ -1,0 +1,34 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+
+# OS & Git metadata
+.DS_Store
+.git/
+
+# Lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Compiled / generated build outputs (source files in src/ remain indexed, including src/input.css)
+dist/
+build/
+output.css
+index.html
+CHECKSUMS.sha256
+
+# Binary, media, font & archive assets
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.mp3
+*.mp4
+*.pdf
+*.zip
+*.iso
+*.dmg
+*.woff2

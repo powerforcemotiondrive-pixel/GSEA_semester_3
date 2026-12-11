@@ -10,7 +10,7 @@
       const feSessionNum = modNumber === 1 ? 7 : 8;
       const aasSessionTitles = {
         1: {
-          s1: "Session 1 - EASA Rules & Modal Precision",
+          s1: "Session 1 - EASA Document Architecture & Regulatory Hierarchy",
           s2: "Session 2 - Safety Alerts & Ramp Briefings",
           s3: "Session 3 - Special Requests & Runway Safety Cases",
           s4: "Session 4 - Ground Inspection & Audit Findings",
@@ -69,7 +69,7 @@
 
       const aasDescriptions = {
         1: {
-          s1: `Welcome to Session 1! In this class, we learn how to read official European airport regulations without getting lost in legal text.<br><br><em>Document skill:</em> Spotting mandatory rules (shall, must) vs. advisory guidance (should, may), discussing airport crane safety, and practicing the Obstacle Clarification role-play.<br><br>${formativeEvaluationNotice}`,
+          s1: `Welcome to Session 1! In Hour 1, we learn how EASA Easy Access Rules PDFs are structured, map the 4-tier legal stack (Basic Regulation, Implementing Rules, AMC, GM), navigate Regulation (EU) 2017/373 live in split-screen, and practice shutting down compliance bluffs in plain spoken English.<br><br><em>Hour 2 (MTF Bridge):</em> Practice MTF spoken skills through Picture Descriptions, Short Aviation News Summaries, or Aviation Case Study Briefings.<br><br>${formativeEvaluationNotice}`,
           s2: `Welcome to Session 2! Today we examine an official EASA Safety Information Bulletin on ramp collision risks and vehicle speed limits.<br><br><em>Document skill:</em> Scanning a dense safety bulletin quickly, finding the core danger, and delivering a punchy 90-second spoken ramp briefing.<br><br>${formativeEvaluationNotice}`,
           s3: `Welcome to Session 3! In this lesson, we explore an authentic EASA runway safety case and temporary exemption request.<br><br><em>Document skill:</em> Understanding conditional phrases (provided that, in lieu of) to explain safety solutions, reviewing temporary runway works, and giving a spoken briefing to airline pilots.<br><br>${formativeEvaluationNotice}`,
           s4: `Welcome to Session 4! Today we work with an authentic EASA airfield audit report to practice reporting ground safety non-compliances.<br><br><em>Document skill:</em> Sorting findings into immediate hazards (Level 1) vs. minor issues (Level 2), making past deductions (must have, could have), and giving a 2-minute briefing to the Airport Director.<br><br>${formativeEvaluationNotice}`,
