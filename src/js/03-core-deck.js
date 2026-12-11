@@ -2826,10 +2826,15 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
         <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0B1426]">
           <div class="relative w-full min-h-[160px] sm:h-44 md:h-48">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="absolute inset-0 w-full h-full object-cover object-center select-none" />
-            <img src="images/enac_logo_white.png" alt="ENAC" class="hidden md:block absolute top-4 left-5 h-8 w-auto opacity-90 select-none pointer-events-none z-30" />
+            <svg class="absolute top-4 left-5 w-5 h-5 opacity-90 select-none pointer-events-none z-30" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
+              <rect x="11.5" y="1.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
+              <rect x="1.5" y="11.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
+              <rect x="11.5" y="11.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
+            </svg>
             <div class="absolute inset-0 z-10" style="background: linear-gradient(to top, rgba(11, 20, 38, 0.86) 0%, rgba(11, 20, 38, 0.25) 60%, transparent 100%), linear-gradient(to right, transparent 58%, rgba(11, 20, 38, 0.85) 84%, rgba(11, 20, 38, 0.96) 100%);"></div>
             <div class="relative sm:absolute sm:inset-0 z-20 flex items-stretch justify-between gap-4 p-4 sm:p-5">
-              <div class="flex flex-col justify-end min-w-0 max-w-2xl space-y-1 pt-1 md:pt-8">
+              <div class="flex flex-col justify-end min-w-0 max-w-2xl space-y-1 pt-9 sm:pt-8">
                 <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
                   ${heroBadge}
                 </span>
@@ -2840,8 +2845,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   ${heroSubtitle}
                 </p>
               </div>
-              <div class="flex items-center justify-center shrink-0 border-r-[3px] border-r-[#009FE3] pr-3 my-0.5">
+              <div class="flex flex-col items-center justify-start gap-2 shrink-0 border-r-[3px] border-r-[#009FE3] pr-3 my-0.5">
                 <span class="font-mono text-base sm:text-lg font-extrabold tracking-[0.18em] text-white leading-none select-none" style="writing-mode: vertical-rl; transform: rotate(180deg);">${promoCode}</span>
+                <span class="w-[7px] h-[7px] bg-[#009FE3] shrink-0" aria-hidden="true"></span>
               </div>
             </div>
           </div>
