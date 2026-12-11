@@ -154,25 +154,27 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           ]
         },
         5: {
-          title: (sessionData && sessionData.title) || 'Multi-Source Incident Investigation & Root Cause Analysis',
-          subtitle: 'Occurrence Reporting (Reg. 376/2014), Evidence Cross-Referencing & Root Cause Briefings',
-          formatLabel: 'Hour 1 Incident Investigation &bull; Hour 2 MTF Speaking Studio',
+          title: 'Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies',
+          subtitle: 'NPA Track-Diff Analysis, 60-Second CRT Stakeholder Pitches & Four Real-World Rulemaking Case Studies',
+          formatLabel: 'Hour 1 EASA NPAs &bull; Hour 2 Rulemaking Case Studies',
           pdfFile: 'GSEA_S3_M1_S5_Lesson_Worksheet.pdf',
           easaDocs: [
-            { tag: 'PDF 1 &bull; Reg. (EU) No 376/2014', title: 'Easy Access Rules for Occurrence Reporting', desc: 'Mandatory & voluntary occurrence reporting rules.', url: easaBase + 'EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf' },
-            { tag: 'PDF 2 &bull; Reg. (EU) 2017/373', title: 'Easy Access Rules for ATM/ANS', desc: 'ATM/ANS.OR.A.065 & safety management clauses.', url: easaBase + 'EASA_EAR_ATM-ANS.pdf' },
-            { tag: 'PDF 3 &bull; Reg. (EU) No 139/2014', title: 'Easy Access Rules for Aerodromes', desc: 'ADR.OR.C.030 occurrence reporting & safety action.', url: easaBase + 'EASA_EAR_Aerodromes_139-2014_Apr2022.pdf' }
+            { tag: 'PDF 1 &bull; Reg. (EU) 2017/373', title: 'Easy Access Rules for ATM/ANS', desc: 'ATM/ANS.OR.A.045 functional system changes & ATS.TR.210.', url: easaBase + 'EASA_EAR_ATM-ANS.pdf' },
+            { tag: 'PDF 2 &bull; Reg. (EU) 2015/340', title: 'Easy Access Rules for ATCO Licensing', desc: 'ATCO.D.055 unit refresher training & STD rules.', url: easaBase + 'EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf' },
+            { tag: 'PDF 3 &bull; Reg. (EU) No 139/2014', title: 'Easy Access Rules for Aerodromes', desc: 'ADR.OPS.A.060 / B.035 (GRF) & ADR.OPS.B.015 (UAS monitoring).', url: easaBase + 'EASA_EAR_Aerodromes_139-2014_Apr2022.pdf' },
+            { tag: 'PDF 4 &bull; Reg. (EU) No 923/2012', title: 'Easy Access Rules for SERA', desc: 'Wake turbulence separation & airspace rulemaking cross-checks.', url: easaBase + 'EASA_EAR_SERA.pdf' }
           ]
         },
         6: {
-          title: (sessionData && sessionData.title) || 'The Corrective Action Plan & CAP Review',
-          subtitle: 'Translating Audit Findings into Formal Corrective Action Plans, Deadlines & Closure Briefings',
-          formatLabel: 'Hour 1 CAP & Audit Closure &bull; Hour 2 MTF Speaking Studio',
+          title: 'Capstone Simulation — Operational Incident & Executive Briefing',
+          subtitle: '08:15 UTC Multi-PDF Crisis Room, 20-Point APC Briefing Rubric, DSAC CAP Memo & 6-Round Speed-Lookup Relay',
+          formatLabel: 'Hour 1 Capstone Crisis &bull; Hour 2 CAP Memo &amp; Relay',
           pdfFile: 'GSEA_S3_M1_S6_Lesson_Worksheet.pdf',
           easaDocs: [
-            { tag: 'PDF 1 &bull; Reg. (EU) No 139/2014', title: 'Easy Access Rules for Aerodromes', desc: 'ADR.AR.C.055 findings, CAP deadlines & enforcement.', url: easaBase + 'EASA_EAR_Aerodromes_139-2014_Apr2022.pdf' },
-            { tag: 'PDF 2 &bull; Reg. (EU) 2017/373', title: 'Easy Access Rules for ATM/ANS', desc: 'ATM/ANS.AR.C.050 oversight & corrective action.', url: easaBase + 'EASA_EAR_ATM-ANS.pdf' },
-            { tag: 'PDF 3 &bull; Reg. (EU) No 376/2014', title: 'Easy Access Rules for Occurrence Reporting', desc: 'Follow-up analysis & safety closure reporting.', url: easaBase + 'EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf' }
+            { tag: 'PDF 1 &bull; Reg. (EU) No 376/2014', title: 'Easy Access Rules for Occurrence Reporting', desc: 'Art. 4(1) & 4(6) + Reg. 2015/1018 Annex II & III (72h reporting).', url: easaBase + 'EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf' },
+            { tag: 'PDF 2 &bull; Reg. (EU) 2017/373', title: 'Easy Access Rules for ATM/ANS', desc: 'ATM/ANS.OR.A.040 / A.045 & ATS.OR.135 contingency rules.', url: easaBase + 'EASA_EAR_ATM-ANS.pdf' },
+            { tag: 'PDF 3 &bull; Reg. (EU) No 139/2014', title: 'Easy Access Rules for Aerodromes', desc: 'ADR.OPS.B.045 (LVP), ADR.OPS.B.015 & ADR.AR.C.055.', url: easaBase + 'EASA_EAR_Aerodromes_139-2014_Apr2022.pdf' },
+            { tag: 'PDF 4 &bull; Reg. (EU) No 923/2012', title: 'Easy Access Rules for SERA & Part-ATCO', desc: 'SERA.8015 procedural separation & cross-module relay rules.', url: easaBase + 'EASA_EAR_SERA.pdf' }
           ]
         }
       };

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 5: Multi-Source Incident Investigation &amp; Root Cause Analysis — GSEA Semester 3</title>
+  <title>Session 5: Analyzing Regulatory Changes (EASA NPAs) &amp; Real-World Rulemaking Case Studies — GSEA Semester 3</title>
   <style>
     @font-face {
       font-family: "IBM Plex Sans";
@@ -60,7 +60,7 @@
         vertical-align: top;
       }
       @bottom-center {
-        content: "Session 5 — Incident Investigation & Root Cause Analysis";
+        content: "Session 5 — Analyzing Regulatory Changes (EASA NPAs) & Rulemaking Case Studies";
         font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
         color: #64748b;
@@ -89,8 +89,8 @@
       margin: 0;
       padding: 0;
       font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 9.5pt;
-      line-height: 1.45;
+      font-size: 9.1pt;
+      line-height: 1.42;
       color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
@@ -118,13 +118,13 @@
     }
     h1 {
       margin: 0 0 3px;
-      font-size: 16.5pt;
+      font-size: 15.5pt;
       font-weight: 700;
       color: #0f172a;
       letter-spacing: -0.02em;
       line-height: 1.15;
     }
-    .subtitle { margin: 0; font-size: 9.5pt; color: #475569; }
+    .subtitle { margin: 0; font-size: 9pt; color: #475569; }
     .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
 
     .orientation-note {
@@ -132,64 +132,51 @@
       border: 1px solid #bae6fd;
       border-left: 3px solid #009FE3;
       padding: 8px 11px;
-      margin-bottom: 12px;
-      font-size: 8.8pt;
+      margin-bottom: 10px;
+      font-size: 8.6pt;
       color: #0f172a;
       break-inside: avoid;
     }
-    .scenario-box {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #009FE3;
-      padding: 9px 12px;
-      margin-bottom: 14px;
-      break-inside: avoid;
-    }
-    .scenario-label {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #0284c7;
-      margin-bottom: 3px;
-    }
 
     h2 {
-      margin: 16px 0 7px;
+      margin: 14px 0 7px;
       padding-bottom: 4px;
       border-bottom: 1px solid #cbd5e1;
-      font-size: 11.5pt;
+      font-size: 11pt;
       font-weight: 700;
       color: #0284c7;
       letter-spacing: -0.01em;
-      break-after: avoid;
       display: flex;
       align-items: baseline;
       gap: 7px;
+      break-after: avoid;
     }
     .part-num {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 9pt;
+      font-size: 8.6pt;
       font-weight: 600;
       color: #009FE3;
     }
     h3 {
-      margin: 10px 0 5px;
-      font-size: 9.5pt;
+      margin: 9px 0 5px;
+      font-size: 9.2pt;
       font-weight: 700;
       color: #0f172a;
       break-after: avoid;
     }
-    p { margin: 0 0 7px; color: #334155; }
 
-    .box {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      padding: 9px 11px;
-      margin-bottom: 10px;
-      break-inside: avoid;
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.9pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
     }
+
     .box-tint {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
@@ -197,478 +184,331 @@
       margin-bottom: 10px;
       break-inside: avoid;
     }
-    .task-steps {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
+    .card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-left: 3px solid #009FE3;
-      padding: 7px 11px;
-      margin-bottom: 10px;
-      font-size: 8.8pt;
+      padding: 9px 11px;
+      margin-bottom: 8px;
       break-inside: avoid;
     }
-    .task-steps ul, .task-steps ol { margin: 4px 0 0; padding-left: 16px; }
-    .task-steps li { margin-bottom: 2px; color: #334155; }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 10px;
-      font-size: 8.2pt;
-      break-inside: avoid;
-    }
-    thead { display: table-header-group; }
-    th {
-      background: #f0f9ff;
-      color: #0f172a;
-      font-weight: 600;
-      text-align: left;
-      padding: 5px 7px;
-      border: 1px solid #cbd5e1;
-    }
-    td {
-      padding: 4.5px 7px;
-      border: 1px solid #cbd5e1;
-      vertical-align: top;
-      color: #334155;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .role-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-top: 2px solid #009FE3;
-      padding: 8px 9px;
-      font-size: 8.2pt;
-    }
-    .role-card ul { margin: 4px 0 0; padding-left: 14px; }
-    .role-card li { margin-bottom: 2px; color: #334155; }
-
-    .write-line {
-      border-bottom: 1px solid #cbd5e1;
-      height: 18px;
-      margin-bottom: 4px;
-    }
-    .write-line-sm {
-      border-bottom: 1px solid #94a3b8;
-      display: inline-block;
-      min-width: 90px;
-      height: 12px;
-      vertical-align: baseline;
-    }
-    .check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 7px;
-      font-size: 8.5pt;
-      margin-bottom: 5px;
-    }
-    .check-box {
-      width: 11px;
-      height: 11px;
-      border: 1.5px solid #0284c7;
-      margin-top: 2px;
-      flex-shrink: 0;
-    }
-    .diagram-wrap {
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      padding: 8px 10px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .diagram-caption {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-bottom: 4px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .annex-section { break-before: page; }
-    .annex-header {
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #009FE3;
-    }
-    .annex-header h2.annex-title {
-      margin: 0 0 2px;
-      padding: 0;
-      border: 0;
-      font-size: 13.5pt;
+    .card-title {
       font-weight: 700;
+      font-size: 9.2pt;
       color: #0f172a;
-      display: block;
+      margin-bottom: 4px;
     }
-    .callout-green {
+    .answer-box {
       background: #f0fdf4;
       border: 1px solid #bbf7d0;
       border-left: 3px solid #15803d;
-      padding: 7px 10px;
-      margin: 6px 0 8px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
       font-size: 8.4pt;
       color: #0f172a;
       break-inside: avoid;
     }
-    .annex-list { margin: 3px 0 7px; padding-left: 16px; font-size: 8.5pt; color: #334155; }
-    .annex-list li { margin-bottom: 3px; }
-    .annex-meta {
+    .answer-label {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-top: 8px;
-      padding-top: 6px;
-      border-top: 1px solid #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
+      font-size: 7.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 4px;
+    }
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin-bottom: 10px;
       break-inside: avoid;
     }
+    .flow-step {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-top: 2px solid #009FE3;
+      padding: 6px 8px;
+      font-size: 8pt;
+      text-align: center;
+    }
+    .flow-step strong { display: block; color: #0f172a; margin-bottom: 2px; }
+    .script-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #0284c7;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.7pt;
+      font-style: italic;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.3pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    tr { break-inside: avoid; }
+    .diff-del { color: #b91c1c; text-decoration: line-through; }
+    .diff-add { color: #0369a1; text-decoration: underline; font-weight: 600; }
+    .page-break { page-break-before: always; }
   </style>
 </head>
 <body>
 
-  <!-- Page 1 Header -->
   <header class="doc-header">
     <div class="header-left">
-      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
-      <h1>Session 5: Multi-Source Incident Investigation &amp; Root Cause Analysis</h1>
-      <p class="subtitle">Synchronising fragmented records, applying the Swiss Cheese Model, and briefing the Safety Directorate</p>
+      <div class="kicker">ENAC GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 5</div>
+      <h1>Session 5: Analyzing Regulatory Changes (EASA NPAs) &amp; Real-World Rulemaking Case Studies</h1>
+      <p class="subtitle">Integrated Student Worksheet, NPA Diff Analysis, Real EASA PDF Searches, Incident Dossiers, Answer Keys &amp; Glossary</p>
     </div>
     <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
   </header>
 
+  <h2><span class="part-num">SECTION 1</span> How Hour 1 and Hour 2 Connect (Workflow Overview)</h2>
+  <p>In Sessions 2&ndash;4, you navigated consolidated EASA rules that are already in force. In Session 5, you examine <strong>how EASA rules change</strong>&mdash;and what happens in real operations when new technologies, cyber threats, or airspace hazards outpace existing rules:</p>
+  <div class="box-tint">
+    <ul>
+      <li><strong>Hour 1 &mdash; Read NPA &ldquo;Track Changes&rdquo; &amp; Push Back:</strong> Before a rule becomes law, EASA publishes a <em>Notice of Proposed Amendment (NPA)</em>. You verify the current baseline in your EASA PDFs, spot exact word additions/deletions, calculate the staffing and maintenance burden on a regional civil aviation centre, and deliver a 60-second counter-proposal.</li>
+      <li style="margin-bottom: 0;"><strong>Hour 2 &mdash; Real-World Rulemaking &amp; EASA PDF Search Workshop:</strong> Working in four teams, you examine real-world operational incidents and emerging aviation risks (drone/UAS airfield incursions, aviation cybersecurity, runway surface condition reporting <code>GRF</code>, and wake turbulence separation <code>RECAT</code>), search your EASA PDFs to find the live rules and recent amendments, and present a 3-minute briefing.</li>
+    </ul>
+  </div>
+
   <div class="orientation-note">
-    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
+    <strong>What You Need Open on Your Pair Laptop (4 Official EASA PDFs):</strong>
+    <ul style="margin: 4px 0 0; padding-left: 16px;">
+      <li><strong>PDF 1:</strong> <em>Easy Access Rules for Air Traffic Management / Air Navigation Services (ATM/ANS)</em> &mdash; Regulation (EU) 2017/373</li>
+      <li><strong>PDF 2:</strong> <em>Easy Access Rules for Air Traffic Controllers&rsquo; Licensing (Part-ATCO)</em> &mdash; Regulation (EU) 2015/340</li>
+      <li><strong>PDF 3:</strong> <em>Easy Access Rules for Aerodromes (ADR)</em> &mdash; Regulation (EU) No 139/2014 (including Runway Surface Condition / GRF rules)</li>
+      <li><strong>PDF 4:</strong> <em>Easy Access Rules for Information Security (Part-IS)</em> &mdash; Reg. (EU) 2022/1645 / 2023/203 &amp; <em>Easy Access Rules for UAS</em> &mdash; Reg. (EU) 2019/947 &amp; <em>SERA</em> (Reg. 923/2012)</li>
+    </ul>
   </div>
 
-  <div class="scenario-box">
-    <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 0;">
-      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, decode ICAO-format <strong>NOTAMs</strong>, triangulate temporary changes across <code>ADR.OPS.A.057</code> &amp; <code>ADR.OPS.B.070</code>, and draft a structured NOTAM request. In <strong>Part 2 (Hour 2)</strong>, investigate 4 maintenance and automation case studies.
-    </p>
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; Analyzing Regulatory Changes: EASA NPAs (60 Min)</h2>
+
+  <h3>Section 1A: Session Objectives &amp; Teacher Playbook</h3>
+  <ul>
+    <li>Understand the 6-stage EASA Rulemaking Lifecycle (<code>EPAS &rarr; ToR &rarr; NPA &rarr; CRD &rarr; Opinion &rarr; ED Decision</code>).</li>
+    <li>Rapidly analyze a live EASA Notice of Proposed Amendment (<code>NPA</code>) to isolate proposed changes in <code>IR</code>, <code>AMC</code>, and <code>GM</code>.</li>
+    <li>Evaluate the operational, technical, and staffing impacts of proposed rule changes on the TSEEAC profile and formulate constructive comments for the EASA Comment Response Tool (<code>CRT</code>).</li>
+  </ul>
+
+  <p><strong>Teacher Analogy (Track Changes in a Contract Draft):</strong> An <code>NPA</code> is not law yet; it is a draft contract circulated with &ldquo;Track Changes&rdquo; turned on. If technical engineers and operational managers fail to read the underlined additions and object during the 8&ndash;12 week public consultation window, unworkable rules get adopted into EU law and paralyze regional airports for a decade.</p>
+
+  <div class="flow-grid">
+    <div class="flow-step"><strong>1. Safety Need</strong>(EPAS &amp; ToR)</div>
+    <div class="flow-step"><strong>2. Draft &ldquo;Track-Diffs&rdquo;</strong>(EASA NPA)</div>
+    <div class="flow-step"><strong>3. Public Comments</strong>(CRT Tool)</div>
+    <div class="flow-step"><strong>4. Final Law</strong>(Opinion / ED Decision)</div>
   </div>
 
-  <!-- PART 1 (HOUR 1) -->
-  <h2><span class="part-num">PART 1</span> Hour 1 — Notices, Aeronautical Info &amp; Temporary Changes</h2>
+  <div class="script-box">
+    <strong>Exact Opening Script &amp; Hook (00:00&ndash;00:03):</strong> Turn to the class: &ldquo;An NPA has zero legal force today. But if you ignore it today, it becomes binding law tomorrow. For the next 60 minutes, you are not students&mdash;you are technical staff representatives and TSEEAC managers. EASA is proposing two drastic changes that could double training budgets and stall technical maintenance. You have 60 seconds to tell EASA why their proposed wording will break regional aviation.&rdquo;
+  </div>
 
-  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: Triangulating Temporary Changes <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(ADR.OPS.A.057 &amp; ADR.OPS.B.070 — context only)</span></h3>
+  <h3>Section 1B: Step-by-Step Classroom Sequence</h3>
+  <ol>
+    <li><strong>Step 1 &mdash; The 6-Stage EASA Rulemaking Lifecycle (00:00&ndash;00:10):</strong>
+      <ul>
+        <li><strong>1. EPAS:</strong> European Plan for Aviation Safety identifies the emerging safety, security, or environmental risk.</li>
+        <li><strong>2. ToR:</strong> Terms of Reference define the mandate, scope, and timeline for the EASA Rulemaking Group.</li>
+        <li><strong>3. NPA:</strong> Notice of Proposed Amendment published for public consultation (typically 8&ndash;12 weeks).</li>
+        <li><strong>4. CRD:</strong> Comment-Response Document summarizes every stakeholder comment submitted via the <code>CRT</code> and explains whether EASA accepted or rejected it.</li>
+        <li><strong>5. EASA Opinion:</strong> Formal legislative proposal sent to the European Commission to adopt binding Hard Law (Implementing/Delegated Regulation).</li>
+        <li><strong>6. EASA ED Decision:</strong> Executive Director Decision issuing updated Soft Law (<code>AMC</code> and <code>GM</code>) once the regulation is adopted.</li>
+      </ul>
+    </li>
+    <li><strong>Step 2 &mdash; The 4-Point NPA Triage Scan (00:10&ndash;00:22):</strong> When opening a 200-page NPA, scan four sections in order: (1) <em>Executive Summary</em>; (2) <em>&ldquo;Why we need to change the rule&rdquo;</em>; (3) <em>Draft Regulatory Text</em> (strikethrough deletions and underlined additions); and (4) <em>Regulatory Impact Assessment (RIA)</em> checking cost, staffing, and proportionality.</li>
+    <li><strong>Step 3 &mdash; Paired Diff Analysis &amp; Laptop Baseline Check (00:22&ndash;00:42):</strong> Open your <em>ATM/ANS</em> and <em>Part-ATCO</em> PDFs to verify the current baseline clauses in Section 1C, isolate the exact NPA &ldquo;Track-Diffs&rdquo;, assess the TSEEAC ground impact, and draft a pragmatic 2-sentence CRT comment.</li>
+    <li><strong>Step 4 &mdash; Speaking Task: The 60-Second Staff Pitch (00:42&ndash;00:50):</strong> Pairs stand up to deliver a crisp 60-second oral objection to EASA (roleplayed by the instructor), explaining why the proposed wording creates an unsustainable operational bottleneck and proposing an alternative wording.</li>
+    <li><strong>Step 5 &mdash; Stakeholder Consultation Pitches (00:50&ndash;01:00):</strong> Selected pairs deliver 2-minute formal consultation pitches representing DSAC, DSNA, or GSEA/TSEEAC operational staff.</li>
+  </ol>
+
+  <div class="page-break"></div>
+
+  <h3>Section 1C: Regulatory Delta Analysis Worksheet (Student Tasks &amp; Answer Key)</h3>
+  <p><strong>Student Instructions:</strong> First locate the baseline clause in your EASA PDF on your laptop, then compare it against the Proposed NPA Text Diff below and answer Questions 1&ndash;3 for each case.</p>
+
   <table>
     <thead>
       <tr>
-        <th style="width: 26%;">Document / Rule</th>
-        <th style="width: 37%;">What It Covers</th>
-        <th style="width: 37%;">Key Check</th>
+        <th style="width: 48%;">Baseline Regulation (Current Consolidated PDF Text)</th>
+        <th style="width: 52%;">Proposed NPA Amendment (NPA Text Diff)</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong style="color: #0284c7;">ADR.OPS.A.057 (NOTAM)</strong></td>
-        <td>Originating timely notices for temporary surface, lighting, or obstacle changes.</td>
-        <td>Check <strong>UTC validity</strong> (<code>PERM</code> vs. <code>EST</code>) &amp; Q-code qualifiers.</td>
-      </tr>
-      <tr>
-        <td><strong style="color: #0284c7;">ADR.OPS.B.070 (Works Safety)</strong></td>
-        <td>Physical safety measures required during aerodrome construction/WIP.</td>
-        <td>Closed-area markings, temporary threshold lights &amp; ATC coordination.</td>
-      </tr>
-      <tr>
-        <td><strong style="color: #475569;">EASA SIB (Bulletin)</strong></td>
-        <td>Non-binding advisory notice highlighting emerging safety risks.</td>
-        <td>Not hard law, but DSAC checks if operators evaluated it in their SMS.</td>
+        <td>
+          <strong>Case 1: <code>ATM/ANS.OR.A.045</code> Changes to a functional system</strong><br>
+          (a) A service provider planning a change to its functional system shall:<br>
+          (1) notify the competent authority of the change;<br>
+          (2) provide the competent authority with the safety assessment of the change&hellip;
+        </td>
+        <td>
+          <strong>Case 1: <code>ATM/ANS.OR.A.045</code> Changes to a functional system</strong><br>
+          (a) A service provider planning a change to its functional system shall:<br>
+          (1) notify the competent authority of the change;<br>
+          (2) provide the competent authority with the safety assessment <span class="diff-add">and information security risk assessment</span> of the change <span class="diff-add">in accordance with Part-IS (Information Security)</span>;<br>
+          <span class="diff-add">(3) ensure that cybersecurity interfaces between CNS ground infrastructure and external network architectures are continuously monitored and logged.</span>
+        </td>
       </tr>
     </tbody>
   </table>
 
-  <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">B2 Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
-    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
-      <div style="font-size: 8.1pt; line-height: 1.4;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Reading Abbreviated Bulletins</div>
-        <div><strong>1. Validity Window:</strong> Always check <code>B)</code> start UTC and <code>C)</code> end UTC (or <code>EST</code>).</div>
-        <div><strong>2. Cross-Impacts:</strong> A shortened runway also changes landing distance (LDA) and approach lighting.</div>
-      </div>
-      <div style="font-size: 8pt;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Aeronautical Information Mini-Glossary</div>
-        <table style="margin-bottom: 0; font-size: 7.8pt;">
-          <tbody>
-            <tr><td><strong>AIP</strong></td><td><em>Publication d'information a&eacute;ronautique</em></td></tr>
-            <tr><td><strong>AIRAC</strong></td><td>28-day standardised publication cycle</td></tr>
-            <tr><td><strong>Trigger NOTAM</strong></td><td><em>NOTAM d&eacute;clencheur</em> (alerts to AIP SUP)</td></tr>
-            <tr><td><strong>SIB</strong></td><td><em>Bulletin d'information de s&eacute;curit&eacute;</em></td></tr>
-            <tr><td><strong>WIP / U/S</strong></td><td><em>Travaux en cours / Hors service</em></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 1 Analysis Questions &amp; Teacher Answer Key</div>
+    <p><strong>1. Delta Identification:</strong> Mandates an Information Security (cybersecurity) risk assessment under <code>Part-IS</code> for all functional system changes and introduces a new obligation for continuous monitoring and logging of external network interfaces.</p>
+    <p><strong>2. Operational Impact (TSEEAC Lens):</strong> TSEEAC CNS maintenance supervisors can no longer perform pure functional safety checks; they must execute formal cyber-risk validations, manage continuous network access logs, and apply Part-IS protocols even during routine hardware replacements.</p>
+    <p style="margin-bottom: 0;"><strong>3. Model CRT Stakeholder Comment:</strong> <em>&ldquo;While supporting enhanced cybersecurity, we request that AMC clarifies a proportionality threshold for &lsquo;minor routine hardware swaps&rsquo; exempt from full Part-IS security logging, preventing administrative overload on regional CNS maintenance units.&rdquo;</em></p>
   </div>
 
-  <!-- ACTIVITY 1 -->
-  <div class="box">
-    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: Decode the Raw NOTAM (LFBO) (Pairs)</h3>
-    <div class="extract-box" style="margin-bottom: 6px;">
-      <div class="extract-title">Sample ICAO NOTAM • Toulouse-Blagnac (LFBO)</div>
-      <p><code>A1428/26 NOTAMN Q) LFBB/QMRXX/IV/NBO/A/000/999/4338N00122E005<br>
-      A) LFBO B) 2605120600 C) 2605261800 EST<br>
-      E) RWY 14R/32L WIP ON FIRST 300M OF THR 14R. THR 14R DISPLACED BY 300M.<br>
-      DECLARED DISTANCES: RWY 14R LDA 2700M. FIRST 300M RWY EDGE LGT U/S.</code></p>
-    </div>
-    <div class="grid-2" style="margin-bottom: 0; font-size: 8.1pt;">
-      <div>
-        <p style="margin-bottom: 2px;"><strong>1. What is changed &amp; why?</strong></p>
-        <div class="write-line"></div>
-        <p style="margin-bottom: 2px;"><strong>2. What is the new usable landing distance (LDA)?</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-      <div>
-        <p style="margin-bottom: 2px;"><strong>3. When is it active (UTC), and is the end date firm?</strong></p>
-        <div class="write-line"></div>
-        <p style="margin-bottom: 2px;"><strong>4. What is the impact on night operations?</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-    </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 48%;">Baseline Regulation (Current Consolidated PDF Text)</th>
+        <th style="width: 52%;">Proposed NPA Amendment (NPA Text Diff)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <strong>Case 2: <code>ATCO.D.055</code> Unit refresher training</strong><br>
+          (a) Air traffic controllers shall undergo refresher training at least every two years.<br>
+          (b) Refresher training shall include:<br>
+          (1) standard procedures and changes;<br>
+          (2) abnormal and emergency situations&hellip;
+        </td>
+        <td>
+          <strong>Case 2: <code>ATCO.D.055</code> Unit refresher training</strong><br>
+          (a) Air traffic controllers shall undergo refresher training at least <span class="diff-del">every two years</span> <span class="diff-add">every 12 calendar months</span>.<br>
+          (b) Refresher training shall include:<br>
+          (1) standard procedures and changes;<br>
+          (2) abnormal and emergency situations;<br>
+          <span class="diff-add">(3) human performance degradation, fatigue management, and automated system degradation scenarios conducted exclusively on certified Synthetic Training Devices (STDs).</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="answer-box">
+    <div class="answer-label">Case 2 Analysis Questions &amp; Teacher Answer Key</div>
+    <p><strong>1. Delta Identification:</strong> Doubles training frequency (from every 24 months to every 12 calendar months) and mandates fatigue/automation degradation scenarios conducted <em>exclusively</em> on certified Synthetic Training Devices (STDs).</p>
+    <p><strong>2. Operational Impact (TSEEAC Lens):</strong> Creates severe simulator scheduling pressure, travel overhead, and operational roster shortages at small regional control towers that do not have dedicated on-site simulators, sharply increasing workload for TSEEAC training managers.</p>
+    <p style="margin-bottom: 0;"><strong>3. Model CRT Stakeholder Comment:</strong> <em>&ldquo;Doubling refresher frequency to 12 months with mandatory STD exclusivity creates acute roster and travel bottlenecks for small regional towers without on-site simulators. We recommend retaining a 24-month STD cycle supplemented by modular 12-month computer-based training (CBT) modules.&rdquo;</em></p>
   </div>
 
-  <!-- ACTIVITY 2 -->
-  <h2><span class="part-num">ACTIVITY 2</span> Guided Practice: Auditing NOTAMs Against ADR.OPS.B.070 (Pairs)</h2>
+  <div class="page-break"></div>
 
-  <div class="extract-box">
-    <div class="extract-title">Audit Packet • ADR.OPS.B.070 (Aerodrome Works Safety) vs. Draft Bulletins</div>
-    <p><strong>ADR.OPS.B.070 Requirement:</strong> Whenever works affect the movement area, the operator shall ensure: (1) closed areas are clearly marked/lit, (2) temporary thresholds are lit if used at night, and (3) ATC coordination &amp; NOTAM promulgation are completed before works start.<br>
-    <strong>Notice Check 1 (NOTAM A1428/26 above):</strong> Mentions WIP and displaced threshold, plus U/S edge lights — <em>missing:</em> temporary threshold lighting &amp; closed-area markers.<br>
-    <strong>Notice Check 2 (EASA SIB 2024-09):</strong> Advises operators to enforce walking pace on aprons and non-punitive Just Culture reporting.</p>
+  <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Real-World Rulemaking &amp; EASA PDF Search Workshop (60 Min)</h2>
+
+  <h3>Section 2A: Team Activity Instructions &amp; 4-Part Briefing Structure</h3>
+  <ol>
+    <li><strong>Step 1 &mdash; Team Assignment &amp; EASA PDF Investigation (15 Mins):</strong> Divide into 4 teams. Each team reads one real-world operational trigger below (Section 2B) that forced EASA to create or amend regulations, then searches the specified EASA <em>Easy Access Rules</em> PDF on their laptop to verify the resulting rule in force today.</li>
+    <li><strong>Step 2 &mdash; Prepare a 3-Minute Spoken Briefing (4-Part Structure):</strong>
+      <ul>
+        <li><strong>1. Real-World Trigger:</strong> What incident or emerging hazard forced regulators to act?</li>
+        <li><strong>2. EASA Rule Found on Laptop:</strong> Cite the exact EASA regulation/point you located and summarize its core <code>shall</code> / <code>should</code> requirement in plain English.</li>
+        <li><strong>3. Impact on TSEEAC / Airport Staff:</strong> How did this rule change daily work for controllers, airfield inspectors, or CNS engineers?</li>
+        <li><strong>4. Class Search Challenge:</strong> Give the class one quick EASA code from your text to look up in 30 seconds.</li>
+      </ul>
+    </li>
+    <li><strong>Step 3 &mdash; Group Presentations &amp; Live Lookup Check (30 Mins &mdash; ~7 Mins per Team):</strong> Teams present without reading verbatim from notes while classmates race to verify the cited rule in their PDFs.</li>
+  </ol>
+
+  <h3>Section 2B: Four Real-World EASA Rulemaking Case Studies + PDF Search Tasks</h3>
+
+  <div class="card">
+    <div class="card-title">Case Study 1: Gatwick Airport Drone Disruption &amp; Counter-UAS Airfield Protection (December 2018 &rarr; EU UAS &amp; ADR Rules)</div>
+    <p><strong>Real-World Trigger:</strong> Between 19 and 21 December 2018, repeated sightings of unauthorized drones near the active runway at London Gatwick (EGKK) forced airport authorities to suspend all flight operations for 33 hours, cancelling over 1,000 flights and affecting 140,000 passengers. At the time, airports and ATC units lacked clear harmonized European rules for UAS geographical zones, counter-drone coordination, and runway-reopening risk assessments.</p>
+    <p style="margin-bottom: 0;"><strong>Team 1 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for Unmanned Aircraft Systems (UAS)</em> (Reg. 2019/947) and <em>Aerodromes</em> (Reg. 139/2014). Search <code>UAS.OPEN.010</code> / <code>Article 15</code> (UAS geographical zones around aerodromes) and <code>ADR.OPS.B.015</code> / <code>GM1 ADR.OPS.B.015</code> (Monitoring of aerodrome and surroundings). What rules now restrict drone flights near runways and require aerodrome operators to monitor unauthorized UAS activity?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 1 Presentation Key &amp; EASA Answer</div>
+    Under Reg. (EU) 2019/947 <code>Article 15</code>, Member States establish protected <strong>UAS geographical zones</strong> prohibiting or restricting drone operations around airports unless explicitly authorized; under <code>ADR.OPS.B.015</code> and its Guidance Material, aerodrome operators must monitor the aerodrome and its surroundings for unauthorized drone hazards and coordinate immediate runway suspension/reopening protocols with ATC.
   </div>
 
-  <div class="box">
-    <h3 style="margin-top: 0;">Audit Check (Write short notes)</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>1. Which two ADR.OPS.B.070 safety items are missing from NOTAM A1428/26?</strong></p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.2pt; margin-bottom: 2px;"><strong>2. Is EASA SIB 2024-09 legally binding? How might a DSAC inspector check it?</strong></p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
+  <div class="card">
+    <div class="card-title">Case Study 2: Southwest Airlines Flight 1248 Runway Overrun &amp; The Global Reporting Format (GRF) (Chicago Midway, 2005 &rarr; EASA GRF Amendment)</div>
+    <p><strong>Real-World Trigger:</strong> Landing in a winter snowstorm at Chicago Midway (KMDW), a Boeing 737-700 overran the wet/snow-covered runway onto a city street, killing a child in a passing car. Investigations into this and multiple European winter runway excursions showed that subjective braking descriptions (&ldquo;medium&rdquo;, &ldquo;poor&rdquo;) and friction-tester numbers did not match actual aircraft stopping performance&mdash;prompting ICAO and EASA to overhaul runway surface reporting worldwide via the <strong>Global Reporting Format (GRF)</strong>.</p>
+    <p style="margin-bottom: 0;"><strong>Team 2 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for Aerodromes</em> (Reg. 139/2014). Search <code>ADR.OPS.A.060</code> / <code>ADR.OPS.B.035</code> (Runway surface condition assessment and reporting) and <code>AMC1 ADR.OPS.A.060</code> (Runway Condition Report &mdash; RCR &amp; RWYCC codes 0&ndash;6). How must airfield staff assess and report runway contamination in thirds today?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 2 Presentation Key &amp; EASA Answer</div>
+    Under EASA GRF rules (<code>ADR.OPS.A.060</code> / <code>ADR.OPS.B.035</code>), trained airfield staff must assess contaminant type and depth across each <strong>third of the runway</strong> and issue a standardized <strong>Runway Condition Report (RCR)</strong> assigning a Runway Condition Code (<code>RWYCC</code> from 6 = dry down to 0 = nil braking) to ATC and AIS so pilots can calculate exact landing distances.
   </div>
 
-  <!-- ACTIVITY 3 -->
-  <h2><span class="part-num">ACTIVITY 3</span> Production: Drafting a NOTAM Request Form (Groups of 3)</h2>
+  <div class="page-break"></div>
 
-  <div class="box">
-    <h3 style="margin-top: 0;">Scenario: Taxiway Bravo Closure (AMC1 ADR.OPS.A.057)</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 5px;">
-      Heavy rain causes standing water and temporary closure of <strong>Taxiway Bravo between intersections B2 and B4</strong> for <strong>48 hours</strong>. Draft a structured NOTAM request in plain aviation English:
-    </p>
-    <div class="grid-2" style="margin-bottom: 6px; font-size: 8.1pt;">
-      <div>
-        <p style="margin-bottom: 2px;"><strong>Location &amp; Affected Segment:</strong></p>
-        <div class="write-line"></div>
-        <p style="margin-bottom: 2px;"><strong>Reason &amp; Operational Status (CLSD / U/S):</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-      <div>
-        <p style="margin-bottom: 2px;"><strong>Validity Window (Start / End 48 h):</strong></p>
-        <div class="write-line"></div>
-        <p style="margin-bottom: 2px;"><strong>Marking / Lighting &amp; ATC Coordination Note:</strong></p>
-        <div class="write-line" style="margin-bottom: 0;"></div>
-      </div>
-    </div>
-    <div class="grid-2" style="margin-bottom: 0; border-top: 1px solid #e2e8f0; padding-top: 6px; font-size: 8.1pt;">
-      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Included exact segment (B2&ndash;B4), status (CLSD), and 48 h validity.</span></div></div>
-      <div><div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Included <code>ADR.OPS.B.070</code> barriers/lighting &amp; ATC note.</span></div></div>
-    </div>
+  <div class="card">
+    <div class="card-title">Case Study 3: Aviation Cyber Threats &amp; EASA Part-IS (Information Security Management) (2020&ndash;2026 Implementation)</div>
+    <p><strong>Real-World Trigger:</strong> As ATC radar networks, satellite navigation (GNSS), and airport departure systems became increasingly interconnected via IP networks, GPS jamming/spoofing incidents and ransomware attacks against aviation suppliers surged across Europe. Because legacy rules focused purely on accidental technical failures rather than deliberate cyberattacks, EASA introduced <strong>Part-IS</strong> (Regulations (EU) 2022/1645 and 2023/203) across ANSPs, aerodromes, and airlines.</p>
+    <p style="margin-bottom: 0;"><strong>Team 3 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for Information Security (Part-IS)</em> (Reg. 2023/203). Search <code>IS.I.OR.200</code> (Information security management system &mdash; <code>ISMS</code>) and <code>IS.I.OR.205</code> (Information security risk assessment). What must an ANSP or aerodrome operator continuously identify, protect against, and report under Part-IS?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 3 Presentation Key &amp; EASA Answer</div>
+    Under <code>IS.I.OR.200</code> and <code>IS.I.OR.205</code>, organizations must establish an <strong>Information Security Management System (ISMS)</strong>, identify critical assets and external interfaces, perform ongoing cyber-risk assessments, detect and respond to information security incidents, and report aviation-safety-relevant cyber events to the Competent Authority (DSAC).
   </div>
 
-  <div class="orientation-note" style="margin-bottom: 0;">
-    <strong>PDF Navigation Tip &amp; Transition to Part 2:</strong> Never confuse an advisory <strong>SIB</strong> with a binding IR&mdash;though DSAC inspectors check whether operators evaluated relevant SIBs inside their SMS. <strong>Next up (Part 2 — Hour 2):</strong> Apply multi-source investigation skills in teams to 4 maintenance and automation case studies.
+  <div class="card">
+    <div class="card-title">Case Study 4: Airbus A380 Wake Turbulence Incidents &amp; RECAT-EU Separation Standards (2008&ndash;2015 &rarr; SERA / ATM/ANS Updates)</div>
+    <p><strong>Real-World Trigger:</strong> Following the entry into service of the Airbus A380 super-heavy airliner, several smaller aircraft experienced severe wake-vortex upsets even when controllers applied legacy 1970s ICAO weight-category separation minima (Light, Medium, Heavy). In response, EUROCONTROL and EASA validated <strong>RECAT-EU</strong> (Wake Turbulence Re-categorisation), splitting aircraft into six refined wake categories to boost both safety behind super-heavies and runway capacity for medium/upper-heavy jets.</p>
+    <p style="margin-bottom: 0;"><strong>Team 4 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for ATM/ANS</em> (Part-ATS) and <em>SERA</em>. Search <code>ATS.TR.210</code> / <code>AMC1 ATS.TR.210</code> (Operation of air traffic control service &mdash; Wake turbulence separation minima). What factors determine the distance-based or time-based wake turbulence separation a controller must apply?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 4 Presentation Key &amp; EASA Answer</div>
+    Under <code>ATS.TR.210</code> and <code>AMC1 ATS.TR.210</code>, controllers must apply prescribed distance-based or time-based wake turbulence separation minima whenever a smaller/lighter aircraft operates behind or crosses behind a larger lead aircraft (including the <code>SUPER</code> category for the A380-800 or RECAT-EU categories), with increased spacing required during approaches, departures, and low-altitude crossings.
   </div>
 
-  <!-- =================================================================== -->
-  <!-- PART 2 (HOUR 2): AVIATION CASE STUDY WORKSHOP (4 TEAMS)             -->
-  <!-- =================================================================== -->
-  <section style="break-before: page;">
-    <h2><span class="part-num">PART 2</span> Hour 2 — Aviation Case Study Workshop: Maintenance, Automation &amp; Systems</h2>
+  <div class="page-break"></div>
 
-    <div class="orientation-note" style="margin-bottom: 10px;">
-      <strong>Shared Briefing Structure (4 Teams):</strong> <strong>1) Key Facts</strong> (flight, aircraft, date, location, what happened) &bull; <strong>2) Root Causes</strong> (use causal connectors + Swiss Cheese layers) &bull; <strong>3) Safety Fixes</strong> (concrete changes preventing a repeat).
-    </div>
+  <h3>Section 2C: Student Vocabulary Glossary (Plain English)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Term / Acronym</th>
+        <th style="width: 72%;">Plain-English Aviation Definition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>CBT (Computer-Based Training)</strong></td><td>Self-paced digital training modules used to review theoretical procedures or human factors between simulator sessions.</td></tr>
+      <tr><td><strong>CRD (Comment-Response Document)</strong></td><td>The official report published by EASA after an NPA consultation, answering stakeholder comments and explaining rule revisions.</td></tr>
+      <tr><td><strong>CRT (Comment Response Tool)</strong></td><td>EASA&rsquo;s online platform where aviation authorities, unions, ANSPs, and engineers submit comments on draft NPAs.</td></tr>
+      <tr><td><strong>ED Decision</strong></td><td>Executive Director Decision; the legal instrument by which EASA adopts or amends Soft Law (<code>AMC</code> and <code>GM</code>).</td></tr>
+      <tr><td><strong>EPAS</strong></td><td>European Plan for Aviation Safety; EASA&rsquo;s 5-year strategic safety plan identifying key hazards and future rulemaking tasks.</td></tr>
+      <tr><td><strong>GRF / RCR / RWYCC</strong></td><td>Global Reporting Format; standardized Runway Condition Report (<code>RCR</code>) assigning a Runway Condition Code (<code>0&ndash;6</code>) per runway third.</td></tr>
+      <tr><td><strong>ISMS (Part-IS)</strong></td><td>Information Security Management System; mandatory EASA framework protecting aviation systems against cyber threats.</td></tr>
+      <tr><td><strong>NPA</strong></td><td>Notice of Proposed Amendment; a draft regulatory change published by EASA for public stakeholder consultation (8&ndash;12 weeks).</td></tr>
+      <tr><td><strong>Opinion (EASA Opinion)</strong></td><td>EASA&rsquo;s formal legislative recommendation sent to the European Commission to adopt or amend binding EU Hard Law.</td></tr>
+      <tr><td><strong>Proportionality</strong></td><td>The regulatory principle that administrative and technical requirements should match the actual size and risk of an operation.</td></tr>
+      <tr><td><strong>RECAT-EU</strong></td><td>European Wake Turbulence Re-categorisation; refined 6-category wake spacing standards improving safety and airport capacity.</td></tr>
+      <tr><td><strong>RIA (Regulatory Impact Assessment)</strong></td><td>The section of an NPA analyzing the safety benefits, financial costs, staffing burden, and environmental effects of a proposed rule.</td></tr>
+      <tr><td><strong>ToR (Terms of Reference)</strong></td><td>The founding charter defining the objectives, scope, and schedule of an EASA rulemaking task before an NPA is drafted.</td></tr>
+      <tr><td><strong>UAS Geographical Zone</strong></td><td>A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited.</td></tr>
+    </tbody>
+  </table>
 
-    <!-- TEAM 1 -->
-    <div class="box">
-      <div class="scenario-label">Team 1 Case Dossier • British Airways Flight 5390</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>BAC 1-11-528FL (G-BJRT) • 10 June 1990 • FL173 &rarr; Southampton (EGHI)</strong> — <em>Night-Shift Windscreen Bolts &amp; Explosive Decompression</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Maintenance &amp; Stores, Birmingham):</strong> Task: replace cracked No. 1 LH cockpit windscreen (02:00–05:00L). IPC required <strong>84 × A211-8D bolts</strong> (0.7 in, #8). Shift manager visually matched bolts by eye in unlit stores carousel without checking AMM/IPC, fitting <strong>84 × A211-7D bolts</strong> (0.6 in, <strong>0.026 in narrower!</strong>). Torque wrench clicked as nuts bottomed out on unthreaded shank.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (FDR &amp; ATC, EGBB &rarr; LEMG, 87 POB):</strong> 07:33:14Z passing FL173 (~6.5 psi differential): LH windscreen blows out! Captain pulled halfway out of window frame, legs pinned over yoke. FO declares Mayday, descends to FL110, completes overweight single-pilot landing at Southampton (07:55Z) while cabin crew hold Captain's ankles.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (AAIB Findings):</strong> Dim lighting + manager didn't wear prescription glasses; visual matching culture instead of part-number check; self-inspection without independent sign-off. All 87 survived; AAIB mandated dual sign-off on pressure-boundary tasks.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 1 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 2 -->
-    <div class="box">
-      <div class="scenario-label">Team 2 Case Dossier • Qantas Flight 32</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A380-842 (VH-OQA) • 4 November 2010 • Batam &rarr; Singapore (WSSS)</strong> — <em>Uncontained Trent 900 Failure &amp; ECAM Saturation</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Manufacturing Defect, ATSB):</strong> Rolls-Royce Trent 972-84 Engine #2 oil stub pipe was counter-bored off-centre during machining, leaving a thin wall. Fatigue crack leaked oil into hot HP/IP buffer space &rarr; internal fire heated IP turbine disc &rarr; disc burst at high RPM, firing shrapnel through nacelle and left wing.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (Systems Damage &amp; ECAM Log, 469 POB):</strong> 02:01:12Z (FL070): two loud bangs. Shrapnel severs left wing spars, Green hydraulic system, fuel tanks/transfer, flight control actuators, anti-skid channels, and Eng #1/#4 FADEC wiring (#1 stuck at climb thrust). <strong>54+ sequential ECAM alerts</strong> flood cockpit; crew holds 50 mins working checklists, lands overweight (~432 t) on RWY 20C with 140 m stopping margin.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (CRM &amp; Outcome):</strong> 5 pilots divided flying, ECAMs, and LDPA landing calculations (removing minor items so LDPA would compute). Eng #1 couldn't shut down normally; RFFS foamed for 2.5 h until fuel starved. All 469 evacuated safely.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 2 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 3 -->
-    <div class="box">
-      <div class="scenario-label">Team 3 Case Dossier • Turkish Airlines Flight 1951</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Boeing 737-800 (TC-JGE) • 25 February 2009 • Amsterdam Schiphol (EHAM) RWY 18R</strong> — <em>Faulty Radio Altimeter (-8 ft) &amp; Autothrottle Retard</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Tech Log &amp; Architecture):</strong> Left Radio Altimeter (RA 1) had dropped to <code>-8 ft</code> on two prior flights (causing false GPWS alerts); maintenance reset/swapped transceiver without finding wiring fault. On 737-800, RA 1 feeds Autothrottle (A/T) even when Autopilot B (Right) is flying; at RA &lt; 27 ft, A/T enters <strong>RETARD FLARE</strong> and pulls throttles to IDLE.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (FDR &amp; ATC):</strong> 09:24:02Z (1,950 ft AGL on ILS 18R): RA 1 jumps to <code>-8 ft</code>. A/T commands RETARD &rarr; IDLE; Autopilot B pitches nose UP (+10°) to hold glideslope without thrust &rarr; airspeed decays from 144 kt to 83 kt. 09:25:31Z stick shaker activates at 460 ft AGL; impacts field 1.5 km short of RWY 18R.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (CVR &amp; OVV Fixes):</strong> Line-training flight with high workload (late Landing Checklist); FO noted <em>"Radio altimeter..."</em> without follow-up; A/T pulled throttles back to idle for 9 s after initial push. OVV/Boeing mandated dual RA-1/RA-2 cross-comparison before RETARD flare.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 3 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 4 -->
-    <div class="box">
-      <div class="scenario-label">Team 4 Case Dossier • Hapag-Lloyd Flight 3378</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A310-304 (D-AHLB) • 12 July 2000 • Chania &rarr; Vienna (LOWW) RWY 34</strong> — <em>Gear Retraction Failure, FMS Fuel Trap &amp; Glide</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Departure Defect, LGSA &rarr; EDDV, 142 Pax):</strong> 09:59Z main gear stayed extended (<code>GEAR NOT UPLOCKED</code>) because a locknut backed off (locking washer tab unbent in prior work). QRH required checking fuel penalty (gear down burns <strong>~50–60% more fuel</strong>) and considering nearest diversion.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (FMS Software Trap):</strong> Captain skipped Athens/Chania and flew toward Germany at FL200. A310 FMS computed destination fuel using <strong>CLEAN drag tables</strong>—ignoring extended gear! 10:30Z FMS showed 3.2 t remaining; 12:08Z low fuel warnings; diverts to Vienna. 12:26Z Right engine flames out; 12:30Z Left engine flames out.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (ATC &amp; Findings):</strong> Crew waited until engine flameout (12:27Z) to declare MAYDAY; touched down 660 m short of RWY 34 (26 minor injuries, 0 fatalities). Lessons: automation bias (trusting FMS over raw fuel-flow gauges) and delayed emergency declaration.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 4 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <div class="box-tint" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Peer Q&amp;A Tracker &amp; 3-2-1 Reflection</h3>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">Jot down 1 question for another team, plus 3 technical terms and 2 cause-and-effect sentences you spoke today:</p>
-      <div class="write-line"></div>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-  </section>
-
-  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
-  <section class="annex-section">
-    <header class="annex-header">
-      <div class="kicker">Reference Document • Additional Material • BEA/EASA-2024-089-INC</div>
-      <h2 class="annex-title">BEA / EASA Technical Investigation Dossier: Pushback Shear Pin Failure &amp; Multi-Source Analysis</h2>
-      <p class="subtitle">Issued 18 October 2024 • Toulouse-Blagnac (LFBO) Stand 14 / Taxiway Papa • Reg. (EU) 376/2014 &amp; ICAO Annex 13</p>
-    </header>
-
-    <div class="scenario-box" style="margin-bottom: 8px;">
-      <div class="scenario-label">1. Occurrence Identification &amp; Statutory Purpose</div>
-      <p style="font-size: 8.3pt; margin-bottom: 4px;">
-        <strong>Sole Objective:</strong> Prevention of future accidents/incidents (not apportioning blame or liability) under Reg. (EU) No 376/2014, Reg. (EU) 2018/1139, and ICAO Annex 13.
-      </p>
-      <p style="font-size: 8.3pt; margin-bottom: 0;">
-        <strong>Classification:</strong> Serious Incident • <strong>Date/Time:</strong> 14 Oct 2024, 14:22 UTC • <strong>Location:</strong> LFBO Stand 14 / Taxiway Papa •
-        <strong>Aircraft:</strong> Airbus A320-214 <code>F-GKXJ</code> (AFR 294 to CDG, 6 Crew + 142 Pax = 148 POB, 2× CFM56-5B4/P) •
-        <strong>Equipment:</strong> Schopf F396 Tractor <code>TUG-04</code> + Mechanical Shear Pin Towbar (Aviapartner LFBO; 1 Tug Driver, 1 Headset Coordinator, 2 Wing-Walkers).
-      </p>
-    </div>
-
-    <h2><span class="part-num">SEC 1</span> Chronological Narrative &amp; Shear Point Schematic</h2>
-    <p style="font-size: 8.5pt;">
-      At 14:18 UTC, AFR 294 received pushback clearance from Stand 14 onto Taxiway Papa facing South on a water-slick apron (+TSRA, gusts to 38 kt), while DLH 104 approached Taxiway Papa via Golf. At a <strong>68° pivot angle</strong> (exceeding the 60° max limit), Ground asked Tug 04 to expedite. Braking with lateral steering input on standing water caused the towbar shear pin (rated at <strong>32 kN</strong>) to fracture cleanly, disconnecting the tug. Flight crew manual toe braking stopped the aircraft <strong>4.2 m from the taxiway centreline</strong>, avoiding collision with DLH 104.
-    </p>
-
-    <div class="diagram-wrap">
-      <div class="diagram-caption">Apron Movement Schematic • Stand 14 / Taxiway Papa Shear Point (68° Deflection vs. 60° Limit)</div>
-      <svg viewBox="0 0 680 90" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stand 14 pushback onto Taxiway Papa showing 68 degree shear pin failure">
-        <rect x="16" y="10" width="648" height="70" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
-        <line x1="30" y1="62" x2="650" y2="62" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="6,3" />
-        <text x="95" y="74" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#334155" font-weight="600">TAXIWAY PAPA →</text>
-        <line x1="250" y1="14" x2="250" y2="62" stroke="#0284c7" stroke-width="2" />
-        <text x="250" y="24" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#0284c7" text-anchor="middle" font-weight="600">STAND 14</text>
-        <circle cx="295" cy="62" r="5" fill="#b91c1c" />
-        <rect x="330" y="20" width="235" height="28" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2" />
-        <text x="447" y="33" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="#b91c1c" text-anchor="middle" font-weight="600">SHEAR PIN FAILURE (68° &gt; 60° MAX)</text>
-        <text x="447" y="43" font-family="IBM Plex Sans, sans-serif" font-size="7" fill="#7f1d1d" text-anchor="middle">Standing Water &gt; 4 mm • Stopped 4.2 m off CL</text>
-      </svg>
-    </div>
-
-    <h2><span class="part-num">SEC 2</span> Synchronized Radio &amp; Interphone Log (CH 121.900 / CVR)</h2>
-    <table>
-      <thead>
-        <tr>
-          <th style="width: 12%;">UTC</th>
-          <th style="width: 22%;">From → To</th>
-          <th>Verbatim Phraseology / Event</th>
-          <th style="width: 18%;">Notes</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>14:18:10</td><td>AFR 294 → GND</td><td>"Blagnac Ground, AFR 294, Stand 14, Info Delta, ready for push and start, face South."</td><td>Normal call</td></tr>
-        <tr><td>14:18:22</td><td>GND → AFR 294</td><td>"Push and start approved, face South, wind 280° 22G36KT, QNH 1008."</td><td>Convective gusts</td></tr>
-        <tr><td>14:18:35–42</td><td>Cockpit ↔ Tug</td><td>"Push/start approved... steering pin in place, bypass valve confirmed, parking brake released."</td><td>Towbar on NLG</td></tr>
-        <tr><td>14:20:15</td><td>GND → Tug/AFR</td><td>"Advise when tail is past lead-out line on Papa, DLH 104 vacating 14R via Golf."</td><td>Traffic sequencing</td></tr>
-        <tr><td>14:21:28</td><td>GND → AFR/Tug</td><td>"If possible, expedite pushback on Papa, Lufthansa approaching your position."</td><td>Expedite request</td></tr>
-        <tr><td>14:22:02</td><td>Tug → AFR 294</td><td>"Captain, we are swinging the tail South now, pavement is very slick, hang on."</td><td>Heavy rain on CVR</td></tr>
-        <tr><td>14:22:14–16</td><td>CVR / Tug</td><td><em>[Loud metallic snap]</em> "Stop, stop, stop! Set parking brake! Towbar has sheared!"</td><td>Shear pin (32 kN)</td></tr>
-        <tr><td>14:22:20–25</td><td>AFR 294 → GND</td><td>"Toe brakes applied, parking brake set!... stopped across Taxiway Papa, tug disconnected."</td><td>4.2 m off CL</td></tr>
-        <tr><td>14:22:33–45</td><td>GND → DLH/Ops</td><td>"DLH 104 hold position on Golf... Ops 1, dispatch airfield inspection."</td><td>Collision avoided</td></tr>
-      </tbody>
-    </table>
-
-    <h2><span class="part-num">SEC 3</span> Technical Log (MEL), Weather (METAR/SPECI) &amp; MOR Statements</h2>
-    <ul class="annex-list">
-      <li><strong>Tech Log Sheet 44108 (12 Oct 2024):</strong> <code>ATA 32-42-01</code> Nose Wheel Steering (NWS) Control System intermittent fault deferred under <strong>MEL Category C (10 calendar days)</strong> by B1 Engineer <code>#FR.66.014882</code>. NWS electrically deactivated; pushback free-castor relies entirely on mechanical bypass pin with <strong>60° max turn angle</strong>.</li>
-      <li><strong>Weather &amp; Surface Friction:</strong> METAR <code>141400Z 28018KT 6000 -RA</code> &rarr; SPECI <code>141420Z 28024G38KT 1200 +TSRA FEW008CB WS ALL RWY TEMPO 28035G50KT</code> &rarr; SNOWTAM <code>1415 UTC LFBO 1014 14R 2/2/2 100/100/100 04/04/04 WET/WATER/WATER</code> (4 mm standing water; friction &lt; 0.35; hydroplaning risk).</li>
-      <li><strong>MOR Statements (Reg. EU 376/2014):</strong> <em>Captain (AFR 294):</em> heard shudder muffled by heavy rain; applied manual toe brakes immediately. <em>Tug Driver (TUG-04):</em> rushed to clear Papa for incoming A320; tug hydroplaned near Stand 14 drain; counter-steered while braking causing 68° torque angle. <em>Ramp Supervisor:</em> severe turnaround targets; ground stop discussed but not yet implemented despite windshear alert; wing-walkers' view degraded by rain spray.</li>
-    </ul>
-
-    <div class="callout-green">
-      <strong style="color: #15803d;">BEA/EASA Swiss Cheese Synthesis:</strong>
-      <strong>1. Organisational:</strong> Aggressive turnaround targets; no adverse-weather pushback suspension threshold in SMS. &bull;
-      <strong>2. Environmental:</strong> +TSRA downpour, &gt; 4 mm standing water, 38 kt gusts, muffled headset audio. &bull;
-      <strong>3. Active Failures:</strong> ATC expedite prompt during turn; 68° turn angle (&gt; 60° limit); combined braking + steering on wet asphalt. &bull;
-      <strong>4. Defences:</strong> Shear pin (32 kN) sacrificed to protect nose gear (worked); prompt abort call &amp; toe braking prevented collision with DLH 104.
-    </div>
-
-    <div class="annex-meta">
-      <span>BEA / EASA Technical Investigation Dossier • Ref: BEA/EASA-2024-089-INC</span>
-      <span>Toulouse-Blagnac (LFBO) • Technical English Dataset</span>
-    </div>
-  </section>
+  <h2><span class="part-num">SECTION 4</span> End-of-Session Self-Check &amp; Wrap-Up</h2>
+  <p>Complete this printable checklist before leaving the classroom:</p>
+  <ul>
+    <li>&#9744; I can list the 6 steps of the EASA Rulemaking Lifecycle (<code>EPAS &rarr; ToR &rarr; NPA &rarr; CRD &rarr; Opinion &rarr; ED Decision</code>).</li>
+    <li>&#9744; I can read an NPA &ldquo;Track-Diff&rdquo; table, identify exact new obligations, and evaluate their staffing and maintenance impact on TSEEAC teams.</li>
+    <li>&#9744; I can deliver a concise 60-second spoken objection and pragmatic counter-proposal during a stakeholder consultation pitch.</li>
+    <li>&#9744; I can search live EASA <em>Easy Access Rules</em> PDFs (<code>UAS</code>, <code>ADR/GRF</code>, <code>Part-IS</code>, <code>ATM/ANS</code>) to verify how real-world incidents shaped current rules.</li>
+  </ul>
 
 </body>
 </html>

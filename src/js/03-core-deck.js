@@ -767,8 +767,8 @@
           2: { kicker: 'MODULE 1 • SESSION 02', main: 'ADR.OPS.B', pill: 'GPS CODE', footer: 'PART • SUBPART • SECTION • RULE', motif: motifs.grid },
           3: { kicker: 'MODULE 1 • SESSION 03', main: 'SHALL / MAY', pill: 'MODAL FORCE', footer: 'PART-ATCO • ADR • PART-CAT • SERA', motif: motifs.triangle },
           4: { kicker: 'MODULE 1 • SESSION 04', main: 'IR → GM', pill: 'OPS DESK', footer: 'AIR CANADA 759 • TENERIFE • NATS', motif: motifs.flow },
-          5: { kicker: 'MODULE 1 • SESSION 05', main: 'RCA • 376', pill: 'INCIDENT WORK', footer: 'OCCURRENCE REPORTING • ROOT CAUSE', motif: motifs.nodes },
-          6: { kicker: 'MODULE 1 • SESSION 06', main: 'CAP REVIEW', pill: 'SAFETY AUDIT', footer: 'CORRECTIVE ACTION • CLOSURE', motif: motifs.checklist }
+          5: { kicker: 'MODULE 1 • SESSION 05', main: 'NPA DIFF', pill: 'RULEMAKING', footer: 'EPAS • NPA • PART-IS • GRF • RECAT', motif: motifs.nodes },
+          6: { kicker: 'MODULE 1 • SESSION 06', main: '08:15 UTC', pill: 'CAPSTONE', footer: 'REG. 376/2014 • ATM/ANS • ADR • SERA', motif: motifs.checklist }
         }[sNum];
         kicker = m1.kicker;
         main = m1.main;
@@ -2635,8 +2635,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           sessionNum: 5,
           week: 51,
           start: new Date('2026-12-14T00:00:00'),
-          title: "Session 5 — Multi-Source Incident Investigation & Root Cause Analysis",
-          desc: "Investigating aerodrome safety occurrences, cross-referencing ASRs, ATC transcripts, and METAR data, and presenting causal chains."
+          title: "Session 5 — Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+          desc: "NPA Track-Diff analysis (ATM/ANS.OR.A.045 & ATCO.D.055), 60-second CRT counter-proposals, and four real-world rulemaking case studies."
         },
         {
           modIdx: 0,
@@ -2644,8 +2644,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           sessionNum: 6,
           week: 1,
           start: new Date('2027-01-04T00:00:00'),
-          title: "Session 6 — The Corrective Action Plan & CAP Review",
-          desc: "Drafting Part-ADR.OR.D.005 Corrective Action Plans, distinguishing containment from root-cause mitigations, and preparing for FE1."
+          title: "Session 6 — Capstone Simulation — Operational Incident & Executive Briefing",
+          desc: "08:15 UTC multi-PDF crisis simulation, assessed 3-minute executive briefing, DSAC CAP memo, and 6-round cross-module speed-lookup relay."
         },
         {
           modIdx: 0,
@@ -2775,9 +2775,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       { series: "PLT", week: "Week 48", date: "Fri 27 Nov", tasks: "PLT 1 & PLT 2", topic: "Ramp Safety & Telematics Rules", isCurrent: true },
       { series: "PLT", week: "Week 49", date: "Fri 04 Dec", tasks: "PLT 3 & PLT 4", topic: "Special Requests & Runway Safety Cases", isCurrent: false },
       { series: "PLT", week: "Week 50", date: "Fri 11 Dec", tasks: "PLT 5 & PLT 6", topic: "AMC/GM Problem-Solving & Incident Case Studies", isCurrent: false },
-      { series: "PLT", week: "Week 51", date: "Fri 18 Dec", tasks: "PLT 7 & PLT 8", topic: "Incident Investigation & Root Causes", isCurrent: false },
+      { series: "PLT", week: "Week 51", date: "Fri 18 Dec", tasks: "PLT 7 & PLT 8", topic: "EASA NPAs & Real-World Rulemaking Case Studies", isCurrent: false },
       { isHoliday: true, text: "Weeks 52 & 53 — Christmas & Winter Vacation (No Assignments)" },
-      { series: "TLT", week: "Week 01", date: "Fri 08 Jan", tasks: "TLT 1 & TLT 2", topic: "Corrective Action Plans & CAP Review", isCurrent: false },
+      { series: "TLT", week: "Week 01", date: "Fri 08 Jan", tasks: "TLT 1 & TLT 2", topic: "Capstone Simulation & Executive Briefing", isCurrent: false },
       { series: "TLT", week: "Week 02", date: "Fri 15 Jan", tasks: "TLT 3 & TLT 4", topic: "FE1 Oral Team Teaching Preparation", isCurrent: false },
       { series: "TLT", week: "Week 03", date: "Fri 22 Jan", tasks: "TLT 5 & TLT 6", topic: "Introduction to MTF ICAO Level Test", isCurrent: false },
       { series: "ELT", week: "Week 04", date: "Fri 29 Jan", tasks: "ELT 1 & ELT 2", topic: "MTF Picture Exercise & Description", isCurrent: false },

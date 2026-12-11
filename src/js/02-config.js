@@ -14,8 +14,8 @@
           s2: "Session 2 - Decoding the EASA Alphanumeric Matrix & Real-World Case Application",
           s3: "Session 3 - The Language of Obligation & Aeronautical Picture Investigation",
           s4: "Session 4 - Navigating AMC & GM for Operational Problem-Solving & Real-World Incident Case Studies",
-          s5: "Session 5 - Multi-Source Incident Investigation & Root Cause Analysis",
-          s6: "Session 6 - The Corrective Action Plan & CAP Review"
+          s5: "Session 5 - Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+          s6: "Session 6 - Capstone Simulation — Operational Incident & Executive Briefing"
         },
         2: {
           s1: "Session 1 - Introduction to the MTF ICAO Level Test",
@@ -73,8 +73,8 @@
           s2: `Decode any EASA reference code in two seconds using the Postal Code / GPS method, look up six real-world operational scenarios in live PDFs, and match 4 incident news texts to their governing EASA rules.`,
           s3: `Separate mandatory Hard Law (<code>shall</code>) from Soft Law (<code>should</code>) and discretionary options (<code>may</code>) in Part-ATCO &amp; ATM/ANS, then describe 4 aeronautical scenes and prove their governing EASA rules.`,
           s4: `Execute a 3-step EASA search (<code>IR → AMC → GM</code>) to resolve four urgent Ops Desk crises, then investigate four real-world aviation incidents and brief the class on their governing AMC/GM baselines.`,
-          s5: `Welcome to Session 5! In this class, we act as safety investigators examining an authentic EASA and BEA technical incident dossier.<br><br><em>Document skill:</em> Cross-referencing three different evidence sources (air traffic radio transcripts, weather reports, and driver statements) to discover root causes, and delivering a 2-minute team debrief.<br><br>${formativeEvaluationNotice}`,
-          s6: `Welcome to Session 6! Today we work with official EASA Corrective Action Plan (CAP) documentation and prepare for Session 7.<br><br><em>Document skill:</em> Using formal commitment language (we undertake to, subject to approval) to agree on CAP deadlines, and collaborating in teams of up to 4 to design your Session 7 peer activity.<br><br>${formativeEvaluationNotice}`
+          s5: `Read EASA Notice of Proposed Amendment (NPA) "Track-Diffs", calculate staffing and maintenance impacts, deliver a 60-second counter-proposal, and investigate four real-world rulemaking case studies (UAS, GRF, Part-IS, RECAT-EU).`,
+          s6: `Synthesize every skill from Sessions 1–5 in the 08:15 UTC Crisis Room: interrogate four live EASA PDFs under time pressure, deliver an assessed 3-minute executive briefing, draft a DSAC CAP memo, and race in the 6-round cross-module relay.`
         },
         2: {
           s1: `Welcome to Module 2! In this opening session, we introduce the official MTF ICAO English examination approved by the DSAC. We break down the test structure, examine the six ICAO Level 4 language criteria (pronunciation, grammatical structures, vocabulary, fluency, comprehension, and interactions), and practice self-introductions and initial spoken questions.<br><br><em>Subject overview:</em> MTF test structure overview, ICAO rating scale benchmarks, pronunciation clarity, and speaking confidence strategies.<br><br>${formativeEvaluationNotice}`,
@@ -115,6 +115,18 @@
             feTip: `We use <strong>Approche par Compétences (APC)</strong>: you are assessed on practical problem-solving—raiding AMC/GM to guide stressed ops staff calmly over the phone and briefing real incidents clearly—rather than memorizing theory.`,
             why: `High-level Implementing Rules are too broad during a live crisis; knowing how to scroll down into AMC and GM lets GSEA / TSEEAC officers deliver fast, lawful action checklists.`,
             mtf: `Directly trains structured 3-minute operational briefings: incident snapshot, root-cause breakdown, EASA rule proof, and clear safety takeaways.`
+          },
+          s5: {
+            focus: `<strong>Hour 1:</strong> 6-stage EASA Rulemaking Lifecycle, NPA Track-Diffs (<code>ATM/ANS.OR.A.045</code> &amp; <code>ATCO.D.055</code>) &amp; 60s CRT pitches. <strong>Hour 2:</strong> 4 rulemaking case studies (Gatwick UAS, Southwest GRF, Part-IS Cyber, A380 RECAT-EU).`,
+            feTip: `We use <strong>Approche par Compétences (APC)</strong>: you are assessed on practical regulatory communication—objecting constructively to draft NPAs and briefing real rulemaking triggers in plain English—rather than memorizing theory.`,
+            why: `An NPA has zero legal force today, but if technical officers fail to spot unworkable additions during consultation, they become binding EU law for a decade.`,
+            mtf: `Trains high-pressure 60-second counter-proposals and structured 3-minute operational briefings linking real incidents to live EASA rules.`
+          },
+          s6: {
+            focus: `<strong>Hour 1:</strong> 08:15 UTC Crisis Room (radar blackout, CAT II incursion, unapproved patch) &amp; assessed 3-minute Executive Briefing. <strong>Hour 2:</strong> Written DSAC CAP Memo &amp; 6-round Cross-Module EASA Speed-Lookup Relay.`,
+            feTip: `We use <strong>Approche par Compétences (APC)</strong>: your capstone briefing is assessed on a 20-point APC rubric (citation accuracy, modal logic, plain-English translation, executive structure &amp; Q&amp;A)—no verbatim reading.`,
+            why: `In a real aviation crisis, senior management and DSAC need the facts, legal breaches, 72-hour reporting duties, and immediate safety orders in three clear minutes.`,
+            mtf: `Direct capstone preparation for Module 2 ICAO MTF: high-pressure synthesis, structured 3-minute delivery, and crisp spontaneous Q&amp;A.`
           }
         }
       };

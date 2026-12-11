@@ -158,7 +158,7 @@
             "courseWeek": "W05",
             "week": "W51",
             "date": "Fri 18 Dec",
-            "title": "Session 5 — Multi-Source Incident Investigation & Root Cause Analysis",
+            "title": "Session 5 — Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
             "subtitle": "",
             "tag": "Teaching Session",
             "isFe": false,
@@ -177,7 +177,7 @@
             "courseWeek": "W06",
             "week": "W01",
             "date": "Fri 08 Jan",
-            "title": "Session 6 — The Corrective Action Plan & CAP Review",
+            "title": "Session 6 — Capstone Simulation — Operational Incident & Executive Briefing",
             "subtitle": "",
             "tag": "Teaching Session • Prep FE1",
             "isFe": false,
@@ -1898,20 +1898,20 @@
         {
           session: 5,
           num: "05",
-          title: "Session 5 - Multi-Source Incident Investigation",
-          topic: "Cross-referencing radar telemetry, flight recorder data, METAR reports, and ground incident logs.",
+          title: "Session 5 - Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+          topic: "NPA Track-Diff analysis, 60-second CRT counter-proposals, and four real-world rulemaking case studies (UAS, GRF, Part-IS, RECAT-EU).",
           file: "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
-          pages: "14 pages",
-          size: "1.2 MB"
+          pages: "7 pages",
+          size: "215 KB"
         },
         {
           session: 6,
           num: "06",
-          title: "Session 6 - The Corrective Action Plan & CAP Review",
-          topic: "Formulating root-cause remediations, immediate containment, and long-term preventative action plans.",
+          title: "Session 6 - Capstone Simulation — Operational Incident & Executive Briefing",
+          topic: "08:15 UTC multi-PDF crisis simulation, assessed 3-minute executive briefing, DSAC CAP memo, and 6-round speed-lookup relay.",
           file: "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
-          pages: "12 pages",
-          size: "1.3 MB"
+          pages: "7 pages",
+          size: "225 KB"
         },
         {
           session: 7,

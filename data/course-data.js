@@ -4710,154 +4710,176 @@
       },
       "5": {
         "session": 5,
-        "title": "Multi-Source Incident Investigation & Root Cause Analysis",
+        "title": "Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
         "overview": {
-          "intro": "Welcome to Session 5 of Technical English! In this session, you step into the shoes of safety investigators examining a real ground incident. Real incidents are rarely explained in a single clean document. Instead, you have to read three different pieces of evidence: an air traffic radio transcript, a weather report (METAR), and a driver statement. You will practice cross-referencing these short texts to discover what really caused the incident.",
-          "whyItMatters": "Aviation accidents are almost never caused by just one mistake; they happen when several small problems happen at the same time (bad weather, rushed schedules, and unclear radio messages). Learning to compare different technical documents helps you find the true root cause and prevent the same incident from happening again.",
+          "intro": "In Sessions 2–4, you navigated consolidated EASA rules that are already in force. In Session 5, you examine how EASA rules change—and what happens in real operations when new technologies, cyber threats, or airspace hazards outpace existing rules.",
+          "whyItMatters": "An EASA Notice of Proposed Amendment (NPA) has zero legal force today, but if technical officers fail to spot unworkable additions during the 8–12 week consultation window, they become binding EU law for a decade.",
           "keyTerms": [
             {
-              "term": "Root Cause Analysis (RCA)",
-              "ipa": "/ruːt kɔːz əˈnæl.ə.sɪs/",
-              "definition": "A systematic investigation method used to identify the fundamental, systemic factors that resulted in an operational failure or incident."
+              "term": "CBT (Computer-Based Training)",
+              "ipa": "/ˌsiː.biːˈtiː/",
+              "definition": "Self-paced digital training modules used to review theoretical procedures or human factors between simulator sessions."
             },
             {
-              "term": "Swiss Cheese Model",
-              "ipa": "/swɪs tʃiːz ˈmɒd.l̩/",
-              "definition": "James Reason's accident causation model showing how accidents occur when holes (weaknesses) in successive defensive barriers momentarily align."
+              "term": "CRD (Comment-Response Document)",
+              "ipa": "/ˌsiː.ɑːrˈdiː/",
+              "definition": "The official report published by EASA after an NPA consultation, answering stakeholder comments and explaining rule revisions."
             },
             {
-              "term": "Latent Failure",
-              "ipa": "/ˈleɪ.tənt ˈfeɪl.jər/",
-              "definition": "An organizational, design, or scheduling decision whose adverse consequences remain dormant within the system until triggered by operational events."
+              "term": "CRT (Comment Response Tool)",
+              "ipa": "/ˌsiː.ɑːrˈtiː/",
+              "definition": "EASA's online platform where aviation authorities, unions, ANSPs, and engineers submit comments on draft NPAs."
             },
             {
-              "term": "Active Error",
-              "ipa": "/ˈæk.tɪv ˈer.ər/",
-              "definition": "An unsafe action, slip, or omission committed by frontline personnel (e.g. pilot, controller, technician) whose impact is felt almost immediately."
+              "term": "ED Decision",
+              "ipa": "/ˌiːˈdiː dɪˈsɪʒ.ən/",
+              "definition": "Executive Director Decision; the legal instrument by which EASA adopts or amends Soft Law (AMC and GM)."
             },
             {
-              "term": "Mandatory Occurrence Report (MOR)",
-              "ipa": "/ˈmæn.də.tər.i əˈkʌr.əns rɪˈpɔːt/",
-              "definition": "A formal confidential report submitted under Regulation (EU) 376/2014 detailing an operational event that endangered or could have endangered flight safety."
+              "term": "EPAS",
+              "ipa": "/ˈiː.pæs/",
+              "definition": "European Plan for Aviation Safety; EASA's 5-year strategic safety plan identifying key hazards and future rulemaking tasks."
             },
             {
-              "term": "Causal Chain",
-              "ipa": "/ˈkɔː.zəl tʃeɪn/",
-              "definition": "The chronological sequence of interlinked events and conditions where each occurrence triggers or amplifies the subsequent failure."
+              "term": "GRF / RCR / RWYCC",
+              "ipa": "/ˌdʒiː.ɑːrˈef/",
+              "definition": "Global Reporting Format; standardized Runway Condition Report (RCR) assigning a Runway Condition Code (0–6) per runway third."
             },
             {
-              "term": "Shear Pin",
-              "ipa": "/ʃɪər pɪn/",
-              "definition": "A calibrated mechanical safety pin in an aircraft towbar engineered to break under excessive stress to protect the nose landing gear from structural failure."
+              "term": "ISMS (Part-IS)",
+              "ipa": "/ˌaɪ.es.emˈes/",
+              "definition": "Information Security Management System; mandatory EASA framework protecting aviation systems against cyber threats."
             },
             {
-              "term": "Dynamic Hydroplaning",
-              "ipa": "/daɪˈnæm.ɪk ˌhaɪ.drəˈpleɪ.nɪŋ/",
-              "definition": "A high-speed condition where aircraft tires ride entirely on a sheet of standing water, resulting in zero friction and complete loss of directional steering."
+              "term": "NPA",
+              "ipa": "/ˌen.piːˈeɪ/",
+              "definition": "Notice of Proposed Amendment; a draft regulatory change published by EASA for public stakeholder consultation (8–12 weeks)."
             },
             {
-              "term": "Contaminated Runway",
-              "ipa": "/kənˈtæm.ɪ.neɪ.tɪd ˈrʌn.weɪ/",
-              "definition": "A runway where more than 25% of the surface area is covered by standing water, slush, snow, or ice over a depth exceeding 3 mm."
+              "term": "Opinion (EASA Opinion)",
+              "ipa": "/əˈpɪn.jən/",
+              "definition": "EASA's formal legislative recommendation sent to the European Commission to adopt or amend binding EU Hard Law."
             },
             {
-              "term": "Just Culture",
-              "ipa": "/dʒʌst ˈkʌl.tʃər/",
-              "definition": "A safety culture environment where frontline operators are encouraged to report errors transparently without fear of blame, while gross negligence remains accountable."
+              "term": "Proportionality",
+              "ipa": "/prəˌpɔː.ʃəˈnæl.ə.ti/",
+              "definition": "The regulatory principle that administrative and technical requirements should match the actual size and risk of an operation."
+            },
+            {
+              "term": "RECAT-EU",
+              "ipa": "/ˈriː.kæt iː.juː/",
+              "definition": "European Wake Turbulence Re-categorisation; refined 6-category wake spacing standards improving safety and airport capacity."
+            },
+            {
+              "term": "RIA (Regulatory Impact Assessment)",
+              "ipa": "/ˌɑːr.aɪˈeɪ/",
+              "definition": "The section of an NPA analyzing the safety benefits, financial costs, staffing burden, and environmental effects of a proposed rule."
+            },
+            {
+              "term": "ToR (Terms of Reference)",
+              "ipa": "/ˌtiː.əʊˈɑːr/",
+              "definition": "The founding charter defining the objectives, scope, and schedule of an EASA rulemaking task before an NPA is drafted."
+            },
+            {
+              "term": "UAS Geographical Zone",
+              "ipa": "/ˌjuː.eɪˈes/",
+              "definition": "A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited."
             }
           ],
           "speakingTask": {
-            "title": "Authentic BEA / EASA Simulation • Multi-Source Occurrence Debriefing",
-            "instructions": "Working in investigation teams of two or three, inspect the three incident photo exhibits and the 4-part multi-source dossier (Occurrence Dossier BEA/EASA-2024-089: Toulouse-Blagnac Ramp Pushback & Runway Excursion). Cross-reference the ATC transcript, METAR, defect log, and pilot statement. Complete the Swiss Cheese Root Cause Matrix, and present a 2-minute oral debrief to the Airport Safety Directorate using targeted cause-and-effect connectors.",
+            "title": "Hour 1 & Hour 2 • 60-Second NPA Counter-Proposal & Rulemaking Case Briefings",
+            "instructions": "In Hour 1, read two NPA Track-Diff tables (ATM/ANS.OR.A.045 and ATCO.D.055), verify the baseline in your EASA PDFs, and deliver a crisp 60-second spoken objection and pragmatic counter-proposal. In Hour 2, investigate one of 4 real-world rulemaking triggers (Gatwick Drone, Southwest 1248 GRF, Part-IS Cyber, Airbus A380 RECAT-EU) and present a 4-part briefing.",
             "document": {
-              "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
-              "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
-              "buttonText": "Open Incident Dossier (PDF)",
+              "title": "Session 5 Worksheet: Analyzing Regulatory Changes (EASA NPAs) & Rulemaking Case Studies",
+              "subtitle": "NPA Track-Diff Tables, 60-Second CRT Pitches & Four Historical Rulemaking Dossiers",
               "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
               "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
-              "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+              "moodleNote": "Also available via the Worksheet button at the top of Session 5"
             },
-            "teamRoles": {
-              "group1": "Team 1 (Exhibit 01 • Towbar Shear Pin Separation): Analyze why the pushback tug shear pin failed during ramp movement, cross-referencing ATC pushback clearance timing with driver steering inputs.",
-              "group2": "Team 2 (Exhibit 02 • Contaminated Runway Excursion): Evaluate why the aircraft drifted off the centerline into soft turf during rollout, correlating runway standing water with the deferred anti-skid log entry.",
-              "group3": "Team 3 (Exhibit 03 • Engine Cowling Ground Equipment Strike): Investigate how an unchocked belt loader impacted the composite nacelle, linking apron wind gusts with ground handler staffing pressure."
+            "requirements": [
+              "Identify exact strikethrough deletions and underlined additions in NPA Track-Diffs.",
+              "Assess staffing, simulator, and maintenance workload impacts using the TSEEAC lens.",
+              "Deliver a constructive 2-sentence CRT comment and a 4-part rulemaking case study briefing."
+            ],
+            "statements": {
+              "group1": "Case 1 (ATM/ANS.OR.A.045): Mandating Part-IS cybersecurity risk assessments and continuous logging for all functional system changes.",
+              "group2": "Case 2 (ATCO.D.055): Doubling unit refresher training from every 24 months to every 12 months exclusively on certified STDs.",
+              "group3": "Hour 2 Triggers: Gatwick UAS (Reg. 2019/947), Southwest 1248 GRF (ADR.OPS.A.060), Part-IS Cyber (IS.I.OR.200), A380 RECAT-EU (ATS.TR.210)."
             },
             "usefulPhrases": [
-              "Based on the chronological cross-analysis, the initial towbar shear pin failure was triggered by...",
-              "The loss of directional control on Runway 14L was directly attributable to standing water, resulting in...",
-              "The maintenance record reveals a latent organizational failure, stemming from delayed component replacement...",
-              "While the flight crew executed the immediate go-around, the adverse weather subsequently caused...",
-              "To prevent recurrence of this incident, our investigation team recommends establishing..."
+              "While supporting enhanced cybersecurity, we request that AMC clarifies a proportionality threshold for minor hardware swaps...",
+              "Doubling refresher frequency to 12 months with mandatory STD exclusivity creates acute roster and travel bottlenecks...",
+              "Under Reg. (EU) 2019/947 Article 15, Member States establish protected UAS geographical zones around aerodromes.",
+              "Under EASA GRF rules (ADR.OPS.A.060), trained airfield staff assess each runway third and assign a RWYCC from 6 down to 0."
             ]
           },
           "document": {
-            "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
-            "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
-            "buttonText": "Open Incident Dossier (PDF)",
+            "title": "Session 5 Worksheet: Analyzing Regulatory Changes (EASA NPAs) & Rulemaking Case Studies",
+            "subtitle": "NPA Track-Diff Tables, 60-Second CRT Pitches & Four Historical Rulemaking Dossiers",
             "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
             "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
-            "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+            "moodleNote": "Also available via the Worksheet button at the top of Session 5"
           }
         },
         "objectives": {
-          "title": "Session 5 Objectives - Multi-Source Incident Investigation & Root Cause Analysis",
-          "summary": "By the end of this session, GSEA students will be able to synthesize fragmented operational records from four distinct aviation sources, apply James Reason's Swiss Cheese Model to isolate latent failures from active triggers, use cause-and-effect connectors with technical precision, analyze high-resolution occurrence photographs, and deliver a structured oral investigation debrief to an executive safety board.",
+          "title": "Session 5 Objectives - Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+          "summary": "By the end of this session, GSEA students will be able to explain the 6-stage EASA Rulemaking Lifecycle, analyze NPA Track-Diffs against consolidated EASA PDFs, formulate constructive CRT stakeholder comments, and link real-world incidents to modern EASA rules.",
           "items": [
             {
               "num": 1,
-              "title": "Cross-Reference Multi-Source Incident Dossiers",
-              "description": "Reconstruct an unbroken operational timeline by aligning ATC radio recordings, METAR/SPECI weather data, tech log MEL items, and Mandatory Occurrence Reports.",
+              "title": "Understand the 6-Stage EASA Rulemaking Lifecycle",
+              "description": "Trace how an emerging hazard moves from EPAS and ToR through NPA consultation, CRD review, EASA Opinion, and ED Decision.",
               "part": "Part 1"
             },
             {
               "num": 2,
-              "title": "Inspect Physical Incident Evidence (Photo Analysis Challenge)",
-              "description": "Examine high-resolution airside occurrence photos covering pushback shear pin failure, contaminated runway excursion, and ground equipment nacelle strikes.",
-              "part": "Part 2"
+              "title": "Analyze Live NPA Track-Diffs",
+              "description": "Compare consolidated IR, AMC, and GM baselines against strikethrough deletions and underlined additions in draft NPA text.",
+              "part": "Part 1"
             },
             {
               "num": 3,
-              "title": "Master Cause-and-Effect Connectors (Language Focus)",
-              "description": "Employ targeted causal markers (stemming from, triggered by, resulting in, attributable to, consequently) to explain complex failure sequences without ambiguity.",
-              "part": "Part 3"
+              "title": "Assess TSEEAC Operational Impact & Draft CRT Comments",
+              "description": "Evaluate staffing, simulator, and maintenance burdens and deliver a pragmatic 60-second spoken counter-proposal.",
+              "part": "Part 1"
             },
             {
               "num": 4,
-              "title": "Apply the Swiss Cheese Model for Root Cause Mapping",
-              "description": "Categorize investigation findings into latent organizational conditions, local working environment, active frontline slips, and defensive barriers.",
-              "part": "Part 4"
+              "title": "Investigate Four Real-World Rulemaking Triggers",
+              "description": "Research Gatwick UAS, Southwest 1248 (GRF), Part-IS Cybersecurity, and A380 RECAT-EU in live EASA Easy Access Rules PDFs.",
+              "part": "Part 2"
             },
             {
               "num": 5,
-              "title": "Deliver the Executive Investigation Debrief",
-              "description": "Present a concise, structured 2-minute oral debriefing to the Airport Safety Directorate summarizing findings, root causes, and safety recommendations.",
-              "part": "Part 5"
+              "title": "Deliver a 4-Part Rulemaking Team Briefing",
+              "description": "Present the real-world trigger, cited EASA rule, TSEEAC staff impact, and a 30-second class search challenge.",
+              "part": "Part 2"
             }
           ]
         },
         "lessonPlan": {
-          "title": "Session 5 Lesson Plan - Multi-Source Incident Investigation & Root Cause Analysis (2 Hours)",
-          "summary": "A 4-part communicative investigation simulation guiding students from physical photographic evidence to multi-source document synthesis and executive safety debriefs.",
+          "title": "Session 5 Lesson Plan - Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+          "summary": "Hour 1 introduces the 6-stage EASA Rulemaking Lifecycle, 4-point NPA triage, and paired Track-Diff objections. Hour 2 shifts to four real-world rulemaking case studies with live EASA PDF verification.",
           "parts": [
             {
               "num": "Part 1",
-              "title": "Visual Evidence & Occurrence Inspection (Photo Description Challenge)",
-              "description": "Inspect 3 realistic airside occurrence photos (pushback shear pin failure, runway excursion into turf, engine cowling strike); students formulate initial spoken causal deductions in pairs."
+              "title": "6-Stage Rulemaking Lifecycle & 4-Point NPA Triage",
+              "description": "Map EPAS → ToR → NPA → CRD → Opinion → ED Decision and learn how to scan a 200-page NPA in four focused steps."
             },
             {
               "num": "Part 2",
-              "title": "Analyzing the Multi-Source Incident Dossier (Fragmented Evidence)",
-              "description": "Students inspect four authentic data tabs: ATC transcript timestamps, METAR/SPECI weather decode, aircraft technical log MEL items, and pilot/ground occurrence statements."
+              "title": "Paired NPA Diff Analysis & 60-Second Staff Pitch",
+              "description": "Compare baseline ATM/ANS.OR.A.045 and ATCO.D.055 against proposed NPA diffs, draft CRT comments, and pitch objections."
             },
             {
               "num": "Part 3",
-              "title": "The Swiss Cheese Model Synthesis (Root Cause Analysis Matrix)",
-              "description": "Collaborative analysis isolating latent organizational decisions (scheduling, training), local working conditions (weather, lighting), and active human errors."
+              "title": "Real-World Rulemaking Investigation (4 Teams)",
+              "description": "Teams investigate Gatwick UAS, Southwest GRF, Part-IS Cyber, and A380 RECAT-EU in live EASA PDFs."
             },
             {
               "num": "Part 4",
-              "title": "Oral Technical Debriefing & Executive Findings Presentation",
-              "description": "Student pairs present a formal 2-minute oral briefing to the Airport Safety Directorate using cause-and-effect connectors, supported by interactive auto-saving notes."
+              "title": "Group Briefings & Live PDF Lookup Check",
+              "description": "Teams deliver 4-part briefings without reading verbatim while classmates verify cited EASA codes live."
             }
           ]
         },
@@ -5186,80 +5208,92 @@
           }
         },
         "revision": {
-          "title": "Technical Vocabulary Revision • Incident Investigation & Root Cause Analysis",
-          "summary": "Master 12 core spoken terms for reconstructing causal chains, evaluating evidence dossiers, and applying the Swiss Cheese Model.",
+          "title": "Session 5 Vocabulary • EASA Rulemaking, NPAs & Emerging Aviation Risks",
+          "summary": "14 essential acronyms and plain-English terms covering the EASA rulemaking process, NPA consultation tools, GRF, Part-IS, UAS zones, and RECAT-EU.",
           "terms": [
             {
-              "term": "Root Cause Analysis (RCA)",
-              "ipa": "/ruːt kɔːz əˈnæl.ə.sɪs/",
-              "definition": "The formal method of identifying fundamental systemic causes rather than merely treating superficial symptoms.",
-              "example": "Our team conducted a comprehensive root cause analysis to determine why the towbar pin failed."
+              "num": "01",
+              "term": "CBT (Computer-Based Training)",
+              "definition": "Self-paced digital training modules used to review theoretical procedures or human factors between simulator sessions.",
+              "part": "Hour 1"
             },
             {
-              "term": "Swiss Cheese Model",
-              "ipa": "/swɪs tʃiːz ˈmɒd.l̩/",
-              "definition": "A systemic accident causation model showing how failures align through successive defensive layers.",
-              "example": "Applying the Swiss Cheese Model revealed that organizational delays aligned with severe weather."
+              "num": "02",
+              "term": "CRD (Comment-Response Document)",
+              "definition": "The official report published by EASA after an NPA consultation, answering stakeholder comments and explaining rule revisions.",
+              "part": "Hour 1"
             },
             {
-              "term": "Latent Failure",
-              "ipa": "/ˈleɪ.tənt ˈfeɪl.jər/",
-              "definition": "A hidden organizational or design weakness that lies dormant until triggered by an operational circumstance.",
-              "example": "The deferred anti-skid valve was a latent failure waiting for a contaminated runway to trigger it."
+              "num": "03",
+              "term": "CRT (Comment Response Tool)",
+              "definition": "EASA's online platform where aviation authorities, unions, ANSPs, and engineers submit comments on draft NPAs.",
+              "part": "Hour 1"
             },
             {
-              "term": "Active Error",
-              "ipa": "/ˈæk.tɪv ˈer.ər/",
-              "definition": "An unsafe human action or omission committed immediately prior to an operational incident.",
-              "example": "The tug driver's sudden braking was the active error that broke the towbar shear pin."
+              "num": "04",
+              "term": "ED Decision",
+              "definition": "Executive Director Decision; the legal instrument by which EASA adopts or amends Soft Law (AMC and GM).",
+              "part": "Hour 1"
             },
             {
-              "term": "Mandatory Occurrence Report (MOR)",
-              "ipa": "/ˈmæn.də.tər.i əˈkʌr.əns rɪˈpɔːt/",
-              "definition": "A statutory report filed by aviation professionals detailing a safety-related incident under EU law.",
-              "example": "The captain filed a Mandatory Occurrence Report within twenty-four hours of the runway excursion."
+              "num": "05",
+              "term": "EPAS",
+              "definition": "European Plan for Aviation Safety; EASA's 5-year strategic safety plan identifying key hazards and future rulemaking tasks.",
+              "part": "Hour 1"
             },
             {
-              "term": "Causal Chain",
-              "ipa": "/ˈkɔː.zəl tʃeɪn/",
-              "definition": "The logical sequence of interrelated events leading up to an accident or ground incident.",
-              "example": "Investigators reconstructed the causal chain by synchronizing ATC radio transcripts with METAR data."
+              "num": "06",
+              "term": "GRF / RCR / RWYCC",
+              "definition": "Global Reporting Format; standardized Runway Condition Report (RCR) assigning a Runway Condition Code (0–6) per runway third.",
+              "part": "Hour 2"
             },
             {
-              "term": "Shear Pin",
-              "ipa": "/ʃɪər pɪn/",
-              "definition": "A sacrificial safety pin designed to fracture under abnormal loads to protect aircraft structure.",
-              "example": "The shear pin sheared cleanly, preventing severe twisting damage to the nose gear strut."
+              "num": "07",
+              "term": "ISMS (Part-IS)",
+              "definition": "Information Security Management System; mandatory EASA framework protecting aviation systems against cyber threats.",
+              "part": "Hour 2"
             },
             {
-              "term": "Dynamic Hydroplaning",
-              "ipa": "/daɪˈnæm.ɪk ˌhaɪ.drəˈpleɪ.nɪŋ/",
-              "definition": "The complete separation of aircraft tires from pavement caused by a water layer at high speed.",
-              "example": "At 90 knots, standing water caused dynamic hydroplaning, rendering the rudder ineffective."
+              "num": "08",
+              "term": "NPA",
+              "definition": "Notice of Proposed Amendment; a draft regulatory change published by EASA for public stakeholder consultation (8–12 weeks).",
+              "part": "Hour 1"
             },
             {
-              "term": "Contaminated Runway",
-              "ipa": "/kənˈtæm.ɪ.neɪ.tɪd ˈrʌn.weɪ/",
-              "definition": "A runway covered with standing water, snow, or slush exceeding certified regulatory depths.",
-              "example": "The runway was declared contaminated after standing water reached a depth of 4 millimeters."
+              "num": "09",
+              "term": "Opinion (EASA Opinion)",
+              "definition": "EASA's formal legislative recommendation sent to the European Commission to adopt or amend binding EU Hard Law.",
+              "part": "Hour 1"
             },
             {
-              "term": "Minimum Equipment List (MEL)",
-              "ipa": "/ˈmɪn.ɪ.məm ɪˈkwɪp.mənt lɪst/",
-              "definition": "The certified document defining which aircraft instruments or components can be inoperative at dispatch.",
-              "example": "Dispatching the airliner under the MEL required an additional 25% landing distance allowance."
+              "num": "10",
+              "term": "Proportionality",
+              "definition": "The regulatory principle that administrative and technical requirements should match the actual size and risk of an operation.",
+              "part": "Hour 1"
             },
             {
-              "term": "Just Culture",
-              "ipa": "/dʒʌst ˈkʌl.tʃər/",
-              "definition": "An atmosphere of trust where people are encouraged to provide essential safety-related information.",
-              "example": "A robust just culture guarantees that honest reporting is welcomed without fear of punishment."
+              "num": "11",
+              "term": "RECAT-EU",
+              "definition": "European Wake Turbulence Re-categorisation; refined 6-category wake spacing standards improving safety and airport capacity.",
+              "part": "Hour 2"
             },
             {
-              "term": "Safety Recommendation",
-              "ipa": "/ˈseɪf.ti ˌrek.ə.menˈdeɪ.ʃən/",
-              "definition": "A formal proposal made by an investigation body to improve safety and prevent future occurrences.",
-              "example": "The final report issued three safety recommendations regarding wet-runway dispatch procedures."
+              "num": "12",
+              "term": "RIA (Regulatory Impact Assessment)",
+              "definition": "The section of an NPA analyzing the safety benefits, financial costs, staffing burden, and environmental effects of a proposed rule.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "13",
+              "term": "ToR (Terms of Reference)",
+              "definition": "The founding charter defining the objectives, scope, and schedule of an EASA rulemaking task before an NPA is drafted.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "14",
+              "term": "UAS Geographical Zone",
+              "definition": "A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited.",
+              "part": "Hour 2"
             }
           ]
         },
@@ -5481,165 +5515,182 @@
               "correct": 0,
               "explanation": "Under international aerodrome standards, a runway is contaminated when more than 25% of its surface is covered by standing water, slush, or snow exceeding 3 mm depth."
             }
+          ],
+          "easaDocs": [
+            {
+              "title": "Easy Access Rules for ATM/ANS — Regulation (EU) 2017/373",
+              "description": "ATM/ANS.OR.A.045 functional system changes & ATS.TR.210 wake turbulence separation.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATM-ANS.pdf"
+            },
+            {
+              "title": "Easy Access Rules for ATCO Licensing — Regulation (EU) 2015/340",
+              "description": "ATCO.D.055 unit refresher training & STD requirements.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf"
+            },
+            {
+              "title": "Easy Access Rules for Aerodromes — Regulation (EU) No 139/2014",
+              "description": "ADR.OPS.A.060 / B.035 (GRF) & ADR.OPS.B.015 (UAS monitoring).",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Aerodromes_139-2014_Apr2022.pdf"
+            },
+            {
+              "title": "Easy Access Rules for SERA — Regulation (EU) No 923/2012",
+              "description": "Wake turbulence separation & airspace rulemaking cross-checks.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
+            }
           ]
         }
       },
       "6": {
         "session": 6,
-        "title": "The Corrective Action Plan & CAP Review",
+        "title": "Capstone Simulation — Operational Incident & Executive Briefing",
         "overview": {
-          "intro": "Welcome to Session 6 of Technical English! Today we explore how airports fix safety problems using a Corrective Action Plan (CAP). You will practice reading audit findings and using formal commitment language (we undertake to...) to agree on realistic deadlines with inspectors. We also dedicate substantial workshop time to help your team prepare for your Session 7 Formative Evaluation activity.",
-          "whyItMatters": "Finding a safety hazard is only half the job; the most important step is fixing it permanently. Knowing how to write and agree on a clear action plan in English ensures that technical teams, contractors, and international authorities are all aligned on what must be done and when.",
+          "intro": "Session 6 brings together every regulatory and English communication skill from Sessions 1–5 into a final operational synthesis: an 08:15 UTC Crisis Room & 3-Minute Executive Briefing in Hour 1, followed by a Written CAP Memo & 6-Round Cross-Module EASA Speed-Lookup Relay in Hour 2.",
+          "whyItMatters": "A senior executive in an operational crisis does not want a 20-minute lecture on EU law. They need to know what broke, what law was broken, who must be notified within 72 hours, and whether flights can land safely tonight.",
           "keyTerms": [
             {
-              "term": "Corrective Action Plan (CAP)",
-              "ipa": "/kəˈrɛktɪv ˈækʃən plæn/",
-              "pos": "noun phrase",
-              "def": "A formal, documented schedule of measures formulated by an aerodrome operator to remediate non-compliances identified during safety audits or incident investigations under EASA Part-ADR.OR.D.005."
+              "term": "ADS-B",
+              "ipa": "/ˌeɪ.diː.esˈbiː/",
+              "definition": "Automatic Dependent Surveillance–Broadcast; satellite-based surveillance technology broadcasting aircraft position and velocity to ATC."
             },
             {
-              "term": "Level 1 Finding",
-              "ipa": "/ˈlɛvəl wʌn ˈfaɪndɪŋ/",
-              "pos": "noun phrase",
-              "def": "Any significant non-compliance with aerodrome safety requirements which lowers safety or seriously hazards aircraft operations, requiring immediate provisional mitigation within 24 to 48 hours."
+              "term": "CAT II ILS",
+              "ipa": "/kæt tuː ˌaɪ.elˈes/",
+              "definition": "Category II Instrument Landing System; precision approach procedure permitting landings down to a 30 m decision height and 300 m RVR."
             },
             {
-              "term": "Level 2 Finding",
-              "ipa": "/ˈlɛvəl tuː ˈfaɪndɪŋ/",
-              "pos": "noun phrase",
-              "def": "Any non-compliance which could lower safety if uncorrected, requiring the aerodrome operator to submit a formal CAP within 30 days and achieve full closure within an agreed timeframe."
+              "term": "Degraded Mode",
+              "ipa": "/dɪˈɡreɪ.dɪd məʊd/",
+              "definition": "Operating an ATM or airport system with reduced technical capability (e.g., procedural separation after radar failure)."
             },
             {
-              "term": "Root-Cause Remediation",
-              "ipa": "/ruːt kɔːz rɪˌmiːdiˈeɪʃən/",
-              "pos": "noun phrase",
-              "def": "Corrective interventions aimed at eliminating the underlying systemic or organizational defects that generated an operational hazard, rather than merely addressing surface symptoms."
+              "term": "Firmware Rollback",
+              "ipa": "/ˈfɜːm.weər ˈrəʊl.bæk/",
+              "definition": "Reverting device software back to an earlier version; in ATM systems, this is a functional system change requiring formal safety control."
             },
             {
-              "term": "Interim Risk Mitigation",
-              "ipa": "/ˈɪntərɪm rɪsk ˌmɪtɪˈɡeɪʃən/",
-              "pos": "noun phrase",
-              "def": "Provisional operational safeguards (such as NOTAM notices, speed restrictions, or weight limitations) enforced to contain safety risks while permanent engineering works are executed."
+              "term": "Go-Around (Missed Approach)",
+              "ipa": "/ˈɡəʊ.ə.raʊnd/",
+              "definition": "A standard safety manoeuvre where a pilot aborts a landing approach and climbs away when safe landing conditions are not assured."
             },
             {
-              "term": "Verification Milestone",
-              "ipa": "/ˌvɛrɪfɪˈkeɪʃən ˈmaɪlstoʊn/",
-              "pos": "noun phrase",
-              "def": "A scheduled, auditable benchmark within a CAP against which the competent authority measures progress toward definitive compliance."
+              "term": "LVP (Low Visibility Procedures)",
+              "ipa": "/ˌel.viːˈpiː/",
+              "definition": "Special airport and ATC safeguards (extra holding-point protection, stop-bars, reduced ground traffic) activated in fog or low RVR."
             },
             {
-              "term": "Authority Concurrence",
-              "ipa": "/ɔːˈθɒrɪti kənˈkʌrəns/",
-              "pos": "noun phrase",
-              "def": "Formal written acceptance or agreement issued by a national civil aviation authority (e.g., DGAC or EASA) confirming that an aerodrome operator's proposed CAP meets regulatory standards."
+              "term": "Mandatory Occurrence Report",
+              "ipa": "/ˈmæn.də.tər.i əˈkʌr.əns rɪˈpɔːt/",
+              "definition": "A legally required safety report under Reg. (EU) No 376/2014 that shall be sent to DSAC within 72 hours of a significant safety event."
             },
             {
-              "term": "Hydro-Blasting",
-              "ipa": "/ˈhaɪdroʊ ˈblæstɪŋ/",
-              "pos": "noun",
-              "def": "An industrial runway maintenance technique using ultra-high-pressure water jets (up to 2,500 bar) to remove vulcanized tire rubber deposits and restore asphalt macro-texture without chemical solvents."
+              "term": "Procedural Separation",
+              "ipa": "/prəˈsiː.dʒər.əl ˌsep.əˈreɪ.ʃən/",
+              "definition": "Non-radar air traffic separation based on time, altitude, DME distance, and position reports when surveillance displays fail."
             },
             {
-              "term": "Jet Blast Deflector",
-              "ipa": "/dʒɛt blɑːst dɪˈflɛktər/",
-              "pos": "noun phrase",
-              "def": "A heavy-duty curved aerodrome barrier engineered to redirect high-velocity aircraft engine exhaust upward and away from adjacent taxiways, service roads, and ground personnel."
+              "term": "Regression Testing",
+              "ipa": "/rɪˈɡreʃ.ən ˈtes.tɪŋ/",
+              "definition": "Technical verification testing performed after a software or firmware patch to ensure existing safety functions still work properly."
             },
             {
-              "term": "Interactive Peer Presentation",
-              "ipa": "/ˌɪntərˈæktɪv pɪər ˌprɛzənˈteɪʃən/",
-              "pos": "noun phrase",
-              "def": "A collaborative speaking format where a student team presents an official EASA extract, explains its technical meaning in plain English, teaches key terms, and leads interactive exercises for the class."
+              "term": "Stop-Bars",
+              "ipa": "/stɒp bɑːz/",
+              "definition": "Row of red in-pavement lights across a taxiway holding position that aircraft and vehicles shall not cross when illuminated."
             }
           ],
           "speakingTask": {
-            "title": "Authentic EASA Simulation • CAP Negotiation & Session 7 FE Preparation Studio",
-            "instructions": "Working in teams of up to 4, inspect the two official audit finding notices and the three photographic remediation exhibits. Practice negotiating realistic CAP milestones with your partner acting as the Civil Aviation Inspector. Then, transition into the Session 7 Preparation Studio to select your EASA documentation extract, outline your spoken breakdown, choose 3 to 5 technical words to teach, and design engaging exercises (reading comprehension, quizzes, or speaking prompts) for your 30-minute class presentation.",
+            "title": "Hour 1 & Hour 2 • 08:15 UTC Executive Briefing, CAP Memo & Speed-Lookup Relay",
+            "instructions": "In Hour 1, interrogate four live EASA PDFs in pairs to resolve the 08:15 UTC Sector East crisis (radar blackout, CAT II vehicle incursion, unapproved firmware patch) and deliver a 3-minute plain-English briefing to the Head of Unit / DSAC Inspector. In Hour 2, draft a 120–150 word DSAC CAP Action Memo and race through the 6-round cross-module lookup relay.",
             "document": {
-              "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
-              "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
-              "buttonText": "Open EASA Extract (PDF)",
+              "title": "Session 6 Capstone Worksheet: Operational Incident & Executive Briefing",
+              "subtitle": "08:15 UTC Crisis Brief, 20-Point APC Rubric, DSAC CAP Memo & 6-Round Speed-Lookup Relay",
               "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
               "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
-              "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+              "moodleNote": "Also available via the Worksheet button at the top of Session 6"
             },
-            "teamRoles": {
-              "group1": "Team Option 1 (Aerodrome Operations & Obstacle Limitation): Select an extract from EASA Part-ADR.OPS or CS-ADR-DSN (crane permits, OLS safeguarding). Prepare a spoken breakdown, teach key safeguarding terms, and design a reading or error-spotting exercise for your classmates.",
-              "group2": "Team Option 2 (Ramp Safety & Vehicle Operations): Select an extract from EASA SIB 2024-09 (apron speed control, towbar shear mechanics, Just Culture). Break down the safety requirements, teach new apron vocabulary, and create an interactive comprehension quiz.",
-              "group3": "Team Option 3 (Runway Safety & Operational Exemptions): Select an extract from Basic Regulation Article 71 or CS-ADR on runway works, friction decay, or displaced thresholds. Explain the operational rationale, teach 3 to 5 technical terms, and lead a pair discussion task.",
-              "group4": "Team Option 4 (Audit Non-Conformities & Corrective Action Plans): Select an extract from Part-ADR.AR.C.055 or Part-ADR.OR.D.005 on audit findings and CAP milestones. Deliver a clear spoken summary, teach regulatory negotiation terms, and create a mini-audit exercise for your classmates."
+            "requirements": [
+              "Identify mandatory 72-hour occurrence reporting triggers under Reg. (EU) No 376/2014 & Reg. 2015/1018.",
+              "Cite ATM/ANS.OR.A.045 against unapproved firmware patches and informal rollbacks.",
+              "Deliver a 3-minute plain-English briefing without reading verbatim from the screen."
+            ],
+            "statements": {
+              "group1": "0:00–1:00 Operational Facts & 72h Deadlines: Primary radar/ADS-B loss >4 min, A320 go-around, CAT II vehicle incursion (Reg. 376/2014).",
+              "group2": "1:00–2:00 Illegal Acts: Unapproved 06:00 UTC firmware patch and Supervisor's proposed 'quiet rollback' violate Hard Law (ATM/ANS.OR.A.045).",
+              "group3": "2:00–3:00 Safe Operations Tonight: Procedural non-radar separation (SERA.8015 / ATS.OR.135) and LVP suspension/restrictions (ADR.OPS.B.045)."
             },
             "usefulPhrases": [
-              "We undertake to implement the interim risk mitigation by...",
-              "In the interim, the aerodrome operator shall enforce a mandatory NOTAM stating...",
-              "Subject to authority concurrence, our definitive technical works will conclude on...",
-              "For our Session 7 activity, our group will present an EASA extract on...",
-              "We will teach our classmates three new technical words, including...",
-              "To engage the class, we have designed a quick reading comprehension exercise where..."
+              "At 08:15 UTC during CAT II LVP, primary radar and ADS-B data dropped for 4 minutes, triggering mandatory 72-hour reporting to DSAC.",
+              "Uploading an unapproved firmware patch and rolling it back quietly violates Hard Law (shall) under ATM/ANS.OR.A.045.",
+              "Until surveillance and holding-point controls are verified, LVP operations shall be suspended under ADR.OPS.B.045 and procedural separation applied under SERA.8015."
             ]
           },
           "document": {
-            "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
-            "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
-            "buttonText": "Open EASA Extract (PDF)",
+            "title": "Session 6 Capstone Worksheet: Operational Incident & Executive Briefing",
+            "subtitle": "08:15 UTC Crisis Brief, 20-Point APC Rubric, DSAC CAP Memo & 6-Round Speed-Lookup Relay",
             "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
             "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
-            "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+            "moodleNote": "Also available via the Worksheet button at the top of Session 6"
           }
         },
         "objectives": {
-          "title": "Session 6 Objectives - The Corrective Action Plan (CAP) & Lesson 7 Prep",
-          "summary": "By the end of this session, GSEA students will be able to classify aerodrome audit findings into Level 1 and Level 2 under EASA Part-ADR.OR.D.005, formulate SMART corrective milestones with interim risk mitigations, negotiate binding compliance deadlines with civil aviation inspectors using formulaic commitment language, and collaboratively plan their 30-minute flipped peer-teaching lesson for Session 7.",
+          "title": "Session 6 Objectives - Capstone Simulation — Operational Incident & Executive Briefing",
+          "summary": "By the end of Session 6, GSEA students will be able to synthesize regulatory requirements across four EASA Easy Access Rules PDFs under time pressure, deliver a 3-minute executive briefing scored on a 20-point APC rubric, and draft a concise DSAC CAP Action Memo.",
           "items": [
             {
               "num": 1,
-              "title": "Audit Finding Classification & Root-Cause Remediation (Finding Taxonomy)",
-              "description": "Distinguish Level 1 findings (immediate airside safety hazard, 24-48h suspension/NOTAM) from Level 2 findings (procedural/systemic non-compliance, 30-90 day CAP).",
+              "title": "Synthesize Across Multiple EASA PDFs Under Pressure",
+              "description": "Interrogate Occurrence Reporting, ATM/ANS, Aerodromes, and SERA simultaneously to resolve a multi-domain operational crisis.",
               "part": "Part 1"
             },
             {
               "num": 2,
-              "title": "EASA Part-ADR.OR.D.005 CAP Drafting & Authority Criteria (Statutory Compliance)",
-              "description": "Formulate SMART corrective actions, establish interim operational mitigations (NOTAMs, aircraft weight limits), and identify authority verification criteria.",
-              "part": "Part 2"
+              "title": "Assess Technical Failure, Separation Risk & 72-Hour Reporting",
+              "description": "Identify mandatory reporting events under Reg. (EU) No 376/2014, change-management breaches under ATM/ANS.OR.A.045, and LVP safeguards.",
+              "part": "Part 1"
             },
             {
               "num": 3,
-              "title": "Aerodrome Operator vs Authority Inspector Negotiation (Spoken Simulation)",
-              "description": "Roleplay high-stakes compliance meetings using formulaic spoken commitment phrases (undertake to, subject to concurrence, conditional upon verification).",
-              "part": "Part 3"
+              "title": "Deliver a 3-Minute Executive Briefing (20-Point APC Rubric)",
+              "description": "Brief senior management in plain spoken English with zero verbatim reading and answer rapid cross-examination questions.",
+              "part": "Part 1"
             },
             {
               "num": 4,
-              "title": "Extended Peer-Teaching Workshop & Lesson 7 Design Studio (Flipped Lesson Prep)",
-              "description": "Work in teams of 3 to 4 with dedicated preparation time to structure an engaging 30-minute flipped lesson for Session 7 across authentic Module 1 aerodrome domains.",
-              "part": "Part 4"
+              "title": "Draft a DSAC Safety & CAP Action Memo",
+              "description": "Write a crisp 120–150 word internal memo covering containment, root cause, and 30-day preventive audits using clear shall/should modal verbs.",
+              "part": "Part 2"
+            },
+            {
+              "num": 5,
+              "title": "Complete the 6-Round Cross-Module Speed-Lookup Relay",
+              "description": "Locate exact EASA citations, modal verbs, and plain-English operational answers across all six Module 1 sessions.",
+              "part": "Part 2"
             }
           ]
         },
         "lessonPlan": {
-          "title": "Session 6 Lesson Plan - The Corrective Action Plan (CAP) & Lesson 7 Prep (2 Hours)",
-          "summary": "A high-impact capstone technical English session where students transform audit findings into binding EASA Corrective Action Plans, master spoken regulatory negotiations, and dedicate substantial workshop time to preparing their 30-minute peer-teaching lessons for Session 7.",
-          "structure": [
+          "title": "Session 6 Lesson Plan - Capstone Simulation — Operational Incident & Executive Briefing",
+          "summary": "Hour 1 runs the 08:15 UTC Crisis Room and assessed 3-minute Executive Briefings. Hour 2 covers the Post-Crisis Written CAP Action Memo and the 6-Round Cross-Module EASA Speed-Lookup Relay.",
+          "parts": [
             {
-              "part": "Part 1: Audit Finding Classification & Root-Cause Remediation",
-              "focus": "Aerodrome safety taxonomy, Level 1 vs Level 2 statutory definitions, root-cause isolation versus surface defect repair.",
-              "activity": "Examine the two official finding notices (Runway Friction Decay & Jet Blast Fence Failure). In pairs, identify the underlying organizational root causes and state why immediate temporary containment is mandatory."
+              "num": "Part 1",
+              "title": "08:15 UTC Mission Deployment & Role Split",
+              "description": "Pairs read the Incident Brief and split Lead Investigator (Reg. 376/2014 & ADR LVP) and Technical Advisor (ATM/ANS.OR.A.045 & SERA) duties."
             },
             {
-              "part": "Part 2: EASA Part-ADR.OR.D.005 CAP Drafting & Authority Criteria",
-              "focus": "SMART remediation milestones, interim operational mitigations, NOTAM drafting, and authority verification benchmarks.",
-              "activity": "Analyze the 4-tab CAP dossier. Review the phased remediation timelines for hydro-blasting rubber removal and structural blast fence reconstruction."
+              "num": "Part 2",
+              "title": "Multi-PDF Interrogation & 3-Minute Executive Briefings",
+              "description": "Pairs synthesize a 4-bullet cue card, deliver a strict 3-minute executive briefing, and respond to cross-examination under the 20-point APC rubric."
             },
             {
-              "part": "Part 3: Interactive Aerodrome Operator vs Civil Aviation Inspector Negotiation",
-              "focus": "Formulaic spoken commitment structures, diplomatic compliance pushback, and conditional acceptance language.",
-              "activity": "Simulated authority review meeting: Partner A acts as the Aerodrome Safety Manager defending the proposed timeline; Partner B acts as the DGAC/EASA Inspector enforcing safety margins."
+              "num": "Part 3",
+              "title": "Post-Crisis Safety & CAP Action Memo",
+              "description": "Pairs draft a 120–150 word internal safety and 30-day CAP memo to accompany the 72-hour DSAC occurrence report."
             },
             {
-              "part": "Part 4: Extended Workshop Studio & Session 7 FE Preparation",
-              "focus": "Dedicated extended preparation time for Session 7 EASA extract presentations (30 minutes delivery per group of up to 4 students).",
-              "activity": "Teams of up to 4 select an official EASA documentation extract from Module 1 topics (OLS Safeguarding, Ramp Vehicle Safety, Runway Works & Exemptions, Airfield Audits, Incident Investigation, or CAP Remediation). Teams plan their spoken breakdown, select 3 to 5 key technical terms to teach, design their classmate exercises (reading comprehension, mini-quiz, or pair discussion), and record their outline in the on-screen scratchpad."
+              "num": "Part 4",
+              "title": "Cross-Module EASA Speed-Lookup Relay",
+              "description": "Pairs race through 6 real-world lookup challenges spanning Sessions 1–6 (Findings, Coordinates, Modals, AMC/GM, Rulemaking, AltMoC)."
             }
           ]
         },
@@ -6035,104 +6086,68 @@
           }
         },
         "revision": {
-          "title": "Module 1 Session 6 • Technical Vocabulary Revision",
-          "description": "Master these 12 critical technical terms covering Corrective Action Plans, regulatory oversight, and communicative peer-teaching facilitation.",
+          "title": "Session 6 Vocabulary • Capstone Crisis, CAP & Operational Synthesis",
+          "summary": "10 essential capstone terms covering surveillance, CAT II LVP, degraded-mode operations, firmware regression testing, and mandatory 72-hour occurrence reporting.",
           "terms": [
             {
-              "term": "Corrective Action Plan",
-              "pos": "noun phrase",
-              "ipa": "/kəˈrɛktɪv ˈækʃən plæn/",
-              "def": "A formal, time-bound schedule of remedial measures submitted by an aerodrome operator to rectify regulatory non-compliances.",
-              "sentence": "The aerodrome operator submitted a comprehensive Corrective Action Plan addressing all Level 1 and Level 2 findings within 30 days.",
-              "example": "EASA Part-ADR.OR.D.005 mandates that every CAP include root-cause remediation and auditable milestones."
+              "num": "01",
+              "term": "ADS-B",
+              "definition": "Automatic Dependent Surveillance–Broadcast; satellite-based surveillance technology broadcasting aircraft position and velocity to ATC.",
+              "part": "Hour 1"
             },
             {
-              "term": "Non-Conformity",
-              "pos": "noun",
-              "ipa": "/ˌnɒnkənˈfɔːmɪti/",
-              "def": "A failure to satisfy a regulatory specification, certification standard, or aerodrome operational requirement.",
-              "sentence": "The audit team identified a non-conformity regarding secondary fuel containment dyke integrity.",
-              "example": "Level 1 non-conformities require immediate operational restrictions to contain flight safety risks."
+              "num": "02",
+              "term": "CAT II ILS",
+              "definition": "Category II Instrument Landing System; precision approach procedure permitting landings down to a 30 m decision height and 300 m RVR.",
+              "part": "Hour 1"
             },
             {
-              "term": "Root-Cause Analysis",
-              "pos": "noun phrase",
-              "ipa": "/ruːt kɔːz əˈnæləsɪs/",
-              "def": "An investigation methodology aimed at uncovering the fundamental systemic origin of an operational breakdown.",
-              "sentence": "Our root-cause analysis revealed that the friction loss stemmed from uncalibrated cleaning cycles rather than pavement aggregate failure.",
-              "example": "Addressing only the symptom without root-cause analysis guarantees repeat safety occurrences."
+              "num": "03",
+              "term": "Degraded Mode",
+              "definition": "Operating an ATM or airport system with reduced technical capability (e.g., procedural separation after radar failure).",
+              "part": "Hour 1"
             },
             {
-              "term": "Interim Mitigation",
-              "pos": "noun phrase",
-              "ipa": "/ˈɪntərɪm ˌmɪtɪˈɡeɪʃən/",
-              "def": "A temporary operational measure enforced to maintain acceptable safety while permanent engineering works are underway.",
-              "sentence": "A temporary NOTAM restricting wet tailwind landings served as the interim mitigation during runway resurfacing.",
-              "example": "Interim mitigations must be approved by the civil aviation inspector before operations proceed."
+              "num": "04",
+              "term": "Firmware Rollback",
+              "definition": "Reverting device software back to an earlier version; in ATM systems, this is a functional system change requiring formal safety control.",
+              "part": "Hour 1 & 2"
             },
             {
-              "term": "Verification Milestone",
-              "pos": "noun phrase",
-              "ipa": "/ˌvɛrɪfɪˈkeɪʃən ˈmaɪlstoʊn/",
-              "def": "A scheduled, measurable checkpoint where the competent authority evaluates progress toward definitive regulatory compliance.",
-              "sentence": "Milestone 2 requires physical pull-out torque testing of all replacement blast deflector anchor bolts.",
-              "example": "Failure to achieve a scheduled milestone can trigger immediate authority operational restrictions."
+              "num": "05",
+              "term": "Go-Around (Missed Approach)",
+              "definition": "A standard safety manoeuvre where a pilot aborts a landing approach and climbs away when safe landing conditions are not assured.",
+              "part": "Hour 1"
             },
             {
-              "term": "Authority Concurrence",
-              "pos": "noun phrase",
-              "ipa": "/ɔːˈθɒrɪti kənˈkʌrəns/",
-              "def": "Formal written approval by the state oversight body confirming that a proposed corrective measure is acceptable.",
-              "sentence": "The proposed 60-day closure timeline was implemented following formal authority concurrence from the DGAC.",
-              "example": "The aerodrome cannot alter an agreed CAP timeline without prior authority concurrence."
+              "num": "06",
+              "term": "LVP (Low Visibility Procedures)",
+              "definition": "Special airport and ATC safeguards (extra holding-point protection, stop-bars, reduced ground traffic) activated in fog or low RVR.",
+              "part": "Hour 1 & 2"
             },
             {
-              "term": "Hydro-Blasting",
-              "pos": "noun",
-              "ipa": "/ˈhaɪdroʊ ˈblæstɪŋ/",
-              "def": "Ultra-high-pressure water jetting used to strip rubber deposits and re-open macro-texture grooves on airport runways.",
-              "sentence": "Hydro-blasting at 2,200 bar restored runway surface friction to mu = 0.54 without damaging the asphalt matrix.",
-              "example": "Nightly hydro-blasting cleared 28,000 square meters of runway touchdown zone rubber in four shifts."
+              "num": "07",
+              "term": "Mandatory Occurrence Report",
+              "definition": "A legally required safety report under Reg. (EU) No 376/2014 that shall be sent to DSAC within 72 hours of a significant safety event.",
+              "part": "Hour 1 & 2"
             },
             {
-              "term": "Continuous Friction Measuring Equipment (CFME)",
-              "pos": "noun phrase",
-              "ipa": "/kənˈtɪnjuəs ˈfrɪkʃən ˈmɛʒərɪŋ ɪˈkwɪpmənt/",
-              "def": "Specialized trailer or vehicle instrumented to continuously assess and record pavement friction coefficients under controlled water film depths.",
-              "sentence": "The CFME test vehicle confirmed that braking action remained below the minimum planning level across the first 600 meters.",
-              "example": "CFME calibration runs are required every 60 days to track seasonal friction degradation."
+              "num": "08",
+              "term": "Procedural Separation",
+              "definition": "Non-radar air traffic separation based on time, altitude, DME distance, and position reports when surveillance displays fail.",
+              "part": "Hour 1"
             },
             {
-              "term": "Jet Blast Deflector",
-              "pos": "noun phrase",
-              "ipa": "/dʒɛt blɑːst dɪˈflɛktər/",
-              "def": "Heavy curved barrier designed to redirect aerodynamic jet engine exhaust upward to safeguard adjacent perimeter roadways.",
-              "sentence": "The replacement jet blast deflector is engineered to withstand 150-knot breakaway thrust from wide-body aircraft.",
-              "example": "Jet blast deflectors prevent engine exhaust from blowing foreign object debris onto active taxiways."
+              "num": "09",
+              "term": "Regression Testing",
+              "definition": "Technical verification testing performed after a software or firmware patch to ensure existing safety functions still work properly.",
+              "part": "Hour 1"
             },
             {
-              "term": "Undertake to",
-              "pos": "verb phrase",
-              "ipa": "/ˌʌndərˈteɪk tuː/",
-              "def": "A formal, legally binding commitment to execute a specified action within an agreed timeframe.",
-              "sentence": "The aerodrome management undertakes to install certified stainless anchors before the start of winter operations.",
-              "example": "In our formal response, we undertake to submit monthly progress reports to the oversight directorate."
-            },
-            {
-              "term": "Flipped Classroom",
-              "pos": "noun phrase",
-              "ipa": "/flɪpt ˈklɑːsruːm/",
-              "def": "An instructional methodology where students prepare and deliver technical content to their peers, fostering active communication.",
-              "sentence": "In our flipped classroom session, students facilitated interactive technical workshops on runway condition reporting.",
-              "example": "Flipped lessons maximize student speaking time and develop authentic instructional presence."
-            },
-            {
-              "term": "Peer Facilitation",
-              "pos": "noun phrase",
-              "ipa": "/pɪər fəˌsɪlɪˈteɪʃən/",
-              "def": "The act of guiding, structuring, and supporting collaborative learning discussions among classmates in a professional setting.",
-              "sentence": "Effective peer facilitation requires asking open questions and keeping classmates actively engaged in English.",
-              "example": "The teaching pod demonstrated excellent peer facilitation by managing classroom discussions smoothly."
+              "num": "10",
+              "term": "Stop-Bars",
+              "definition": "Row of red in-pavement lights across a taxiway holding position that aircraft and vehicles shall not cross when illuminated.",
+              "part": "Hour 1"
             }
           ]
         },
@@ -6327,6 +6342,28 @@
               "embedUrl": "https://www.youtube-nocookie.com/embed/OyxXF0jC3gM",
               "caption": "Overview of aviation Safety Management Systems, compliance audits, root-cause remediation, and Corrective Action Plans (CAPs).",
               "part": "Part 3"
+            }
+          ],
+          "easaDocs": [
+            {
+              "title": "Easy Access Rules for Occurrence Reporting — Reg. (EU) No 376/2014",
+              "description": "Art. 4(1) & 4(6) + Reg. 2015/1018 Annex II & III (72h mandatory reporting).",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf"
+            },
+            {
+              "title": "Easy Access Rules for ATM/ANS — Regulation (EU) 2017/373",
+              "description": "ATM/ANS.OR.A.040 / A.045 change management & ATS.OR.135 contingency rules.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATM-ANS.pdf"
+            },
+            {
+              "title": "Easy Access Rules for Aerodromes — Regulation (EU) No 139/2014",
+              "description": "ADR.OPS.B.045 (LVP), ADR.OPS.B.015 & ADR.AR.C.055.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Aerodromes_139-2014_Apr2022.pdf"
+            },
+            {
+              "title": "Easy Access Rules for SERA — Regulation (EU) No 923/2012",
+              "description": "SERA.8015 procedural separation & cross-module relay rules.",
+              "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
             }
           ]
         }
@@ -12031,154 +12068,176 @@
         },
         "5": {
           "session": 5,
-          "title": "Multi-Source Incident Investigation & Root Cause Analysis",
+          "title": "Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
           "overview": {
-            "intro": "Welcome to Session 5 of Technical English! In this session, you step into the shoes of safety investigators examining a real ground incident. Real incidents are rarely explained in a single clean document. Instead, you have to read three different pieces of evidence: an air traffic radio transcript, a weather report (METAR), and a driver statement. You will practice cross-referencing these short texts to discover what really caused the incident.",
-            "whyItMatters": "Aviation accidents are almost never caused by just one mistake; they happen when several small problems happen at the same time (bad weather, rushed schedules, and unclear radio messages). Learning to compare different technical documents helps you find the true root cause and prevent the same incident from happening again.",
+            "intro": "In Sessions 2–4, you navigated consolidated EASA rules that are already in force. In Session 5, you examine how EASA rules change—and what happens in real operations when new technologies, cyber threats, or airspace hazards outpace existing rules.",
+            "whyItMatters": "An EASA Notice of Proposed Amendment (NPA) has zero legal force today, but if technical officers fail to spot unworkable additions during the 8–12 week consultation window, they become binding EU law for a decade.",
             "keyTerms": [
               {
-                "term": "Root Cause Analysis (RCA)",
-                "ipa": "/ruːt kɔːz əˈnæl.ə.sɪs/",
-                "definition": "A systematic investigation method used to identify the fundamental, systemic factors that resulted in an operational failure or incident."
+                "term": "CBT (Computer-Based Training)",
+                "ipa": "/ˌsiː.biːˈtiː/",
+                "definition": "Self-paced digital training modules used to review theoretical procedures or human factors between simulator sessions."
               },
               {
-                "term": "Swiss Cheese Model",
-                "ipa": "/swɪs tʃiːz ˈmɒd.l̩/",
-                "definition": "James Reason's accident causation model showing how accidents occur when holes (weaknesses) in successive defensive barriers momentarily align."
+                "term": "CRD (Comment-Response Document)",
+                "ipa": "/ˌsiː.ɑːrˈdiː/",
+                "definition": "The official report published by EASA after an NPA consultation, answering stakeholder comments and explaining rule revisions."
               },
               {
-                "term": "Latent Failure",
-                "ipa": "/ˈleɪ.tənt ˈfeɪl.jər/",
-                "definition": "An organizational, design, or scheduling decision whose adverse consequences remain dormant within the system until triggered by operational events."
+                "term": "CRT (Comment Response Tool)",
+                "ipa": "/ˌsiː.ɑːrˈtiː/",
+                "definition": "EASA's online platform where aviation authorities, unions, ANSPs, and engineers submit comments on draft NPAs."
               },
               {
-                "term": "Active Error",
-                "ipa": "/ˈæk.tɪv ˈer.ər/",
-                "definition": "An unsafe action, slip, or omission committed by frontline personnel (e.g. pilot, controller, technician) whose impact is felt almost immediately."
+                "term": "ED Decision",
+                "ipa": "/ˌiːˈdiː dɪˈsɪʒ.ən/",
+                "definition": "Executive Director Decision; the legal instrument by which EASA adopts or amends Soft Law (AMC and GM)."
               },
               {
-                "term": "Mandatory Occurrence Report (MOR)",
-                "ipa": "/ˈmæn.də.tər.i əˈkʌr.əns rɪˈpɔːt/",
-                "definition": "A formal confidential report submitted under Regulation (EU) 376/2014 detailing an operational event that endangered or could have endangered flight safety."
+                "term": "EPAS",
+                "ipa": "/ˈiː.pæs/",
+                "definition": "European Plan for Aviation Safety; EASA's 5-year strategic safety plan identifying key hazards and future rulemaking tasks."
               },
               {
-                "term": "Causal Chain",
-                "ipa": "/ˈkɔː.zəl tʃeɪn/",
-                "definition": "The chronological sequence of interlinked events and conditions where each occurrence triggers or amplifies the subsequent failure."
+                "term": "GRF / RCR / RWYCC",
+                "ipa": "/ˌdʒiː.ɑːrˈef/",
+                "definition": "Global Reporting Format; standardized Runway Condition Report (RCR) assigning a Runway Condition Code (0–6) per runway third."
               },
               {
-                "term": "Shear Pin",
-                "ipa": "/ʃɪər pɪn/",
-                "definition": "A calibrated mechanical safety pin in an aircraft towbar engineered to break under excessive stress to protect the nose landing gear from structural failure."
+                "term": "ISMS (Part-IS)",
+                "ipa": "/ˌaɪ.es.emˈes/",
+                "definition": "Information Security Management System; mandatory EASA framework protecting aviation systems against cyber threats."
               },
               {
-                "term": "Dynamic Hydroplaning",
-                "ipa": "/daɪˈnæm.ɪk ˌhaɪ.drəˈpleɪ.nɪŋ/",
-                "definition": "A high-speed condition where aircraft tires ride entirely on a sheet of standing water, resulting in zero friction and complete loss of directional steering."
+                "term": "NPA",
+                "ipa": "/ˌen.piːˈeɪ/",
+                "definition": "Notice of Proposed Amendment; a draft regulatory change published by EASA for public stakeholder consultation (8–12 weeks)."
               },
               {
-                "term": "Contaminated Runway",
-                "ipa": "/kənˈtæm.ɪ.neɪ.tɪd ˈrʌn.weɪ/",
-                "definition": "A runway where more than 25% of the surface area is covered by standing water, slush, snow, or ice over a depth exceeding 3 mm."
+                "term": "Opinion (EASA Opinion)",
+                "ipa": "/əˈpɪn.jən/",
+                "definition": "EASA's formal legislative recommendation sent to the European Commission to adopt or amend binding EU Hard Law."
               },
               {
-                "term": "Just Culture",
-                "ipa": "/dʒʌst ˈkʌl.tʃər/",
-                "definition": "A safety culture environment where frontline operators are encouraged to report errors transparently without fear of blame, while gross negligence remains accountable."
+                "term": "Proportionality",
+                "ipa": "/prəˌpɔː.ʃəˈnæl.ə.ti/",
+                "definition": "The regulatory principle that administrative and technical requirements should match the actual size and risk of an operation."
+              },
+              {
+                "term": "RECAT-EU",
+                "ipa": "/ˈriː.kæt iː.juː/",
+                "definition": "European Wake Turbulence Re-categorisation; refined 6-category wake spacing standards improving safety and airport capacity."
+              },
+              {
+                "term": "RIA (Regulatory Impact Assessment)",
+                "ipa": "/ˌɑːr.aɪˈeɪ/",
+                "definition": "The section of an NPA analyzing the safety benefits, financial costs, staffing burden, and environmental effects of a proposed rule."
+              },
+              {
+                "term": "ToR (Terms of Reference)",
+                "ipa": "/ˌtiː.əʊˈɑːr/",
+                "definition": "The founding charter defining the objectives, scope, and schedule of an EASA rulemaking task before an NPA is drafted."
+              },
+              {
+                "term": "UAS Geographical Zone",
+                "ipa": "/ˌjuː.eɪˈes/",
+                "definition": "A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited."
               }
             ],
             "speakingTask": {
-              "title": "Authentic BEA / EASA Simulation • Multi-Source Occurrence Debriefing",
-              "instructions": "Working in investigation teams of two or three, inspect the three incident photo exhibits and the 4-part multi-source dossier (Occurrence Dossier BEA/EASA-2024-089: Toulouse-Blagnac Ramp Pushback & Runway Excursion). Cross-reference the ATC transcript, METAR, defect log, and pilot statement. Complete the Swiss Cheese Root Cause Matrix, and present a 2-minute oral debrief to the Airport Safety Directorate using targeted cause-and-effect connectors.",
+              "title": "Hour 1 & Hour 2 • 60-Second NPA Counter-Proposal & Rulemaking Case Briefings",
+              "instructions": "In Hour 1, read two NPA Track-Diff tables (ATM/ANS.OR.A.045 and ATCO.D.055), verify the baseline in your EASA PDFs, and deliver a crisp 60-second spoken objection and pragmatic counter-proposal. In Hour 2, investigate one of 4 real-world rulemaking triggers (Gatwick Drone, Southwest 1248 GRF, Part-IS Cyber, Airbus A380 RECAT-EU) and present a 4-part briefing.",
               "document": {
-                "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
-                "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
-                "buttonText": "Open Incident Dossier (PDF)",
+                "title": "Session 5 Worksheet: Analyzing Regulatory Changes (EASA NPAs) & Rulemaking Case Studies",
+                "subtitle": "NPA Track-Diff Tables, 60-Second CRT Pitches & Four Historical Rulemaking Dossiers",
                 "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
                 "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
-                "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+                "moodleNote": "Also available via the Worksheet button at the top of Session 5"
               },
-              "teamRoles": {
-                "group1": "Team 1 (Exhibit 01 • Towbar Shear Pin Separation): Analyze why the pushback tug shear pin failed during ramp movement, cross-referencing ATC pushback clearance timing with driver steering inputs.",
-                "group2": "Team 2 (Exhibit 02 • Contaminated Runway Excursion): Evaluate why the aircraft drifted off the centerline into soft turf during rollout, correlating runway standing water with the deferred anti-skid log entry.",
-                "group3": "Team 3 (Exhibit 03 • Engine Cowling Ground Equipment Strike): Investigate how an unchocked belt loader impacted the composite nacelle, linking apron wind gusts with ground handler staffing pressure."
+              "requirements": [
+                "Identify exact strikethrough deletions and underlined additions in NPA Track-Diffs.",
+                "Assess staffing, simulator, and maintenance workload impacts using the TSEEAC lens.",
+                "Deliver a constructive 2-sentence CRT comment and a 4-part rulemaking case study briefing."
+              ],
+              "statements": {
+                "group1": "Case 1 (ATM/ANS.OR.A.045): Mandating Part-IS cybersecurity risk assessments and continuous logging for all functional system changes.",
+                "group2": "Case 2 (ATCO.D.055): Doubling unit refresher training from every 24 months to every 12 months exclusively on certified STDs.",
+                "group3": "Hour 2 Triggers: Gatwick UAS (Reg. 2019/947), Southwest 1248 GRF (ADR.OPS.A.060), Part-IS Cyber (IS.I.OR.200), A380 RECAT-EU (ATS.TR.210)."
               },
               "usefulPhrases": [
-                "Based on the chronological cross-analysis, the initial towbar shear pin failure was triggered by...",
-                "The loss of directional control on Runway 14L was directly attributable to standing water, resulting in...",
-                "The maintenance record reveals a latent organizational failure, stemming from delayed component replacement...",
-                "While the flight crew executed the immediate go-around, the adverse weather subsequently caused...",
-                "To prevent recurrence of this incident, our investigation team recommends establishing..."
+                "While supporting enhanced cybersecurity, we request that AMC clarifies a proportionality threshold for minor hardware swaps...",
+                "Doubling refresher frequency to 12 months with mandatory STD exclusivity creates acute roster and travel bottlenecks...",
+                "Under Reg. (EU) 2019/947 Article 15, Member States establish protected UAS geographical zones around aerodromes.",
+                "Under EASA GRF rules (ADR.OPS.A.060), trained airfield staff assess each runway third and assign a RWYCC from 6 down to 0."
               ]
             },
             "document": {
-              "title": "BEA/EASA Technical Incident Dossier: Multi-Source Occurrence Dossier 2024-089",
-              "subtitle": "Chronological Cross-Analysis • ATC Logs, METAR Windshear, MEL Defect & MOR Statements",
-              "buttonText": "Open Incident Dossier (PDF)",
+              "title": "Session 5 Worksheet: Analyzing Regulatory Changes (EASA NPAs) & Rulemaking Case Studies",
+              "subtitle": "NPA Track-Diff Tables, 60-Second CRT Pitches & Four Historical Rulemaking Dossiers",
               "filename": "GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
               "path": "docs/GSEA_S3_M1_S5_Lesson_Worksheet.pdf",
-              "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+              "moodleNote": "Also available via the Worksheet button at the top of Session 5"
             }
           },
           "objectives": {
-            "title": "Session 5 Objectives - Multi-Source Incident Investigation & Root Cause Analysis",
-            "summary": "By the end of this session, GSEA students will be able to synthesize fragmented operational records from four distinct aviation sources, apply James Reason's Swiss Cheese Model to isolate latent failures from active triggers, use cause-and-effect connectors with technical precision, analyze high-resolution occurrence photographs, and deliver a structured oral investigation debrief to an executive safety board.",
+            "title": "Session 5 Objectives - Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+            "summary": "By the end of this session, GSEA students will be able to explain the 6-stage EASA Rulemaking Lifecycle, analyze NPA Track-Diffs against consolidated EASA PDFs, formulate constructive CRT stakeholder comments, and link real-world incidents to modern EASA rules.",
             "items": [
               {
                 "num": 1,
-                "title": "Cross-Reference Multi-Source Incident Dossiers",
-                "description": "Reconstruct an unbroken operational timeline by aligning ATC radio recordings, METAR/SPECI weather data, tech log MEL items, and Mandatory Occurrence Reports.",
+                "title": "Understand the 6-Stage EASA Rulemaking Lifecycle",
+                "description": "Trace how an emerging hazard moves from EPAS and ToR through NPA consultation, CRD review, EASA Opinion, and ED Decision.",
                 "part": "Part 1"
               },
               {
                 "num": 2,
-                "title": "Inspect Physical Incident Evidence (Photo Analysis Challenge)",
-                "description": "Examine high-resolution airside occurrence photos covering pushback shear pin failure, contaminated runway excursion, and ground equipment nacelle strikes.",
-                "part": "Part 2"
+                "title": "Analyze Live NPA Track-Diffs",
+                "description": "Compare consolidated IR, AMC, and GM baselines against strikethrough deletions and underlined additions in draft NPA text.",
+                "part": "Part 1"
               },
               {
                 "num": 3,
-                "title": "Master Cause-and-Effect Connectors (Language Focus)",
-                "description": "Employ targeted causal markers (stemming from, triggered by, resulting in, attributable to, consequently) to explain complex failure sequences without ambiguity.",
-                "part": "Part 3"
+                "title": "Assess TSEEAC Operational Impact & Draft CRT Comments",
+                "description": "Evaluate staffing, simulator, and maintenance burdens and deliver a pragmatic 60-second spoken counter-proposal.",
+                "part": "Part 1"
               },
               {
                 "num": 4,
-                "title": "Apply the Swiss Cheese Model for Root Cause Mapping",
-                "description": "Categorize investigation findings into latent organizational conditions, local working environment, active frontline slips, and defensive barriers.",
-                "part": "Part 4"
+                "title": "Investigate Four Real-World Rulemaking Triggers",
+                "description": "Research Gatwick UAS, Southwest 1248 (GRF), Part-IS Cybersecurity, and A380 RECAT-EU in live EASA Easy Access Rules PDFs.",
+                "part": "Part 2"
               },
               {
                 "num": 5,
-                "title": "Deliver the Executive Investigation Debrief",
-                "description": "Present a concise, structured 2-minute oral debriefing to the Airport Safety Directorate summarizing findings, root causes, and safety recommendations.",
-                "part": "Part 5"
+                "title": "Deliver a 4-Part Rulemaking Team Briefing",
+                "description": "Present the real-world trigger, cited EASA rule, TSEEAC staff impact, and a 30-second class search challenge.",
+                "part": "Part 2"
               }
             ]
           },
           "lessonPlan": {
-            "title": "Session 5 Lesson Plan - Multi-Source Incident Investigation & Root Cause Analysis (2 Hours)",
-            "summary": "A 4-part communicative investigation simulation guiding students from physical photographic evidence to multi-source document synthesis and executive safety debriefs.",
+            "title": "Session 5 Lesson Plan - Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
+            "summary": "Hour 1 introduces the 6-stage EASA Rulemaking Lifecycle, 4-point NPA triage, and paired Track-Diff objections. Hour 2 shifts to four real-world rulemaking case studies with live EASA PDF verification.",
             "parts": [
               {
                 "num": "Part 1",
-                "title": "Visual Evidence & Occurrence Inspection (Photo Description Challenge)",
-                "description": "Inspect 3 realistic airside occurrence photos (pushback shear pin failure, runway excursion into turf, engine cowling strike); students formulate initial spoken causal deductions in pairs."
+                "title": "6-Stage Rulemaking Lifecycle & 4-Point NPA Triage",
+                "description": "Map EPAS → ToR → NPA → CRD → Opinion → ED Decision and learn how to scan a 200-page NPA in four focused steps."
               },
               {
                 "num": "Part 2",
-                "title": "Analyzing the Multi-Source Incident Dossier (Fragmented Evidence)",
-                "description": "Students inspect four authentic data tabs: ATC transcript timestamps, METAR/SPECI weather decode, aircraft technical log MEL items, and pilot/ground occurrence statements."
+                "title": "Paired NPA Diff Analysis & 60-Second Staff Pitch",
+                "description": "Compare baseline ATM/ANS.OR.A.045 and ATCO.D.055 against proposed NPA diffs, draft CRT comments, and pitch objections."
               },
               {
                 "num": "Part 3",
-                "title": "The Swiss Cheese Model Synthesis (Root Cause Analysis Matrix)",
-                "description": "Collaborative analysis isolating latent organizational decisions (scheduling, training), local working conditions (weather, lighting), and active human errors."
+                "title": "Real-World Rulemaking Investigation (4 Teams)",
+                "description": "Teams investigate Gatwick UAS, Southwest GRF, Part-IS Cyber, and A380 RECAT-EU in live EASA PDFs."
               },
               {
                 "num": "Part 4",
-                "title": "Oral Technical Debriefing & Executive Findings Presentation",
-                "description": "Student pairs present a formal 2-minute oral briefing to the Airport Safety Directorate using cause-and-effect connectors, supported by interactive auto-saving notes."
+                "title": "Group Briefings & Live PDF Lookup Check",
+                "description": "Teams deliver 4-part briefings without reading verbatim while classmates verify cited EASA codes live."
               }
             ]
           },
@@ -12507,80 +12566,92 @@
             }
           },
           "revision": {
-            "title": "Technical Vocabulary Revision • Incident Investigation & Root Cause Analysis",
-            "summary": "Master 12 core spoken terms for reconstructing causal chains, evaluating evidence dossiers, and applying the Swiss Cheese Model.",
+            "title": "Session 5 Vocabulary • EASA Rulemaking, NPAs & Emerging Aviation Risks",
+            "summary": "14 essential acronyms and plain-English terms covering the EASA rulemaking process, NPA consultation tools, GRF, Part-IS, UAS zones, and RECAT-EU.",
             "terms": [
               {
-                "term": "Root Cause Analysis (RCA)",
-                "ipa": "/ruːt kɔːz əˈnæl.ə.sɪs/",
-                "definition": "The formal method of identifying fundamental systemic causes rather than merely treating superficial symptoms.",
-                "example": "Our team conducted a comprehensive root cause analysis to determine why the towbar pin failed."
+                "num": "01",
+                "term": "CBT (Computer-Based Training)",
+                "definition": "Self-paced digital training modules used to review theoretical procedures or human factors between simulator sessions.",
+                "part": "Hour 1"
               },
               {
-                "term": "Swiss Cheese Model",
-                "ipa": "/swɪs tʃiːz ˈmɒd.l̩/",
-                "definition": "A systemic accident causation model showing how failures align through successive defensive layers.",
-                "example": "Applying the Swiss Cheese Model revealed that organizational delays aligned with severe weather."
+                "num": "02",
+                "term": "CRD (Comment-Response Document)",
+                "definition": "The official report published by EASA after an NPA consultation, answering stakeholder comments and explaining rule revisions.",
+                "part": "Hour 1"
               },
               {
-                "term": "Latent Failure",
-                "ipa": "/ˈleɪ.tənt ˈfeɪl.jər/",
-                "definition": "A hidden organizational or design weakness that lies dormant until triggered by an operational circumstance.",
-                "example": "The deferred anti-skid valve was a latent failure waiting for a contaminated runway to trigger it."
+                "num": "03",
+                "term": "CRT (Comment Response Tool)",
+                "definition": "EASA's online platform where aviation authorities, unions, ANSPs, and engineers submit comments on draft NPAs.",
+                "part": "Hour 1"
               },
               {
-                "term": "Active Error",
-                "ipa": "/ˈæk.tɪv ˈer.ər/",
-                "definition": "An unsafe human action or omission committed immediately prior to an operational incident.",
-                "example": "The tug driver's sudden braking was the active error that broke the towbar shear pin."
+                "num": "04",
+                "term": "ED Decision",
+                "definition": "Executive Director Decision; the legal instrument by which EASA adopts or amends Soft Law (AMC and GM).",
+                "part": "Hour 1"
               },
               {
-                "term": "Mandatory Occurrence Report (MOR)",
-                "ipa": "/ˈmæn.də.tər.i əˈkʌr.əns rɪˈpɔːt/",
-                "definition": "A statutory report filed by aviation professionals detailing a safety-related incident under EU law.",
-                "example": "The captain filed a Mandatory Occurrence Report within twenty-four hours of the runway excursion."
+                "num": "05",
+                "term": "EPAS",
+                "definition": "European Plan for Aviation Safety; EASA's 5-year strategic safety plan identifying key hazards and future rulemaking tasks.",
+                "part": "Hour 1"
               },
               {
-                "term": "Causal Chain",
-                "ipa": "/ˈkɔː.zəl tʃeɪn/",
-                "definition": "The logical sequence of interrelated events leading up to an accident or ground incident.",
-                "example": "Investigators reconstructed the causal chain by synchronizing ATC radio transcripts with METAR data."
+                "num": "06",
+                "term": "GRF / RCR / RWYCC",
+                "definition": "Global Reporting Format; standardized Runway Condition Report (RCR) assigning a Runway Condition Code (0–6) per runway third.",
+                "part": "Hour 2"
               },
               {
-                "term": "Shear Pin",
-                "ipa": "/ʃɪər pɪn/",
-                "definition": "A sacrificial safety pin designed to fracture under abnormal loads to protect aircraft structure.",
-                "example": "The shear pin sheared cleanly, preventing severe twisting damage to the nose gear strut."
+                "num": "07",
+                "term": "ISMS (Part-IS)",
+                "definition": "Information Security Management System; mandatory EASA framework protecting aviation systems against cyber threats.",
+                "part": "Hour 2"
               },
               {
-                "term": "Dynamic Hydroplaning",
-                "ipa": "/daɪˈnæm.ɪk ˌhaɪ.drəˈpleɪ.nɪŋ/",
-                "definition": "The complete separation of aircraft tires from pavement caused by a water layer at high speed.",
-                "example": "At 90 knots, standing water caused dynamic hydroplaning, rendering the rudder ineffective."
+                "num": "08",
+                "term": "NPA",
+                "definition": "Notice of Proposed Amendment; a draft regulatory change published by EASA for public stakeholder consultation (8–12 weeks).",
+                "part": "Hour 1"
               },
               {
-                "term": "Contaminated Runway",
-                "ipa": "/kənˈtæm.ɪ.neɪ.tɪd ˈrʌn.weɪ/",
-                "definition": "A runway covered with standing water, snow, or slush exceeding certified regulatory depths.",
-                "example": "The runway was declared contaminated after standing water reached a depth of 4 millimeters."
+                "num": "09",
+                "term": "Opinion (EASA Opinion)",
+                "definition": "EASA's formal legislative recommendation sent to the European Commission to adopt or amend binding EU Hard Law.",
+                "part": "Hour 1"
               },
               {
-                "term": "Minimum Equipment List (MEL)",
-                "ipa": "/ˈmɪn.ɪ.məm ɪˈkwɪp.mənt lɪst/",
-                "definition": "The certified document defining which aircraft instruments or components can be inoperative at dispatch.",
-                "example": "Dispatching the airliner under the MEL required an additional 25% landing distance allowance."
+                "num": "10",
+                "term": "Proportionality",
+                "definition": "The regulatory principle that administrative and technical requirements should match the actual size and risk of an operation.",
+                "part": "Hour 1"
               },
               {
-                "term": "Just Culture",
-                "ipa": "/dʒʌst ˈkʌl.tʃər/",
-                "definition": "An atmosphere of trust where people are encouraged to provide essential safety-related information.",
-                "example": "A robust just culture guarantees that honest reporting is welcomed without fear of punishment."
+                "num": "11",
+                "term": "RECAT-EU",
+                "definition": "European Wake Turbulence Re-categorisation; refined 6-category wake spacing standards improving safety and airport capacity.",
+                "part": "Hour 2"
               },
               {
-                "term": "Safety Recommendation",
-                "ipa": "/ˈseɪf.ti ˌrek.ə.menˈdeɪ.ʃən/",
-                "definition": "A formal proposal made by an investigation body to improve safety and prevent future occurrences.",
-                "example": "The final report issued three safety recommendations regarding wet-runway dispatch procedures."
+                "num": "12",
+                "term": "RIA (Regulatory Impact Assessment)",
+                "definition": "The section of an NPA analyzing the safety benefits, financial costs, staffing burden, and environmental effects of a proposed rule.",
+                "part": "Hour 1"
+              },
+              {
+                "num": "13",
+                "term": "ToR (Terms of Reference)",
+                "definition": "The founding charter defining the objectives, scope, and schedule of an EASA rulemaking task before an NPA is drafted.",
+                "part": "Hour 1"
+              },
+              {
+                "num": "14",
+                "term": "UAS Geographical Zone",
+                "definition": "A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited.",
+                "part": "Hour 2"
               }
             ]
           },
@@ -12802,165 +12873,182 @@
                 "correct": 0,
                 "explanation": "Under international aerodrome standards, a runway is contaminated when more than 25% of its surface is covered by standing water, slush, or snow exceeding 3 mm depth."
               }
+            ],
+            "easaDocs": [
+              {
+                "title": "Easy Access Rules for ATM/ANS — Regulation (EU) 2017/373",
+                "description": "ATM/ANS.OR.A.045 functional system changes & ATS.TR.210 wake turbulence separation.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATM-ANS.pdf"
+              },
+              {
+                "title": "Easy Access Rules for ATCO Licensing — Regulation (EU) 2015/340",
+                "description": "ATCO.D.055 unit refresher training & STD requirements.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf"
+              },
+              {
+                "title": "Easy Access Rules for Aerodromes — Regulation (EU) No 139/2014",
+                "description": "ADR.OPS.A.060 / B.035 (GRF) & ADR.OPS.B.015 (UAS monitoring).",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Aerodromes_139-2014_Apr2022.pdf"
+              },
+              {
+                "title": "Easy Access Rules for SERA — Regulation (EU) No 923/2012",
+                "description": "Wake turbulence separation & airspace rulemaking cross-checks.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
+              }
             ]
           }
         },
         "6": {
           "session": 6,
-          "title": "The Corrective Action Plan & CAP Review",
+          "title": "Capstone Simulation — Operational Incident & Executive Briefing",
           "overview": {
-            "intro": "Welcome to Session 6 of Technical English! Today we explore how airports fix safety problems using a Corrective Action Plan (CAP). You will practice reading audit findings and using formal commitment language (we undertake to...) to agree on realistic deadlines with inspectors. We also dedicate substantial workshop time to help your team prepare for your Session 7 Formative Evaluation activity.",
-            "whyItMatters": "Finding a safety hazard is only half the job; the most important step is fixing it permanently. Knowing how to write and agree on a clear action plan in English ensures that technical teams, contractors, and international authorities are all aligned on what must be done and when.",
+            "intro": "Session 6 brings together every regulatory and English communication skill from Sessions 1–5 into a final operational synthesis: an 08:15 UTC Crisis Room & 3-Minute Executive Briefing in Hour 1, followed by a Written CAP Memo & 6-Round Cross-Module EASA Speed-Lookup Relay in Hour 2.",
+            "whyItMatters": "A senior executive in an operational crisis does not want a 20-minute lecture on EU law. They need to know what broke, what law was broken, who must be notified within 72 hours, and whether flights can land safely tonight.",
             "keyTerms": [
               {
-                "term": "Corrective Action Plan (CAP)",
-                "ipa": "/kəˈrɛktɪv ˈækʃən plæn/",
-                "pos": "noun phrase",
-                "def": "A formal, documented schedule of measures formulated by an aerodrome operator to remediate non-compliances identified during safety audits or incident investigations under EASA Part-ADR.OR.D.005."
+                "term": "ADS-B",
+                "ipa": "/ˌeɪ.diː.esˈbiː/",
+                "definition": "Automatic Dependent Surveillance–Broadcast; satellite-based surveillance technology broadcasting aircraft position and velocity to ATC."
               },
               {
-                "term": "Level 1 Finding",
-                "ipa": "/ˈlɛvəl wʌn ˈfaɪndɪŋ/",
-                "pos": "noun phrase",
-                "def": "Any significant non-compliance with aerodrome safety requirements which lowers safety or seriously hazards aircraft operations, requiring immediate provisional mitigation within 24 to 48 hours."
+                "term": "CAT II ILS",
+                "ipa": "/kæt tuː ˌaɪ.elˈes/",
+                "definition": "Category II Instrument Landing System; precision approach procedure permitting landings down to a 30 m decision height and 300 m RVR."
               },
               {
-                "term": "Level 2 Finding",
-                "ipa": "/ˈlɛvəl tuː ˈfaɪndɪŋ/",
-                "pos": "noun phrase",
-                "def": "Any non-compliance which could lower safety if uncorrected, requiring the aerodrome operator to submit a formal CAP within 30 days and achieve full closure within an agreed timeframe."
+                "term": "Degraded Mode",
+                "ipa": "/dɪˈɡreɪ.dɪd məʊd/",
+                "definition": "Operating an ATM or airport system with reduced technical capability (e.g., procedural separation after radar failure)."
               },
               {
-                "term": "Root-Cause Remediation",
-                "ipa": "/ruːt kɔːz rɪˌmiːdiˈeɪʃən/",
-                "pos": "noun phrase",
-                "def": "Corrective interventions aimed at eliminating the underlying systemic or organizational defects that generated an operational hazard, rather than merely addressing surface symptoms."
+                "term": "Firmware Rollback",
+                "ipa": "/ˈfɜːm.weər ˈrəʊl.bæk/",
+                "definition": "Reverting device software back to an earlier version; in ATM systems, this is a functional system change requiring formal safety control."
               },
               {
-                "term": "Interim Risk Mitigation",
-                "ipa": "/ˈɪntərɪm rɪsk ˌmɪtɪˈɡeɪʃən/",
-                "pos": "noun phrase",
-                "def": "Provisional operational safeguards (such as NOTAM notices, speed restrictions, or weight limitations) enforced to contain safety risks while permanent engineering works are executed."
+                "term": "Go-Around (Missed Approach)",
+                "ipa": "/ˈɡəʊ.ə.raʊnd/",
+                "definition": "A standard safety manoeuvre where a pilot aborts a landing approach and climbs away when safe landing conditions are not assured."
               },
               {
-                "term": "Verification Milestone",
-                "ipa": "/ˌvɛrɪfɪˈkeɪʃən ˈmaɪlstoʊn/",
-                "pos": "noun phrase",
-                "def": "A scheduled, auditable benchmark within a CAP against which the competent authority measures progress toward definitive compliance."
+                "term": "LVP (Low Visibility Procedures)",
+                "ipa": "/ˌel.viːˈpiː/",
+                "definition": "Special airport and ATC safeguards (extra holding-point protection, stop-bars, reduced ground traffic) activated in fog or low RVR."
               },
               {
-                "term": "Authority Concurrence",
-                "ipa": "/ɔːˈθɒrɪti kənˈkʌrəns/",
-                "pos": "noun phrase",
-                "def": "Formal written acceptance or agreement issued by a national civil aviation authority (e.g., DGAC or EASA) confirming that an aerodrome operator's proposed CAP meets regulatory standards."
+                "term": "Mandatory Occurrence Report",
+                "ipa": "/ˈmæn.də.tər.i əˈkʌr.əns rɪˈpɔːt/",
+                "definition": "A legally required safety report under Reg. (EU) No 376/2014 that shall be sent to DSAC within 72 hours of a significant safety event."
               },
               {
-                "term": "Hydro-Blasting",
-                "ipa": "/ˈhaɪdroʊ ˈblæstɪŋ/",
-                "pos": "noun",
-                "def": "An industrial runway maintenance technique using ultra-high-pressure water jets (up to 2,500 bar) to remove vulcanized tire rubber deposits and restore asphalt macro-texture without chemical solvents."
+                "term": "Procedural Separation",
+                "ipa": "/prəˈsiː.dʒər.əl ˌsep.əˈreɪ.ʃən/",
+                "definition": "Non-radar air traffic separation based on time, altitude, DME distance, and position reports when surveillance displays fail."
               },
               {
-                "term": "Jet Blast Deflector",
-                "ipa": "/dʒɛt blɑːst dɪˈflɛktər/",
-                "pos": "noun phrase",
-                "def": "A heavy-duty curved aerodrome barrier engineered to redirect high-velocity aircraft engine exhaust upward and away from adjacent taxiways, service roads, and ground personnel."
+                "term": "Regression Testing",
+                "ipa": "/rɪˈɡreʃ.ən ˈtes.tɪŋ/",
+                "definition": "Technical verification testing performed after a software or firmware patch to ensure existing safety functions still work properly."
               },
               {
-                "term": "Interactive Peer Presentation",
-                "ipa": "/ˌɪntərˈæktɪv pɪər ˌprɛzənˈteɪʃən/",
-                "pos": "noun phrase",
-                "def": "A collaborative speaking format where a student team presents an official EASA extract, explains its technical meaning in plain English, teaches key terms, and leads interactive exercises for the class."
+                "term": "Stop-Bars",
+                "ipa": "/stɒp bɑːz/",
+                "definition": "Row of red in-pavement lights across a taxiway holding position that aircraft and vehicles shall not cross when illuminated."
               }
             ],
             "speakingTask": {
-              "title": "Authentic EASA Simulation • CAP Negotiation & Session 7 FE Preparation Studio",
-              "instructions": "Working in teams of up to 4, inspect the two official audit finding notices and the three photographic remediation exhibits. Practice negotiating realistic CAP milestones with your partner acting as the Civil Aviation Inspector. Then, transition into the Session 7 Preparation Studio to select your EASA documentation extract, outline your spoken breakdown, choose 3 to 5 technical words to teach, and design engaging exercises (reading comprehension, quizzes, or speaking prompts) for your 30-minute class presentation.",
+              "title": "Hour 1 & Hour 2 • 08:15 UTC Executive Briefing, CAP Memo & Speed-Lookup Relay",
+              "instructions": "In Hour 1, interrogate four live EASA PDFs in pairs to resolve the 08:15 UTC Sector East crisis (radar blackout, CAT II vehicle incursion, unapproved firmware patch) and deliver a 3-minute plain-English briefing to the Head of Unit / DSAC Inspector. In Hour 2, draft a 120–150 word DSAC CAP Action Memo and race through the 6-round cross-module lookup relay.",
               "document": {
-                "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
-                "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
-                "buttonText": "Open EASA Extract (PDF)",
+                "title": "Session 6 Capstone Worksheet: Operational Incident & Executive Briefing",
+                "subtitle": "08:15 UTC Crisis Brief, 20-Point APC Rubric, DSAC CAP Memo & 6-Round Speed-Lookup Relay",
                 "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
                 "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
-                "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+                "moodleNote": "Also available via the Worksheet button at the top of Session 6"
               },
-              "teamRoles": {
-                "group1": "Team Option 1 (Aerodrome Operations & Obstacle Limitation): Select an extract from EASA Part-ADR.OPS or CS-ADR-DSN (crane permits, OLS safeguarding). Prepare a spoken breakdown, teach key safeguarding terms, and design a reading or error-spotting exercise for your classmates.",
-                "group2": "Team Option 2 (Ramp Safety & Vehicle Operations): Select an extract from EASA SIB 2024-09 (apron speed control, towbar shear mechanics, Just Culture). Break down the safety requirements, teach new apron vocabulary, and create an interactive comprehension quiz.",
-                "group3": "Team Option 3 (Runway Safety & Operational Exemptions): Select an extract from Basic Regulation Article 71 or CS-ADR on runway works, friction decay, or displaced thresholds. Explain the operational rationale, teach 3 to 5 technical terms, and lead a pair discussion task.",
-                "group4": "Team Option 4 (Audit Non-Conformities & Corrective Action Plans): Select an extract from Part-ADR.AR.C.055 or Part-ADR.OR.D.005 on audit findings and CAP milestones. Deliver a clear spoken summary, teach regulatory negotiation terms, and create a mini-audit exercise for your classmates."
+              "requirements": [
+                "Identify mandatory 72-hour occurrence reporting triggers under Reg. (EU) No 376/2014 & Reg. 2015/1018.",
+                "Cite ATM/ANS.OR.A.045 against unapproved firmware patches and informal rollbacks.",
+                "Deliver a 3-minute plain-English briefing without reading verbatim from the screen."
+              ],
+              "statements": {
+                "group1": "0:00–1:00 Operational Facts & 72h Deadlines: Primary radar/ADS-B loss >4 min, A320 go-around, CAT II vehicle incursion (Reg. 376/2014).",
+                "group2": "1:00–2:00 Illegal Acts: Unapproved 06:00 UTC firmware patch and Supervisor's proposed 'quiet rollback' violate Hard Law (ATM/ANS.OR.A.045).",
+                "group3": "2:00–3:00 Safe Operations Tonight: Procedural non-radar separation (SERA.8015 / ATS.OR.135) and LVP suspension/restrictions (ADR.OPS.B.045)."
               },
               "usefulPhrases": [
-                "We undertake to implement the interim risk mitigation by...",
-                "In the interim, the aerodrome operator shall enforce a mandatory NOTAM stating...",
-                "Subject to authority concurrence, our definitive technical works will conclude on...",
-                "For our Session 7 activity, our group will present an EASA extract on...",
-                "We will teach our classmates three new technical words, including...",
-                "To engage the class, we have designed a quick reading comprehension exercise where..."
+                "At 08:15 UTC during CAT II LVP, primary radar and ADS-B data dropped for 4 minutes, triggering mandatory 72-hour reporting to DSAC.",
+                "Uploading an unapproved firmware patch and rolling it back quietly violates Hard Law (shall) under ATM/ANS.OR.A.045.",
+                "Until surveillance and holding-point controls are verified, LVP operations shall be suspended under ADR.OPS.B.045 and procedural separation applied under SERA.8015."
               ]
             },
             "document": {
-              "title": "EASA Part-ADR.OR.D.005 Corrective Action Plan & Session 7 Peer-Teaching Guide",
-              "subtitle": "Statutory Finding Remediation Framework & Flipped Classroom Assessment Specification",
-              "buttonText": "Open EASA Extract (PDF)",
+              "title": "Session 6 Capstone Worksheet: Operational Incident & Executive Briefing",
+              "subtitle": "08:15 UTC Crisis Brief, 20-Point APC Rubric, DSAC CAP Memo & 6-Round Speed-Lookup Relay",
               "filename": "GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
               "path": "docs/GSEA_S3_M1_S6_Lesson_Worksheet.pdf",
-              "moodleNote": "Also available in your ENAC Moodle course space under Regulatory Documentation"
+              "moodleNote": "Also available via the Worksheet button at the top of Session 6"
             }
           },
           "objectives": {
-            "title": "Session 6 Objectives - The Corrective Action Plan (CAP) & Lesson 7 Prep",
-            "summary": "By the end of this session, GSEA students will be able to classify aerodrome audit findings into Level 1 and Level 2 under EASA Part-ADR.OR.D.005, formulate SMART corrective milestones with interim risk mitigations, negotiate binding compliance deadlines with civil aviation inspectors using formulaic commitment language, and collaboratively plan their 30-minute flipped peer-teaching lesson for Session 7.",
+            "title": "Session 6 Objectives - Capstone Simulation — Operational Incident & Executive Briefing",
+            "summary": "By the end of Session 6, GSEA students will be able to synthesize regulatory requirements across four EASA Easy Access Rules PDFs under time pressure, deliver a 3-minute executive briefing scored on a 20-point APC rubric, and draft a concise DSAC CAP Action Memo.",
             "items": [
               {
                 "num": 1,
-                "title": "Audit Finding Classification & Root-Cause Remediation (Finding Taxonomy)",
-                "description": "Distinguish Level 1 findings (immediate airside safety hazard, 24-48h suspension/NOTAM) from Level 2 findings (procedural/systemic non-compliance, 30-90 day CAP).",
+                "title": "Synthesize Across Multiple EASA PDFs Under Pressure",
+                "description": "Interrogate Occurrence Reporting, ATM/ANS, Aerodromes, and SERA simultaneously to resolve a multi-domain operational crisis.",
                 "part": "Part 1"
               },
               {
                 "num": 2,
-                "title": "EASA Part-ADR.OR.D.005 CAP Drafting & Authority Criteria (Statutory Compliance)",
-                "description": "Formulate SMART corrective actions, establish interim operational mitigations (NOTAMs, aircraft weight limits), and identify authority verification criteria.",
-                "part": "Part 2"
+                "title": "Assess Technical Failure, Separation Risk & 72-Hour Reporting",
+                "description": "Identify mandatory reporting events under Reg. (EU) No 376/2014, change-management breaches under ATM/ANS.OR.A.045, and LVP safeguards.",
+                "part": "Part 1"
               },
               {
                 "num": 3,
-                "title": "Aerodrome Operator vs Authority Inspector Negotiation (Spoken Simulation)",
-                "description": "Roleplay high-stakes compliance meetings using formulaic spoken commitment phrases (undertake to, subject to concurrence, conditional upon verification).",
-                "part": "Part 3"
+                "title": "Deliver a 3-Minute Executive Briefing (20-Point APC Rubric)",
+                "description": "Brief senior management in plain spoken English with zero verbatim reading and answer rapid cross-examination questions.",
+                "part": "Part 1"
               },
               {
                 "num": 4,
-                "title": "Extended Peer-Teaching Workshop & Lesson 7 Design Studio (Flipped Lesson Prep)",
-                "description": "Work in teams of 3 to 4 with dedicated preparation time to structure an engaging 30-minute flipped lesson for Session 7 across authentic Module 1 aerodrome domains.",
-                "part": "Part 4"
+                "title": "Draft a DSAC Safety & CAP Action Memo",
+                "description": "Write a crisp 120–150 word internal memo covering containment, root cause, and 30-day preventive audits using clear shall/should modal verbs.",
+                "part": "Part 2"
+              },
+              {
+                "num": 5,
+                "title": "Complete the 6-Round Cross-Module Speed-Lookup Relay",
+                "description": "Locate exact EASA citations, modal verbs, and plain-English operational answers across all six Module 1 sessions.",
+                "part": "Part 2"
               }
             ]
           },
           "lessonPlan": {
-            "title": "Session 6 Lesson Plan - The Corrective Action Plan (CAP) & Lesson 7 Prep (2 Hours)",
-            "summary": "A high-impact capstone technical English session where students transform audit findings into binding EASA Corrective Action Plans, master spoken regulatory negotiations, and dedicate substantial workshop time to preparing their 30-minute peer-teaching lessons for Session 7.",
-            "structure": [
+            "title": "Session 6 Lesson Plan - Capstone Simulation — Operational Incident & Executive Briefing",
+            "summary": "Hour 1 runs the 08:15 UTC Crisis Room and assessed 3-minute Executive Briefings. Hour 2 covers the Post-Crisis Written CAP Action Memo and the 6-Round Cross-Module EASA Speed-Lookup Relay.",
+            "parts": [
               {
-                "part": "Part 1: Audit Finding Classification & Root-Cause Remediation",
-                "focus": "Aerodrome safety taxonomy, Level 1 vs Level 2 statutory definitions, root-cause isolation versus surface defect repair.",
-                "activity": "Examine the two official finding notices (Runway Friction Decay & Jet Blast Fence Failure). In pairs, identify the underlying organizational root causes and state why immediate temporary containment is mandatory."
+                "num": "Part 1",
+                "title": "08:15 UTC Mission Deployment & Role Split",
+                "description": "Pairs read the Incident Brief and split Lead Investigator (Reg. 376/2014 & ADR LVP) and Technical Advisor (ATM/ANS.OR.A.045 & SERA) duties."
               },
               {
-                "part": "Part 2: EASA Part-ADR.OR.D.005 CAP Drafting & Authority Criteria",
-                "focus": "SMART remediation milestones, interim operational mitigations, NOTAM drafting, and authority verification benchmarks.",
-                "activity": "Analyze the 4-tab CAP dossier. Review the phased remediation timelines for hydro-blasting rubber removal and structural blast fence reconstruction."
+                "num": "Part 2",
+                "title": "Multi-PDF Interrogation & 3-Minute Executive Briefings",
+                "description": "Pairs synthesize a 4-bullet cue card, deliver a strict 3-minute executive briefing, and respond to cross-examination under the 20-point APC rubric."
               },
               {
-                "part": "Part 3: Interactive Aerodrome Operator vs Civil Aviation Inspector Negotiation",
-                "focus": "Formulaic spoken commitment structures, diplomatic compliance pushback, and conditional acceptance language.",
-                "activity": "Simulated authority review meeting: Partner A acts as the Aerodrome Safety Manager defending the proposed timeline; Partner B acts as the DGAC/EASA Inspector enforcing safety margins."
+                "num": "Part 3",
+                "title": "Post-Crisis Safety & CAP Action Memo",
+                "description": "Pairs draft a 120–150 word internal safety and 30-day CAP memo to accompany the 72-hour DSAC occurrence report."
               },
               {
-                "part": "Part 4: Extended Workshop Studio & Session 7 FE Preparation",
-                "focus": "Dedicated extended preparation time for Session 7 EASA extract presentations (30 minutes delivery per group of up to 4 students).",
-                "activity": "Teams of up to 4 select an official EASA documentation extract from Module 1 topics (OLS Safeguarding, Ramp Vehicle Safety, Runway Works & Exemptions, Airfield Audits, Incident Investigation, or CAP Remediation). Teams plan their spoken breakdown, select 3 to 5 key technical terms to teach, design their classmate exercises (reading comprehension, mini-quiz, or pair discussion), and record their outline in the on-screen scratchpad."
+                "num": "Part 4",
+                "title": "Cross-Module EASA Speed-Lookup Relay",
+                "description": "Pairs race through 6 real-world lookup challenges spanning Sessions 1–6 (Findings, Coordinates, Modals, AMC/GM, Rulemaking, AltMoC)."
               }
             ]
           },
@@ -13356,104 +13444,68 @@
             }
           },
           "revision": {
-            "title": "Module 1 Session 6 • Technical Vocabulary Revision",
-            "description": "Master these 12 critical technical terms covering Corrective Action Plans, regulatory oversight, and communicative peer-teaching facilitation.",
+            "title": "Session 6 Vocabulary • Capstone Crisis, CAP & Operational Synthesis",
+            "summary": "10 essential capstone terms covering surveillance, CAT II LVP, degraded-mode operations, firmware regression testing, and mandatory 72-hour occurrence reporting.",
             "terms": [
               {
-                "term": "Corrective Action Plan",
-                "pos": "noun phrase",
-                "ipa": "/kəˈrɛktɪv ˈækʃən plæn/",
-                "def": "A formal, time-bound schedule of remedial measures submitted by an aerodrome operator to rectify regulatory non-compliances.",
-                "sentence": "The aerodrome operator submitted a comprehensive Corrective Action Plan addressing all Level 1 and Level 2 findings within 30 days.",
-                "example": "EASA Part-ADR.OR.D.005 mandates that every CAP include root-cause remediation and auditable milestones."
+                "num": "01",
+                "term": "ADS-B",
+                "definition": "Automatic Dependent Surveillance–Broadcast; satellite-based surveillance technology broadcasting aircraft position and velocity to ATC.",
+                "part": "Hour 1"
               },
               {
-                "term": "Non-Conformity",
-                "pos": "noun",
-                "ipa": "/ˌnɒnkənˈfɔːmɪti/",
-                "def": "A failure to satisfy a regulatory specification, certification standard, or aerodrome operational requirement.",
-                "sentence": "The audit team identified a non-conformity regarding secondary fuel containment dyke integrity.",
-                "example": "Level 1 non-conformities require immediate operational restrictions to contain flight safety risks."
+                "num": "02",
+                "term": "CAT II ILS",
+                "definition": "Category II Instrument Landing System; precision approach procedure permitting landings down to a 30 m decision height and 300 m RVR.",
+                "part": "Hour 1"
               },
               {
-                "term": "Root-Cause Analysis",
-                "pos": "noun phrase",
-                "ipa": "/ruːt kɔːz əˈnæləsɪs/",
-                "def": "An investigation methodology aimed at uncovering the fundamental systemic origin of an operational breakdown.",
-                "sentence": "Our root-cause analysis revealed that the friction loss stemmed from uncalibrated cleaning cycles rather than pavement aggregate failure.",
-                "example": "Addressing only the symptom without root-cause analysis guarantees repeat safety occurrences."
+                "num": "03",
+                "term": "Degraded Mode",
+                "definition": "Operating an ATM or airport system with reduced technical capability (e.g., procedural separation after radar failure).",
+                "part": "Hour 1"
               },
               {
-                "term": "Interim Mitigation",
-                "pos": "noun phrase",
-                "ipa": "/ˈɪntərɪm ˌmɪtɪˈɡeɪʃən/",
-                "def": "A temporary operational measure enforced to maintain acceptable safety while permanent engineering works are underway.",
-                "sentence": "A temporary NOTAM restricting wet tailwind landings served as the interim mitigation during runway resurfacing.",
-                "example": "Interim mitigations must be approved by the civil aviation inspector before operations proceed."
+                "num": "04",
+                "term": "Firmware Rollback",
+                "definition": "Reverting device software back to an earlier version; in ATM systems, this is a functional system change requiring formal safety control.",
+                "part": "Hour 1 & 2"
               },
               {
-                "term": "Verification Milestone",
-                "pos": "noun phrase",
-                "ipa": "/ˌvɛrɪfɪˈkeɪʃən ˈmaɪlstoʊn/",
-                "def": "A scheduled, measurable checkpoint where the competent authority evaluates progress toward definitive regulatory compliance.",
-                "sentence": "Milestone 2 requires physical pull-out torque testing of all replacement blast deflector anchor bolts.",
-                "example": "Failure to achieve a scheduled milestone can trigger immediate authority operational restrictions."
+                "num": "05",
+                "term": "Go-Around (Missed Approach)",
+                "definition": "A standard safety manoeuvre where a pilot aborts a landing approach and climbs away when safe landing conditions are not assured.",
+                "part": "Hour 1"
               },
               {
-                "term": "Authority Concurrence",
-                "pos": "noun phrase",
-                "ipa": "/ɔːˈθɒrɪti kənˈkʌrəns/",
-                "def": "Formal written approval by the state oversight body confirming that a proposed corrective measure is acceptable.",
-                "sentence": "The proposed 60-day closure timeline was implemented following formal authority concurrence from the DGAC.",
-                "example": "The aerodrome cannot alter an agreed CAP timeline without prior authority concurrence."
+                "num": "06",
+                "term": "LVP (Low Visibility Procedures)",
+                "definition": "Special airport and ATC safeguards (extra holding-point protection, stop-bars, reduced ground traffic) activated in fog or low RVR.",
+                "part": "Hour 1 & 2"
               },
               {
-                "term": "Hydro-Blasting",
-                "pos": "noun",
-                "ipa": "/ˈhaɪdroʊ ˈblæstɪŋ/",
-                "def": "Ultra-high-pressure water jetting used to strip rubber deposits and re-open macro-texture grooves on airport runways.",
-                "sentence": "Hydro-blasting at 2,200 bar restored runway surface friction to mu = 0.54 without damaging the asphalt matrix.",
-                "example": "Nightly hydro-blasting cleared 28,000 square meters of runway touchdown zone rubber in four shifts."
+                "num": "07",
+                "term": "Mandatory Occurrence Report",
+                "definition": "A legally required safety report under Reg. (EU) No 376/2014 that shall be sent to DSAC within 72 hours of a significant safety event.",
+                "part": "Hour 1 & 2"
               },
               {
-                "term": "Continuous Friction Measuring Equipment (CFME)",
-                "pos": "noun phrase",
-                "ipa": "/kənˈtɪnjuəs ˈfrɪkʃən ˈmɛʒərɪŋ ɪˈkwɪpmənt/",
-                "def": "Specialized trailer or vehicle instrumented to continuously assess and record pavement friction coefficients under controlled water film depths.",
-                "sentence": "The CFME test vehicle confirmed that braking action remained below the minimum planning level across the first 600 meters.",
-                "example": "CFME calibration runs are required every 60 days to track seasonal friction degradation."
+                "num": "08",
+                "term": "Procedural Separation",
+                "definition": "Non-radar air traffic separation based on time, altitude, DME distance, and position reports when surveillance displays fail.",
+                "part": "Hour 1"
               },
               {
-                "term": "Jet Blast Deflector",
-                "pos": "noun phrase",
-                "ipa": "/dʒɛt blɑːst dɪˈflɛktər/",
-                "def": "Heavy curved barrier designed to redirect aerodynamic jet engine exhaust upward to safeguard adjacent perimeter roadways.",
-                "sentence": "The replacement jet blast deflector is engineered to withstand 150-knot breakaway thrust from wide-body aircraft.",
-                "example": "Jet blast deflectors prevent engine exhaust from blowing foreign object debris onto active taxiways."
+                "num": "09",
+                "term": "Regression Testing",
+                "definition": "Technical verification testing performed after a software or firmware patch to ensure existing safety functions still work properly.",
+                "part": "Hour 1"
               },
               {
-                "term": "Undertake to",
-                "pos": "verb phrase",
-                "ipa": "/ˌʌndərˈteɪk tuː/",
-                "def": "A formal, legally binding commitment to execute a specified action within an agreed timeframe.",
-                "sentence": "The aerodrome management undertakes to install certified stainless anchors before the start of winter operations.",
-                "example": "In our formal response, we undertake to submit monthly progress reports to the oversight directorate."
-              },
-              {
-                "term": "Flipped Classroom",
-                "pos": "noun phrase",
-                "ipa": "/flɪpt ˈklɑːsruːm/",
-                "def": "An instructional methodology where students prepare and deliver technical content to their peers, fostering active communication.",
-                "sentence": "In our flipped classroom session, students facilitated interactive technical workshops on runway condition reporting.",
-                "example": "Flipped lessons maximize student speaking time and develop authentic instructional presence."
-              },
-              {
-                "term": "Peer Facilitation",
-                "pos": "noun phrase",
-                "ipa": "/pɪər fəˌsɪlɪˈteɪʃən/",
-                "def": "The act of guiding, structuring, and supporting collaborative learning discussions among classmates in a professional setting.",
-                "sentence": "Effective peer facilitation requires asking open questions and keeping classmates actively engaged in English.",
-                "example": "The teaching pod demonstrated excellent peer facilitation by managing classroom discussions smoothly."
+                "num": "10",
+                "term": "Stop-Bars",
+                "definition": "Row of red in-pavement lights across a taxiway holding position that aircraft and vehicles shall not cross when illuminated.",
+                "part": "Hour 1"
               }
             ]
           },
@@ -13648,6 +13700,28 @@
                 "embedUrl": "https://www.youtube-nocookie.com/embed/OyxXF0jC3gM",
                 "caption": "Overview of aviation Safety Management Systems, compliance audits, root-cause remediation, and Corrective Action Plans (CAPs).",
                 "part": "Part 3"
+              }
+            ],
+            "easaDocs": [
+              {
+                "title": "Easy Access Rules for Occurrence Reporting — Reg. (EU) No 376/2014",
+                "description": "Art. 4(1) & 4(6) + Reg. 2015/1018 Annex II & III (72h mandatory reporting).",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf"
+              },
+              {
+                "title": "Easy Access Rules for ATM/ANS — Regulation (EU) 2017/373",
+                "description": "ATM/ANS.OR.A.040 / A.045 change management & ATS.OR.135 contingency rules.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_ATM-ANS.pdf"
+              },
+              {
+                "title": "Easy Access Rules for Aerodromes — Regulation (EU) No 139/2014",
+                "description": "ADR.OPS.B.045 (LVP), ADR.OPS.B.015 & ADR.AR.C.055.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_Aerodromes_139-2014_Apr2022.pdf"
+              },
+              {
+                "title": "Easy Access Rules for SERA — Regulation (EU) No 923/2012",
+                "description": "SERA.8015 procedural separation & cross-module relay rules.",
+                "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
               }
             ]
           }

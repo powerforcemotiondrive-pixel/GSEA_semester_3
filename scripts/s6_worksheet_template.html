@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Session 6: The Corrective Action Plan &amp; CAP Review — GSEA Semester 3</title>
+  <title>Session 6: Capstone Simulation — Operational Incident &amp; Executive Briefing — GSEA Semester 3</title>
   <style>
     @font-face {
       font-family: "IBM Plex Sans";
@@ -60,7 +60,7 @@
         vertical-align: top;
       }
       @bottom-center {
-        content: "Session 6 — Corrective Action Plan & CAP Review";
+        content: "Session 6 — Capstone Simulation: Operational Incident & Executive Briefing";
         font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
         font-size: 7.5pt;
         color: #64748b;
@@ -89,8 +89,8 @@
       margin: 0;
       padding: 0;
       font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 9.5pt;
-      line-height: 1.45;
+      font-size: 9pt;
+      line-height: 1.4;
       color: #0f172a;
       background: #ffffff;
       -webkit-print-color-adjust: exact;
@@ -118,13 +118,13 @@
     }
     h1 {
       margin: 0 0 3px;
-      font-size: 17pt;
+      font-size: 15.5pt;
       font-weight: 700;
       color: #0f172a;
       letter-spacing: -0.02em;
       line-height: 1.15;
     }
-    .subtitle { margin: 0; font-size: 9.5pt; color: #475569; }
+    .subtitle { margin: 0; font-size: 9pt; color: #475569; }
     .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
 
     .orientation-note {
@@ -132,64 +132,51 @@
       border: 1px solid #bae6fd;
       border-left: 3px solid #009FE3;
       padding: 8px 11px;
-      margin-bottom: 12px;
-      font-size: 8.8pt;
+      margin-bottom: 10px;
+      font-size: 8.5pt;
       color: #0f172a;
       break-inside: avoid;
     }
-    .scenario-box {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #009FE3;
-      padding: 9px 12px;
-      margin-bottom: 14px;
-      break-inside: avoid;
-    }
-    .scenario-label {
-      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: #0284c7;
-      margin-bottom: 3px;
-    }
 
     h2 {
-      margin: 16px 0 7px;
+      margin: 13px 0 6px;
       padding-bottom: 4px;
       border-bottom: 1px solid #cbd5e1;
-      font-size: 11.5pt;
+      font-size: 11pt;
       font-weight: 700;
       color: #0284c7;
       letter-spacing: -0.01em;
-      break-after: avoid;
       display: flex;
       align-items: baseline;
       gap: 7px;
+      break-after: avoid;
     }
     .part-num {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 9pt;
+      font-size: 8.6pt;
       font-weight: 600;
       color: #009FE3;
     }
     h3 {
-      margin: 10px 0 5px;
-      font-size: 9.5pt;
+      margin: 9px 0 5px;
+      font-size: 9.2pt;
       font-weight: 700;
       color: #0f172a;
       break-after: avoid;
     }
-    p { margin: 0 0 7px; color: #334155; }
 
-    .box {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      padding: 9px 11px;
-      margin-bottom: 10px;
-      break-inside: avoid;
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.8pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
     }
+
     .box-tint {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
@@ -197,486 +184,354 @@
       margin-bottom: 10px;
       break-inside: avoid;
     }
-    .task-steps {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-left: 3px solid #009FE3;
-      padding: 7px 11px;
-      margin-bottom: 10px;
-      font-size: 8.8pt;
-      break-inside: avoid;
-    }
-    .task-steps ul, .task-steps ol { margin: 4px 0 0; padding-left: 16px; }
-    .task-steps li { margin-bottom: 2px; color: #334155; }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-bottom: 10px;
-      font-size: 8.2pt;
-      break-inside: avoid;
-    }
-    thead { display: table-header-group; }
-    th {
-      background: #f0f9ff;
-      color: #0f172a;
-      font-weight: 600;
-      text-align: left;
-      padding: 5px 7px;
-      border: 1px solid #cbd5e1;
-    }
-    td {
-      padding: 4.5px 7px;
-      border: 1px solid #cbd5e1;
-      vertical-align: top;
-      color: #334155;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 10px;
-      break-inside: avoid;
-    }
-    .role-card {
+    .card {
       background: #ffffff;
       border: 1px solid #cbd5e1;
-      border-top: 2px solid #009FE3;
-      padding: 8px 9px;
-      font-size: 8.2pt;
+      border-left: 3px solid #009FE3;
+      padding: 9px 11px;
+      margin-bottom: 8px;
+      break-inside: avoid;
     }
-    .role-card ul { margin: 4px 0 0; padding-left: 14px; }
-    .role-card li { margin-bottom: 2px; color: #334155; }
-
-    .write-line {
-      border-bottom: 1px solid #cbd5e1;
-      height: 18px;
-      margin-bottom: 4px;
-    }
-    .write-line-sm {
-      border-bottom: 1px solid #94a3b8;
-      display: inline-block;
-      min-width: 95px;
-      height: 12px;
-      vertical-align: baseline;
-    }
-    .check-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 7px;
-      font-size: 8.5pt;
-      margin-bottom: 5px;
-    }
-    .check-box {
-      width: 11px;
-      height: 11px;
-      border: 1.5px solid #0284c7;
-      margin-top: 2px;
-      flex-shrink: 0;
-    }
-
-    .annex-section { break-before: page; }
-    .annex-header {
-      padding-bottom: 8px;
+    .incident-log {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #dc2626;
+      padding: 9px 12px;
       margin-bottom: 10px;
-      border-bottom: 2px solid #009FE3;
-    }
-    .annex-header h2.annex-title {
-      margin: 0 0 2px;
-      padding: 0;
-      border: 0;
-      font-size: 13.5pt;
-      font-weight: 700;
-      color: #0f172a;
-      display: block;
-    }
-    .rule-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin: 8px 0 4px;
-      break-after: avoid;
-    }
-    .rule-title { font-size: 9.2pt; font-weight: 700; color: #0f172a; }
-    .rule-tag {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7pt;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      padding: 1.5px 6px;
-      border: 1px solid;
+      font-size: 8pt;
+      line-height: 1.45;
+      color: #0f172a;
+      break-inside: avoid;
     }
-    .rule-tag-hard { color: #b91c1c; background: #fef2f2; border-color: #fecaca; }
-    .rule-tag-amc { color: #0284c7; background: #f0f9ff; border-color: #bae6fd; }
-    .callout-green {
+    .answer-box {
       background: #f0fdf4;
       border: 1px solid #bbf7d0;
       border-left: 3px solid #15803d;
-      padding: 7px 10px;
-      margin: 6px 0 8px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
       font-size: 8.4pt;
       color: #0f172a;
       break-inside: avoid;
     }
-    .annex-list { margin: 3px 0 7px; padding-left: 16px; font-size: 8.5pt; color: #334155; }
-    .annex-list li { margin-bottom: 3px; }
-    .annex-meta {
+    .answer-label {
       font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-      font-size: 7.5pt;
-      color: #475569;
-      margin-top: 8px;
-      padding-top: 6px;
-      border-top: 1px solid #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
+      font-size: 7.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 4px;
+    }
+    .script-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #0284c7;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.6pt;
+      font-style: italic;
+      color: #0f172a;
       break-inside: avoid;
     }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.1pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    tr { break-inside: avoid; }
+    .page-break { page-break-before: always; }
   </style>
 </head>
 <body>
 
-  <!-- Page 1 Header -->
   <header class="doc-header">
     <div class="header-left">
-      <div class="kicker">GSEA Semester 3 • Technical English (LV125E) • Module 1</div>
-      <h1>Session 6: The Corrective Action Plan &amp; CAP Review</h1>
-      <p class="subtitle">EASA Part-ADR.OR.D.005 compliance, inspector negotiations, and Session 7 FE1 prep</p>
+      <div class="kicker">ENAC GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 6</div>
+      <h1>Session 6: Capstone Simulation &mdash; Operational Incident &amp; Executive Briefing</h1>
+      <p class="subtitle">Integrated Assessment Worksheet, Multi-PDF Crisis Search, 3-Minute Briefing Rubric, CAP Action Memo &amp; Glossary</p>
     </div>
     <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
   </header>
 
+  <h2><span class="part-num">SECTION 1</span> How Hour 1 and Hour 2 Connect (Capstone Workflow)</h2>
+  <p>Session 6 brings together every regulatory and English communication skill from Sessions 1&ndash;5 into a final operational synthesis:</p>
+  <div class="box-tint">
+    <ul>
+      <li><strong>Hour 1 &mdash; The 08:15 UTC Crisis Room &amp; 3-Minute Executive Briefing (Assessed):</strong> Working in pairs, you interrogate four EASA regulatory PDFs under strict time pressure to solve a simultaneous radar blackout, CAT II runway incursion, and unapproved firmware patch, then deliver a 3-minute plain-English briefing to the Head of Unit / DSAC Oversight Officer.</li>
+      <li style="margin-bottom: 0;"><strong>Hour 2 &mdash; Post-Crisis Action: Written CAP Memo &amp; Cross-Module EASA Speed-Lookup Relay:</strong> Following up on the 08:15 UTC incident, pairs draft the formal written Corrective Action Notice / 72-Hour Occurrence Summary for DSAC and compete in a 6-round cross-module EASA PDF speed-search relay covering all six sessions.</li>
+    </ul>
+  </div>
+
   <div class="orientation-note">
-    <strong>How we work each lesson:</strong> In each class, we'll go through this Lesson Worksheet, practise the recommended Vocabulary, and explore the Additional Materials.
+    <strong>What You Need Open on Your Pair Laptop (4 Official EASA / EU PDFs):</strong>
+    <ul style="margin: 4px 0 0; padding-left: 16px;">
+      <li><strong>PDF 1:</strong> <em>Easy Access Rules for Occurrence Reporting</em> &mdash; Regulation (EU) No 376/2014 &amp; Implementing Regulation (EU) 2015/1018</li>
+      <li><strong>PDF 2:</strong> <em>Easy Access Rules for Air Traffic Management / Air Navigation Services (ATM/ANS)</em> &mdash; Regulation (EU) 2017/373 (<code>ATM/ANS.OR</code> &amp; <code>Part-ATS</code>)</li>
+      <li><strong>PDF 3:</strong> <em>Easy Access Rules for Aerodromes (ADR)</em> &mdash; Regulation (EU) No 139/2014 (<code>ADR.OPS</code> &amp; <code>ADR.AR</code>)</li>
+      <li><strong>PDF 4:</strong> <em>Easy Access Rules for Standardised European Rules of the Air (SERA)</em> &mdash; Regulation (EU) No 923/2012 &amp; <em>Part-ATCO</em> (Reg. 2015/340)</li>
+    </ul>
   </div>
 
-  <div class="scenario-box">
-    <div class="scenario-label">Operational Context • Today's Focus</div>
-    <p style="margin-bottom: 0;">
-      <strong>Goal:</strong> In <strong>Part 1 (Hour 1)</strong>, synthesize multiple EASA document layers using <strong>Audit Evidence Triangulation</strong>, classify findings under <code>ADR.AR.C.055</code>, and lead a <strong>DSAC closing meeting</strong>. In <strong>Part 2 (Hour 2)</strong>, apply oversight skills to 4 runway-incursion, weather, and ATC case studies.
-    </p>
-  </div>
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; Capstone Simulation: The 08:15 UTC Crisis &amp; Briefing (60 Min)</h2>
 
-  <!-- PART 1 (HOUR 1) -->
-  <h2><span class="part-num">PART 1</span> Hour 1 — Integrated TSEEAC Oversight &amp; Audit Simulation</h2>
+  <h3>Section 1A: Session Objectives &amp; Teacher Playbook</h3>
+  <ul>
+    <li>Synthesize regulatory requirements across multiple EASA <em>Easy Access Rules</em> PDFs under tight time constraints.</li>
+    <li>Assess an unfolding aerodrome/ATM incident involving technical system failure, operational separation risk, and mandatory occurrence reporting.</li>
+    <li>Deliver a structured, authoritative 3-minute oral briefing to senior management (<em>Chef de Centre</em> / DSAC Oversight Officer) in plain spoken English.</li>
+  </ul>
 
-  <h3 style="margin-top: 4px; color: #0284c7;">Quick Rule: Audit Evidence Triangulation <span style="font-weight: 400; font-size: 8.2pt; color: #64748b;">(ADR.AR.C.055 — context only)</span></h3>
+  <p><strong>Teacher Analogy (The 3-Minute Elevator Pitch to the Boss):</strong> A senior executive in an operational crisis does not want a 20-minute lecture on European Union jurisprudence. They want to know exactly what broke, what mandatory reports must be filed before shift end, who must be notified within 72 hours, and whether flights can land safely tonight.</p>
+
   <table>
     <thead>
       <tr>
-        <th style="width: 24%;">Audit Layer</th>
-        <th style="width: 38%;">What the TSEEAC Inspector Checks</th>
-        <th style="width: 38%;">Source Document</th>
+        <th style="width: 18%;">3-Minute Timer</th>
+        <th style="width: 82%;">Mandatory Executive Briefing Structure (Board Visual)</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong style="color: #b91c1c;">1. The Criterion</strong></td>
-        <td>The binding legal rule that must be satisfied.</td>
-        <td>Implementing Rule (<code>ADR.OR</code> / <code>ADR.OPS</code>) or <code>CS-ADR-DSN</code></td>
+        <td><strong>0:00 &ndash; 1:00</strong></td>
+        <td><strong>The Operational Facts &amp; 72-Hour Deadlines:</strong> What happened at 08:15 UTC, which events trigger mandatory reporting under Reg. 376/2014, and exact notification deadlines to DSAC.</td>
       </tr>
       <tr>
-        <td><strong style="color: #0284c7;">2. The Standard</strong></td>
-        <td>The accepted way to comply (or approved alternative).</td>
-        <td>Relevant <code>AMC</code> or approved <code>AltMoC</code></td>
+        <td><strong>1:00 &ndash; 2:00</strong></td>
+        <td><strong>The Illegal Acts (Firmware Rollback Breach):</strong> Why the subcontractor&rsquo;s unapproved patch and the Tower Supervisor&rsquo;s proposed &ldquo;quiet rollback&rdquo; violate Hard Law (<code>shall</code>) under <code>ATM/ANS.OR.A.045</code>.</td>
       </tr>
       <tr>
-        <td><strong style="color: #0f172a;">3. The Evidence</strong></td>
-        <td>What is actually happening on the airfield today.</td>
-        <td>Aerodrome Manual, training log, NOTAM, or field check</td>
+        <td><strong>2:00 &ndash; 3:00</strong></td>
+        <td><strong>How We Keep Flying Safely Tonight:</strong> Immediate procedural separation buffers (<code>SERA.8015</code> / <code>ATS.OR.135</code>) and Low Visibility Procedures (LVP) restrictions (<code>ADR.OPS.B.045</code>).</td>
       </tr>
     </tbody>
   </table>
 
-  <div class="box-tint">
-    <h3 style="margin-top: 0; color: #0284c7;">B2 Strategy &amp; TSEEAC Mini-Glossary (EN &harr; FR)</h3>
-    <div class="grid-2" style="margin-bottom: 0; gap: 12px;">
-      <div style="font-size: 8.1pt; line-height: 1.4;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Level 1 vs. Level 2 (ADR.AR.C.055)</div>
-        <div><strong>Level 1 Finding:</strong> Significant non-compliance seriously hazarding flight safety &rarr; <strong>immediate authority action</strong> (limit/suspend ops).</div>
-        <div><strong>Level 2 Finding:</strong> Non-compliance that could lower safety &rarr; <strong>defined CAP period</strong> for root-cause fix.</div>
-      </div>
-      <div style="font-size: 8pt;">
-        <div style="font-weight: 700; color: #0f172a; margin-bottom: 3px;">Oversight &amp; Audit Mini-Glossary</div>
-        <table style="margin-bottom: 0; font-size: 7.8pt;">
-          <tbody>
-            <tr><td><strong>Level 1 / Level 2 Finding</strong></td><td><em>Constatation de niveau 1 / 2</em></td></tr>
-            <tr><td><strong>Root Cause Analysis</strong></td><td><em>Analyse des causes profondes</em></td></tr>
-            <tr><td><strong>Corrective Action Plan (CAP)</strong></td><td><em>Plan d'actions correctives</em></td></tr>
-            <tr><td><strong>Continuous Oversight</strong></td><td><em>Surveillance continue</em></td></tr>
-            <tr><td><strong>Observation</strong></td><td>Minor improvement note (no non-compliance)</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <div class="script-box">
+    <strong>Exact Opening Script &amp; Hook (00:00&ndash;00:03):</strong> Stand firmly behind the instructor desk: &ldquo;Stop scrolling. I am your Head of Unit. In three minutes, I have an emergency briefing with DSAC headquarters. Do not read me legal paragraphs off your screens. Keep your eyes up. Tell me what broke, what law was broken, who we report to within 72 hours, and what order I need to give the tower right now. Clock starts when you stand up.&rdquo;
   </div>
 
-  <!-- ACTIVITY 1 -->
-  <div class="box">
-    <h3 style="margin-top: 0; color: #0284c7;">Activity 1 — Warm-Up: Level 1 or Level 2? (Pairs)</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 4px;">Classify each case under <code>ADR.AR.C.055</code> and give one clear reason:</p>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>Case A:</strong> Half the RFFS firefighting fleet is unserviceable, dropping protection two categories below the operating aircraft, with no NOTAM issued. &nbsp; [ &nbsp; ] Level 1 &nbsp; [ &nbsp; ] Level 2</p>
-    <div class="write-line"></div>
-    <p style="font-size: 8.1pt; margin-bottom: 2px;"><strong>Case B:</strong> Three airfield maintenance staff are two weeks overdue on their recurrent airside driving refresher training. &nbsp; [ &nbsp; ] Level 1 &nbsp; [ &nbsp; ] Level 2</p>
-    <div class="write-line" style="margin-bottom: 0;"></div>
+  <h3>Section 1B: Step-by-Step Classroom Sequence</h3>
+  <ol>
+    <li><strong>Step 1 &mdash; Mission Deployment &amp; Role Split (00:00&ndash;00:07):</strong> Read the Simulated Operational Incident Brief (Section 1C). Pairs split roles: <strong>Student 1 (Lead Investigator)</strong> raids Occurrence Reporting (Reg. 376/2014 &amp; 2015/1018) and Aerodrome LVP rules; <strong>Student 2 (Technical Advisor)</strong> raids <code>ATM/ANS.OR.A.045</code> change management and SERA / Part-ATS degraded-mode separation rules.</li>
+    <li><strong>Step 2 &mdash; Timed Multi-Document Interrogation (00:07&ndash;00:30, 23 Mins):</strong> Search your four open EASA PDFs to answer the four Briefing Mandate questions in Section 1C. Synthesize a 4-bullet operational cue card on scrap paper (no full scripts allowed).</li>
+    <li><strong>Step 3 &mdash; The 3-Minute Executive Briefings (00:30&ndash;00:53):</strong> Each pair stands before the instructor&rsquo;s desk (roleplaying Head of Unit / DSAC Inspector) and delivers their 3-minute briefing. <strong>Strict Rule:</strong> Immediate cutoff at 03:00, followed by 1&ndash;2 rapid cross-examination questions.</li>
+    <li><strong>Step 4 &mdash; Module Debrief &amp; APC Rubric Feedback (00:53&ndash;01:00):</strong> Instructor scores pairs against the 20-point APC Assessment Rubric (Section 1E) and summarizes key takeaways.</li>
+  </ol>
+
+  <div class="page-break"></div>
+
+  <h3>Section 1C: Simulated Operational Incident Brief (Student Handout)</h3>
+  <div class="incident-log">
+    <strong>INCIDENT LOG: SECTOR EAST / REGIONAL TOWER &amp; APPROACH</strong><br>
+    <strong>DATE: TODAY &nbsp;|&nbsp; TIME OF OCCURRENCE: 08:15 UTC &nbsp;|&nbsp; VISIBILITY: 400m (LVP ACTIVE)</strong><br>
+    <hr style="border: 0; border-top: 1px dashed #94a3b8; margin: 5px 0;">
+    At 08:15 UTC, the Primary Radar and ADS-B data links to the main Air Traffic Display dropped completely for 4 minutes during peak inbound traffic.<br><br>
+    <strong>SIMULTANEOUSLY:</strong><br>
+    1. An Airbus A320 on short final (CAT II ILS approach) was instructed to go around by the tower controller due to loss of surface radar display.<br>
+    2. During the go-around, an airport maintenance vehicle crossed the active runway CAT II holding point without ATC clearance.<br>
+    3. The standby radar display failed to auto-engage because an unapproved firmware patch had been uploaded at 06:00 UTC by a subcontractor technician without standard regression testing.<br>
+    4. The Tower Supervisor restored primary data manually at 08:19 UTC and proposes to &ldquo;roll back the firmware quietly tonight without telling DSAC.&rdquo;
   </div>
 
-  <!-- ACTIVITY 2 -->
-  <h2><span class="part-num">ACTIVITY 2</span> Guided Practice: Multi-Document DSAC Audit Case Study (Groups of 3)</h2>
+  <p><strong>Briefing Mandate to Student Pairs (23 Minutes Prep &rarr; 3-Minute Spoken Briefing):</strong></p>
+  <ol>
+    <li><strong>Reporting Deadlines:</strong> Which occurrences require mandatory reporting? What is the strict legal deadline, and to whom must the reports go?</li>
+    <li><strong>CNS / Change Management Breach:</strong> What regulatory violations occurred regarding the subcontractor&rsquo;s firmware patch and the supervisor&rsquo;s proposed rollback?</li>
+    <li><strong>Operational Grounding / Continued Operations:</strong> Under what regulatory provisions can the tower continue operating today?</li>
+    <li><strong>Distinction of Obligations:</strong> Highlight which actions are strict legal requirements (<code>shall</code>) versus operational recommendations (<code>should</code>).</li>
+  </ol>
 
-  <div class="box">
-    <h3 style="margin-top: 0;">Simulated DSAC Inspection Report — Locate Code, IR vs. AMC, Level &amp; Write Finding</h3>
-    <table style="margin-bottom: 0; font-size: 7.9pt;">
-      <thead>
-        <tr>
-          <th style="width: 30%;">Observed Anomaly</th>
-          <th style="width: 18%;">EASA Ref Code</th>
-          <th style="width: 16%;">IR or AMC?</th>
-          <th style="width: 12%;">Level 1/2</th>
-          <th>Concise English Finding Statement</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>1.</strong> Unreported temporary crane erected near the approach surface (OLS).</td>
-          <td></td><td></td><td></td><td style="height: 28px;"></td>
-        </tr>
-        <tr>
-          <td><strong>2.</strong> Runway friction measurement overdue by 4 months without weather exemption.</td>
-          <td></td><td></td><td></td><td style="height: 28px;"></td>
-        </tr>
-        <tr>
-          <td><strong>3.</strong> Non-standard runway marking colour used without an approved AltMoC.</td>
-          <td></td><td></td><td></td><td style="height: 28px;"></td>
-        </tr>
-      </tbody>
-    </table>
+  <h3>Section 1D: Teacher Reference Key &amp; Evaluation Benchmark</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 21%;">Mandate Area</th>
+        <th style="width: 24%;">Exact EASA / EU Citations</th>
+        <th style="width: 55%;">Verified Legal &amp; Operational Answer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Occurrence Reporting Mandates</strong></td>
+        <td>Reg. (EU) No 376/2014 Art. 4(1) &amp; 4(6);<br>Reg. (EU) 2015/1018 Annex II &amp; III</td>
+        <td><strong>Mandatory Reportable Events:</strong> (a) Loss of ATS surveillance data for &gt;4 min (Annex II, item 2(a)); (b) Runway incursion under LVP (Annex III); (c) CAT II go-around if separation/safety margins were compromised.<br><strong>Deadline &amp; Recipient:</strong> Must be submitted without undue delay and no later than <strong>72 hours</strong> (<code>shall</code>) to the Competent Authority (<strong>DSAC</strong>) and the ANSP&rsquo;s internal Safety Management System.</td>
+      </tr>
+      <tr>
+        <td><strong>2. System Change &amp; Technical Breaches</strong></td>
+        <td>Reg. (EU) 2017/373 Annex III:<br><code>ATM/ANS.OR.A.040</code> &amp;<br><code>ATM/ANS.OR.A.045</code></td>
+        <td>Uploading unapproved firmware without a safety assessment or verification testing violates <code>ATM/ANS.OR.A.045</code>. The Supervisor&rsquo;s proposal to &ldquo;roll back quietly without telling DSAC&rdquo; is a deliberate breach of Hard Law (<code>shall</code>). Because the standby system failed, the safety case of the primary surveillance architecture is compromised and requires formal change-management control.</td>
+      </tr>
+      <tr>
+        <td><strong>3. Operational Integrity &amp; LVP Continuation</strong></td>
+        <td><code>SERA.8015</code>, <code>ATS.OR.135</code>, &amp; <code>ADR.OPS.B.045</code></td>
+        <td>Under <code>ATS.OR.135</code> and <code>SERA.8015</code>, while ATS surveillance reliability is degraded, ATC <strong>shall</strong> immediately apply procedural non-radar separation buffers or reduce sector capacity. Under <code>ADR.OPS.B.045</code>, Low Visibility Procedures (LVP) <strong>shall</strong> be suspended or restricted until surface movement radar, stop-bars, and airfield vehicle controls are verified serviceable.</td>
+      </tr>
+      <tr>
+        <td><strong>4. Language of Obligation (<code>shall</code> vs. <code>should</code>)</strong></td>
+        <td>Hard Law (IR) vs. Soft Law (AMC / GM)</td>
+        <td>Filing the 72-hour mandatory occurrence report, conducting a safety assessment before system changes, and applying procedural separation are binding legal mandates (<code>shall</code>). Specific internal contingency steps and local recovery checklists follow Guidance Material / AMC (<code>should</code>).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h3>Section 1E: Final Spoken Assessment Rubric (20 Points &mdash; APC Aligned)</h3>
+  <p><strong>Grading Scale:</strong> 4 Criteria &times; 5 Points Max = 20 Points Total &nbsp;|&nbsp; <strong>Passing Standard for GSEA Certification:</strong> 12/20 (with no single criterion &le; 1.0).</p>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 20%;">Competency Dimension</th>
+        <th style="width: 20%;">Expert (5 Pts)</th>
+        <th style="width: 20%;">Competent (3.5 Pts)</th>
+        <th style="width: 20%;">Developing (2 Pts)</th>
+        <th style="width: 20%;">Unsatisfactory (1 Pt)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Alphanumeric Navigation &amp; Citation Accuracy</strong></td>
+        <td>Identifies exact rules (e.g., Reg. 376/2014 Art. 4, <code>ATM/ANS.OR.A.045</code>, <code>SERA.8015</code>) in &lt;30 sec; cites sub-paragraphs accurately.</td>
+        <td>Locates primary rules; correct domain and subpart, with minor delays pinpointing exact paragraph.</td>
+        <td>Identifies broad domain (e.g., Part-ATS) but cannot cite specific rule numbers; relies on broad keyword search.</td>
+        <td>Unable to locate applicable regulations; cites incorrect or irrelevant regulatory domains.</td>
+      </tr>
+      <tr>
+        <td><strong>2. Legal Hierarchy &amp; Modal Logic</strong></td>
+        <td>Flawlessly separates Hard Law (<code>shall</code>) from Soft Law (<code>should</code>); explains legal consequences and AltMoC rules.</td>
+        <td>Distinguishes <code>shall</code> vs. <code>should</code> correctly; understands AMC status but stumbles on AltMoC approval nuances.</td>
+        <td>Confuses AMC guidance with binding IR; treats soft-law recommendations as optional without AltMoC framework.</td>
+        <td>Ignores modal distinctions; treats all text as optional suggestions or undifferentiated rules.</td>
+      </tr>
+      <tr>
+        <td><strong>3. Plain-English Operational Translation</strong></td>
+        <td>Translates complex legal text into direct, practical operational English. Clear, authoritative, no verbatim reading.</td>
+        <td>Explains operational impact well; minor reliance on reading phrases from screen; clear intent.</td>
+        <td>Reads multiple sentences verbatim from the PDF; struggles to summarize practical impacts for staff.</td>
+        <td>Incomprehensible or completely verbatim read-out of legal text with zero operational adaptation.</td>
+      </tr>
+      <tr>
+        <td><strong>4. Executive Structure, Timing &amp; Q&amp;A</strong></td>
+        <td>Delivers briefing in 2:45&ndash;3:00 min; Situation-Impact-Action structure; answers cross-examination instantly.</td>
+        <td>Concludes between 2:15&ndash;3:15 min; clear structure; answers questions after brief text check.</td>
+        <td>Over-runs or truncates (&lt;2 min or &gt;3:15 min); lacks clear action priorities; hesitant under Q&amp;A.</td>
+        <td>Disorganized rambling; misses required mandate questions; defensive or uninformed during Q&amp;A.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Post-Crisis Written CAP Memo &amp; Cross-Module EASA Speed-Lookup Relay (60 Min)</h2>
+
+  <h3>Section 2A: Part A &mdash; Drafting the Post-Incident Safety &amp; CAP Action Memo (25 Mins)</h3>
+  <p><strong>Student Instructions:</strong> After delivering your oral briefing, the Head of Unit asks your pair to draft a crisp, plain-English <strong>Internal Safety &amp; Corrective Action Memo</strong> (120&ndash;150 words) to accompany the 72-hour mandatory occurrence report to DSAC. Complete the 4-box template below using clear <code>shall / should</code> obligations and exact EASA citations.</p>
+
+  <div class="card">
+    <ol style="margin-bottom: 0;">
+      <li><strong>Incident Summary &amp; Mandatory Reporting Status (Reg. 376/2014):</strong> <em>(State what occurred at 08:15 UTC and confirm the 72-hour DSAC reporting deadline.)</em></li>
+      <li><strong>Immediate Containment Actions Taken (<code>SERA.8015</code> / <code>ADR.OPS.B.045</code>):</strong> <em>(State how LVP and separation are controlled right now.)</em></li>
+      <li><strong>Root Cause &amp; Change-Management Breach (<code>ATM/ANS.OR.A.045</code>):</strong> <em>(Explain why the 06:00 UTC firmware patch failed and prohibit any unapproved rollback.)</em></li>
+      <li><strong>Corrective &amp; Preventive Action Plan (30-Day CAP):</strong> <em>(State two concrete safeguards for subcontractor access and airfield vehicle holding-point control.)</em></li>
+    </ol>
   </div>
 
-  <!-- ACTIVITY 3 -->
-  <h2><span class="part-num">ACTIVITY 3</span> Production: DSAC Closing Meeting Role-Play (Groups of 3)</h2>
-
-  <div class="box">
-    <h3 style="margin-top: 0;">Present One Finding to the Accountable Manager</h3>
-    <p style="font-size: 8.2pt; margin-bottom: 5px;">
-      Present one finding from Activity 2 as a <strong>DSAC/TSEEAC Audit Team</strong> briefing the <strong>Aerodrome Accountable Manager</strong>. The Manager asks one challenging question (e.g., contesting the Level 1/2 classification or asking what counts as an acceptable Root Cause).
-    </p>
-    <div class="grid-2" style="margin-bottom: 0; font-size: 8.1pt;">
-      <div>
-        <div class="check-row"><div class="check-box"></div><span>Cited exact EASA reference code and IR vs. AMC status.</span></div>
-        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Justified Level 1 or Level 2 clearly under <code>ADR.AR.C.055</code>.</span></div>
-      </div>
-      <div>
-        <div class="check-row"><div class="check-box"></div><span>Requested a Root Cause Analysis + CAP deadline calmly.</span></div>
-        <div class="check-row" style="margin-bottom: 0;"><div class="check-box"></div><span>Handled the Manager's challenge with firm, polite authority.</span></div>
-      </div>
-    </div>
+  <div class="answer-box">
+    <div class="answer-label">Model Written Memo (Teacher Answer Key)</div>
+    At 08:15 UTC during CAT II LVP (400 m visibility), primary radar/ADS-B data dropped for 4 minutes, triggering an A320 go-around alongside an unauthorized vehicle incursion at the CAT II holding point. Mandatory occurrence reports <strong>shall</strong> be submitted to DSAC within 72 hours under Reg. (EU) No 376/2014. LVP operations are suspended under <code>ADR.OPS.B.045</code> until surface surveillance and vehicle holding-point controls are verified; procedural non-radar separation is active under <code>SERA.8015</code> and <code>ATS.OR.135</code>. The standby radar failed due to an unapproved 06:00 UTC subcontractor firmware patch violating <code>ATM/ANS.OR.A.045</code>. Any informal rollback is prohibited; a documented safety assessment and regression test <strong>shall</strong> precede any system modification. CNS vendor access controls and mandatory pre-shift airfield works/holding-point briefings (<code>ADR.OPS.B.015</code>) will be audited within 30 days.
   </div>
 
-  <div class="orientation-note" style="margin-bottom: 0;">
-    <strong>6-Session Toolkit Wrap-Up &amp; Transition to Part 2:</strong> Across Sessions 1&ndash;6 you have mastered: <em>Three-Pass Reading &bull; IR/AMC/GM Color-Coding &bull; Annex I Split-Screen &bull; Actor&ndash;Action&ndash;Trigger Grids &bull; Text&ndash;Table&ndash;Figure Loops &bull; Audit Triangulation</em>. <strong>Next up (Part 2 — Hour 2):</strong> Apply these oversight skills in teams to 4 runway-incursion, weather, and ATC case studies.
-  </div>
+  <div class="page-break"></div>
 
-  <!-- =================================================================== -->
-  <!-- PART 2 (HOUR 2): AVIATION CASE STUDY WORKSHOP (4 TEAMS)             -->
-  <!-- =================================================================== -->
-  <section style="break-before: page;">
-    <h2><span class="part-num">PART 2</span> Hour 2 — Aviation Case Study Workshop: Runway Incursions, Weather &amp; ATC</h2>
+  <h3>Section 2B: Part B &mdash; Cross-Module EASA Speed-Lookup Relay (35 Mins)</h3>
+  <p><strong>Student Instructions:</strong> Working in pairs with your EASA PDFs open, race to solve all 6 cross-module lookup challenges below (one from each session of the course). For each challenge, write down: (1) the exact EASA rule number, (2) the governing modal verb (<code>shall</code>, <code>should</code>, or <code>may</code>), and (3) the plain-English answer.</p>
 
-    <div class="orientation-note" style="margin-bottom: 10px;">
-      <strong>Shared Briefing Structure (4 Teams):</strong> <strong>1) Key Facts</strong> (flight, aircraft, date, location, what happened) &bull; <strong>2) Root Causes</strong> (weather, signage, phraseology, or mode awareness) &bull; <strong>3) Safety Fixes</strong> (concrete changes preventing a repeat).
-    </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 14%;">Session Link</th>
+        <th style="width: 41%;">Real-World Operational Challenge (Student Search)</th>
+        <th style="width: 45%;">Verified EASA Citation &amp; Answer Key</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Session 1</strong><br>(Findings)</td>
+        <td>An inspector finds a severe safety non-compliance that immediately endangers aircraft operations. What Level finding is issued, and what action <strong>shall</strong> the authority take? <em>(Aerodromes PDF)</em></td>
+        <td><code>ADR.AR.C.055(b)</code>: <strong>Level 1 Finding.</strong> The Competent Authority <strong>shall</strong> take immediate and appropriate action to prohibit, limit, or suspend activities until corrective action is taken.</td>
+      </tr>
+      <tr>
+        <td><strong>Session 2</strong><br>(Coordinates)</td>
+        <td>A rescue truck takes 4 minutes to reach the runway threshold in optimum visibility during an aerodrome test. Does this meet the EASA response objective? <em>(Aerodromes PDF)</em></td>
+        <td><code>ADR.OPS.B.010</code> &amp; <code>AMC1 ADR.OPS.B.010</code>: <strong>No.</strong> RFFS response time to any point of each operational runway in optimum visibility <strong>should</strong> not exceed <strong>3 minutes</strong>.</td>
+      </tr>
+      <tr>
+        <td><strong>Session 3</strong><br>(Modals)</td>
+        <td>An ATCO&rsquo;s English Language Proficiency (ELP Level 4) expired yesterday. Can they work a live radar sector today while waiting for next week&rsquo;s test? <em>(Part-ATCO PDF)</em></td>
+        <td><code>ATCO.B.030</code>: <strong>No (Illegal).</strong> Exercising licence privileges <strong>shall</strong> be conditioned upon a valid language proficiency endorsement.</td>
+      </tr>
+      <tr>
+        <td><strong>Session 4</strong><br>(AMC / GM)</td>
+        <td>Lightning closes a taxiway exit for 10 days. Must the airport wait 28 days for the next AIRAC cycle, or can it act today? <em>(ATM/ANS PDF &mdash; Part-AIS)</em></td>
+        <td><code>AIS.OR.330</code> &amp; <code>GM1 AIS.OR.330(a)</code>: <strong>Act today.</strong> Unexpected unserviceabilities and short-duration changes are published immediately via NOTAM rather than waiting for <code>AIS.OR.505</code> AIRAC cycles.</td>
+      </tr>
+      <tr>
+        <td><strong>Session 5</strong><br>(Rulemaking)</td>
+        <td>How must trained airfield staff assess and report snow or water contamination on an active runway under the Global Reporting Format (GRF)? <em>(Aerodromes PDF)</em></td>
+        <td><code>ADR.OPS.A.060</code> / <code>ADR.OPS.B.035</code>: Staff <strong>shall</strong> assess contaminant type/depth across each <strong>third of the runway</strong> and issue a Runway Condition Report (<code>RCR</code>) with Runway Condition Codes (<code>0&ndash;6</code>).</td>
+      </tr>
+      <tr>
+        <td><strong>Session 6</strong><br>(Capstone)</td>
+        <td>An ANSP wants to use a different procedure from an EASA AMC to manage shift fatigue. What formal step <strong>shall</strong> it complete before implementing it? <em>(ATM/ANS PDF)</em></td>
+        <td><code>ATM/ANS.OR.A.015</code>: It <strong>shall</strong> submit an <strong>Alternative Means of Compliance (AltMoC)</strong> supported by a safety risk assessment and obtain prior approval from the Competent Authority (DSAC).</td>
+      </tr>
+    </tbody>
+  </table>
 
-    <!-- TEAM 1 -->
-    <div class="box">
-      <div class="scenario-label">Team 1 Case Dossier • Milan Linate Disaster (SAS 686 &amp; D-IEVX)</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>MD-87 (SE-DMA) &amp; Cessna 525A (D-IEVX) • 8 October 2001 • Milan Linate (LIML) RWY 36R</strong> — <em>CAT III Fog, Unmapped "S4" Sign &amp; Disabled Radars</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Weather &amp; Infrastructure):</strong> METAR 06:10Z: calm, thick fog, RVR 36R 100 m / 50 m / 100 m. ANSV findings: Ground Movement Radar (ASMI) <strong>inoperative for years</strong>; Taxiway R6 stop-bar lights <strong>switched off</strong>; R6 markings faded and Taxiway <strong>"S4"</strong> sign was missing from controller airport maps!
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC Transcript):</strong> 05:54Z cleared taxi north via Romeo 5. 05:58Z Cessna misses R5 in fog and turns onto R6 (leading directly onto RWY 36R). 06:05:18Z Cessna reports <em>"approaching Sierra 4"</em>—controller doesn't know where S4 is and doesn't stop them. 06:09:20Z SAS 686 cleared takeoff 36R; collides at ~146 kt (118 fatalities).
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (ANSV Fixes):</strong> Unchallenged unfamiliar "S4" report + disabled radar and stop-bars during CAT III fog. Fixes: mandatory Surface Movement Radar (SMR) and active stop-bars for CAT II/III ops; standardized ICAO taxiway naming and progressive taxi below RVR 400 m.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 1 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
+  <div class="page-break"></div>
 
-    <!-- TEAM 2 -->
-    <div class="box">
-      <div class="scenario-label">Team 2 Case Dossier • Tenerife Airport Disaster (KLM 4805 &amp; Pan Am 1736)</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Two Boeing 747s (PH-BUF &amp; N736PA) • 27 March 1977 • Los Rodeos (GCXO)</strong> — <em>Dense Fog, Stepped Radio &amp; Non-Standard Phrasing</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Congestion &amp; Weather):</strong> Las Palmas bomb threat diverted widebodies to small Los Rodeos; apron/taxiways packed, forcing 747s to backtaxi on single RWY 12/30. Dense fog dropped visibility &lt; 300 m. KLM Captain faced strict Dutch duty-time limits and had taken on 55,000 L extra fuel.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (ATC &amp; CVR, 118.7 MHz):</strong> 17:05:53Z Tower gives KLM an <em>airways route clearance</em> (NOT a takeoff clearance!). 17:06:09Z KLM reads back route and adds non-standard: <em>"We are now at takeoff!"</em> and releases brakes. 17:06:18–19Z Tower says <em>"OK... standby for takeoff"</em> at the exact same second Pan Am transmits <em>"we are still taxiing down the runway!"</em>—creating a 3-second heterodyne squeal blocking both warnings!
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (CVR &amp; Global ICAO Reforms):</strong> 17:06:32Z KLM Flight Engineer asks <em>"Is he not clear then, that Pan American?"</em> Capt: <em>"Oh, yes!"</em> (583 fatalities). Reforms: word "TAKEOFF" restricted strictly to actual takeoff clearance (use "DEPARTURE" before); mandatory readback &amp; CRM empowerment.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 2 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
+  <h3>Section 2C: Capstone Vocabulary Glossary (Plain English)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Term / Acronym</th>
+        <th style="width: 72%;">Plain-English Aviation Definition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>ADS-B</strong></td><td>Automatic Dependent Surveillance&ndash;Broadcast; satellite-based surveillance technology broadcasting aircraft position and velocity to ATC.</td></tr>
+      <tr><td><strong>CAT II ILS</strong></td><td>Category II Instrument Landing System; precision approach procedure permitting landings down to a 30 m decision height and 300 m RVR.</td></tr>
+      <tr><td><strong>Degraded Mode</strong></td><td>Operating an ATM or airport system with reduced technical capability (e.g., procedural separation after radar failure).</td></tr>
+      <tr><td><strong>Firmware Rollback</strong></td><td>Reverting device software back to an earlier version; in ATM systems, this is a functional system change requiring formal safety control.</td></tr>
+      <tr><td><strong>Go-Around (Missed Approach)</strong></td><td>A standard safety manoeuvre where a pilot aborts a landing approach and climbs away when safe landing conditions are not assured.</td></tr>
+      <tr><td><strong>LVP (Low Visibility Procedures)</strong></td><td>Special airport and ATC safeguards (extra holding-point protection, stop-bars, reduced ground traffic) activated in fog or low RVR.</td></tr>
+      <tr><td><strong>Mandatory Occurrence Report</strong></td><td>A legally required safety report under Reg. (EU) No 376/2014 that <strong>shall</strong> be sent to DSAC within 72 hours of a significant safety event.</td></tr>
+      <tr><td><strong>Procedural Separation</strong></td><td>Non-radar air traffic separation based on time, altitude, DME distance, and position reports when surveillance displays fail.</td></tr>
+      <tr><td><strong>Regression Testing</strong></td><td>Technical verification testing performed after a software or firmware patch to ensure existing safety functions still work properly.</td></tr>
+      <tr><td><strong>Stop-Bars</strong></td><td>Row of red in-pavement lights across a taxiway holding position that aircraft and vehicles <strong>shall</strong> not cross when illuminated.</td></tr>
+    </tbody>
+  </table>
 
-    <!-- TEAM 3 -->
-    <div class="box">
-      <div class="scenario-label">Team 3 Case Dossier • Air France Flight 358</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A340-313 (F-GLZQ) • 2 August 2005 • Toronto Pearson (CYYZ) RWY 24L</strong> — <em>Microburst, Late Touchdown &amp; Delayed Reversers</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Weather &amp; Runway):</strong> SPECI <code>29018G28KT 1500 +TSRA SQ BKN008CB</code>. Severe thunderstorm over 9,000-ft RWY 24L (Etobicoke Creek ravine 300 m past end). Below 300 ft AGL, storm outflow shifted headwind to a <strong>10–15 kt tailwind</strong> + heavy downdraft over flooded asphalt.
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (FDR &amp; ATC):</strong> Crew flares high over flooded runway and touches down <strong>~3,800 ft (1,160 m) past threshold</strong> (~5,200 ft left). Thrust reversers not selected until <strong>12.8 s after touchdown</strong> (full reverse at 16.4 s). Exits RWY 24L at ~80 kt into ravine and catches fire; all 309 evacuate in &lt; 90 s (zero fatalities!).
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (TSB Canada Fixes):</strong> Unstable approach / go-around bias despite losing visual contact; delayed deceleration cost &gt; 2,000 ft. Fixes: strict "Touchdown Zone Limit" go-around rules (go around if not on ground by 3,000 ft); convective weather bans &amp; drainage audits.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 3 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <!-- TEAM 4 -->
-    <div class="box">
-      <div class="scenario-label">Team 4 Case Dossier • Aeroflot Flight 593</div>
-      <p style="font-size: 8.4pt; margin-bottom: 4px;">
-        <strong>Airbus A310-304 (F-OGQS) • 23 March 1994 • Near Mezhdurechensk</strong> — <em>Sterile Cockpit Violation &amp; Silent Autopilot Override</em>
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc A (Automation Design, FL330):</strong> On the A310, sustained manual force (&gt; 12–15 kg for ~30 s) on the control column overrides and disconnects <strong>ONLY the aileron (roll) channel</strong> while leaving pitch &amp; autothrottle engaged—with <strong>NO loud aural warning</strong> (only a small FMA status change).
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 3px;">
-        <strong>Doc B (CVR &amp; FDR):</strong> 17:43Z Captain lets his 12-year-old daughter and 15-year-old son sit in the left seat with autopilot on. 17:54:15Z son holds right pressure &gt; 30 s; roll channel silently disconnects! Aircraft banks past 45°; high G-load pins Captain back out of seat while pitch channel pulls nose up into stall &amp; spiral dive (75 fatalities).
-      </p>
-      <p style="font-size: 8.1pt; margin-bottom: 4px;">
-        <strong>Doc C (MAK Fixes):</strong> Sterile cockpit / access breach + mode awareness gap (roll manual while pitch in autopilot). Fixes: strict global flight deck access rules; enhanced pilot training on partial autopilot overrides, FMA monitoring, and spiral recovery.
-      </p>
-      <p style="font-size: 8pt; margin-bottom: 2px;"><strong>Team 4 Prep Notes:</strong></p>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-
-    <div class="box-tint" style="margin-bottom: 0;">
-      <h3 style="margin-top: 0; color: #0284c7;">Peer Q&amp;A Tracker &amp; 3-2-1 Reflection</h3>
-      <p style="font-size: 8.2pt; margin-bottom: 3px;">Jot down 1 question for another team, plus 3 technical terms and 2 formal commitment phrases you spoke today:</p>
-      <div class="write-line"></div>
-      <div class="write-line" style="margin-bottom: 0;"></div>
-    </div>
-  </section>
-
-  <!-- REFERENCE DOCUMENT / ADDITIONAL MATERIAL ANNEX -->
-  <section class="annex-section">
-    <header class="annex-header">
-      <div class="kicker">Reference Document • Additional Material • EASA Part-ADR.OR.D.005</div>
-      <h2 class="annex-title">EASA Corrective Action Plan (CAP) Protocol &amp; Session 7 Evaluation Guide</h2>
-      <p class="subtitle">Regulation (EU) No 139/2014 Part-ADR.OR.D.005 • Findings 2026-ADR-041 &amp; 2026-ADR-042 • Peer-Teaching Rubric</p>
-    </header>
-
-    <h2><span class="part-num">SEC 1</span> Statutory Framework &amp; CAP Structural Components</h2>
-    <div class="grid-2" style="margin-bottom: 8px;">
-      <div style="border: 1px solid #fecaca; background: #fef2f2; padding: 6px 8px; font-size: 8.1pt;">
-        <strong style="color: #b91c1c;">LEVEL 1 FINDING (Significant Safety Hazard):</strong> Lowers safety or seriously hazards aircraft operations. <strong>Authority Action:</strong> Immediate restriction, partial closure, or certificate limitation. <strong>Timeline:</strong> Immediate provisional mitigation (max 24–48 hours).
-      </div>
-      <div style="border: 1px solid #bae6fd; background: #f0f9ff; padding: 6px 8px; font-size: 8.1pt;">
-        <strong style="color: #0284c7;">LEVEL 2 FINDING (Non-Immediate Compliance Gap):</strong> Could lower safety if not corrected in time. <strong>Authority Action:</strong> Formal notice requiring CAP. <strong>Timeline:</strong> CAP submitted within 30 days; full closure within 3 months.
-      </div>
-    </div>
-
-    <table>
-      <thead>
-        <tr>
-          <th style="width: 22%;">CAP Component</th>
-          <th style="width: 28%;">Regulatory Intent</th>
-          <th>Operational Implementation</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td><strong>1. Root-Cause Analysis</strong></td><td>Identify systemic origin (Reason model)</td><td>Separate immediate technical symptoms from organisational root causes.</td></tr>
-        <tr><td><strong>2. Immediate Mitigation</strong></td><td>Contain risk pending permanent works</td><td>Issue temporary NOTAMs, weight/wind limits, or taxi restrictions.</td></tr>
-        <tr><td><strong>3. Permanent Action Plan</strong></td><td>Definitive engineering / procedural fix</td><td>Capital works, procurement, contractor scheduling, SOP updates.</td></tr>
-        <tr><td><strong>4. Verification Milestones</strong></td><td>Auditable check-points with target dates</td><td>Progress benchmarks submitted to the authority for verification.</td></tr>
-        <tr><td><strong>5. Authority Sign-Off</strong></td><td>Formal closure under ADR.AR.C.055</td><td>On-site physical re-inspection and written finding closure letter.</td></tr>
-      </tbody>
-    </table>
-
-    <h2><span class="part-num">SEC 2</span> Finding 2026-ADR-041: Runway 14L Friction Decay (Level 1)</h2>
-    <div class="rule-head">
-      <span class="rule-title">CS-ADR-DSN.B.015 / ADR.OPS.B.015 • First 600 m Touchdown Zone</span>
-      <span class="rule-tag rule-tag-hard">Level 1 Non-Compliance</span>
-    </div>
-    <ul class="annex-list">
-      <li><strong>Finding Statement (08 Oct 2024):</strong> CFME survey recorded average friction <strong>&mu; = 0.31</strong> at 65 km/h (1.0 mm water film), critically below EASA Minimum Friction Level (<strong>&mu; = 0.34</strong>) and Maintenance Planning Level (<strong>&mu; = 0.43</strong>) due to heavy vulcanized rubber clogging transverse grooves.</li>
-      <li><strong>Root Causes:</strong> <em>Technical:</em> 18,000 widebody cycles over 14 months without de-rubberizing. <em>Operational:</em> Fixed annual schedule instead of cumulative landing tonnage tracking. <em>Organisational:</em> De-rubberizing contract expired in August without timely procurement renewal.</li>
-      <li><strong>Three-Stage CAP:</strong> <strong>Phase 1 (Immediate, &lt; 12 h):</strong> Permanent NOTAM warning of poor braking when wet; tailwind landings &gt; 5 kt banned (+15% airline dispatch margin). <strong>Phase 2 (Target 25 Oct 2024):</strong> Nightly UHP hydro-blasting (00:00–05:00) stripping 28,000 m² of rubber; macro-texture depth &ge; 1.0 mm. <strong>Phase 3 (Target 28 Oct 2024):</strong> Dual CFME calibration across 3 runs (left/centre/right) at 65 &amp; 95 km/h confirming <strong>&mu; &ge; 0.52</strong>; transition to 60-day condition-based CFME monitoring.</li>
-    </ul>
-
-    <h2><span class="part-num">SEC 3</span> Finding 2026-ADR-042: Blast Deflection Fence (Level 2)</h2>
-    <div class="rule-head">
-      <span class="rule-title">CS-ADR-DSN.D.260 • Taxiway Papa Holding Point P1</span>
-      <span class="rule-tag rule-tag-amc">Level 2 Non-Compliance</span>
-    </div>
-    <ul class="annex-list">
-      <li><strong>Finding Statement:</strong> 40 m of curved jet blast fence showed base anchor bolt rust corrosion with 3 panels detached after engine run-ups; top FOD netting torn in multiple spots.</li>
-      <li><strong>Root Causes:</strong> <em>Structural:</em> 2012 galvanized steel anchors lacked marine-grade epoxy against de-icing runoff. <em>Traffic Evolution:</em> Stand 14 widebody A330neo/B787 breakaway blast &gt; 120 kt exceeded original 95 kt design limit.</li>
-      <li><strong>4-Milestone CAP:</strong> <strong>M1 (&lt; 48 h):</strong> Temporary concrete jersey barriers with yellow markers along perimeter road. <strong>M2 (15 Nov 2024):</strong> Replace curved panels with Grade 316 stainless anchors rated for 150 kt exhaust. <strong>M3 (22 Nov 2024):</strong> High-tension nylon FOD catch-netting along fence crest. <strong>M4 (30 Nov 2024):</strong> Pull-out torque test (<strong>45 kN/anchor</strong>) + joint DGAC site inspection. <em>Interim rules:</em> idle thrust until aligned on Papa; road vehicles hold at Checkpoint Delta.</li>
-    </ul>
-
-    <h2><span class="part-num">SEC 4</span> Session 7 Peer-Teaching Assessment Specification (20 Points)</h2>
-    <p style="font-size: 8.4pt; margin-bottom: 4px;">
-      Teams of 3–4 deliver a 30-minute interactive lesson across one of four domains: <strong>1) Runway Surface &amp; GRF</strong>, <strong>2) Ramp Safety &amp; Pushback</strong>, <strong>3) Wildlife Hazard Management</strong>, or <strong>4) Audit Finding Closure &amp; CAPs</strong>.
-    </p>
-    <table>
-      <thead>
-        <tr>
-          <th style="width: 24%;">Lesson Stage</th>
-          <th>Communicative Goals &amp; Student Actions</th>
-          <th style="width: 34%;">20-Point Evaluation Matrix</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>1. Opening Hook</strong> (~5 min)</td>
-          <td>Interactive briefing, photo analysis, or technical scenario to get classmates speaking right away.</td>
-          <td rowspan="3">
-            <strong>Planning (5 pts):</strong> Clear goals, pacing, handouts.<br>
-            <strong>Activity (5 pts):</strong> High student talking time &amp; challenge.<br>
-            <strong>Spoken English (5 pts):</strong> Fluency, terms, pronunciation.<br>
-            <strong>Facilitation (5 pts):</strong> Presence, Q&amp;A, peer feedback.
-          </td>
-        </tr>
-        <tr>
-          <td><strong>2. Core Activity</strong> (~18 min)</td>
-          <td>Student-led simulation, information gap, role-play, or safety puzzle while the team coaches.</td>
-        </tr>
-        <tr>
-          <td><strong>3. Debrief &amp; Wrap-Up</strong> (~7 min)</td>
-          <td>Group presentations, peer feedback, vocabulary review, and spoken error-correction review.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="annex-meta">
-      <span>EASA Part-ADR.OR.D.005 Corrective Action Protocol • Findings 041 &amp; 042</span>
-      <span>Session 7 Peer-Teaching Spec • Technical English Dataset</span>
-    </div>
-  </section>
+  <h2><span class="part-num">SECTION 4</span> End-of-Module Self-Check &amp; Course Synthesis</h2>
+  <p>Complete this final printable checklist at the end of Session 6:</p>
+  <ul>
+    <li>&#9744; I can navigate EASA <em>Easy Access Rules</em> PDFs (<code>ADR</code>, <code>SERA</code>, <code>ATM/ANS</code>, <code>Part-ATCO</code>, <code>Part-IS</code>, <code>Reg. 376/2014</code>) quickly using alphanumeric coordinates and bookmark trees.</li>
+    <li>&#9744; I can distinguish binding Hard Law (<code>shall</code>), Soft Law AMC baselines (<code>should</code> + AltMoC), and discretionary provisions (<code>may</code>).</li>
+    <li>&#9744; I can extract concrete operational procedures from Guidance Material (<code>GM</code>) and evaluate regulatory changes in EASA <code>NPAs</code>.</li>
+    <li>&#9744; I can synthesize an unfolding operational crisis and deliver a structured, plain-English 3-minute executive briefing and written CAP summary.</li>
+  </ul>
 
 </body>
 </html>
