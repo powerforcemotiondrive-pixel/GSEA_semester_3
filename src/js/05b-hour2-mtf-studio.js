@@ -494,7 +494,7 @@
 
         <div class="flex flex-wrap gap-1.5 border-b border-slate-200 pb-3">
           ${tabs.map(t => `
-            <button type="button" onclick="window.switchHour2MtfOption(${sNum}, '${t.id}')" class="px-3 py-1.5 text-xs font-semibold border rounded-none cursor-pointer transition-colors ${opt === t.id ? 'bg-slate-900 text-white border-slate-900' : 'bg-slate-50 text-slate-700 border-slate-300 hover:bg-slate-100'}">${t.label}</button>
+            <button type="button" onclick="window.switchHour2MtfOption(${sNum}, '${t.id}')" class="px-3 py-1.5 text-xs font-semibold border rounded-none cursor-pointer transition-colors ${opt === t.id ? 'bg-[#009FE3] text-white border-slate-900' : 'bg-slate-50 text-slate-700 border-slate-300 hover:bg-slate-100'}">${t.label}</button>
           `).join('')}
         </div>
 

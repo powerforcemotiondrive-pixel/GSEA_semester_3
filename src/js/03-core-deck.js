@@ -2434,7 +2434,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       let takeawaysHTML = "";
       if (a.takeaways && a.takeaways.length > 0) {
         takeawaysHTML = `
-          <div class="p-3.5 bg-slate-800 text-white rounded-none space-y-1.5 my-4">
+          <div class="v2-card-accent p-3.5 text-slate-900 space-y-1.5 my-4">
             <span class="text-[10px] font-bold font-mono uppercase tracking-wider text-sky-400">KEY OPERATIONAL TAKEAWAYS</span>
             <ul class="space-y-1 text-xs text-slate-200">
               ${a.takeaways.map(t => `<li class="flex items-start gap-1.5"><span class="text-sky-400 font-bold">&bull;</span><span>${t}</span></li>`).join("")}
@@ -3443,7 +3443,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   <div class="p-3.5 rounded-none bg-white border border-slate-200/90 space-y-1">
                     <div class="flex items-center justify-between">
                       <span class="font-bold text-slate-800">Session 7: FE1 Team Teaching Workshop</span>
-                      <span class="text-[10px] font-mono font-bold bg-slate-800 text-[#0284c7] font-mono px-1.5 py-0.5 rounded-none">FORMATIVE EVAL</span>
+                      <span class="text-[10px] font-mono font-bold v2-badge-sky px-1.5 py-0.5 rounded-none">FORMATIVE EVAL</span>
                     </div>
                     <p class="text-[11.5px] text-slate-600 leading-relaxed">
                       You will collaborate in small peer groups to co-teach a 20-minute technical lesson on an assigned aerodrome safety topic, demonstrating clear spoken instruction and student interaction.

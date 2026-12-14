@@ -702,7 +702,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           <div class="p-5 bg-white border border-slate-200 rounded-none  space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none  bg-slate-800">NOTES</span>
+                <span class="v2-badge-neutral text-xs px-2.5 py-1">NOTES</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${debrief.title || 'Activity 6: Presentation Reflections & Teacher Feedback'}</h4>
                   <p class="text-[11px] text-slate-500">${debrief.summary || 'Record your team reflections, teacher feedback on language and pronunciation, and action points for your semester portfolio. Auto-saved in browser.'}</p>
