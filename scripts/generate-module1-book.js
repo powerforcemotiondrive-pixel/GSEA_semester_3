@@ -14,7 +14,7 @@ const { execSync } = require('child_process');
 const { PDFDocument } = require('pdf-lib');
 
 const rootDir = path.resolve(__dirname, '..');
-const docsDir = path.join(rootDir, 'docs');
+const docsDir = '/Users/philparris/Documents/ENAC_docs/gsea/s3/m1';
 const scriptsDir = path.join(rootDir, 'scripts');
 const frontMatterHtml = path.join(scriptsDir, 'module1_book_front_matter.html');
 const tempFrontMatterPdf = '/tmp/m1_front_matter.pdf';
@@ -45,17 +45,11 @@ async function run() {
   const pdfFilesToMerge = [
     tempFrontMatterPdf,
     path.join(docsDir, 'GSEA_S3_M1_S1_Lesson_Worksheet.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S1_EASA_Part_ADR_OPS_Synthesis.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S2_Lesson_Worksheet.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S2_EASA_SIB_2024_09_Ramp_Safety.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S3_Lesson_Worksheet.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S3_EASA_Runway_Safety_Case.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S4_EASA_Airfield_Audit_Report.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S5_Lesson_Worksheet.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S5_Incident_Investigation_Dossier.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S6_Lesson_Worksheet.pdf'),
-    path.join(docsDir, 'GSEA_S3_M1_S6_EASA_Corrective_Action_Plan.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S7_Lesson_Worksheet.pdf')
   ];
 
