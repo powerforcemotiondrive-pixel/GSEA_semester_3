@@ -891,8 +891,8 @@
       if (dockTitle) {
         if (page.isImmersion || (page.tag && page.tag.includes("Immersion"))) {
           dockTitle.textContent = "English Immersion & Destinations";
-        } else if (page.isDocsHub || page.title.includes("Document Library") || page.title.includes("Student Book")) {
-          dockTitle.textContent = "Module 1 Document Library";
+        } else if (page.isDocsHub || page.title.includes("Library") || page.title.includes("Student Book")) {
+          dockTitle.textContent = "Library";
         } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
           dockTitle.textContent = "Semester 3 Objectives";
         } else if (page.isAdmin) {
@@ -930,8 +930,8 @@
         actionContainer.appendChild(portBtn);
       } else if (page.isImmersion) {
         actionContainer.appendChild(createThemedCTA("Open Immersion Guide", "immersion_overview", "immersion.html"));
-      } else if (page.isDocsHub || page.title.includes("Document Library") || page.title.includes("Student Book")) {
-        actionContainer.appendChild(createThemedCTA("Open Document Library", "docs_hub", ""));
+      } else if (page.isDocsHub || page.title.includes("Library") || page.title.includes("Student Book")) {
+        actionContainer.appendChild(createThemedCTA("Open Library", "docs_hub", ""));
       } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
         actionContainer.appendChild(createThemedCTA("Open Student Guide", "student_guide", ""));
       } else if (page.isAdmin) {
@@ -1762,7 +1762,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
         modalState.tab = 'docs_hub';
         tagEl.textContent = "LV125E • Technical English";
-        titleEl.textContent = "Module 1 Student Book & Document Library";
+        titleEl.textContent = "Library";
       } else if (isObjectivesSession) {
         if (docsHubTab) docsHubTab.classList.add('hidden');
         if (immersionOverviewTab) immersionOverviewTab.classList.add('hidden');

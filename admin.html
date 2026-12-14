@@ -62,7 +62,7 @@
       
       <!-- Back Navigation -->
       <div class="flex items-center space-x-2 shrink-0">
-        <a href="index.html" class="flex items-center space-x-1.5 bg-[#009FE3] hover:bg-[#009FE3] text-white px-3.5 py-1.5 rounded-none font-semibold text-xs transition-all cursor-pointer shrink-0">
+        <a href="index.html" class="flex items-center space-x-1.5 bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white px-3.5 py-1.5 rounded-none font-semibold text-xs transition-colors cursor-pointer shrink-0">
           <svg class="w-3.5 h-3.5 stroke-[2.5] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"></path>
           </svg>
@@ -93,9 +93,9 @@
       <section id="section-groups" class="space-y-6">
         <!-- === PROMO_GROUPS_STATIC_START === -->
         <!-- Overview Card -->
-        <div class="bg-gradient-to-r from-slate-50 to-sky-50/40 border border-slate-200 rounded-none p-4 sm:p-5">
+        <div class="bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white bg-slate-800">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-mono font-semibold tracking-wide text-slate-700 bg-white border border-slate-200">
               
               Promotion: GSEA 25A • 29 Students
             </span>
@@ -124,7 +124,7 @@
           <div class="border border-slate-200 rounded-none p-4 bg-white">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3 border-b border-slate-100">
               <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded-none text-white font-mono text-[11px] font-bold bg-[#009FE3]">LV125E</span>
+                <span class="px-2 py-0.5 rounded-none text-[#0284c7] font-mono text-[11px] font-semibold bg-sky-50 border border-sky-200">LV125E</span>
                 <span class="text-xs font-bold text-slate-800">Technical English (AT)</span>
               </div>
               <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-0.5 rounded-none">3 Groups • 15 Weeks</span>
@@ -313,9 +313,9 @@
       <!-- Section 2: Weekly Calendar -->
       <section id="section-calendar" class="space-y-6 hidden">
         <!-- Overview Card -->
-        <div class="bg-gradient-to-r from-slate-50 to-sky-50/40 border border-slate-200 rounded-none p-4 sm:p-5">
+        <div class="bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white bg-[#009FE3]" id="standalone-cal-promo-badge">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-mono font-semibold tracking-wide text-[#0284c7] bg-sky-50 border border-sky-200" id="standalone-cal-promo-badge">
               
               Semester 3 Schedule • 15 Weeks (GSEA 25A)
             </span>
@@ -357,9 +357,9 @@
       <!-- Section 3: FE Tutorial Rotas -->
       <section id="section-rota" class="space-y-6 hidden">
         <!-- Overview Card -->
-        <div class="bg-gradient-to-r from-slate-50 to-sky-50/40 border border-slate-200 rounded-none p-4 sm:p-5">
+        <div class="bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white bg-slate-800" id="standalone-rota-promo-badge">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-mono font-semibold tracking-wide text-slate-700 bg-white border border-slate-200" id="standalone-rota-promo-badge">
               
               Official Formative Evaluation Rota • GSEA 25A
             </span>
@@ -1101,30 +1101,30 @@
     if (timelineEl) {
       timelineEl.innerHTML = `
         <!-- Active Track Schedule & Faculty Banner -->
-        <div class="bg-slate-800 text-white p-3.5 sm:p-4 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-slate-700/60">
+        <div class="bg-white text-slate-900 p-3.5 sm:p-4 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-slate-200 border-l-2 border-l-[#009FE3]">
           <div class="flex items-center gap-3">
-            <span class="px-2.5 py-1 rounded-none font-mono font-bold text-xs bg-[#009FE3] text-slate-600 border border-amber-300/30">
+            <span class="px-2.5 py-1 rounded-none font-mono font-semibold text-xs bg-sky-50 text-[#0284c7] border border-sky-200">
               ${calSched.code}
             </span>
             <div>
-              <h3 class="text-sm font-bold text-white">
+              <h3 class="text-sm font-bold text-slate-900">
                 ${calSched.name} — Weekly Schedule &amp; Milestones
               </h3>
-              <p class="text-xs text-slate-300 mt-0.5">
+              <p class="text-xs text-slate-600 mt-0.5">
                 ${calSched.dayTime} • Teachers: ${calSched.faculty}
               </p>
             </div>
           </div>
-          <span class="self-start sm:self-auto px-2.5 py-1 rounded-none text-[11px] font-mono font-bold bg-white/10 text-slate-200 border border-white/15">
+          <span class="self-start sm:self-auto px-2.5 py-1 rounded-none text-[11px] font-mono font-semibold bg-slate-100 text-slate-700 border border-slate-200">
             ${calSched.totalWeeks} Weeks • 2 Modules + 2 FEs
           </span>
         </div>
 
         ${calSched.modules.map(mod => `
           <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
-            <div class="p-3 text-white flex items-center justify-between" style="background-color: ${mod.headerBg};">
+            <div class="p-3 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex items-center justify-between">
               <span class="font-bold text-xs uppercase tracking-wide">${mod.title}</span>
-              <span class="text-[11px] bg-white/20 px-2 py-0.5 rounded-none font-mono font-bold">${mod.weeks}</span>
+              <span class="text-[11px] bg-white text-slate-700 border border-slate-200 px-2 py-0.5 rounded-none font-mono font-semibold">${mod.weeks}</span>
             </div>
             <div class="divide-y divide-slate-100 text-xs">
               ${mod.sessions.map(s => {
@@ -1140,7 +1140,7 @@
                   return `
                     <div class="p-3.5 flex flex-wrap items-center justify-between gap-2 bg-white border-b border-slate-200">
                       <div class="flex items-center gap-3">
-                        <span class="px-2 py-1 rounded-none font-mono text-[10px] font-bold text-white bg-amber-50 text-amber-800 border border-amber-200">${s.week}</span>
+                        <span class="px-2 py-1 rounded-none font-mono text-[10px] font-semibold bg-amber-50 text-amber-800 border border-amber-200">${s.week}</span>
                         <div>
                           <span class="font-bold text-amber-950 block">${s.title}</span>
                           <span class="text-amber-800 text-[11px] flex flex-wrap items-center gap-1">${s.subtitle}${roomBadgesHtml}</span>
@@ -1190,7 +1190,7 @@
     if (headerBar) {
       headerBar.innerHTML = `
         <div class="flex items-center gap-2.5">
-          <span class="px-2.5 py-1 rounded-none font-mono font-bold text-white text-[11px] bg-[#009FE3]">
+          <span class="px-2.5 py-1 rounded-none font-mono font-semibold text-[#0284c7] text-[11px] bg-sky-50 border border-sky-200">
             ${courseSched.code}
           </span>
           <div>
@@ -1223,9 +1223,9 @@
 
           <!-- Table 1: FE1 -->
           <div id="admin-rota-section-fe1" class="border border-slate-200 rounded-none overflow-hidden bg-white">
-            <div class="p-3 bg-slate-800 text-white flex items-center justify-between">
+            <div class="p-3 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex items-center justify-between">
               <span class="font-bold text-xs uppercase tracking-wider">Module 1 — ${fe1.title} (${fe1.dateStr})</span>
-              <span class="text-[10px] font-mono bg-[#009FE3] text-white px-2 py-0.5 rounded-none font-bold">FE1 (${fe1.week})</span>
+              <span class="text-[10px] font-mono bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none font-semibold">FE1 (${fe1.week})</span>
             </div>
             <table class="w-full text-left text-xs border-collapse">
               <thead>
@@ -1272,9 +1272,9 @@
           <div id="admin-rota-section-mtf" class="space-y-6">
           <!-- Table 2: MTF Practice Test (Primary 24 Slots) -->
           <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
-            <div class="p-3 bg-slate-800 text-white flex items-center justify-between">
+            <div class="p-3 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex items-center justify-between">
               <span class="font-bold text-xs uppercase tracking-wider">Module 2 — ${mtf.title} (${mtf.dates})</span>
-              <span class="text-[10px] font-mono bg-sky-600 text-white px-2 py-0.5 rounded-none font-bold">24 Primary Slots across 2 Weeks</span>
+              <span class="text-[10px] font-mono bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none font-semibold">24 Primary Slots across 2 Weeks</span>
             </div>
             <table class="w-full text-left text-xs border-collapse">
               <thead>
