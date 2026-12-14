@@ -62,7 +62,7 @@
               </div>
 
               <div class="flex items-start gap-2.5 p-3 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0 bg-emerald-700">04</span>
+                <span class="text-[#0284c7] text-xs font-bold px-2 py-0.5 rounded-none shrink-0 bg-sky-50 border border-sky-200">04</span>
                 <div>
                   <h5 class="font-bold text-slate-800">Equal Contribution &amp; Teacher Feedback Integration</h5>
                   <p class="text-[11px] text-slate-600 mt-0.5 leading-relaxed">Contribute equally across team members and engage actively with teacher feedback and language corrections during the class debrief.</p>
@@ -103,7 +103,7 @@
               <!-- Idea 2: Interactive Decision Quiz -->
               <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-sky-200 transition-all">
                 <div class="flex items-center justify-between">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold uppercase tracking-wider bg-[#009FE3]">Idea 2 • Quiz</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-[#0284c7] text-[10px] font-bold uppercase tracking-wider bg-sky-50 border border-sky-200">Idea 2 • Quiz</span>
                   <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Interactive Voting</span>
                 </div>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800">&ldquo;True, False, or Immediate Hazard?&rdquo; Live Quiz</h5>
@@ -119,7 +119,7 @@
               <!-- Idea 3: Pair Discussion & Safety Pitch -->
               <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-sky-200 transition-all">
                 <div class="flex items-center justify-between">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold uppercase tracking-wider bg-sky-700">Idea 3 • Speaking</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-[#0284c7] text-[10px] font-bold uppercase tracking-wider bg-sky-50 border border-sky-200">Idea 3 • Speaking</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">Pair Discussion</span>
                 </div>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800">&ldquo;The 90-Second Operational Pitch&rdquo;</h5>
@@ -135,7 +135,7 @@
               <!-- Idea 4: Vocabulary Matching & Error-Spotting -->
               <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-sky-200 transition-all">
                 <div class="flex items-center justify-between">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold uppercase tracking-wider bg-emerald-700">Idea 4 • Vocabulary</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-[#0284c7] text-[10px] font-bold uppercase tracking-wider bg-sky-50 border border-sky-200">Idea 4 • Vocabulary</span>
                   <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Match &amp; Error Check</span>
                 </div>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800">&ldquo;Find the Technical Discrepancy&rdquo; Challenge</h5>
@@ -204,7 +204,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
                     <span class="text-[10px] font-bold uppercase text-[#0284c7]">Step 4</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold bg-emerald-700">Feedback</span>
+                    <span class="px-2 py-0.5 rounded-none text-[#0284c7] font-mono text-[10px] font-bold bg-sky-50 border border-sky-200">Feedback</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Wrap-Up &amp; Teacher Feedback</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Review answers together. At the end of class, the teacher delivers constructive feedback and spoken language corrections.</p>
@@ -364,7 +364,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
                     <span class="text-[10px] font-bold uppercase text-[#0284c7]">Stage 4</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold bg-emerald-700">20–26 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-[#0284c7] font-mono text-[10px] font-bold bg-sky-50 border border-sky-200">20–26 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Portfolio Check</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Present personal vocabulary log with recorded Module 2 vocabulary. Conduct self-critique of strengths and weaknesses.</p>
