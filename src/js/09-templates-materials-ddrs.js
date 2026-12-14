@@ -132,7 +132,7 @@
                   </div>
 
                   <!-- Back Side -->
-                  <div class="flashcard-back v2-card-accent text-slate-900 rounded-none p-6 flex flex-col justify-between items-center text-center">
+                  <div class="flashcard-back bg-slate-800 border border-slate-800 text-white rounded-none p-6 flex flex-col justify-between items-center text-center">
                     <div class="w-full flex justify-between items-center text-xs text-slate-400 font-mono">
                       <span class="text-slate-300 font-bold">${currentTerm.term}</span>
                       <span class="px-2 py-0.5 rounded-none bg-white/20 text-white font-bold">Definition</span>
