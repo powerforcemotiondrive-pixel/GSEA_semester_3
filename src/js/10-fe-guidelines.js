@@ -8,7 +8,7 @@
           <!-- Executive Overview Card -->
           <div class="bg-white border border-slate-200/90 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" style="background-color: ${theme.primary};">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" >
                 
                 30-Minute Interactive Session • Teams of Up to 4 Students
               </span>
@@ -28,7 +28,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" ></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   4 Core Communicative Objectives (B2 Standard)
                 </h4>
@@ -38,7 +38,7 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
               <div class="flex items-start gap-2.5 p-3 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0" style="background-color: ${theme.primary};">01</span>
+                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0" >01</span>
                 <div>
                   <h5 class="font-bold text-slate-800">Spoken Breakdown of the EASA Extract</h5>
                   <p class="text-[11px] text-slate-600 mt-0.5 leading-relaxed">Explain the regulatory background, safety issue, and operational meaning in clear, plain English without reading from slides or notes.</p>
@@ -46,7 +46,7 @@
               </div>
 
               <div class="flex items-start gap-2.5 p-3 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0" style="background-color: ${theme.primary};">02</span>
+                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0" >02</span>
                 <div>
                   <h5 class="font-bold text-slate-800">Teach 3 to 5 New Technical Words</h5>
                   <p class="text-[11px] text-slate-600 mt-0.5 leading-relaxed">Teach key specialized terms from your extract with simple plain English definitions and practical aerodrome examples.</p>
@@ -54,7 +54,7 @@
               </div>
 
               <div class="flex items-start gap-2.5 p-3 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0" style="background-color: ${theme.primary};">03</span>
+                <span class="text-white text-xs font-bold px-2 py-0.5 rounded-none shrink-0" >03</span>
                 <div>
                   <h5 class="font-bold text-slate-800">Lead Creative Classmate Exercises</h5>
                   <p class="text-[11px] text-slate-600 mt-0.5 leading-relaxed">Engage classmates with reading comprehension questions, mini-quizzes, or pair speaking tasks. Creativity and imagination are strongly encouraged!</p>
@@ -153,7 +153,7 @@
           <!-- Structured 30-Minute Roadmap (4 Steps) -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 Structured 30-Minute Activity Flow (4 Steps)
               </h4>
@@ -165,7 +165,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Step 1</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">Breakdown</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >Breakdown</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Extract Spoken Breakdown</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Introduce your team, present your chosen EASA extract, and explain the core safety requirement in clear, plain English.</p>
@@ -178,7 +178,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
                     <span class="text-[10px] font-bold uppercase text-[#0284c7]">Step 2</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.accent};">Vocabulary</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >Vocabulary</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Teach New Technical Words</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Highlight 3 to 5 key technical terms from the extract. Explain meanings in plain English and provide concrete examples.</p>
@@ -191,7 +191,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Step 3</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">Activity</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >Activity</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Lead Classmate Exercises</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Classmates complete your reading comprehension questions, quiz, or speaking tasks in pairs or small groups.</p>
@@ -218,7 +218,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" ></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   6 EASA Regulatory Topics (Module 1 Scope)
                 </h4>
@@ -294,7 +294,7 @@
           <!-- Executive Overview Card -->
           <div class="bg-white border border-slate-200/90 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" style="background-color: ${theme.primary};">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" >
                 
                 30-Minute Oral Tutorial Slot • In Pairs
               </span>
@@ -313,7 +313,7 @@
           <!-- 30-Minute Roadmap (5 Stages) -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 The 30-Minute Oral Tutorial Roadmap
               </h4>
@@ -325,7 +325,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 1</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">0–2 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >0–2 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Welcome &amp; Setup</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Connect laptop or visual aids (slides, technical drawings). Teacher confirms topic choice and partner roles.</p>
@@ -338,7 +338,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
                     <span class="text-[10px] font-bold uppercase text-[#0284c7]">Stage 2</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.accent};">2–14 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >2–14 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Aircraft / Airline Presentation</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Deliver your collaborative briefing with visual supports. Equal 50/50 talking time (~6 mins each). <em>No reading!</em></p>
@@ -351,7 +351,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 3</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">14–20 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >14–20 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Teacher Q&amp;A</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Spontaneous questions testing technical comprehension, fleet strategy, aerodynamic features, and safety record.</p>
@@ -377,7 +377,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 5</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">26–30 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >26–30 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Feedback &amp; Targets</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Receive examiner feedback on technical fluency, pronunciation, grammar control, and future targets.</p>
@@ -391,7 +391,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" ></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   Module 2 Activity: Aircraft or Airline Comprehensive Profile
                 </h4>
@@ -410,7 +410,7 @@
               <!-- Dimension 1: Technical Details -->
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 1</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 1</span>
                   <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Technical Info</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Technical Information &amp; Specifications</h5>
@@ -423,7 +423,7 @@
               <!-- Dimension 2: Key Figures & Metrics -->
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 2</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 2</span>
                   <span class="text-[10px] font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Key Figures</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Key Figures &amp; Operational Metrics</h5>
@@ -436,7 +436,7 @@
               <!-- Dimension 3: Historical Moments -->
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 3</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 3</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">History</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Historical Moments &amp; Milestones</h5>
@@ -449,7 +449,7 @@
               <!-- Dimension 4: Safety Record & Occurrences -->
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 4</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 4</span>
                   <span class="text-[10px] font-bold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-none border border-rose-200">Safety Analysis</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Safety Record, Incidents &amp; Upgrades</h5>
@@ -464,7 +464,7 @@
           <!-- Vocabulary Activation Box -->
           <div class="border border-sky-200 rounded-none p-4 bg-sky-50/50 space-y-2.5">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h5 class="text-xs font-bold text-slate-900 uppercase tracking-wide">
                 Mandatory Vocabulary Activation (Module 2 Sessions 1 to 4)
               </h5>
@@ -517,7 +517,7 @@
           <!-- Executive Overview Card -->
           <div class="bg-white border border-slate-200/90 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" style="background-color: ${theme.primary};">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" >
                 
                 30-Minute Oral Tutorial Slot • In Pairs / Trios
               </span>
@@ -536,7 +536,7 @@
           <!-- 30-Minute Roadmap (5 Stages) -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 The 30-Minute Oral Tutorial Roadmap
               </h4>
@@ -548,7 +548,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 1</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">0–2 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >0–2 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Welcome &amp; Setup</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Connect laptop/tablet to display, confirm visual slides. Teacher confirms current event selection and spokesperson roles.</p>
@@ -561,7 +561,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-teal-100">
                     <span class="text-[10px] font-bold uppercase text-teal-700">Stage 2</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.accent};">2–14 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >2–14 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-teal-950 mt-2">Spoken Press Briefing</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Deliver 10–12 minute structured press briefing analyzing the current event: facts, causal analysis, operational impact, and mitigation measures (5–6 min each).</p>
@@ -574,7 +574,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 3</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">14–22 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >14–22 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Press Q&amp;A Defense</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Spontaneous questions by the teacher acting as investigative journalists. Defend decisions and technical nuances calmly.</p>
@@ -587,7 +587,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 4</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">22–26 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >22–26 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Aeronautical Portfolio Audit</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Review personal Technical Vocabulary Log and course self-study progress.</p>
@@ -600,7 +600,7 @@
                 <div>
                   <div class="flex items-center justify-between pb-1.5 border-b border-slate-100">
                     <span class="text-[10px] font-bold uppercase text-slate-400">Stage 5</span>
-                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.primary};">26–30 min</span>
+                    <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" >26–30 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Detailed Feedback</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Immediate teacher feedback on pronunciation, technical vocabulary, fluency, and provisional grade out of 20.</p>
@@ -614,7 +614,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" ></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   FE3 Case Study Domain Options
                 </h4>
@@ -624,19 +624,19 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
               <div class="border border-slate-200 rounded-none p-4 bg-white">
-                <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DOMAIN 1</span>
+                <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DOMAIN 1</span>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800 mt-2">Severe Weather &amp; Climate Disruptions</h5>
                 <p class="text-[11px] text-slate-600 mt-1.5 leading-relaxed">Analysis of a recent major severe weather event: extreme clear-air turbulence encounter causing cabin injuries, severe winter freezing fog grounding hub operations, or volcanic ash airspace closures.</p>
               </div>
 
               <div class="border border-slate-200 rounded-none p-4 bg-white">
-                <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DOMAIN 2</span>
+                <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DOMAIN 2</span>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800 mt-2">In-Flight Medical Emergencies &amp; Human Factors</h5>
                 <p class="text-[11px] text-slate-600 mt-1.5 leading-relaxed">Analysis of an in-flight medical diversion (cardiac arrest, hypoxia incident, severe cabin decompression, or acute mental health crisis) and crew CRM / ground telemedicine response.</p>
               </div>
 
               <div class="border border-slate-200 rounded-none p-4 bg-white">
-                <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DOMAIN 3</span>
+                <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DOMAIN 3</span>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800 mt-2">Airport Security Breaches &amp; Airworthiness Directives</h5>
                 <p class="text-[11px] text-slate-600 mt-1.5 leading-relaxed">Analysis of a perimeter breach / contraband detection incident, biometric screening controversy, emergency fleet grounding by EASA/FAA, or urgent maintenance safety directive.</p>
               </div>
@@ -647,7 +647,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" ></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   The 4 Mandatory Press Briefing Dimensions
                 </h4>
@@ -658,7 +658,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 1</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 1</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">Situation Overview</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Initial Incident Facts &amp; Context</h5>
@@ -671,7 +671,7 @@
 
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 2</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 2</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">Causal Analysis</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Technical &amp; Human Factors Root Causes</h5>
@@ -684,7 +684,7 @@
 
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 3</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 3</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">Immediate Response</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Operational &amp; Crisis Management Execution</h5>
@@ -697,7 +697,7 @@
 
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
-                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 4</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" >DIMENSION 4</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">Corrective Measures</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Long-term Corrective Actions &amp; Regulation</h5>
@@ -713,7 +713,7 @@
           <!-- Presentation Rules & Media Poise -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 Presentation Rules &amp; Media Poise
               </h4>
@@ -755,7 +755,7 @@
           <!-- 5 Core Objectives -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 5 Core Learning Objectives (B2 Standards)
               </h4>
@@ -763,7 +763,7 @@
 
             <div class="space-y-2.5">
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">01</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >01</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Structure and Lead an Interactive 30-Minute Aerodrome Lesson</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -773,7 +773,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">02</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >02</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Deliver Clear, Actionable Spoken Instructions in Plain B2 English</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -783,7 +783,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">03</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >03</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Facilitate Small-Group Spoken Interaction &amp; Monitor Classmates</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -793,7 +793,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">04</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >04</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Activate Module 1 Technical Aerodrome Phraseology in Context</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -803,7 +803,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">05</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >05</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Conduct a Collaborative Plenary Debrief &amp; Peer Evaluation</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -833,7 +833,7 @@
           <!-- 5 Core Objectives -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 5 Core Learning Objectives (B2 Standards)
               </h4>
@@ -841,7 +841,7 @@
 
             <div class="space-y-2.5">
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">01</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >01</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Deliver a Structured Aircraft / Airline Profile Presentation</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -851,7 +851,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">02</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >02</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Engage in Spontaneous Technical Dialogue (Teacher Q&amp;A)</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -861,7 +861,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">03</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >03</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Activate Module 2 Aerospace Vocabulary (Sessions 1 to 4)</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -871,7 +871,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">04</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >04</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Demonstrate Grammatical Precision &amp; Comparative Structures</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -881,7 +881,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">05</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >05</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Exhibit Autonomous Portfolio Habits &amp; Self-Critique</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -911,7 +911,7 @@
           <!-- 5 Core Objectives -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 5 Core Learning Objectives
               </h4>
@@ -919,7 +919,7 @@
 
             <div class="space-y-2.5">
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">01</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >01</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Deliver a Structured Press Briefing</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -929,7 +929,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">02</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >02</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Engage in Spontaneous Press Conference Defense (Teacher Q&amp;A)</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -939,7 +939,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">03</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >03</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Activate Specialized Platform Vocabulary</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -949,7 +949,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">04</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >04</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Demonstrate Grammatical Precision &amp; Syntactic Range</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -959,7 +959,7 @@
               </div>
 
               <div class="flex items-start gap-3 p-3.5 bg-white border border-slate-200 rounded-none">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme.primary};">05</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" >05</span>
                 <div>
                   <h5 class="text-xs sm:text-sm font-bold text-slate-800">Exhibit Autonomous Portfolio Habits &amp; Constructive Self-Critique</h5>
                   <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mt-0.5">
@@ -986,7 +986,7 @@
           <div class="bg-white border border-slate-200/90 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Official Rubric • Technical English (AT • LV125E)</span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" style="background-color: ${theme.primary};">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" >
                 Total: 20 Points • 4 Criteria (5 Pts Each)
               </span>
             </div>
@@ -1014,7 +1014,7 @@
                     <div>1. Lesson Preparation &amp; Structure</div>
                     <span class="text-[10px] font-normal text-slate-500">Design, objectives, timing balance &amp; team coordination</span>
                   </td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">5</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >5</td>
                   <td class="p-3 text-slate-600 leading-relaxed">
                     Well-organized 30-minute lesson structure with clear learning objectives; engaging context hook; smooth sequence of steps; balanced, equal contribution across all 3 to 4 team members. <strong>Zero reading from written notes or scripts!</strong>
                   </td>
@@ -1024,7 +1024,7 @@
                     <div>2. Communicative Activity &amp; Ideas</div>
                     <span class="text-[10px] font-normal text-slate-500">Originality, peer interaction &amp; practical task design</span>
                   </td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">5</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >5</td>
                   <td class="p-3 text-slate-600 leading-relaxed">
                     Creative, engaging communicative task (role-play, incident debate, audit inspection, or CAP negotiation) that gets classmates actively speaking in pairs/groups; avoids passive lecturing; keeps students invested throughout.
                   </td>
@@ -1034,7 +1034,7 @@
                     <div>3. Instruction Delivery &amp; Facilitation</div>
                     <span class="text-[10px] font-normal text-slate-500">Clarity, voice projection, ICQs &amp; group monitoring</span>
                   </td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">5</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >5</td>
                   <td class="p-3 text-slate-600 leading-relaxed">
                     Spoken instructions delivered in clear, plain B2 English without confusion; effective checking of comprehension (ICQs) before starting; active circulating among tables to coach peers; confident moderation of the plenary debrief.
                   </td>
@@ -1044,7 +1044,7 @@
                     <div>4. Technical English &amp; Pronunciation</div>
                     <span class="text-[10px] font-normal text-slate-500">Accuracy, vocabulary activation &amp; spoken fluency</span>
                   </td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">5</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >5</td>
                   <td class="p-3 text-slate-600 leading-relaxed">
                     Natural activation of at least 6 to 8 specialized Module 1 aerodrome terms (OLS, SIB, derogation, Level 1 non-compliance, Swiss Cheese, CAP); intelligible pronunciation and correct word stress; solid grammatical control with functional structures.
                   </td>
@@ -1084,7 +1084,7 @@
           <div class="bg-white border border-slate-200/90 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Official Rubric • Technical English (AT)</span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" style="background-color: ${theme.primary};">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" >
                 Total: 20 Points • Continuous Assessment
               </span>
             </div>
@@ -1109,37 +1109,37 @@
               <tbody class="divide-y divide-slate-100 bg-white">
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">1. Fluency &amp; Coherence</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Speech flows naturally without long hesitations. Ideas linked smoothly with linking words. <strong>Strictly no reading from notes or slides!</strong></td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">2. Pronunciation &amp; Clarity</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">3</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >3</td>
                   <td class="p-3 text-slate-600">Intelligible pronunciation and correct syllable stress placed on aerospace terms (<em>aero-DY-na-mics, ma-nu-FAC-tu-rer, ef-FI-cien-cy, ca-PA-ci-ty, sta-bi-LI-zer</em>).</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">3. Grammar &amp; Sentence Structure</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Accurate comparative/superlative evaluations, past narrative tenses for incident chronologies, and cause/effect connectors.</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">4. Vocabulary &amp; Topic Vocabulary</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Active, accurate deployment of at least <strong>6 to 8 specialized technical terms</strong> from Module 2 (aerodynamics, aircraft anatomy, commercial fleets, accident investigation).</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">5. Interaction &amp; Teamwork</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">2.5</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >2.5</td>
                   <td class="p-3 text-slate-600">Equal 50/50 balance between partners (~6 mins each), smooth handovers, and spontaneous, thoughtful responses during teacher Q&amp;A.</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">6. Portfolio &amp; Self-Critique</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">2.5</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >2.5</td>
                   <td class="p-3 text-slate-600">Updated personal vocabulary log with Module 2 terms, and mature self-critique of strong and weak points.</td>
                 </tr>
                 <tr class="bg-slate-50 font-bold border-t-2 border-slate-300">
                   <td class="p-3 uppercase">Total Score</td>
-                  <td class="p-3 text-center font-mono text-white rounded-none" style="background-color: ${theme.accent};">20</td>
+                  <td class="p-3 text-center font-mono text-white rounded-none" >20</td>
                   <td class="p-3 text-slate-700">Contributes directly to your official Semester 1 Formative Evaluation grade.</td>
                 </tr>
               </tbody>
@@ -1177,7 +1177,7 @@
           <div class="bg-white border border-slate-200/90 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Official Rubric • Technical English (AT)</span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" style="background-color: ${theme.primary};">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono" >
                 Total: 20 Points • Continuous Assessment
               </span>
             </div>
@@ -1202,37 +1202,37 @@
               <tbody class="divide-y divide-slate-100 bg-white">
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">1. Spoken Fluency &amp; Pronunciation</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Natural delivery flow without artificial reading pauses. Accurate syllable stress on technical terms (<em>cu-mu-lo-NIM-bus, de-FI-bri-lla-tor, clau-stro-PHO-bi-a, re-DUN-dan-cy</em>). <strong>Strictly no reading from notes or slides!</strong></td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">2. Technical &amp; Operational Vocabulary</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Active, accurate deployment of at least <strong>6 to 8 specialized technical terms</strong> from Module 3 (medical triage, severe meteorology, ICAO Annex 17 vs. 19, walkaround checks, MEL).</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">3. Press Briefing Structure &amp; Media Poise</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Logical progression through the 4 media briefing phases (Facts, Root Causes, Operational Response, Regulatory Follow-up). High visual clarity on slides and executive spokesperson composure.</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">4. Spontaneous Q&amp;A Defense</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">4</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >4</td>
                   <td class="p-3 text-slate-600">Agile, confident answers during teacher Q&A. Defends decisions factually, acknowledges investigative boundaries appropriately, and avoids speculation.</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">5. Teamwork &amp; Pair Balance</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">2</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >2</td>
                   <td class="p-3 text-slate-600">Equal 50/50 balance between partners (~5–6 mins each), smooth handovers, and active collaboration during the media Q&amp;A phase.</td>
                 </tr>
                 <tr class="hover:bg-slate-50/60">
                   <td class="p-3 font-bold text-slate-800">6. Portfolio &amp; Self-Critique</td>
-                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" style="background-color: ${theme.primary};">2</td>
+                  <td class="p-3 text-center font-bold font-mono text-white rounded-none" >2</td>
                   <td class="p-3 text-slate-600">Updated personal vocabulary log with Module 3 terms, and mature self-critique identifying personal strong points and Semester 2 action targets.</td>
                 </tr>
                 <tr class="bg-slate-50 font-bold border-t-2 border-slate-300">
                   <td class="p-3 uppercase">Total Score</td>
-                  <td class="p-3 text-center font-mono text-white rounded-none" style="background-color: ${theme.accent};">20</td>
+                  <td class="p-3 text-center font-mono text-white rounded-none" >20</td>
                   <td class="p-3 text-slate-700">Contributes directly to your official Semester 1 Formative Evaluation grade.</td>
                 </tr>
               </tbody>
