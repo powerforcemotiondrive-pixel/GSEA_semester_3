@@ -1842,7 +1842,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           if (feGuidelinesTab) feGuidelinesTab.classList.remove('hidden');
           if (feObjectivesTab) feObjectivesTab.classList.add('hidden');
           if (feCriteriaTab) feCriteriaTab.classList.remove('hidden');
-          if (tabContent) tabContent.classList.remove('hidden');
+          if (tabContent) tabContent.classList.add('hidden');
           if (tabPlan) tabPlan.classList.add('hidden');
           const tabVocab = document.getElementById('modal-tab-revision');
           const tabMat = document.getElementById('modal-tab-materials');
@@ -1851,7 +1851,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           if (tabMat) tabMat.classList.add('hidden');
           if (tabCriteria) tabCriteria.classList.remove('hidden');
 
-          if (['plan', 'objectives', 'revision', 'materials', 'fe_objectives'].includes(modalState.tab)) {
+          if (['plan', 'content', 'objectives', 'revision', 'materials', 'fe_objectives'].includes(modalState.tab)) {
             modalState.tab = 'fe_guidelines';
           }
         }
