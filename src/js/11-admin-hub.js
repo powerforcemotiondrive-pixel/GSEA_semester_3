@@ -1000,7 +1000,7 @@
                   ${courseSched.code}
                 </span>
                 <div>
-                  <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                  <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900">
                     Module 1 — ${fe1.title}
                   </h4>
                   <p class="text-[11px] text-slate-600 font-medium">
@@ -1067,7 +1067,7 @@
                   MTF ORAL
                 </span>
                 <div>
-                  <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                  <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900">
                     Module 2 — ${mtf.title}
                   </h4>
                   <p class="text-[11px] text-slate-600 font-medium">
@@ -1132,7 +1132,7 @@
                   OVERFLOW
                 </span>
                 <div>
-                  <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                  <h4 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-900">
                     MTF Overflow Examination Panels — 5 Candidates (Teacher 4 &amp; Teacher 5)
                   </h4>
                   <p class="text-[11px] text-slate-600 font-medium">
@@ -1289,9 +1289,6 @@
           <!-- Top Header Banner -->
           <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div class="flex items-center gap-3.5">
-              <div class="w-11 h-11 rounded-none flex items-center justify-center shrink-0 text-[#0284c7] bg-sky-50 border border-sky-200 text-xl">
-                <span></span>
-              </div>
               <div>
                 <div class="flex items-center gap-2">
                   <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold uppercase tracking-wider text-[#0284c7] bg-sky-50 border border-sky-200">${isFr ? 'GUIDE ÉTUDIANT' : 'STUDENT GUIDE'}</span>
@@ -1447,7 +1444,7 @@
             </div>
             <div class="space-y-2.5 text-xs text-slate-700">
               <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 flex items-start gap-3">
-                <span class="text-base shrink-0">👥</span>
+                <span class="text-base shrink-0"></span>
                 <div>
                   <strong class="text-slate-900 block font-bold mb-0.5">${isFr ? 'Séance 7 : Animation en Classe Inversée (Équipes de 3 à 4 étudiants)' : 'Session 7: 30-Minute Interactive Peer Lesson (Teams of 3–4)'}</strong>
                   <p class="text-[11.5px] text-slate-600 leading-relaxed">
@@ -1458,7 +1455,7 @@
                 </div>
               </div>
               <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 flex items-start gap-3">
-                <span class="text-base shrink-0">🎓</span>
+                <span class="text-base shrink-0"></span>
                 <div>
                   <strong class="text-slate-900 block font-bold mb-0.5">${isFr ? '30 Dernières Minutes : Bilan Collectif &amp; Conseils Personnalisés' : 'Final 30 Minutes: Whole-Class Feedback &amp; Teacher Debrief'}</strong>
                   <p class="text-[11.5px] text-slate-600 leading-relaxed">
@@ -1483,7 +1480,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                 <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                  <span>📋</span>
+                  <span></span>
                   <span>${isFr ? 'Plan de Cours &amp; Objectifs' : 'Lesson Plan &amp; Objectives'}</span>
                 </div>
                 <p class="text-[11.5px] text-slate-600 leading-relaxed">
@@ -1494,7 +1491,7 @@
               </div>
               <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                 <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                  <span>📖</span>
+                  <span></span>
                   <span>${isFr ? 'Supports &amp; Activités de Cours' : 'Class Content &amp; Worksheets'}</span>
                 </div>
                 <p class="text-[11.5px] text-slate-600 leading-relaxed">
@@ -1505,7 +1502,7 @@
               </div>
               <div class="p-3.5 rounded-none bg-slate-50 border border-slate-200/80 space-y-1">
                 <div class="font-bold text-slate-900 flex items-center gap-1.5">
-                  <span>🔤</span>
+                  <span></span>
                   <span>${isFr ? 'Vocabulaire Indispensable' : 'Vocabulary Revision'}</span>
                 </div>
                 <p class="text-[11.5px] text-slate-600 leading-relaxed">
@@ -1670,9 +1667,6 @@
           <!-- Top Course Header & Language Switcher Banner -->
           <div class="p-4 sm:p-5 rounded-none bg-white border border-slate-200/90 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-none flex items-center justify-center shrink-0 text-[#0284c7] bg-sky-50 border border-sky-200">
-                <span class="text-xl"></span>
-              </div>
               <div>
                 <div class="flex items-center gap-2">
                   <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold uppercase tracking-wider text-[#0284c7] bg-sky-50 border border-sky-200">AT</span>
