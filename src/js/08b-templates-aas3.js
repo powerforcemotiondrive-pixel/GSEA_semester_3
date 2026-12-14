@@ -329,7 +329,7 @@
             </div>
 
             <!-- Time of Useful Consciousness (TUC) Operational Scale -->
-            <div class="v2-card-accent p-3.5 text-slate-900 space-y-2 text-xs">
+            <div class="v2-card p-3.5 text-slate-900 space-y-2 text-xs">
               <div class="flex items-center justify-between border-b border-slate-800 pb-2">
                 <span class="font-bold text-[#0284c7] uppercase tracking-wider text-[11px]">Time of Useful Consciousness (TUC) Reference Scale</span>
                 <span class="text-slate-400 text-[10px]">ICAO Doc 8984 Manual of Civil Aviation Medicine</span>
@@ -972,7 +972,7 @@
 
             ${renderActivityInstructions(crisisAct, theme)}
 
-            <div class="v2-card-accent p-4 text-slate-900 space-y-3 text-xs">
+            <div class="v2-card p-4 text-slate-900 space-y-3 text-xs">
               <div class="flex items-center justify-between border-b border-slate-800 pb-2">
                 <span class="font-bold text-red-400 uppercase tracking-wider text-xs">Simultaneous Dual Emergency Scenario</span>
                 <span class="text-[10px] text-slate-400">Tactical Command Guide</span>

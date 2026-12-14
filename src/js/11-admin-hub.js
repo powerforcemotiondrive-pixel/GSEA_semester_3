@@ -1321,7 +1321,7 @@
           <!-- Section 1: Three Core Focus Areas -->
           <div class="p-5 rounded-none bg-white border border-slate-200 space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono flex items-center justify-center font-bold text-xs">1</span>
+              <span class="w-6 h-6 rounded-none v2-badge-sky flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="font-bold text-slate-900 text-sm">${isFr ? 'Trois Piliers Fondamentaux de l\'Année' : 'Three Core Areas for the Year'}</h4>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
@@ -1398,7 +1398,7 @@
           <div class="p-5 rounded-none bg-white border border-slate-200 space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono flex items-center justify-center font-bold text-xs">2</span>
+                <span class="w-6 h-6 rounded-none v2-badge-sky flex items-center justify-center font-bold text-xs">2</span>
                 <h4 class="font-bold text-slate-900 text-sm">${isFr ? 'Les 6 Compétences Orales Clés (Test MTF)' : 'The 6 Core Spoken Competencies (MTF Test)'}</h4>
               </div>
               <span class="text-[10px] font-mono uppercase bg-slate-100 text-slate-600 px-2 py-0.5 rounded-none font-bold">${isFr ? 'Évalué en S3' : 'Tested in S3'}</span>
@@ -1439,7 +1439,7 @@
           <!-- Section 4: Formative Evaluations (FE) Rules -->
           <div class="p-5 rounded-none bg-white border border-slate-200 space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono flex items-center justify-center font-bold text-xs">3</span>
+              <span class="w-6 h-6 rounded-none v2-badge-sky flex items-center justify-center font-bold text-xs">3</span>
               <h4 class="font-bold text-slate-900 text-sm">${isFr ? 'Déroulement de l\'Évaluation Formative 1 (EF1 • Séance 7)' : 'Formative Evaluation 1 (FE1 • Session 7) — Flipped Lesson'}</h4>
             </div>
             <div class="space-y-2.5 text-xs text-slate-700">
@@ -1474,7 +1474,7 @@
           <!-- Section 5: Using Class Space & Resources -->
           <div class="p-5 rounded-none bg-white border border-slate-200 space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono flex items-center justify-center font-bold text-xs">4</span>
+              <span class="w-6 h-6 rounded-none v2-badge-sky flex items-center justify-center font-bold text-xs">4</span>
               <h4 class="font-bold text-slate-900 text-sm">${isFr ? 'Comment Utiliser les Espaces de Cours' : 'How to Use the Class Resource Workspace'}</h4>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
@@ -1784,7 +1784,7 @@
             <!-- Card 1 -->
             <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">1</span>
+                <span class="w-6 h-6 rounded-none v2-badge-sky font-bold text-xs flex items-center justify-center">1</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Slide Lineup &amp; Big-Screen Readability
                 </h3>
@@ -1797,7 +1797,7 @@
             <!-- Card 2 -->
             <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">2</span>
+                <span class="w-6 h-6 rounded-none v2-badge-sky font-bold text-xs flex items-center justify-center">2</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Module 1: EASA Aerodrome Documents &amp; Safety Cases
                 </h3>
@@ -1810,7 +1810,7 @@
             <!-- Card 3 -->
             <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">3</span>
+                <span class="w-6 h-6 rounded-none v2-badge-sky font-bold text-xs flex items-center justify-center">3</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Module 2: MTF ICAO Level Test Preparation
                 </h3>
@@ -1823,7 +1823,7 @@
             <!-- Card 4 -->
             <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">4</span>
+                <span class="w-6 h-6 rounded-none v2-badge-sky font-bold text-xs flex items-center justify-center">4</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Continuous Assessment &amp; eCampus Homework
                 </h3>
