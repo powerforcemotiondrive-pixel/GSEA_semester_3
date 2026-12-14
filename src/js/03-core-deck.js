@@ -892,7 +892,7 @@
         if (page.isImmersion || (page.tag && page.tag.includes("Immersion"))) {
           dockTitle.textContent = "English Immersion & Destinations";
         } else if (page.isDocsHub || page.title.includes("Library") || page.title.includes("Student Book")) {
-          dockTitle.textContent = "Library";
+          dockTitle.textContent = "Documents Library";
         } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
           dockTitle.textContent = "Semester 3 Objectives";
         } else if (page.isAdmin) {
@@ -931,7 +931,7 @@
       } else if (page.isImmersion) {
         actionContainer.appendChild(createThemedCTA("Open Immersion Guide", "immersion_overview", "immersion.html"));
       } else if (page.isDocsHub || page.title.includes("Library") || page.title.includes("Student Book")) {
-        actionContainer.appendChild(createThemedCTA("Open Library", "docs_hub", ""));
+        actionContainer.appendChild(createThemedCTA("Open Documents Library", "docs_hub", ""));
       } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
         actionContainer.appendChild(createThemedCTA("Open Student Guide", "student_guide", ""));
       } else if (page.isAdmin) {
@@ -1762,7 +1762,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
         modalState.tab = 'docs_hub';
         tagEl.textContent = "LV125E • Technical English";
-        titleEl.textContent = "Library";
+        titleEl.textContent = "Documents Library";
       } else if (isObjectivesSession) {
         if (docsHubTab) docsHubTab.classList.add('hidden');
         if (immersionOverviewTab) immersionOverviewTab.classList.add('hidden');

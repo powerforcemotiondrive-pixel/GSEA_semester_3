@@ -988,9 +988,9 @@
 
       if (modNumber === 1) {
         pages.push({
-          tag: "Technical English • Library",
-          title: "Library",
-          description: "Welcome to the Module 1 Library. Access the complete, all-in-one Module 1 Student Book or directly download individual session PDF worksheets and authentic EASA technical dossiers.<br><br><em>Subject overview:</em> Comprehensive 79-page student course book (complete with syllabus objectives, study guide, 7 session worksheets, authentic EASA regulation dossiers, and FE1 flipped lesson guidelines) plus 1-click downloads for every session file.<br><br>Download the full Student Book for offline study on tablet or laptop, or consult individual dossiers during classroom discussions.",
+          tag: "Technical English • Documents Library",
+          title: "Documents Library",
+          description: "Welcome to the Module 1 Documents Library. Access the complete, all-in-one Module 1 Student Book or directly download individual session PDF worksheets and authentic EASA technical dossiers.<br><br><em>Subject overview:</em> Comprehensive 79-page student course book (complete with syllabus objectives, study guide, 7 session worksheets, authentic EASA regulation dossiers, and FE1 flipped lesson guidelines) plus 1-click downloads for every session file.<br><br>Download the full Student Book for offline study on tablet or laptop, or consult individual dossiers during classroom discussions.",
           sessionNum: 10,
           isDocsHub: true,
           imageUrl: "images/ddrs_aas_mod1.jpg"
@@ -1969,7 +1969,7 @@
         if (page.isImmersion || (page.tag && page.tag.includes("Immersion"))) {
           dockTitle.textContent = "English Immersion & Destinations";
         } else if (page.isDocsHub || page.title.includes("Library") || page.title.includes("Student Book")) {
-          dockTitle.textContent = "Library";
+          dockTitle.textContent = "Documents Library";
         } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
           dockTitle.textContent = "Semester 3 Objectives";
         } else if (page.isAdmin) {
@@ -2008,7 +2008,7 @@
       } else if (page.isImmersion) {
         actionContainer.appendChild(createThemedCTA("Open Immersion Guide", "immersion_overview", "immersion.html"));
       } else if (page.isDocsHub || page.title.includes("Library") || page.title.includes("Student Book")) {
-        actionContainer.appendChild(createThemedCTA("Open Library", "docs_hub", ""));
+        actionContainer.appendChild(createThemedCTA("Open Documents Library", "docs_hub", ""));
       } else if (page.isObjectives || page.title === "Semester Objectives" || page.title === "Student Guide & Objectives") {
         actionContainer.appendChild(createThemedCTA("Open Student Guide", "student_guide", ""));
       } else if (page.isAdmin) {
@@ -2839,7 +2839,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
         modalState.tab = 'docs_hub';
         tagEl.textContent = "LV125E • Technical English";
-        titleEl.textContent = "Library";
+        titleEl.textContent = "Documents Library";
       } else if (isObjectivesSession) {
         if (docsHubTab) docsHubTab.classList.add('hidden');
         if (immersionOverviewTab) immersionOverviewTab.classList.add('hidden');
@@ -12771,13 +12771,13 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
       bodyEl.innerHTML = `
         <div class="space-y-6">
           <!-- Overview Card -->
-          <div class="bg-gradient-to-r from-slate-50 to-orange-50/40 border border-slate-200 rounded-xl p-4 sm:p-5 shadow-xs">
+          <div class="bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black tracking-wide text-white" style="background-color: ${theme.primary};">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" style="background-color: ${theme.primary};">
+                
                 Promotion: ${promo.promotion} • ${promo.totalStudents} Students
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-md border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
                 Official Rosters &amp; Teacher Assignments
               </span>
             </div>
@@ -12792,27 +12792,27 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           <!-- Teaching Team & Timetable Card -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-full" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 Teaching Team &amp; Weekly Schedules
               </h4>
             </div>
 
             <!-- Technical English LV125E -->
-            <div class="border border-slate-200 rounded-xl p-4 bg-white shadow-2xs">
+            <div class="border border-slate-200 rounded-none p-4 bg-white">
               <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3 border-b border-slate-100">
                 <div class="flex items-center gap-2">
-                  <span class="px-2 py-0.5 rounded text-white font-mono text-[11px] font-black" style="background-color: ${theme.accent};">${promo.trackCode}</span>
+                  <span class="px-2 py-0.5 rounded-none text-white font-mono text-[11px] font-bold" style="background-color: ${theme.accent};">${promo.trackCode}</span>
                   <span class="text-xs font-bold text-slate-800">${promo.trackName}</span>
                 </div>
                 <span class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2.5 py-0.5 rounded">${promo.numGroups} Groups • ${promo.totalWeeks} Weeks</span>
               </div>
               <div class="grid grid-cols-1 ${teacherGridCols} gap-3 text-xs">
                 ${groups.map(g => `
-                <div class="flex flex-col justify-between p-2.5 rounded-lg bg-slate-50 border border-slate-100 gap-1">
+                <div class="flex flex-col justify-between p-2.5 rounded-none bg-slate-50 border border-slate-100 gap-1">
                   <div class="flex items-center justify-between">
                     <span class="font-bold text-slate-700">Group ${g.letter} Teacher</span>
-                    <span class="font-bold text-slate-900 bg-white px-2.5 py-1 rounded shadow-2xs border border-slate-200">${g.teacherPlaceholder}</span>
+                    <span class="font-bold text-slate-900 bg-white px-2.5 py-1 rounded-none border border-slate-200">${g.teacherPlaceholder}</span>
                   </div>
                   <div class="text-[11px] text-slate-500 font-medium flex items-center justify-between pt-1 border-t border-slate-200/60">
                     <span>Weekly Slot:</span>
@@ -12823,7 +12823,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             </div>
 
             <!-- Coordination Note -->
-            <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl flex items-center justify-between text-xs text-slate-600">
+            <div class="p-3 bg-slate-50 border border-slate-200 rounded-none flex items-center justify-between text-xs text-slate-600">
               <span class="flex items-center gap-2">
                 <svg class="w-4 h-4 text-slate-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 Course Coordination &amp; Administration: <strong>Phil PARRIS (LH/LAN)</strong> • <span class="font-mono text-slate-500 font-bold">v1.0.0</span>
@@ -12832,8 +12832,8 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             </div>
 
             <!-- Pedagogical Transparency & AI Disclosure Notice -->
-            <div class="p-3.5 bg-slate-50 border border-slate-200/90 rounded-xl flex items-start gap-2.5 text-xs text-slate-600 shadow-2xs">
-              <svg class="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <div class="p-3.5 bg-slate-50 border border-slate-200/90 rounded-none flex items-start gap-2.5 text-xs text-slate-600">
+              <svg class="w-4 h-4 text-[#0284c7] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               <div class="space-y-0.5">
                 <span class="font-bold text-slate-800 text-[11px] uppercase tracking-wider block">Pedagogical Transparency Notice</span>
                 <p class="text-[11px] text-slate-600 leading-relaxed">
@@ -12844,7 +12844,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Dynamic Rotation Callout Banner -->
-          <div class="p-3.5 bg-white border border-slate-200/90 rounded-xl flex items-start gap-3 text-xs text-slate-800 shadow-2xs">
+          <div class="p-3.5 bg-white border border-slate-200/90 rounded-none flex items-start gap-3 text-xs text-slate-800">
             <svg class="w-4 h-4 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             <div class="space-y-1">
               <span class="font-bold block">Dynamic Formative Evaluation (FE) Rotations:</span>
@@ -12858,7 +12858,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   Official Student Group Lists
                 </h4>
@@ -12868,10 +12868,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
 
             <div class="grid grid-cols-1 ${gridColsClass} gap-4">
               ${groups.map(g => `
-              <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
+              <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
                 <div class="p-3 text-white flex items-center justify-between" style="background-color: ${g.headerBg};">
                   <div class="flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full ${g.dotClass}"></span>
+                    <span class="w-2 h-2 rounded-none ${g.dotClass}"></span>
                     <h5 class="text-xs font-bold uppercase tracking-wider">Group ${g.letter} (${g.count} Students)</h5>
                   </div>
                 </div>
@@ -12897,7 +12897,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Academic Attendance & Student Instructions -->
-          <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+          <div class="p-4 bg-slate-50 border border-slate-200 rounded-none space-y-2">
             <h5 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
               <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               Student Attendance &amp; Classroom Expectations
@@ -12931,13 +12931,13 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
       bodyEl.innerHTML = `
         <div class="space-y-6">
           <!-- Overview Card -->
-          <div class="bg-gradient-to-r from-slate-50 to-orange-50/40 border border-slate-200 rounded-xl p-4 sm:p-5 shadow-xs">
+          <div class="bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black tracking-wide text-white" style="background-color: #ea580c;">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" style="background-color: #009FE3;">
+                
                 Semester ${promo.semester} Schedule • ${calSched.totalWeeks} Weeks (${promo.promotion})
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-md border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
                 ${calSched.code} (${calSched.dayTime})
               </span>
             </div>
@@ -12950,15 +12950,15 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Course Calendar Track Switcher -->
-          <div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-4 shadow-2xs">
+          <div class="bg-white border border-slate-200 rounded-none p-3 sm:p-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
-                <span class="block text-[10px] font-black uppercase tracking-wider text-slate-400 mb-1.5">Course Track Calendar:</span>
-                <div class="inline-flex rounded-lg border border-slate-200 p-0.5 bg-slate-50">
-                  <button type="button" disabled aria-disabled="true" title="General English (AG) disabled in Semester 3" class="px-3.5 py-1.5 rounded-md text-xs font-bold text-slate-400 opacity-45 cursor-not-allowed select-none">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Course Track Calendar:</span>
+                <div class="inline-flex rounded-none border border-slate-200 p-0.5 bg-slate-50">
+                  <button type="button" disabled aria-disabled="true" title="General English (AG) disabled in Semester 3" class="px-3.5 py-1.5 rounded-none text-xs font-bold text-slate-400 opacity-45 cursor-not-allowed select-none">
                     General English (AG)
                   </button>
-                  <button type="button" class="px-3.5 py-1.5 rounded-md text-xs font-bold transition-all cursor-pointer bg-orange-600 text-white shadow-xs">
+                  <button type="button" class="px-3.5 py-1.5 rounded-none text-xs font-bold transition-all cursor-pointer bg-[#009FE3] text-white">
                     ${calSched.name} (${calSched.code})
                   </button>
                 </div>
@@ -12969,32 +12969,32 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           <!-- Timeline Grid -->
           <div class="space-y-4">
             <!-- Active Track Schedule & Faculty Banner -->
-            <div class="bg-slate-800 text-white p-3.5 sm:p-4 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs border border-slate-700/60">
+            <div class="bg-white text-slate-900 p-3.5 sm:p-4 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-slate-200 border-l-2 border-l-[#009FE3]">
               <div class="flex items-center gap-3">
-                <span class="px-2.5 py-1 rounded font-mono font-black text-xs bg-orange-700 text-amber-200 border border-amber-300/30">
+                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-xs bg-sky-50 text-[#0284c7] border border-sky-200">
                   ${calSched.code}
                 </span>
                 <div>
-                  <h3 class="text-sm font-bold text-white">
+                  <h3 class="text-sm font-bold text-slate-900">
                     ${calSched.name} — Weekly Schedule &amp; Milestones
                   </h3>
-                  <p class="text-xs text-slate-300 mt-0.5">
+                  <p class="text-xs text-slate-600 mt-0.5">
                     ${calSched.dayTime} • Teachers: ${calSched.faculty}
                   </p>
                 </div>
               </div>
-              <span class="self-start sm:self-auto px-2.5 py-1 rounded text-[11px] font-mono font-bold bg-white/10 text-slate-200 border border-white/15">
+              <span class="self-start sm:self-auto px-2.5 py-1 rounded-none text-[11px] font-mono font-bold bg-slate-100 text-slate-700 border border-slate-200">
                 ${calSched.totalWeeks} Weeks • 2 Modules + 2 FEs
               </span>
             </div>
 
             ${calSched.modules.map(mod => `
-              <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
+              <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
                 <div class="p-3 text-white flex items-center justify-between" style="background-color: ${mod.headerBg};">
                   <div class="flex items-center gap-2">
                     <span class="font-bold text-xs uppercase tracking-wide">${mod.title}</span>
                   </div>
-                  <span class="text-[11px] bg-white/20 px-2 py-0.5 rounded font-mono font-bold">${mod.weeks}</span>
+                  <span class="text-[11px] bg-white/20 px-2 py-0.5 rounded-none font-mono font-bold">${mod.weeks}</span>
                 </div>
                 <div class="divide-y divide-slate-100 text-xs">
                   ${mod.sessions.map(s => {
@@ -13010,20 +13010,20 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                       return `
                         <div class="p-3.5 flex flex-wrap items-center justify-between gap-2 bg-white border-b border-slate-200">
                           <div class="flex items-center gap-3">
-                            <span class="px-2 py-1 rounded font-mono text-[10px] font-black text-white bg-amber-600">${s.week}</span>
+                            <span class="px-2 py-1 rounded-none font-mono text-[10px] font-bold text-white bg-amber-50 text-amber-800 border border-amber-200">${s.week}</span>
                             <div>
                               <span class="font-bold text-amber-950 block">${s.title}</span>
                               <span class="text-amber-800 text-[11px] flex flex-wrap items-center gap-1">${s.subtitle}${roomBadgesHtml}</span>
                             </div>
                           </div>
-                          <span class="px-2.5 py-1 rounded text-[10px] font-bold bg-amber-200 text-amber-900 border border-amber-300">${s.tag}</span>
+                          <span class="px-2.5 py-1 rounded-none text-[10px] font-bold bg-amber-200 text-amber-900 border border-amber-300">${s.tag}</span>
                         </div>
                       `;
                     }
                     return `
                       <div class="p-3 flex flex-wrap items-center justify-between gap-2 hover:bg-slate-50/70">
                         <div class="flex items-center gap-3">
-                          <span class="px-2 py-1 rounded font-mono text-[10px] font-bold bg-slate-100 text-slate-700">${s.week}</span>
+                          <span class="px-2 py-1 rounded-none font-mono text-[10px] font-bold bg-slate-100 text-slate-700">${s.week}</span>
                           <div>
                             <span class="font-bold text-slate-800 block">${s.title}</span>
                             <span class="text-slate-500 text-[11px] flex flex-wrap items-center gap-1">${s.date} • ${calSched.dayTime}${roomBadgesHtml}</span>
@@ -13037,10 +13037,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 ${mod.num === 2 ? `
                 <div class="p-3.5 bg-white border-t border-slate-200 text-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
                   <div class="flex items-center gap-2.5">
-                    <span class="px-2 py-0.5 rounded font-mono text-[10px] font-black text-white bg-amber-600">Week 12</span>
+                    <span class="px-2 py-0.5 rounded-none font-mono text-[10px] font-bold text-white bg-amber-50 text-amber-800 border border-amber-200">Week 12</span>
                     <span><strong>MTF TEST:</strong> Friday PM (13h15 – 17h30) for full promo Week 12</span>
                   </div>
-                  <span class="px-2.5 py-0.5 rounded text-[10px] font-bold bg-amber-200 text-amber-900 border border-amber-300">Official Exam</span>
+                  <span class="px-2.5 py-0.5 rounded-none text-[10px] font-bold bg-amber-200 text-amber-900 border border-amber-300">Official Exam</span>
                 </div>
                 ` : ''}
               </div>
@@ -13085,13 +13085,13 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
       bodyEl.innerHTML = `
         <div class="space-y-6">
           <!-- Overview Card -->
-          <div class="bg-gradient-to-r from-slate-50 to-orange-50/40 border border-slate-200 rounded-xl p-4 sm:p-5 shadow-xs">
+          <div class="bg-slate-50 border border-slate-200 rounded-none p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black tracking-wide text-white" style="background-color: ${theme.primary};">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold tracking-wide text-white" style="background-color: ${theme.primary};">
+                
                 Official Evaluation &amp; MTF Mock Rotas • ${promo.promotion}
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-md border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
                 Dynamic Rotations • 4 Slots of 30 min (2 Hours)
               </span>
             </div>
@@ -13104,17 +13104,17 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Segmented Filter Bar -->
-          <div class="flex items-center gap-1.5 p-1 bg-slate-100 rounded-lg border border-slate-200 text-xs font-bold w-fit">
-            <button type="button" onclick="window.filterAdminRota('all')" id="btn-rota-filter-all" class="px-3 py-1 rounded-md bg-white text-slate-800 shadow-2xs transition-all">All Timetables</button>
-            <button type="button" onclick="window.filterAdminRota('fe1')" id="btn-rota-filter-fe1" class="px-3 py-1 rounded-md text-slate-500 hover:text-slate-800 transition-all">FE1 Rota (Fri 15 Jan)</button>
-            <button type="button" onclick="window.filterAdminRota('mtf')" id="btn-rota-filter-mtf" class="px-3 py-1 rounded-md text-slate-500 hover:text-slate-800 transition-all">MTF Mock Test (Weeks 8 &amp; 9)</button>
+          <div class="flex items-center gap-1.5 p-1 bg-slate-100 rounded-none border border-slate-200 text-xs font-bold w-fit">
+            <button type="button" onclick="window.filterAdminRota('all')" id="btn-rota-filter-all" class="px-3 py-1 rounded-none bg-white text-slate-800 transition-all">All Timetables</button>
+            <button type="button" onclick="window.filterAdminRota('fe1')" id="btn-rota-filter-fe1" class="px-3 py-1 rounded-none text-slate-500 hover:text-slate-800 transition-all">FE1 Rota (Fri 15 Jan)</button>
+            <button type="button" onclick="window.filterAdminRota('mtf')" id="btn-rota-filter-mtf" class="px-3 py-1 rounded-none text-slate-500 hover:text-slate-800 transition-all">MTF Mock Test (Weeks 8 &amp; 9)</button>
           </div>
 
           <!-- Section 1: Module 1 FE1 Rota Table -->
-          <div id="admin-rota-section-fe1" class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
-            <div class="p-3.5 bg-slate-800 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div id="admin-rota-section-fe1" class="border border-slate-200 rounded-none overflow-hidden bg-white">
+            <div class="p-3.5 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
-                <span class="px-2.5 py-1 rounded font-mono font-black text-white text-[11px] shadow-2xs" style="background-color: ${theme.accent};">
+                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-white text-[11px]" style="background-color: ${theme.accent};">
                   ${courseSched.code}
                 </span>
                 <div>
@@ -13127,7 +13127,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 </div>
               </div>
               <div class="flex items-center gap-2">
-                <span class="text-[10px] sm:text-[11px] font-mono text-emerald-300 font-bold bg-slate-700/80 px-2.5 py-1 rounded border border-slate-600/50">
+                <span class="text-[10px] sm:text-[11px] font-mono text-emerald-300 font-bold bg-slate-700/80 px-2.5 py-1 rounded-none border border-slate-600/50">
                   FE1 (${fe1.week} • ${fe1.dateStr})
                 </span>
               </div>
@@ -13161,7 +13161,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                               <span class="font-semibold block ${slotObj.type ==="feedback" ? "text-emerald-800 font-bold" : "text-amber-900 font-bold"}">
                                 ${renderSlotStudents(slotObj.students)}
                               </span>
-                              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded ${slotObj.type ==="feedback" ? "bg-emerald-100 text-emerald-800 font-bold" : "bg-amber-100 text-amber-800 font-bold"}">
+                              <span class="text-[10px] font-mono px-1.5 py-0.5 rounded-none ${slotObj.type ==="feedback" ? "bg-emerald-100 text-emerald-800 font-bold" : "bg-amber-100 text-amber-800 font-bold"}">
                                 ${slotObj.type.toUpperCase()}
                               </span>
                               <span class="text-[10px] font-mono text-slate-400">(${slotObj.time})</span>
@@ -13178,10 +13178,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
 
           <div id="admin-rota-section-mtf" class="space-y-6">
           <!-- Section 2: Module 2 MTF Practice Test Oral Mock Trials Table -->
-          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
+          <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
             <div class="p-3.5 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
-                <span class="px-2.5 py-1 rounded font-mono font-black text-white text-[11px] shadow-2xs bg-sky-600">
+                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-white text-[11px] bg-sky-600">
                   MTF ORAL
                 </span>
                 <div>
@@ -13194,7 +13194,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 </div>
               </div>
               <div class="flex items-center gap-2">
-                <span class="text-[10px] sm:text-[11px] font-mono text-sky-300 font-bold bg-slate-800 px-2.5 py-1 rounded border border-slate-700">
+                <span class="text-[10px] sm:text-[11px] font-mono text-sky-300 font-bold bg-slate-800 px-2.5 py-1 rounded-none border border-slate-700">
                   24 Primary Slots across 2 Weeks
                 </span>
               </div>
@@ -13243,10 +13243,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Section 3: Overflow Examination Panels (Teacher 4 & Teacher 5) -->
-          <div class="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
+          <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
             <div class="p-3.5 bg-amber-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
-                <span class="px-2.5 py-1 rounded font-mono font-black text-amber-900 text-[11px] shadow-2xs bg-amber-300">
+                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-amber-900 text-[11px] bg-amber-300">
                   OVERFLOW
                 </span>
                 <div>
@@ -13259,14 +13259,14 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 </div>
               </div>
               <div class="flex items-center gap-2">
-                <span class="text-[10px] sm:text-[11px] font-mono text-amber-100 font-bold bg-amber-800 px-2.5 py-1 rounded border border-amber-700">
+                <span class="text-[10px] sm:text-[11px] font-mono text-amber-100 font-bold bg-amber-800 px-2.5 py-1 rounded-none border border-amber-700">
                   5 Overflow Candidates Accommodated
                 </span>
               </div>
             </div>
             <div class="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
               <!-- Panel 1: Teacher 4 -->
-              <div class="border border-slate-200 rounded-lg p-3.5 bg-white shadow-2xs space-y-2">
+              <div class="border border-slate-200 rounded-none p-3.5 bg-white space-y-2">
                 <div class="flex items-center justify-between border-b border-slate-100 pb-2">
                   <div>
                     <h5 class="text-xs font-bold text-slate-800 uppercase tracking-wide">
@@ -13276,7 +13276,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                       ${mtf.overflow.teacher4.week} • Room: ${mtf.overflow.teacher4.room || "TBC"}
                     </p>
                   </div>
-                  <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
+                  <span class="px-2 py-0.5 rounded-none text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
                     Group A Overflow
                   </span>
                 </div>
@@ -13293,7 +13293,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
               </div>
 
               <!-- Panel 2: Teacher 5 -->
-              <div class="border border-slate-200 rounded-lg p-3.5 bg-white shadow-2xs space-y-2">
+              <div class="border border-slate-200 rounded-none p-3.5 bg-white space-y-2">
                 <div class="flex items-center justify-between border-b border-slate-100 pb-2">
                   <div>
                     <h5 class="text-xs font-bold text-slate-800 uppercase tracking-wide">
@@ -13303,7 +13303,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                       ${mtf.overflow.teacher5.week} • Room: ${mtf.overflow.teacher5.room || "TBC"}
                     </p>
                   </div>
-                  <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                  <span class="px-2 py-0.5 rounded-none text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
                     Groups B &amp; C Overflow
                   </span>
                 </div>
@@ -13323,25 +13323,25 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Tutorial Day Preparation Rules -->
-          <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+          <div class="p-4 bg-slate-50 border border-slate-200 rounded-none space-y-2">
             <h5 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
               <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               Essential Checklist for Evaluation &amp; MTF Mock Test Days
             </h5>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
-              <div class="p-3 bg-white border border-slate-200 rounded-lg">
+              <div class="p-3 bg-white border border-slate-200 rounded-none">
                 <strong class="text-slate-800 block font-bold mb-1">1. Arrive 5 Min Early</strong>
                 <p class="text-slate-600">Be outside your assigned examination room 5 minutes before your scheduled start time.</p>
               </div>
-              <div class="p-3 bg-white border border-slate-200 rounded-lg">
+              <div class="p-3 bg-white border border-slate-200 rounded-none">
                 <strong class="text-slate-800 block font-bold mb-1">2. Valid Identification</strong>
                 <p class="text-slate-600">Bring your student ID card or national ID card required for DSAC test candidate verification.</p>
               </div>
-              <div class="p-3 bg-white border border-slate-200 rounded-lg">
+              <div class="p-3 bg-white border border-slate-200 rounded-none">
                 <strong class="text-slate-800 block font-bold mb-1">3. Vocabulary &amp; Notes</strong>
                 <p class="text-slate-600">Have your learning portfolio reflection logs ready for inspection following your test slot.</p>
               </div>
-              <div class="p-3 bg-white border border-slate-200 rounded-lg">
+              <div class="p-3 bg-white border border-slate-200 rounded-none">
                 <strong class="text-slate-800 block font-bold mb-1">4. Spoken Confidence</strong>
                 <p class="text-slate-600">Speak clearly, avoid long silent pauses, and actively self-correct without fear of making mistakes.</p>
               </div>
@@ -14105,7 +14105,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 100% Offline Ready • 15 Documents
               </span>
             </div>
-            <h3 class="text-base sm:text-lg font-bold text-slate-900">Library — Module 1 Course Documentation &amp; Reference</h3>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Documents Library — Module 1 Course Documentation &amp; Reference</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-1">
               Access and download the complete Module 1 Student Book or consult individual communicative session worksheets and authentic European Union Aviation Safety Agency (EASA) regulatory dossiers. All files are fully self-contained on disk for fast offline study.
             </p>
