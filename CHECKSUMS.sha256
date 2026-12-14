@@ -2,16 +2,16 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-14T19:19:11.908Z
+# Generated: 2026-12-14T19:29:51.006Z
 # ============================================================================
 
 184f9106faa7cf244a037e4ef0b905b84e2310b7a0c2047aa2efb1967135479d  imsmanifest.xml
 213a8b854ed5afdf4242468f5d58241ab231c22711ef9f286aac8c93281e48e6  COPYRIGHT.md
-d713dd3a004e3509a5905f1dad5387137f61f2e4be298e6e4acd09d21acd9271  index.html
-5461cfee80b1a7227d070967e9010d68b4db898e03cedd465cec64fc65e66c55  admin.html
+92a39b557900c454b308c33f6eb8cc2d0516274218ba8afbf8c77a0704046c35  index.html
+3e60d874f252fda211f7af917f8f3a50cc7b34656326e26ceb927b602692a8fe  admin.html
 aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.html
 35344ddf205b1c25dc00fdcc5042b1b128efe50e8136da35e251aed2236ba5e5  portfolio.html
-a31b3ee4361ec3023814e5ccf9797c9e5896b9f66d87e43bb5ca5a32801adff8  output.css
+d1a75366cd41c33818c39c263cdf003c7b9c0f29c8e6bfa15c1f2b18b3d6e59e  output.css
 08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7  fonts/ibm-plex-mono-latin-400-normal.woff2
 01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22  fonts/ibm-plex-mono-latin-500-normal.woff2
 0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83  fonts/ibm-plex-mono-latin-600-normal.woff2

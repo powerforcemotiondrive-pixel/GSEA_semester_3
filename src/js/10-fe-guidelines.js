@@ -12,7 +12,7 @@
                 
                 30-Minute Interactive Session • Teams of Up to 4 Students
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${"#009FE3"}; background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${"#009FE3"}30;">
                 Graded out of 20 Points • Continuous Assessment (FE1)
               </span>
             </div>
@@ -85,7 +85,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
               <!-- Idea 1: Reading Comprehension Task -->
-              <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-blue-300 transition-all">
+              <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-sky-200 transition-all">
                 <div class="flex items-center justify-between">
                   <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold uppercase tracking-wider bg-[#0284c7]">Idea 1 • Reading</span>
                   <span class="text-[10px] font-bold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-none border border-slate-200 font-mono">Comprehension Questions</span>
@@ -95,7 +95,7 @@
                   Provide classmates with a short 6-line extract from an EASA safety bulletin. Give pairs 4 minutes to read the extract and answer 3 targeted comprehension questions about the operational hazard.
                 </p>
                 <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200 text-[11px] text-slate-800 space-y-1">
-                  <div class="font-bold text-blue-900">Example Questions to Ask:</div>
+                  <div class="font-bold text-[#0284c7]">Example Questions to Ask:</div>
                   <div class="italic text-[10.5px]">&ldquo;What is the main safety risk described in paragraph 2?&rdquo; • &ldquo;Which aerodrome department is responsible for this check?&rdquo;</div>
                 </div>
               </div>
@@ -266,8 +266,8 @@
           </div>
 
           <!-- Presenter Checklist & Golden Rules -->
-          <div class="p-4 rounded-none border space-y-2.5" style="background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${theme.accent}40;">
-            <div class="flex items-center gap-1.5 font-bold text-xs" style="color: ${theme.accent};">
+          <div class="p-4 rounded-none border space-y-2.5" style="background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${"#009FE3"}40;">
+            <div class="flex items-center gap-1.5 font-bold text-xs" >
               
               <span class="uppercase tracking-wide">Session 7 Golden Rules (FE1)</span>
             </div>
@@ -298,7 +298,7 @@
                 
                 30-Minute Oral Tutorial Slot • In Pairs
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${"#009FE3"}; background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${"#009FE3"}30;">
                 Graded out of 20 Points • Continuous Assessment
               </span>
             </div>
@@ -521,7 +521,7 @@
                 
                 30-Minute Oral Tutorial Slot • In Pairs / Trios
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${"#009FE3"}; background-color: ${theme.highlight || '#f0f9ff'}; border-color: ${"#009FE3"}30;">
                 Graded out of 20 Points • Continuous Assessment (FE3)
               </span>
             </div>
@@ -557,16 +557,16 @@
               </div>
 
               <!-- Stage 2 -->
-              <div class="border border-teal-200 rounded-none p-3 bg-teal-50/30 flex flex-col justify-between">
+              <div class="border border-sky-200 rounded-none p-3 bg-sky-50/30 flex flex-col justify-between">
                 <div>
-                  <div class="flex items-center justify-between pb-1.5 border-b border-teal-100">
-                    <span class="text-[10px] font-bold uppercase text-teal-700">Stage 2</span>
+                  <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
+                    <span class="text-[10px] font-bold uppercase text-[#0284c7]">Stage 2</span>
                     <span class="px-2 py-0.5 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono text-[10px] font-bold" >2–14 min</span>
                   </div>
-                  <h5 class="text-xs font-bold text-teal-950 mt-2">Spoken Press Briefing</h5>
+                  <h5 class="text-xs font-bold text-[#0284c7] mt-2">Spoken Press Briefing</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Deliver 10–12 minute structured press briefing analyzing the current event: facts, causal analysis, operational impact, and mitigation measures (5–6 min each).</p>
                 </div>
-                <div class="mt-2 pt-2 border-t border-teal-100 text-[10px] text-teal-800 font-bold">Main Oral Delivery (50%)</div>
+                <div class="mt-2 pt-2 border-t border-sky-200 text-[10px] text-[#0284c7] font-bold">Main Oral Delivery (50%)</div>
               </div>
 
               <!-- Stage 3 -->
@@ -1059,8 +1059,8 @@
               <strong class="text-[#0284c7] block font-bold mb-1">Exemplary (18–20 pts)</strong>
               <p class="text-slate-600">Dynamic student leadership; highly engaging communicative activity; crystal-clear instructions; 100% peer speaking engagement; rich technical vocabulary; equal team contribution.</p>
             </div>
-            <div class="p-3 bg-blue-50 border border-blue-200 rounded-none">
-              <strong class="text-blue-800 block font-bold mb-1">Solid B2 (14–17 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Solid B2 (14–17 pts)</strong>
               <p class="text-slate-600">Good lesson structure; classmates actively participate in pairwork; clear spoken instructions with minor slips; good aerodrome terminology; balanced teamwork.</p>
             </div>
             <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
@@ -1152,8 +1152,8 @@
               <strong class="text-[#0284c7] block font-bold mb-1">Exemplary (18–20 pts)</strong>
               <p class="text-slate-600">Fluent, spontaneous delivery; precise technical aerospace vocabulary; high grammatical accuracy; 50/50 teamwork; portfolio fully updated.</p>
             </div>
-            <div class="p-3 bg-blue-50 border border-blue-200 rounded-none">
-              <strong class="text-blue-800 block font-bold mb-1">Solid B2 (14–17 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Solid B2 (14–17 pts)</strong>
               <p class="text-slate-600">Clear presentation; good course vocabulary; good grammar control with minor slips; balanced teamwork; portfolio maintained.</p>
             </div>
             <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
@@ -1245,8 +1245,8 @@
               <strong class="text-[#0284c7] block font-bold mb-1">Exemplary (18–20 pts)</strong>
               <p class="text-slate-600">Fluent, spontaneous media delivery; precise technical aerospace vocabulary; high grammatical accuracy; 50/50 teamwork; portfolio fully updated.</p>
             </div>
-            <div class="p-3 bg-blue-50 border border-blue-200 rounded-none">
-              <strong class="text-blue-800 block font-bold mb-1">Solid B2 (14–17 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Solid B2 (14–17 pts)</strong>
               <p class="text-slate-600">Clear briefing; good course vocabulary; good grammar control with minor slips; balanced teamwork; portfolio maintained.</p>
             </div>
             <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">

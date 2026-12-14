@@ -21,7 +21,7 @@ function renderSessionBriefingBanner(sessionInput, theme) {
   const objs = (sessionData.objectives?.items || []).slice(0, 4);
   const rawParts = sessionData.lessonPlan?.items || sessionData.lessonPlan?.parts || sessionData.lessonPlan?.structure || [];
   const heroTitle = sessionData.lessonContent?.hero?.title || sessionData.title || sessionData.session || 'Session Overview';
-  const primaryColor = (theme && theme.primary) || '#1d4ed8';
+  const primaryColor = (theme && "#009FE3") || '#1d4ed8';
 
   return `
       <!-- Session Context & Pedagogical Roadmap Grid -->
@@ -32,7 +32,7 @@ function renderSessionBriefingBanner(sessionInput, theme) {
               <div class="flex items-center gap-2">
                 <span class="text-[10.5px] font-bold font-mono uppercase tracking-wider text-slate-500">SESSION BRIEFING • OPERATIONAL CONTEXT</span>
               </div>
-              <h4 class="text-sm sm:text-base font-black text-slate-900">${heroTitle}</h4>
+              <h4 class="text-sm sm:text-base font-bold text-slate-900">${heroTitle}</h4>
               ${intro ? `<p class="text-xs sm:text-[12.5px] text-slate-600 leading-relaxed">${intro}</p>` : ''}
             </div>
 
@@ -40,12 +40,12 @@ function renderSessionBriefingBanner(sessionInput, theme) {
               <div class="pt-2.5 border-t border-slate-100 space-y-1.5">
                 <div class="flex items-center gap-2">
                   <span class="text-xs"></span>
-                  <span class="text-[10px] font-black uppercase tracking-wider text-slate-700">Core Spoken Objectives (B2 Standards)</span>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-slate-700">Core Spoken Objectives (B2 Standards)</span>
                 </div>
                 <ul class="space-y-1 text-xs text-slate-700">
                   ${objs.map(obj => `
                     <li class="flex items-start gap-1.5">
-                      <span class="text-blue-600 font-bold mt-0.5">•</span>
+                      <span class="text-[#0284c7] font-bold mt-0.5">•</span>
                       <span><strong class="text-slate-900">${obj.title || ('Objective ' + obj.num)}:</strong> ${obj.description || ''}</span>
                     </li>
                   `).join('')}
@@ -59,7 +59,7 @@ function renderSessionBriefingBanner(sessionInput, theme) {
             <div class="space-y-2">
               <div class="flex items-center gap-2">
                 <span class="text-xs"></span>
-                <span class="text-[10.5px] font-black uppercase tracking-wider text-slate-500">How This Session Works</span>
+                <span class="text-[10.5px] font-bold uppercase tracking-wider text-slate-500">How This Session Works</span>
               </div>
               <div class="p-2.5 bg-sky-50/70 border border-sky-200 rounded-none text-xs text-slate-900 space-y-1">
                 <div class="flex items-center gap-1.5 font-bold text-[#0284c7]">
@@ -75,7 +75,7 @@ function renderSessionBriefingBanner(sessionInput, theme) {
             ${rawParts.length > 0 ? `
               <div class="space-y-1.5">
                 <div class="flex items-center justify-between">
-                  <span class="text-[9.5px] font-black uppercase tracking-wider text-slate-500">Stage Progression</span>
+                  <span class="text-[9.5px] font-bold uppercase tracking-wider text-slate-500">Stage Progression</span>
                   <span class="text-[9.5px] font-semibold text-slate-400">${rawParts.length} Stages</span>
                 </div>
                 <div class="space-y-1 max-h-48 overflow-y-auto pr-1">
@@ -89,7 +89,7 @@ function renderSessionBriefingBanner(sessionInput, theme) {
                     return `
                       <div class="flex items-center justify-between text-[10.5px] p-1.5 bg-white border border-slate-200/80 rounded-none">
                         <div class="flex items-center gap-1.5 min-w-0">
-                          <span class="text-[9px] font-black px-1.5 py-0.5 rounded-none text-white shrink-0" style="background-color: ${primaryColor};">${partLabel}</span>
+                          <span class="text-[9px] font-bold px-1.5 py-0.5 rounded-none text-white shrink-0" style="background-color: ${primaryColor};">${partLabel}</span>
                           <span class="font-bold text-slate-800 truncate">${cleanTitle || rawTitle}</span>
                         </div>
                       </div>
@@ -280,9 +280,9 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
     }
     function renderLessonContentTabSession7(sessionData, theme) {
       const bodyEl = document.getElementById('modal-body');
-      const accent = theme.accent || '#2563eb';
-      const primary = theme.primary || '#1e3a8a';
-      const primaryDark = theme.primaryDark || '#0f172a';
+      const accent = "#009FE3" || '#2563eb';
+      const primary = "#009FE3" || '#1e3a8a';
+      const primaryDark = '#0f172a';
 
       const content = sessionData.lessonContent || {};
       const hero = content.hero || {};
@@ -303,15 +303,15 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
       bodyEl.innerHTML = `
         <div class="space-y-6 printable-lesson-container">
           <!-- Printable Action Bar -->
-          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-xl shadow-xs">
+          <div class="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 bg-white border border-slate-200 rounded-none ">
             <div>
               <div class="flex items-center gap-2">
-                <span class="text-white text-[10px] font-black px-2 py-0.5 rounded shadow-xs" style="background-color: ${primary};">DIGITAL WORKSHEET</span>
+                <span class="text-white text-[10px] font-bold px-2 py-0.5 rounded " style="background-color: ${primary};">DIGITAL WORKSHEET</span>
                 <span class="text-xs font-bold text-slate-700">AT Module 1 &bull; Session 7</span>
               </div>
-              <h3 class="text-sm sm:text-base font-black text-slate-900 mt-1">${hero.title || 'Session 7: EASA Regulatory Extract & Class Activity Evaluation'}</h3>
+              <h3 class="text-sm sm:text-base font-bold text-slate-900 mt-1">${hero.title || 'Session 7: EASA Regulatory Extract & Class Activity Evaluation'}</h3>
             </div>
-            <a href="docs/GSEA_S3_M1_S7_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 shadow-xs transition-all cursor-pointer shrink-0">
+            <a href="docs/GSEA_S3_M1_S7_Lesson_Worksheet.pdf" target="_blank" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-none text-xs font-bold text-white bg-[#009FE3] hover:bg-[#009FE3]  transition-all cursor-pointer shrink-0">
               <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
               <span>Lesson Worksheet (PDF)</span>
               <span aria-hidden="true">&rarr;</span>
@@ -319,25 +319,25 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Hero Header Card -->
-          <div class="relative overflow-hidden rounded-2xl border border-slate-200/80 shadow-md bg-slate-900 text-white">
+          <div class="relative overflow-hidden rounded-none border border-slate-200/80  bg-slate-900 text-white">
             <div class="absolute inset-0 z-0">
               <img src="images/s3_s7_peer_lesson_delivery.jpg" alt="Session 7 Peer Teaching" class="w-full h-full object-cover opacity-25 filter brightness-90">
               <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-transparent"></div>
             </div>
             <div class="relative z-10 p-5 sm:p-7 space-y-3">
               <div class="flex flex-wrap items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider text-amber-300 bg-amber-950/80 border border-amber-600/50">
+                <span class="px-2.5 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider text-[#0284c7] bg-[#009FE3]/80 border border-sky-200">
                   ${hero.badge || 'Formative Evaluation 1 • Technical English (AT • LV125E)'}
                 </span>
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider text-emerald-300 bg-emerald-950/80 border border-emerald-600/50">
+                <span class="px-2.5 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider text-[#0284c7] bg-[#009FE3]/80 border border-sky-200">
                   30-Minute Team Lessons
                 </span>
-                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider text-sky-300 bg-sky-950/80 border border-sky-600/50">
+                <span class="px-2.5 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider text-sky-300 bg-sky-950/80 border border-sky-600/50">
                   Graded out of 20 Points
                 </span>
               </div>
               <div>
-                <h3 class="text-lg sm:text-2xl font-black text-white tracking-tight">${hero.title || 'Session 7: EASA Regulatory Extract & Class Activity Evaluation'}</h3>
+                <h3 class="text-lg sm:text-2xl font-bold text-white tracking-tight">${hero.title || 'Session 7: EASA Regulatory Extract & Class Activity Evaluation'}</h3>
                 <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mt-1 leading-relaxed">
                   ${hero.subtitle || 'Student teams of up to 4 take the floor to deliver an engaging 30-minute interactive session based on an authentic EASA regulatory extract.'}
                 </p>
@@ -349,9 +349,9 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   { label: "Teams", val: "3 to 4 Instructors" },
                   { label: "Standard", val: "CEFR B2 Spoken" }
                 ]).map(m => `
-                  <div class="border-l-2 border-amber-400 pl-2.5">
+                  <div class="border-l-2 border-sky-200 pl-2.5">
                     <span class="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">${m.label}</span>
-                    <span class="text-xs sm:text-sm font-black text-amber-300">${m.val}</span>
+                    <span class="text-xs sm:text-sm font-bold text-[#0284c7]">${m.val}</span>
                   </div>
                 `).join('')}
               </div>
@@ -359,16 +359,16 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Part 1: Entry Diagnostic Spot-Check -->
-          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
+          <div class="p-4 sm:p-5 bg-white border border-slate-200 rounded-none  space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 1</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none " style="background-color: ${primary};">Part 1</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-black text-slate-900">${opening.title || 'EASA Extract Breakdown & Interactive Class Activity Guidelines'}</h4>
+                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'EASA Extract Breakdown & Interactive Class Activity Guidelines'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.desc || 'Review the 4 core steps for leading your 30-minute interactive session with your classmates.'}</p>
                 </div>
               </div>
-              <span class="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-full shrink-0">Session 7 Activity Steps</span>
+              <span class="text-[11px] font-bold text-[#0284c7] bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-none shrink-0">Session 7 Activity Steps</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
@@ -394,18 +394,18 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   answer: "Check answers with the class, answer questions, and summarize the key safety takeaway. In the final minutes of class, the teacher delivers constructive feedback and spoken language corrections."
                 }
               ]).map((d, dIdx) => `
-                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+                <div class="p-3.5 bg-slate-50 border border-slate-200 rounded-none space-y-2">
                   <div class="flex items-start gap-2">
-                    <span class="w-5 h-5 rounded-full flex items-center justify-center text-white text-[11px] font-black shrink-0" style="background-color: ${accent};">${d.num || (dIdx + 1)}</span>
+                    <span class="w-5 h-5 rounded-none flex items-center justify-center text-white text-[11px] font-bold shrink-0" style="background-color: ${accent};">${d.num || (dIdx + 1)}</span>
                     <p class="text-xs font-bold text-slate-800 leading-snug">${d.question}</p>
                   </div>
                   <div class="pt-1.5 border-t border-slate-200/60">
                     <details class="group cursor-pointer" open>
-                      <summary class="text-[11px] font-bold text-blue-700 hover:text-blue-900 select-none flex items-center justify-between">
+                      <summary class="text-[11px] font-bold text-[#0284c7] hover:text-[#0284c7] select-none flex items-center justify-between">
                         <span>Delivery Guidelines</span>
                         <span class="group-open:rotate-180 transition-transform text-xs">&darr;</span>
                       </summary>
-                      <p class="mt-2 text-xs text-slate-700 bg-white p-2.5 rounded-lg border border-slate-200 leading-relaxed font-sans">
+                      <p class="mt-2 text-xs text-slate-700 bg-white p-2.5 rounded-none border border-slate-200 leading-relaxed font-sans">
                         ${d.answer}
                       </p>
                     </details>
@@ -416,10 +416,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Part 2: 4-Step 30-Minute Activity Flow -->
-          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-3">
+          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5  space-y-3">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 2</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none " style="background-color: ${primary};">Part 2</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   ${arch.title || 'The 30-Minute Activity Flow (4 Steps)'}
                 </h4>
@@ -434,10 +434,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 { stage: "Step 3", name: "Classmate Exercises & Activity", badge: "Step 3", desc: "Classmates complete your reading comprehension questions, quiz, or speaking task in pairs or small groups." },
                 { stage: "Step 4", name: "Wrap-Up & Solution Check", badge: "Step 4", desc: "Review answers together, ask classmates what they learned, and conclude your team presentation." }
               ]).map((stg, sIdx) => `
-                <div class="p-3.5 ${sIdx === 0 ? 'bg-slate-50 border-slate-200' : (sIdx === 1 ? 'bg-amber-50/50 border-amber-200' : (sIdx === 2 ? 'bg-blue-50/50 border-blue-200' : 'bg-emerald-50/50 border-emerald-200'))} border rounded-xl space-y-1.5">
+                <div class="p-3.5 ${sIdx === 0 ? 'bg-slate-50 border-slate-200' : (sIdx === 1 ? 'bg-sky-50/50 border-sky-200' : (sIdx === 2 ? 'bg-sky-50/50 border-sky-200' : 'bg-sky-50/50 border-sky-200'))} border rounded-none space-y-1.5">
                   <div class="flex items-center justify-between">
-                    <span class="text-[10px] font-black uppercase text-slate-500">${stg.stage}</span>
-                    <span class="px-2 py-0.5 rounded text-[10px] font-bold text-white ${sIdx === 0 ? 'bg-slate-700' : (sIdx === 1 ? 'bg-amber-700' : (sIdx === 2 ? 'bg-blue-700' : 'bg-emerald-700'))}">${stg.badge}</span>
+                    <span class="text-[10px] font-bold uppercase text-slate-500">${stg.stage}</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-bold text-white ${sIdx === 0 ? 'bg-slate-700' : (sIdx === 1 ? 'bg-[#009FE3]' : (sIdx === 2 ? 'bg-[#009FE3]' : 'bg-[#009FE3]'))}">${stg.badge}</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800">${stg.name}</h5>
                   <p class="text-[11px] text-slate-600 leading-relaxed">${stg.desc}</p>
@@ -447,10 +447,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Part 3: Spoken Toolkit & Language Clinic -->
-          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-4">
+          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5  space-y-4">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 3</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none " style="background-color: ${primary};">Part 3</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   ${toolkit.title || 'Spoken Presentation Toolkit • Useful Phrases for Presenters'}
                 </h4>
@@ -501,8 +501,8 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   ]
                 }
               ]).map((cat, cIdx) => `
-                <div class="p-3.5 rounded-xl border ${cIdx === 0 ? 'border-blue-200 bg-blue-50/40' : (cIdx === 1 ? 'border-amber-200 bg-amber-50/40' : (cIdx === 2 ? 'border-purple-200 bg-purple-50/40' : 'border-emerald-200 bg-emerald-50/40'))} space-y-2">
-                  <div class="flex items-center gap-1.5 font-bold ${cIdx === 0 ? 'text-blue-900' : (cIdx === 1 ? 'text-amber-900' : (cIdx === 2 ? 'text-purple-900' : 'text-emerald-900'))}">
+                <div class="p-3.5 rounded-none border ${cIdx === 0 ? 'border-sky-200 bg-sky-50/40' : (cIdx === 1 ? 'border-sky-200 bg-sky-50/40' : (cIdx === 2 ? 'border-sky-200 bg-sky-50/40' : 'border-sky-200 bg-sky-50/40'))} space-y-2">
+                  <div class="flex items-center gap-1.5 font-bold ${cIdx === 0 ? 'text-[#0284c7]' : (cIdx === 1 ? 'text-[#0284c7]' : (cIdx === 2 ? 'text-[#0284c7]' : 'text-[#0284c7]'))}">
                     <span>${cat.icon}</span>
                     <span class="uppercase tracking-wider text-[11px]">${cat.category}</span>
                   </div>
@@ -514,13 +514,13 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             </div>
 
             <!-- Language Clinic Drills -->
-            <div class="mt-4 p-4 rounded-xl border border-indigo-200 bg-indigo-50/30 space-y-3">
-              <div class="flex items-center justify-between border-b border-indigo-200/80 pb-2">
+            <div class="mt-4 p-4 rounded-none border border-sky-200 bg-sky-50/30 space-y-3">
+              <div class="flex items-center justify-between border-b border-sky-200 pb-2">
                 <div class="flex items-center gap-2">
-                  <span class="text-xs font-black px-2 py-0.5 rounded text-white bg-indigo-700 shadow-2xs">Language Clinic</span>
-                  <h5 class="text-xs sm:text-sm font-bold text-indigo-950">${clinic.title || 'Language Clinic: Natural Presentation & Instruction Drills'}</h5>
+                  <span class="text-xs font-bold px-2 py-0.5 rounded text-white bg-[#009FE3] ">Language Clinic</span>
+                  <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">${clinic.title || 'Language Clinic: Natural Presentation & Instruction Drills'}</h5>
                 </div>
-                <span class="text-[11px] font-semibold text-indigo-700">5 Spoken Scenarios</span>
+                <span class="text-[11px] font-semibold text-[#0284c7]">5 Spoken Scenarios</span>
               </div>
               <p class="text-xs text-slate-600 leading-relaxed">${clinic.desc || 'Practice transforming stiff or hesitant presentation talk into natural, confident spoken English.'}</p>
 
@@ -532,18 +532,18 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   { scenario: "Checking answers with the class after an activity.", hesitant: "Does someone have the answer? Anyone?", fluent: "Let us see what you found. Table 1, what did your pair conclude: is this non-compliance a Level 1 hazard or a Level 2 finding?", focus: "Direct table nomination + specific question" },
                   { scenario: "Wrapping up your team presentation before teacher debrief.", hesitant: "That is all. We are finished.", fluent: "To conclude, this EASA rule reminds us that clear reporting prevents repeat incidents. Thank you for your active participation, and we now hand over to our teacher.", focus: "Polite conclusion + professional handover" }
                 ]).map((drl, drlIdx) => `
-                  <div class="p-3 bg-white border border-slate-200 rounded-xl space-y-1.5 shadow-2xs text-xs">
+                  <div class="p-3 bg-white border border-slate-200 rounded-none space-y-1.5  text-xs">
                     <div class="flex items-center justify-between text-[11px]">
                       <span class="font-bold text-slate-800">Scenario ${drlIdx + 1}: ${drl.scenario}</span>
-                      <span class="text-[10px] font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded border border-indigo-200">${drl.focus}</span>
+                      <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded border border-sky-200">${drl.focus}</span>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-[11.5px]">
-                      <div class="p-2 rounded-lg bg-rose-50/60 border border-rose-200 text-rose-950">
-                        <strong class="block text-[10px] font-black uppercase text-rose-700">❌ Hesitant / Vague:</strong>
+                      <div class="p-2 rounded-none bg-rose-50/60 border border-rose-200 text-rose-950">
+                        <strong class="block text-[10px] font-bold uppercase text-rose-700">❌ Hesitant / Vague:</strong>
                         <em>"${drl.hesitant}"</em>
                       </div>
-                      <div class="p-2 rounded-lg bg-emerald-50/60 border border-emerald-200 text-emerald-950">
-                        <strong class="block text-[10px] font-black uppercase text-emerald-700">✅ Plain B2 Presentation:</strong>
+                      <div class="p-2 rounded-none bg-sky-50/60 border border-sky-200 text-[#0284c7]">
+                        <strong class="block text-[10px] font-bold uppercase text-[#0284c7]">✅ Plain B2 Presentation:</strong>
                         <em>"${drl.fluent}"</em>
                       </div>
                     </div>
@@ -554,19 +554,19 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Part 4: Official 20-Point Formative Evaluation Marking Rubric -->
-          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-4">
+          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5  space-y-4">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 4</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none " style="background-color: ${primary};">Part 4</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   ${rubric.title || 'Official 20-Point Formative Evaluation Marking Rubric'}
                 </h4>
               </div>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-md text-white font-mono shadow-xs" style="background-color: ${primary};">Total: 20 Points • 4 Criteria</span>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none text-white font-mono " style="background-color: ${primary};">Total: 20 Points • 4 Criteria</span>
             </div>
 
             <!-- Rubric Table -->
-            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
+            <div class="overflow-x-auto rounded-none border border-slate-200 ">
               <table class="w-full text-left border-collapse text-xs">
                 <thead>
                   <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
@@ -600,9 +600,9 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 { band: "Developing", pts: "10–13 pts", desc: "Overly lecture-based; exercises are rushed or unclear; unequal speaking time among group members; occasional reading from notes." },
                 { band: "Needs Improvement", pts: "<10 pts", desc: "Direct reading aloud from notes or slides; no interactive exercise for classmates; extract not explained clearly; lack of preparation." }
               ]).map((b, bIdx) => `
-                <div class="p-3 ${bIdx === 0 ? 'bg-emerald-50 border-emerald-200' : (bIdx === 1 ? 'bg-blue-50 border-blue-200' : (bIdx === 2 ? 'bg-amber-50 border-amber-200' : 'bg-rose-50 border-rose-200'))} border rounded-xl space-y-1">
+                <div class="p-3 ${bIdx === 0 ? 'bg-sky-50 border-sky-200' : (bIdx === 1 ? 'bg-sky-50 border-sky-200' : (bIdx === 2 ? 'bg-sky-50 border-sky-200' : 'bg-rose-50 border-rose-200'))} border rounded-none space-y-1">
                   <div class="flex items-center justify-between">
-                    <strong class="font-bold ${bIdx === 0 ? 'text-emerald-900' : (bIdx === 1 ? 'text-blue-900' : (bIdx === 2 ? 'text-amber-900' : 'text-rose-900'))}">${b.band}</strong>
+                    <strong class="font-bold ${bIdx === 0 ? 'text-[#0284c7]' : (bIdx === 1 ? 'text-[#0284c7]' : (bIdx === 2 ? 'text-[#0284c7]' : 'text-rose-900'))}">${b.band}</strong>
                     <span class="text-[10px] font-mono font-bold px-1.5 py-0.2 rounded bg-white/80 border">${b.pts}</span>
                   </div>
                   <p class="text-[11px] text-slate-600 leading-relaxed">${b.desc}</p>
@@ -612,10 +612,10 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Part 5: Peer Observer Studio & Active Observation Notes -->
-          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-3">
+          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5  space-y-3">
             <div class="flex items-center justify-between pb-2 border-b border-slate-200">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 5</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none " style="background-color: ${primary};">Part 5</span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wide">
                   Classmate Observation Notes &bull; Active Peer Listening
                 </h4>
@@ -634,7 +634,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <span>1. What was their EASA extract about?</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saved</span>
                 </label>
-                <textarea id="notes-s7_strengths" oninput="window.saveLessonNote('7', 'peer_strengths', this.value)" rows="3" placeholder="e.g., Team 1 explained EASA rules on temporary displaced thresholds during runway resurfacing..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_strengths') : ''}</textarea>
+                <textarea id="notes-s7_strengths" oninput="window.saveLessonNote('7', 'peer_strengths', this.value)" rows="3" placeholder="e.g., Team 1 explained EASA rules on temporary displaced thresholds during runway resurfacing..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-sky-200 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_strengths') : ''}</textarea>
                 <div id="print-notes-s7_strengths" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'peer_strengths') : '') || '[No extract notes recorded]'}</div>
               </div>
 
@@ -644,7 +644,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <span>2. New Technical Words Learned:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saved</span>
                 </label>
-                <textarea id="notes-s7_vocab" oninput="window.saveLessonNote('7', 'peer_vocab', this.value)" rows="3" placeholder="e.g., Declared distances (TORA, TODA, ASDA, LDA), runway safety area, stopway..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_vocab') : ''}</textarea>
+                <textarea id="notes-s7_vocab" oninput="window.saveLessonNote('7', 'peer_vocab', this.value)" rows="3" placeholder="e.g., Declared distances (TORA, TODA, ASDA, LDA), runway safety area, stopway..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-sky-200 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_vocab') : ''}</textarea>
                 <div id="print-notes-s7_vocab" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'peer_vocab') : '') || '[No vocabulary recorded]'}</div>
               </div>
 
@@ -654,7 +654,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <span>3. What did you enjoy about their exercise?</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saved</span>
                 </label>
-                <textarea id="notes-s7_tip" oninput="window.saveLessonNote('7', 'peer_tip', this.value)" rows="3" placeholder="e.g., The mini-quiz was fun and made our pair discuss whether the runway was safe to land on..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_tip') : ''}</textarea>
+                <textarea id="notes-s7_tip" oninput="window.saveLessonNote('7', 'peer_tip', this.value)" rows="3" placeholder="e.g., The mini-quiz was fun and made our pair discuss whether the runway was safe to land on..." class="w-full p-2.5 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-sky-200 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'peer_tip') : ''}</textarea>
                 <div id="print-notes-s7_tip" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'peer_tip') : '') || '[No feedback recorded]'}</div>
               </div>
             </div>
@@ -666,12 +666,12 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Activity 5: Safety Check: Clear Communication in Airfield Regulations -->
-          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-none  space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs" style="background-color: ${primary};">Part 6</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none " style="background-color: ${primary};">Part 6</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-black text-slate-900">${safety.title || 'Activity 5: Simple Safety Check: Clear Communication in Airfield Regulations'}</h4>
+                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${safety.title || 'Activity 5: Simple Safety Check: Clear Communication in Airfield Regulations'}</h4>
                   <p class="text-[11px] text-slate-500">${safety.summary || 'Review the 4 questions in the table below to reflect on why reading comprehension and clear spoken explanation are essential in civil aviation oversight.'}</p>
                 </div>
               </div>
@@ -679,7 +679,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             </div>
 
             <!-- Table -->
-            <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-2xs">
+            <div class="overflow-x-auto rounded-none border border-slate-200 ">
               <table class="w-full text-xs text-left">
                 <thead class="bg-slate-100 text-slate-800 font-bold border-b border-slate-200">
                   <tr>
@@ -705,17 +705,17 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Activity 6: Operational Notes & Portfolio Debriefing -->
-          <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-xs space-y-4">
+          <div class="p-5 bg-white border border-slate-200 rounded-none  space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-black px-2.5 py-1 rounded-md shadow-xs bg-slate-800">NOTES</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none  bg-slate-800">NOTES</span>
                 <div>
-                  <h4 class="text-sm sm:text-base font-black text-slate-900">${debrief.title || 'Activity 6: Presentation Reflections & Teacher Feedback'}</h4>
+                  <h4 class="text-sm sm:text-base font-bold text-slate-900">${debrief.title || 'Activity 6: Presentation Reflections & Teacher Feedback'}</h4>
                   <p class="text-[11px] text-slate-500">${debrief.summary || 'Record your team reflections, teacher feedback on language and pronunciation, and action points for your semester portfolio. Auto-saved in browser.'}</p>
                 </div>
               </div>
               <div class="flex items-center gap-2 text-[11px]">
-                <span id="notes-status-s7" class="font-bold text-emerald-600 flex items-center gap-1">
+                <span id="notes-status-s7" class="font-bold text-[#0284c7] flex items-center gap-1">
                   <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
                   <span>Auto-saved locally</span>
                 </span>
@@ -729,7 +729,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <span>1. Team Presentation Self-Evaluation:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-s7_delivery" oninput="window.saveLessonNote('7', 'delivery', this.value)" rows="3" placeholder="Record your team thoughts: How clearly did you explain your EASA extract? How well did classmates engage with your exercises? What went best?" class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'delivery') : ''}</textarea>
+                <textarea id="notes-s7_delivery" oninput="window.saveLessonNote('7', 'delivery', this.value)" rows="3" placeholder="Record your team thoughts: How clearly did you explain your EASA extract? How well did classmates engage with your exercises? What went best?" class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-sky-200 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'delivery') : ''}</textarea>
                 <div id="print-notes-s7_delivery" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'delivery') : '') || '[No delivery notes recorded]'}</div>
               </div>
 
@@ -738,20 +738,20 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <span>2. Teacher Feedback &amp; Language Corrections:</span>
                   <span class="text-[10px] font-normal text-slate-400 no-print">Auto-saves on typing</span>
                 </label>
-                <textarea id="notes-s7_reflection" oninput="window.saveLessonNote('7', 'reflection', this.value)" rows="3" placeholder="Record the feedback delivered by your teacher at the end of class: Spoken technical fluency highlights, pronunciation corrections, and goals for Module 2..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'reflection') : ''}</textarea>
+                <textarea id="notes-s7_reflection" oninput="window.saveLessonNote('7', 'reflection', this.value)" rows="3" placeholder="Record the feedback delivered by your teacher at the end of class: Spoken technical fluency highlights, pronunciation corrections, and goals for Module 2..." class="w-full p-3 text-xs bg-slate-50 border border-slate-200 rounded-none focus:outline-none focus:ring-2 focus:ring-sky-200 focus:bg-white text-slate-800 placeholder-slate-400 leading-relaxed font-sans">${window.getLessonNote ? window.getLessonNote('7', 'reflection') : ''}</textarea>
                 <div id="print-notes-s7_reflection" class="notes-print-display">${(window.getLessonNote ? window.getLessonNote('7', 'reflection') : '') || '[No reflection recorded]'}</div>
               </div>
             </div>
           </div>
 
           <!-- Collaborative Reflection Exhibit -->
-          <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-3">
+          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5  space-y-3">
             <div class="flex flex-col sm:flex-row items-center gap-4">
-              <div class="w-full sm:w-1/3 rounded-xl overflow-hidden shadow-xs border border-slate-200 shrink-0">
+              <div class="w-full sm:w-1/3 rounded-none overflow-hidden  border border-slate-200 shrink-0">
                 <img src="images/s3_s7_peer_feedback_circle.jpg" alt="Peer Reflection Circle" class="w-full h-40 object-cover">
               </div>
               <div class="space-y-2">
-                <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-100">
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-[#0284c7] bg-sky-50">
                   Continuous Assessment Milestone
                 </span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900">

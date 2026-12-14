@@ -60,7 +60,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 1</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Aviation News & Principles Warm-Up'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.summary || ''}</p>
@@ -74,10 +74,10 @@
             <!-- Aviation News Prompts -->
             <div class="p-4 bg-white border border-slate-200/90 rounded-none space-y-2">
               <div class="flex items-center gap-2">
-                <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
-                <h5 class="text-xs sm:text-sm font-bold text-amber-900">Weekly Aviation Headlines &amp; Aerodynamic Innovations</h5>
+                <svg width="16" height="16" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+                <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">Weekly Aviation Headlines &amp; Aerodynamic Innovations</h5>
               </div>
-              <ul class="space-y-1.5 pl-5 list-disc text-xs text-amber-900/90 leading-relaxed">
+              <ul class="space-y-1.5 pl-5 list-disc text-xs text-[#0284c7]/90 leading-relaxed">
                 ${(opening.newsPrompts || []).map(p => `<li>${p}</li>`).join('')}
               </ul>
             </div>
@@ -94,7 +94,7 @@
                     <div>
                       <div class="flex items-center justify-between gap-2">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Question 0${q.id}</span>
-                        <span class="w-2 h-2 rounded-none" style="background-color: ${theme.primary};"></span>
+                        <span class="w-2 h-2 rounded-none" ></span>
                       </div>
                       <p class="text-xs font-bold text-slate-800 mt-1">${q.q}</p>
                     </div>
@@ -116,7 +116,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 2</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${forcesPrinciples.title || 'Activity 2: The Four Forces in Equilibrium &amp; Maneuvers'}</h4>
                   <p class="text-[11px] text-slate-500">${forcesPrinciples.summary || 'Analyze the four forces acting on an aircraft and explain how pilots create unbalance to climb, descend, turn, and accelerate.'}</p>
@@ -133,7 +133,7 @@
                   <div>
                     <div class="flex items-center justify-between pb-1.5 border-b border-slate-200">
                       <span class="font-bold text-sm text-slate-900">${f.name}</span>
-                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-none text-white font-mono" style="background-color: ${theme.accent};">${f.badge}</span>
+                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-none text-white font-mono" >${f.badge}</span>
                     </div>
                     <p class="text-xs text-slate-600 mt-2 leading-relaxed">${f.description}</p>
                     <div class="mt-2.5 p-2 bg-white rounded-none border border-slate-200 text-[11px] text-slate-700">
@@ -149,7 +149,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 3</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${grammar.title || 'Activity 3: Language Focus: Cause & Effect in Flight Physics'}</h4>
                   <p class="text-[11px] text-slate-500">${grammar.summary || ''}</p>
@@ -178,7 +178,7 @@
                 ${(grammar.drills || []).map(d => `
                   <div class="p-3 bg-slate-50 border border-slate-200 rounded-none flex flex-col justify-between gap-2">
                     <p class="text-xs font-bold text-slate-800">${d.id}. ${d.prompt}</p>
-                    <div id="drill-ans-${d.id}" class="hidden p-2 bg-white border border-emerald-300 rounded-none text-[11px] text-emerald-950 font-medium">
+                    <div id="drill-ans-${d.id}" class="hidden p-2 bg-white border border-sky-200 rounded-none text-[11px] text-[#0284c7] font-medium">
                       &check; <strong>Model Response:</strong> ${d.answer}
                     </div>
                     <button type="button" onclick="document.getElementById('drill-ans-${d.id}').classList.toggle('hidden')" class="no-print text-left text-[11px] font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
@@ -194,7 +194,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 4</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${axesGame.title || 'Activity 4: The 3 Axes &amp; Control Surfaces Game / Role-Play'}</h4>
                   <p class="text-[11px] text-slate-500">${axesGame.summary || 'Interactive kinesthetic \'Human Flight Simulator\' game and pilot-to-flight-test-engineer debrief role-play.'}</p>
@@ -240,7 +240,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 5</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${stall.title || 'Activity 5: Operational Scenario: Stall Recovery & High-Altitude Turbulence'}</h4>
                   <p class="text-[11px] text-slate-500">${stall.summary || ''}</p>
@@ -268,7 +268,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 6</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 6</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${closing.title || 'Activity 6: Vocabulary Review & Class Wrap-Up'}</h4>
                   <p class="text-[11px] text-slate-500">${closing.summary || 'Consolidate the 18 key aerodynamic terms, verify pronunciation stress, and prepare for Session 2 Aircraft Anatomy.'}</p>
@@ -280,15 +280,15 @@
             ${renderActivityInstructions(closing, theme)}
 
             ${(closing.checkpoints && closing.checkpoints.length) ? `
-              <div class="p-4 bg-emerald-50/60 border border-emerald-200 rounded-none space-y-3">
+              <div class="p-4 bg-sky-50/60 border border-sky-200 rounded-none space-y-3">
                 <div class="flex items-center justify-between">
-                  <h5 class="text-xs sm:text-sm font-bold text-emerald-950">Aerodynamics Mastery Checkpoints</h5>
-                  <span class="text-[11px] font-bold text-emerald-800">Verification</span>
+                  <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">Aerodynamics Mastery Checkpoints</h5>
+                  <span class="text-[11px] font-bold text-[#0284c7]">Verification</span>
                 </div>
-                <div class="space-y-2 text-xs text-emerald-900">
+                <div class="space-y-2 text-xs text-[#0284c7]">
                   ${closing.checkpoints.map(cp => `
-                    <div class="p-2.5 bg-white border border-emerald-200 rounded-none flex items-center gap-2">
-                      <span class="text-emerald-600 font-bold">&check;</span>
+                    <div class="p-2.5 bg-white border border-sky-200 rounded-none flex items-center gap-2">
+                      <span class="text-[#0284c7] font-bold">&check;</span>
                       <span>${cp}</span>
                     </div>
                   `).join('')}
@@ -298,7 +298,7 @@
 
             <div class="p-3 bg-slate-50 border border-slate-200 rounded-none flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-700">
               <span class="text-[11px] text-slate-600">Review all 18 aerodynamic vocabulary terms and practice pronunciation flashcards.</span>
-              <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer shrink-0" style="background-color: ${theme.primary};">
+              <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer shrink-0" >
                 <span>View Vocabulary Flashcards</span> &rarr;
               </button>
             </div>
@@ -370,7 +370,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 1</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Aviation News & Session 1 Spot-Check'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.summary || ''}</p>
@@ -384,10 +384,10 @@
             <!-- News Prompts -->
             <div class="p-4 bg-white border border-slate-200/90 rounded-none space-y-2">
               <div class="flex items-center gap-2">
-                <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
-                <h5 class="text-xs sm:text-sm font-bold text-amber-900">Weekly Aircraft Maintenance &amp; Structural News</h5>
+                <svg width="16" height="16" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+                <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">Weekly Aircraft Maintenance &amp; Structural News</h5>
               </div>
-              <ul class="space-y-1.5 pl-5 list-disc text-xs text-amber-900/90 leading-relaxed">
+              <ul class="space-y-1.5 pl-5 list-disc text-xs text-[#0284c7]/90 leading-relaxed">
                 ${(opening.newsPrompts || []).map(p => `<li>${p}</li>`).join('')}
               </ul>
             </div>
@@ -412,7 +412,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 2</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${diagramLabeling.title || 'Activity 2: Airframe Anatomy Labeling Challenge'}</h4>
                   <p class="text-[11px] text-slate-500">${diagramLabeling.summary || 'Identify and describe key external parts and internal zones of commercial aircraft.'}</p>
@@ -440,7 +440,7 @@
                   <button type="button" id="airframe-mode-quiz-btn" onclick="window.setAirframeDiagramMode('quiz')" class="px-2.5 py-1 rounded-none text-xs font-bold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 cursor-pointer">
                     Labeling Challenge (Test Yourself)
                   </button>
-                  <button type="button" onclick="window.resetAirframeChallenge()" id="airframe-reset-btn" class="hidden px-2.5 py-1 rounded-none text-xs font-bold bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 cursor-pointer">
+                  <button type="button" onclick="window.resetAirframeChallenge()" id="airframe-reset-btn" class="hidden px-2.5 py-1 rounded-none text-xs font-bold bg-slate-800 hover:bg-slate-700 text-[#0284c7] border border-slate-700 cursor-pointer">
                     Reset Blanks
                   </button>
                 </div>
@@ -699,7 +699,7 @@
                     <div>
                       <div class="flex items-center justify-between pb-1.5 border-b border-slate-200">
                         <div class="flex items-center gap-1.5">
-                          <span class="text-[10px] font-mono font-bold text-white px-1.5 py-0.5 rounded-none" style="background-color: ${theme.primary};">${p.id}</span>
+                          <span class="text-[10px] font-mono font-bold text-white px-1.5 py-0.5 rounded-none" >${p.id}</span>
                           <span id="card-part-name-${p.id}" data-real-name="${p.name}" class="font-bold text-xs text-slate-900">${p.name}</span>
                         </div>
                         <button type="button" onclick="speakWord('${p.name.replace(/'/g, "\\'")}')" class="p-1 rounded-none bg-white hover:bg-slate-200 border border-slate-200 text-slate-600 transition-all cursor-pointer" title="Listen to pronunciation">
@@ -725,7 +725,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 3</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${spatialClinic.title || 'Activity 3: Language Focus: Spatial Prepositions &amp; Functions'}</h4>
                   <p class="text-[11px] text-slate-500">${spatialClinic.summary || 'Mastering precise spatial locations and functional relative clauses for maintenance communication.'}</p>
@@ -752,7 +752,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 4</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${walkaroundRoleplay.title || 'Activity 4: Pre-Flight Exterior Walkaround Role-Play'}</h4>
                   <p class="text-[11px] text-slate-500">${walkaroundRoleplay.summary || 'Captain &amp; Line Maintenance Engineer simulation: reporting and assessing airframe defects.'}</p>
@@ -777,7 +777,7 @@
                       <p class="italic text-slate-600">&ldquo;${d.pilotDialogue}&rdquo;</p>
                     </div>
                     <div class="p-2.5 bg-white border border-slate-200 rounded-none">
-                      <strong class="text-emerald-900 block mb-0.5">Engineer Dialogue:</strong>
+                      <strong class="text-[#0284c7] block mb-0.5">Engineer Dialogue:</strong>
                       <p class="italic text-slate-600">&ldquo;${d.engineerDialogue}&rdquo;</p>
                     </div>
                   </div>
@@ -790,7 +790,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 5</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${cockpitSystemsHandover.title || 'Activity 5: Minimum Equipment List (MEL) Dispatch Workshop'}</h4>
                   <p class="text-[11px] text-slate-500">${cockpitSystemsHandover.summary || 'Reviewing the Minimum Equipment List (MEL) to make safe dispatch decisions for inoperative equipment.'}</p>
@@ -816,7 +816,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 6</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 6</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${closing.title || 'Activity 6: Vocabulary Review &amp; Class Wrap-Up'}</h4>
                   <p class="text-[11px] text-slate-500">${closing.summary || 'Drill tricky aeronautical component pronunciation and consolidate learning logs ahead of Session 3.'}</p>
@@ -841,15 +841,15 @@
 
             <!-- Technical Checkpoints -->
             ${(closing.checkpoints && closing.checkpoints.length) ? `
-              <div class="p-4 bg-emerald-50/60 border border-emerald-200 rounded-none space-y-3">
+              <div class="p-4 bg-sky-50/60 border border-sky-200 rounded-none space-y-3">
                 <div class="flex items-center justify-between">
-                  <h5 class="text-xs sm:text-sm font-bold text-emerald-950">Aircraft Anatomy Mastery Checkpoints</h5>
-                  <span class="text-[11px] font-bold text-emerald-800">Verification</span>
+                  <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">Aircraft Anatomy Mastery Checkpoints</h5>
+                  <span class="text-[11px] font-bold text-[#0284c7]">Verification</span>
                 </div>
-                <div class="space-y-2 text-xs text-emerald-900">
+                <div class="space-y-2 text-xs text-[#0284c7]">
                   ${closing.checkpoints.map(cp => `
-                    <div class="p-2.5 bg-white border border-emerald-200 rounded-none flex items-center gap-2">
-                      <span class="text-emerald-600 font-bold">&check;</span>
+                    <div class="p-2.5 bg-white border border-sky-200 rounded-none flex items-center gap-2">
+                      <span class="text-[#0284c7] font-bold">&check;</span>
                       <span>${cp}</span>
                     </div>
                   `).join('')}
@@ -859,7 +859,7 @@
 
             <div class="p-3 bg-slate-50 border border-slate-200 rounded-none flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-700">
               <span class="text-[11px] text-slate-600">Review all 18 aircraft anatomy vocabulary terms and practice pronunciation flashcards.</span>
-              <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer shrink-0" style="background-color: ${theme.primary};">
+              <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer shrink-0" >
                 <span>View Vocabulary Flashcards</span> &rarr;
               </button>
             </div>
@@ -931,7 +931,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 1</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Aviation News & Session 2 Spot-Check'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.summary || ''}</p>
@@ -945,10 +945,10 @@
             <!-- News Prompts -->
             <div class="p-4 bg-white border border-slate-200/90 rounded-none space-y-2">
               <div class="flex items-center gap-2">
-                <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
-                <h5 class="text-xs sm:text-sm font-bold text-amber-900">Weekly Airline Fleet &amp; Order News</h5>
+                <svg width="16" height="16" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+                <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">Weekly Airline Fleet &amp; Order News</h5>
               </div>
-              <ul class="space-y-1.5 pl-5 list-disc text-xs text-amber-900/90 leading-relaxed">
+              <ul class="space-y-1.5 pl-5 list-disc text-xs text-[#0284c7]/90 leading-relaxed">
                 ${(opening.newsPrompts || []).map(p => `<li>${p}</li>`).join('')}
               </ul>
             </div>
@@ -973,7 +973,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 2</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${fleetTaxonomy.title || 'Activity 2: Commercial Aircraft Classification Table'}</h4>
                   <p class="text-[11px] text-slate-500">${fleetTaxonomy.summary || 'Classify commercial passenger and freighter aircraft into operational categories.'}</p>
@@ -1005,7 +1005,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 3</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${comparativeClinic.title || 'Activity 3: Language Focus: Comparative &amp; Superlative Data'}</h4>
                   <p class="text-[11px] text-slate-500">${comparativeClinic.summary || 'Mastering modifiers and comparative structures to evaluate aircraft efficiency and fleet statistics.'}</p>
@@ -1031,7 +1031,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 4</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${fleetCommitteeSimulation.title || 'Activity 4: Airline Fleet Selection Committee Simulation'}</h4>
                   <p class="text-[11px] text-slate-500">${fleetCommitteeSimulation.summary || 'Pairs act as airline fleet planning directors preparing an aircraft purchase pitch for new routes.'}</p>
@@ -1054,7 +1054,7 @@
                         <p class="text-slate-700">${cs.optionA}</p>
                       </div>
                       <div class="p-2.5 bg-white border border-slate-200 rounded-none">
-                        <strong class="text-emerald-900 block mb-0.5">Option B:</strong>
+                        <strong class="text-[#0284c7] block mb-0.5">Option B:</strong>
                         <p class="text-slate-700">${cs.optionB}</p>
                       </div>
                     </div>
@@ -1068,7 +1068,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 5</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${globalLandscapeDebate.title || 'Activity 5: Global Manufacturer Debate &amp; Industry Trends'}</h4>
                   <p class="text-[11px] text-slate-500">${globalLandscapeDebate.summary || 'Class debate exploring the Airbus-Boeing duopoly, supply chain bottlenecks, and the emergence of COMAC.'}</p>
@@ -1082,7 +1082,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-slate-700">
               ${topics.map(tp => `
                 <div class="p-3 bg-slate-50 border border-slate-200 rounded-none flex items-center gap-2">
-                  <span class="text-amber-600 font-bold">&bull;</span>
+                  <span class="text-[#0284c7] font-bold">&bull;</span>
                   <p class="font-medium">${tp}</p>
                 </div>
               `).join('')}
@@ -1093,7 +1093,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 6</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 6</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${closing.title || 'Activity 6: Vocabulary Review &amp; Pronunciation Wrap-Up'}</h4>
                   <p class="text-[11px] text-slate-500">${closing.summary || 'Consolidate the 18 commercial fleet terms and prepare for Session 4 Aviation Accidents.'}</p>
@@ -1117,10 +1117,10 @@
               <div class="space-y-1">
                 <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Consolidation Checkpoints</span>
                 <ul class="space-y-1 text-slate-700">
-                  ${(closing.checkpoints || ['Mastered 18 commercial aircraft & fleet planning terms', 'Practiced comparative modifiers in oral pitches', 'Completed syllable stress drills on aeronautical vocabulary']).map(cp => `<li class="flex items-center gap-1.5"><span class="text-emerald-600 font-bold">&check;</span> ${cp}</li>`).join('')}
+                  ${(closing.checkpoints || ['Mastered 18 commercial aircraft & fleet planning terms', 'Practiced comparative modifiers in oral pitches', 'Completed syllable stress drills on aeronautical vocabulary']).map(cp => `<li class="flex items-center gap-1.5"><span class="text-[#0284c7] font-bold">&check;</span> ${cp}</li>`).join('')}
                 </ul>
               </div>
-              <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer shrink-0" style="background-color: ${theme.primary};">
+              <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer shrink-0" >
                 <span>View Vocabulary Flashcards</span> &rarr;
               </button>
             </div>
@@ -1192,7 +1192,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 1</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 1</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${opening.title || 'Activity 1: Aviation News & Session 3 Spot-Check'}</h4>
                   <p class="text-[11px] text-slate-500">${opening.summary || ''}</p>
@@ -1206,10 +1206,10 @@
             <!-- News Prompts -->
             <div class="p-4 bg-white border border-slate-200/90 rounded-none space-y-2">
               <div class="flex items-center gap-2">
-                <svg width="16" height="16" class="text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
-                <h5 class="text-xs sm:text-sm font-bold text-amber-900">Weekly Aviation Safety &amp; Investigation Briefs</h5>
+                <svg width="16" height="16" class="text-[#0284c7] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+                <h5 class="text-xs sm:text-sm font-bold text-[#0284c7]">Weekly Aviation Safety &amp; Investigation Briefs</h5>
               </div>
-              <ul class="space-y-1.5 pl-5 list-disc text-xs text-amber-900/90 leading-relaxed">
+              <ul class="space-y-1.5 pl-5 list-disc text-xs text-[#0284c7]/90 leading-relaxed">
                 ${(opening.newsPrompts || []).map(p => `<li>${p}</li>`).join('')}
               </ul>
             </div>
@@ -1234,7 +1234,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 2</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 2</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${investigationLexis.title || 'Activity 2: Accident Investigation Terminology &amp; Causal Chains'}</h4>
                   <p class="text-[11px] text-slate-500">${investigationLexis.summary || 'Learn and deploy specialized safety vocabulary used by investigation authorities.'}</p>
@@ -1259,7 +1259,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 3</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 3</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${pastNarrativesClinic.title || 'Activity 3: Language Focus: Narrative Past Tenses &amp; Sequencers'}</h4>
                   <p class="text-[11px] text-slate-500">${pastNarrativesClinic.summary || 'Combining Past Simple, Past Continuous, and Past Perfect to build clear chronological incident reports.'}</p>
@@ -1285,7 +1285,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 4</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 4</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${groupResearchSprint.title || 'Activity 4: 15-Minute Group Research &amp; Preparation Sprint'}</h4>
                   <p class="text-[11px] text-slate-500">${groupResearchSprint.summary || 'In small groups (3-4 students), select one historical accident case study. You have 15 minutes to research and structure your 5-minute briefing.'}</p>
@@ -1302,12 +1302,12 @@
                   <div>
                     <div class="flex items-center justify-between pb-1 border-b border-slate-200">
                       <span class="font-bold text-xs text-slate-900">${cs.title}</span>
-                      <span class="text-[10px] font-mono font-bold text-white px-1.5 py-0.5 rounded-none" style="background-color: ${theme.accent};">0${cs.id}</span>
+                      <span class="text-[10px] font-mono font-bold text-white px-1.5 py-0.5 rounded-none" >0${cs.id}</span>
                     </div>
                     <p class="text-[11px] text-slate-800 font-bold mt-2">Aircraft: ${cs.aircraft}</p>
                     <p class="text-[11px] text-slate-600 mt-1 leading-relaxed"><strong>Context:</strong> ${cs.context}</p>
                   </div>
-                  <div class="p-2 bg-emerald-50/70 border border-emerald-200 rounded-none text-[10.5px] text-emerald-950 mt-2">
+                  <div class="p-2 bg-sky-50/70 border border-sky-200 rounded-none text-[10.5px] text-[#0284c7] mt-2">
                     <strong>Permanent Safety Fix:</strong> ${cs.safetyOutcome}
                   </div>
                 </div>
@@ -1319,7 +1319,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 5</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 5</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${presentationsDebrief.title || 'Activity 5: Spoken Group Presentations &amp; Safety Debrief'}</h4>
                   <p class="text-[11px] text-slate-500">${presentationsDebrief.summary || 'Each group presents their 5-minute accident analysis using whiteboard or bullet slides, followed by class Q&amp;A.'}</p>
@@ -1342,7 +1342,7 @@
           <div class="p-5 bg-white border border-slate-200 rounded-none space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
               <div class="flex items-center gap-2">
-                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" style="background-color: ${theme.primary};">Part 6</span>
+                <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none" >Part 6</span>
                 <div>
                   <h4 class="text-sm sm:text-base font-bold text-slate-900">${closing.title || 'Activity 6: Vocabulary Review &amp; Formative Evaluation 2 Prep'}</h4>
                   <p class="text-[11px] text-slate-500">${closing.summary || 'Review the 18 accident investigation terms and review expectations for Session 5 Formative Evaluation 2.'}</p>
@@ -1364,14 +1364,14 @@
               <div class="space-y-1">
                 <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Consolidation Checkpoints</span>
                 <ul class="space-y-1 text-slate-700">
-                  ${(closing.checkpoints || ['Mastered 18 accident investigation & safety terms', 'Coordinated past simple, continuous, and perfect in chronology', 'Confirmed FE2 partner, topic, and presentation structure']).map(cp => `<li class="flex items-center gap-1.5"><span class="text-emerald-600 font-bold">&check;</span> ${cp}</li>`).join('')}
+                  ${(closing.checkpoints || ['Mastered 18 accident investigation & safety terms', 'Coordinated past simple, continuous, and perfect in chronology', 'Confirmed FE2 partner, topic, and presentation structure']).map(cp => `<li class="flex items-center gap-1.5"><span class="text-[#0284c7] font-bold">&check;</span> ${cp}</li>`).join('')}
                 </ul>
               </div>
               <div class="flex flex-wrap items-center gap-2 shrink-0">
                 <button onclick="switchModalTab('revision')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none text-xs font-bold text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 transition-all cursor-pointer">
                   <span>Vocabulary Flashcards</span>
                 </button>
-                <button onclick="switchModalTab('fe_guidelines')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer" style="background-color: ${theme.primary};">
+                <button onclick="switchModalTab('fe_guidelines')" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-none text-xs font-bold text-white hover:opacity-90 transition-all cursor-pointer" >
                   <span>View FE2 Guidelines</span> &rarr;
                 </button>
               </div>

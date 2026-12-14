@@ -19,7 +19,7 @@
       "teacherPlaceholder": "Teacher A (TBC)",
       "slot": "Friday 13h15 - 15h15",
       "headerBg": "#1e293b",
-      "dotClass": "bg-emerald-400",
+      "dotClass": "bg-[#009FE3]",
       "students": [
         "GRPA001",
         "GRPA002",
@@ -43,7 +43,7 @@
       "teacherPlaceholder": "Teacher B (TBC)",
       "slot": "Friday 13h15 - 15h15",
       "headerBg": "#c2410c",
-      "dotClass": "bg-amber-400",
+      "dotClass": "bg-[#009FE3]",
       "students": [
         "GRPB001",
         "GRPB002",
@@ -659,7 +659,7 @@
                 
                 Promotion: ${promo.promotion} • ${promo.totalStudents} Students
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${"#009FE3"}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${"#009FE3"}30;">
                 Official Rosters &amp; Teacher Assignments
               </span>
             </div>
@@ -674,7 +674,7 @@
           <!-- Teaching Team & Timetable Card -->
           <div class="space-y-3">
             <div class="flex items-center gap-2">
-              <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+              <span class="w-2.5 h-2.5 rounded-none" ></span>
               <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                 Teaching Team &amp; Weekly Schedules
               </h4>
@@ -740,7 +740,7 @@
           <div class="space-y-3">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
+                <span class="w-2.5 h-2.5 rounded-none" ></span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800 uppercase tracking-wide">
                   Official Student Group Lists
                 </h4>
@@ -819,7 +819,7 @@
                 
                 Semester ${promo.semester} Schedule • ${calSched.totalWeeks} Weeks (${promo.promotion})
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${"#009FE3"}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${"#009FE3"}30;">
                 ${calSched.code} (${calSched.dayTime})
               </span>
             </div>
@@ -973,7 +973,7 @@
                 
                 Official Evaluation &amp; MTF Mock Rotas • ${promo.promotion}
               </span>
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${theme.accent}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${theme.accent}30;">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-none border" style="color: ${"#009FE3"}; background-color: ${theme.highlight || "#fff7ed"}; border-color: ${"#009FE3"}30;">
                 Dynamic Rotations • 4 Slots of 30 min (2 Hours)
               </span>
             </div>
@@ -996,7 +996,7 @@
           <div id="admin-rota-section-fe1" class="border border-slate-200 rounded-none overflow-hidden bg-white">
             <div class="p-3.5 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
-                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-white text-[11px]" style="background-color: ${theme.accent};">
+                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-white text-[11px]" >
                   ${courseSched.code}
                 </span>
                 <div>
@@ -1158,7 +1158,7 @@
                       ${mtf.overflow.teacher4.week} • Room: ${mtf.overflow.teacher4.room || "TBC"}
                     </p>
                   </div>
-                  <span class="px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-50 text-[#0284c7] border border-sky-200 text-slate-900 border border-emerald-200">
+                  <span class="px-2 py-0.5 rounded-none text-[10px] font-bold bg-sky-50 text-[#0284c7] border border-sky-200 text-slate-900 border border-sky-200">
                     Group A Overflow
                   </span>
                 </div>
@@ -1382,8 +1382,8 @@
                   ${isFr ? 'N\'écrivez PAS de termes vagues comme <em>"good"</em>, <em>"fine"</em>, <em>"ok"</em>, <em>"rien"</em> ou <em>"ras"</em>. Cela n\'apporte aucune information utile aux enseignants pour vous aider.' : 'Do NOT write simple words like <em>"good"</em>, <em>"fine"</em>, <em>"ok"</em>, <em>"nothing"</em>, or <em>"ras"</em>. These give your teachers zero information to help you.'}
                 </p>
               </div>
-              <div class="p-3 rounded-none bg-white border border-emerald-200/90 space-y-1">
-                <div class="text-emerald-700 font-bold text-xs flex items-center gap-1.5">
+              <div class="p-3 rounded-none bg-white border border-sky-200 space-y-1">
+                <div class="text-[#0284c7] font-bold text-xs flex items-center gap-1.5">
                   <span>✅</span>
                   <span>${isFr ? 'Rédigez toujours des remarques détaillées' : 'Always write detailed notes'}</span>
                 </div>
@@ -1703,7 +1703,7 @@
               <div class="p-4 rounded-none bg-white border border-slate-200/90 hover:border-slate-300 transition-all flex flex-col gap-2">
                 <div class="flex items-start justify-between gap-3">
                   <div class="flex items-center gap-2.5 min-w-0">
-                    <span class="w-6 h-6 rounded-none flex items-center justify-center font-mono font-bold text-[11px] text-white shrink-0" style="background-color: ${theme.primary};">${item.num}</span>
+                    <span class="w-6 h-6 rounded-none flex items-center justify-center font-mono font-bold text-[11px] text-white shrink-0" >${item.num}</span>
                     <h4 class="text-xs sm:text-sm font-bold text-slate-900 truncate">${item.title}</h4>
                   </div>
                   <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold uppercase tracking-wider text-slate-700 bg-slate-100 border border-slate-200 shrink-0">${item.badge}</span>
@@ -1741,7 +1741,7 @@
           <div class="bg-white text-slate-900 rounded-none p-5 sm:p-6 border border-slate-200 border-l-2 border-l-[#009FE3]">
             <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold text-[#0284c7] bg-sky-50 border border-sky-200 font-mono">
-                <span class="w-2 h-2 rounded-none bg-emerald-400 animate-pulse"></span>
+                <span class="w-2 h-2 rounded-none bg-[#009FE3] animate-pulse"></span>
                 <span>Student Course Orientation • Promotion GSEA 25A</span>
               </span>
               <div class="flex items-center gap-2">
@@ -1773,7 +1773,7 @@
                 <span class="text-[10px] text-slate-300 font-bold uppercase tracking-wider">Big-Screen Keynote</span>
               </div>
               <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
-                <span class="block text-base sm:text-xl font-bold text-amber-400">2 FEs</span>
+                <span class="block text-base sm:text-xl font-bold text-[#0284c7]">2 FEs</span>
                 <span class="text-[10px] text-slate-300 font-bold uppercase tracking-wider">FE1 Team &amp; FE2 Oral Mock</span>
               </div>
             </div>
@@ -1835,7 +1835,7 @@
           </div>
 
           <!-- Bottom Direct Launcher Banner -->
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+          <div class="p-4 rounded-none bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
             <div class="flex items-center gap-2.5 text-slate-800 font-bold">
               <span class="text-xl"></span>
               <span>Ready to project the introduction slides in class?</span>
@@ -1974,7 +1974,7 @@
           <!-- Overview Header Banner -->
           <div class="p-4 sm:p-5 bg-white border border-slate-200/90 rounded-none">
             <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-none text-[11px] font-bold text-white uppercase tracking-wider" style="background-color: ${theme.primary};">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-none text-[11px] font-bold text-white uppercase tracking-wider" >
                 Documentation Library • LV125E
               </span>
               <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-none text-[11px] font-mono font-bold bg-slate-100 text-slate-700 border border-slate-200">
@@ -2223,7 +2223,7 @@
                 </span>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900">Formative Evaluation 1 — Flipped Lesson Guidelines</h4>
               </div>
-              <button onclick="switchModalTab('fe_guidelines')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold text-white transition-all cursor-pointer" style="background-color: ${theme.primary};">
+              <button onclick="switchModalTab('fe_guidelines')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold text-white transition-all cursor-pointer" >
                 <span>View Guidelines in Drawer &rarr;</span>
               </button>
             </div>

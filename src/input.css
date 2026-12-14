@@ -60,3 +60,27 @@
   --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
+
+@layer components {
+  .v2-card {
+    @apply bg-white border border-slate-200 rounded-none;
+  }
+  .v2-card-accent {
+    @apply bg-white border border-slate-200 border-l-2 border-l-[#009FE3] rounded-none;
+  }
+  .v2-section-header {
+    @apply bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] rounded-none;
+  }
+  .v2-badge-sky {
+    @apply bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-semibold rounded-none;
+  }
+  .v2-badge-neutral {
+    @apply bg-slate-100 text-slate-700 border border-slate-200 font-mono font-semibold rounded-none;
+  }
+  .v2-btn-primary {
+    @apply bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white font-semibold rounded-none transition-colors;
+  }
+  .v2-bullet-square {
+    @apply w-2.5 h-2.5 bg-[#009FE3] rounded-none shrink-0;
+  }
+}

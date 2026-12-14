@@ -483,7 +483,7 @@
       <div id="hour2-mtf-studio-s${sNum}" class="p-4 sm:p-5 bg-white border border-slate-200 rounded-none space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
           <div class="flex items-center gap-2.5">
-            <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme && theme.primary ? theme.primary : '#009FE3'};">Hour 2</span>
+            <span class="text-white text-xs font-bold px-2.5 py-1 rounded-none shrink-0" style="background-color: ${theme && "#009FE3" ? "#009FE3" : '#009FE3'};">Hour 2</span>
             <div>
               <h4 class="text-sm sm:text-base font-bold text-slate-900">MTF Spoken Practice Studio</h4>
               <p class="text-[11px] text-slate-500">Choose any of the 3 MTF preparation activities below — all options are available in every session.</p>
@@ -571,7 +571,7 @@
         if (e.target === backdrop) window.closeMtfStudioModal();
       };
       backdrop.innerHTML = `
-        <div class="bg-white border border-slate-300 w-full max-w-5xl max-h-[90vh] flex flex-col shadow-2xl rounded-none" onclick="event.stopPropagation()">
+        <div class="bg-white border border-slate-300 w-full max-w-5xl max-h-[90vh] flex flex-col  rounded-none" onclick="event.stopPropagation()">
           <div class="bg-white border-b border-slate-200 px-5 py-3.5 flex items-center justify-between gap-3 shrink-0">
             <div>
               <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#009FE3] block">Hour 2 &bull; Interactive Practice</span>
