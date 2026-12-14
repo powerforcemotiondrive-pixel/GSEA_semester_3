@@ -2,16 +2,16 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-14T18:52:18.974Z
+# Generated: 2026-12-14T18:57:13.353Z
 # ============================================================================
 
 184f9106faa7cf244a037e4ef0b905b84e2310b7a0c2047aa2efb1967135479d  imsmanifest.xml
 213a8b854ed5afdf4242468f5d58241ab231c22711ef9f286aac8c93281e48e6  COPYRIGHT.md
-1ed7a26e85c66a52f3341d310974014143e1b56a961732174e0d9d8953b72c56  index.html
+81c047a76d9bebbc536b99055900274c4bd257ac972a73cb87accf30e9fc9d63  index.html
 5461cfee80b1a7227d070967e9010d68b4db898e03cedd465cec64fc65e66c55  admin.html
 aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.html
 35344ddf205b1c25dc00fdcc5042b1b128efe50e8136da35e251aed2236ba5e5  portfolio.html
-90f72258529b136ecf6389563aad32d8a3eed8a6053a5bc5a25166a0e024e219  output.css
+a31b3ee4361ec3023814e5ccf9797c9e5896b9f66d87e43bb5ca5a32801adff8  output.css
 08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7  fonts/ibm-plex-mono-latin-400-normal.woff2
 01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22  fonts/ibm-plex-mono-latin-500-normal.woff2
 0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83  fonts/ibm-plex-mono-latin-600-normal.woff2

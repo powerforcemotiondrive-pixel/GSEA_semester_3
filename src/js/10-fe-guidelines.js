@@ -80,7 +80,7 @@
                   Selection of Creative Activity Ideas for Your Session
                 </h4>
               </div>
-              <span class="text-[11px] font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-none border border-emerald-200">Creativity &amp; Imagination Encouraged</span>
+              <span class="text-[11px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Creativity &amp; Imagination Encouraged</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
@@ -101,17 +101,17 @@
               </div>
 
               <!-- Idea 2: Interactive Decision Quiz -->
-              <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-amber-300 transition-all">
+              <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-sky-200 transition-all">
                 <div class="flex items-center justify-between">
                   <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold uppercase tracking-wider bg-[#009FE3]">Idea 2 • Quiz</span>
-                  <span class="text-[10px] font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded-none border border-amber-200">Interactive Voting</span>
+                  <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Interactive Voting</span>
                 </div>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800">&ldquo;True, False, or Immediate Hazard?&rdquo; Live Quiz</h5>
                 <p class="text-[11px] text-slate-600 leading-relaxed">
                   Project 4 quick scenarios or regulatory statements on the screen. Tables have 60 seconds to consult, vote on whether each statement complies with the EASA rule, and defend their choice in English.
                 </p>
                 <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200 text-[11px] text-slate-800 space-y-1">
-                  <div class="font-bold text-amber-900">Target Discussion Prompts:</div>
+                  <div class="font-bold text-[#0284c7]">Target Discussion Prompts:</div>
                   <div class="italic text-[10.5px]">&ldquo;Table 2, why did your group vote False?&rdquo; • &ldquo;Under Part-ADR, what is the mandatory mitigation?&rdquo;</div>
                 </div>
               </div>
@@ -133,17 +133,17 @@
               </div>
 
               <!-- Idea 4: Vocabulary Matching & Error-Spotting -->
-              <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-emerald-300 transition-all">
+              <div class="border border-slate-200 rounded-none p-4 bg-white space-y-2.5 hover:border-sky-200 transition-all">
                 <div class="flex items-center justify-between">
                   <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold uppercase tracking-wider bg-emerald-700">Idea 4 • Vocabulary</span>
-                  <span class="text-[10px] font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded-none border border-emerald-200">Match &amp; Error Check</span>
+                  <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Match &amp; Error Check</span>
                 </div>
                 <h5 class="text-xs sm:text-sm font-bold text-slate-800">&ldquo;Find the Technical Discrepancy&rdquo; Challenge</h5>
                 <p class="text-[11px] text-slate-600 leading-relaxed">
                   Provide classmates with 4 technical terms and definitions, but with 2 deliberate operational errors hidden. Classmates race in pairs to find the errors and correct them in spoken English.
                 </p>
                 <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200 text-[11px] text-slate-800 space-y-1">
-                  <div class="font-bold text-emerald-900">Target Language:</div>
+                  <div class="font-bold text-[#0284c7]">Target Language:</div>
                   <div class="italic text-[10.5px]">&ldquo;Statement 2 is incorrect because hydro-blasting uses water, not chemicals.&rdquo;</div>
                 </div>
               </div>
@@ -174,16 +174,16 @@
               </div>
 
               <!-- Step 2 -->
-              <div class="border border-amber-200 rounded-none p-3 bg-amber-50/40 flex flex-col justify-between">
+              <div class="border border-sky-200 rounded-none p-3 bg-sky-50/40 flex flex-col justify-between">
                 <div>
-                  <div class="flex items-center justify-between pb-1.5 border-b border-amber-200">
-                    <span class="text-[10px] font-bold uppercase text-amber-700">Step 2</span>
+                  <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
+                    <span class="text-[10px] font-bold uppercase text-[#0284c7]">Step 2</span>
                     <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.accent};">Vocabulary</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Teach New Technical Words</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Highlight 3 to 5 key technical terms from the extract. Explain meanings in plain English and provide concrete examples.</p>
                 </div>
-                <div class="mt-2 pt-2 border-t border-amber-200/60 text-[10px] text-amber-800 font-semibold">Specialized terminology</div>
+                <div class="mt-2 pt-2 border-t border-sky-200/60 text-[10px] text-[#0284c7] font-semibold">Specialized terminology</div>
               </div>
 
               <!-- Step 3 -->
@@ -200,16 +200,16 @@
               </div>
 
               <!-- Step 4 -->
-              <div class="border border-emerald-200 rounded-none p-3 bg-emerald-50/40 flex flex-col justify-between">
+              <div class="border border-sky-200 rounded-none p-3 bg-sky-50/40 flex flex-col justify-between">
                 <div>
-                  <div class="flex items-center justify-between pb-1.5 border-b border-emerald-200">
-                    <span class="text-[10px] font-bold uppercase text-emerald-700">Step 4</span>
+                  <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
+                    <span class="text-[10px] font-bold uppercase text-[#0284c7]">Step 4</span>
                     <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold bg-emerald-700">Feedback</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Wrap-Up &amp; Teacher Feedback</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Review answers together. At the end of class, the teacher delivers constructive feedback and spoken language corrections.</p>
                 </div>
-                <div class="mt-2 pt-2 border-t border-emerald-200/60 text-[10px] text-emerald-800 font-semibold">Language corrections &amp; tips</div>
+                <div class="mt-2 pt-2 border-t border-sky-200/60 text-[10px] text-[#0284c7] font-semibold">Language corrections &amp; tips</div>
               </div>
             </div>
           </div>
@@ -228,19 +228,19 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
               <div class="p-3 bg-white rounded-none border border-slate-200">
-                <span class="text-[10px] font-bold uppercase text-amber-700 bg-amber-50 px-2 py-0.5 rounded-none border border-amber-200">Topic 1 (S1)</span>
+                <span class="text-[10px] font-bold uppercase text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Topic 1 (S1)</span>
                 <h5 class="font-bold text-slate-800 mt-1">OLS &amp; Airport Crane Safety</h5>
                 <p class="text-slate-600 text-[11px] mt-0.5 leading-relaxed">Obstacle Limitation Surfaces, crane safety permits, mandatory (shall/must) vs advisory (should/may) rules.</p>
               </div>
 
               <div class="p-3 bg-white rounded-none border border-slate-200">
-                <span class="text-[10px] font-bold uppercase text-amber-700 bg-amber-50 px-2 py-0.5 rounded-none border border-amber-200">Topic 2 (S2)</span>
+                <span class="text-[10px] font-bold uppercase text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Topic 2 (S2)</span>
                 <h5 class="font-bold text-slate-800 mt-1">Ramp Safety &amp; Speed Management</h5>
                 <p class="text-slate-600 text-[11px] mt-0.5 leading-relaxed">EASA SIB No. 2024-09, ground vehicle speed limits, FOD prevention, non-punitive occurrence reporting.</p>
               </div>
 
               <div class="p-3 bg-white rounded-none border border-slate-200">
-                <span class="text-[10px] font-bold uppercase text-amber-700 bg-amber-50 px-2 py-0.5 rounded-none border border-amber-200">Topic 3 (S3)</span>
+                <span class="text-[10px] font-bold uppercase text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Topic 3 (S3)</span>
                 <h5 class="font-bold text-slate-800 mt-1">Runway Exemptions &amp; Works</h5>
                 <p class="text-slate-600 text-[11px] mt-0.5 leading-relaxed">Basic Regulation Article 71, displaced thresholds, declared distances, proving an Equivalent Level of Safety (ELOS).</p>
               </div>
@@ -334,16 +334,16 @@
               </div>
 
               <!-- Stage 2 -->
-              <div class="border border-amber-200 rounded-none p-3 bg-amber-50/40 flex flex-col justify-between">
+              <div class="border border-sky-200 rounded-none p-3 bg-sky-50/40 flex flex-col justify-between">
                 <div>
-                  <div class="flex items-center justify-between pb-1.5 border-b border-amber-200">
-                    <span class="text-[10px] font-bold uppercase text-amber-700">Stage 2</span>
+                  <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
+                    <span class="text-[10px] font-bold uppercase text-[#0284c7]">Stage 2</span>
                     <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold" style="background-color: ${theme.accent};">2–14 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Aircraft / Airline Presentation</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Deliver your collaborative briefing with visual supports. Equal 50/50 talking time (~6 mins each). <em>No reading!</em></p>
                 </div>
-                <div class="mt-2 pt-2 border-t border-amber-200/60 text-[10px] text-amber-800 font-semibold">Equal 50/50 speaking time</div>
+                <div class="mt-2 pt-2 border-t border-sky-200/60 text-[10px] text-[#0284c7] font-semibold">Equal 50/50 speaking time</div>
               </div>
 
               <!-- Stage 3 -->
@@ -360,16 +360,16 @@
               </div>
 
               <!-- Stage 4 -->
-              <div class="border border-emerald-200 rounded-none p-3 bg-emerald-50/40 flex flex-col justify-between">
+              <div class="border border-sky-200 rounded-none p-3 bg-sky-50/40 flex flex-col justify-between">
                 <div>
-                  <div class="flex items-center justify-between pb-1.5 border-b border-emerald-200">
-                    <span class="text-[10px] font-bold uppercase text-emerald-700">Stage 4</span>
+                  <div class="flex items-center justify-between pb-1.5 border-b border-sky-200">
+                    <span class="text-[10px] font-bold uppercase text-[#0284c7]">Stage 4</span>
                     <span class="px-2 py-0.5 rounded-none text-white font-mono text-[10px] font-bold bg-emerald-700">20–26 min</span>
                   </div>
                   <h5 class="text-xs font-bold text-slate-800 mt-2">Portfolio Check</h5>
                   <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Present personal vocabulary log with recorded Module 2 vocabulary. Conduct self-critique of strengths and weaknesses.</p>
                 </div>
-                <div class="mt-2 pt-2 border-t border-emerald-200/60 text-[10px] text-emerald-800 font-semibold">Self-evaluation ready</div>
+                <div class="mt-2 pt-2 border-t border-sky-200/60 text-[10px] text-[#0284c7] font-semibold">Self-evaluation ready</div>
               </div>
 
               <!-- Stage 5 -->
@@ -411,7 +411,7 @@
               <div class="border border-slate-200 rounded-none p-4 bg-white">
                 <div class="flex items-center justify-between mb-2">
                   <span class="px-2.5 py-0.5 rounded-none text-white text-[10px] font-bold tracking-wide" style="background-color: ${theme.primary};">DIMENSION 1</span>
-                  <span class="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-none border border-amber-200">Technical Info</span>
+                  <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded-none border border-sky-200">Technical Info</span>
                 </div>
                 <h5 class="text-sm font-bold text-slate-800">Technical Information &amp; Specifications</h5>
                 <ul class="text-xs text-slate-600 space-y-1 mt-2 list-disc pl-4">
@@ -462,7 +462,7 @@
           </div>
 
           <!-- Vocabulary Activation Box -->
-          <div class="border border-amber-200 rounded-none p-4 bg-amber-50/50 space-y-2.5">
+          <div class="border border-sky-200 rounded-none p-4 bg-sky-50/50 space-y-2.5">
             <div class="flex items-center gap-2">
               <span class="w-2.5 h-2.5 rounded-none" style="background-color: ${theme.accent};"></span>
               <h5 class="text-xs font-bold text-slate-900 uppercase tracking-wide">
@@ -473,20 +473,20 @@
               To earn top marks on Criterion 4, deploy at least <strong>6 to 8 specialized technical terms</strong> from Sessions 1–4 into your speech:
             </p>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-[11px]">
-              <div class="p-2.5 bg-white rounded-none border border-amber-200">
-                <strong class="text-amber-900 block mb-0.5">Session 1 (Aerodynamics):</strong>
+              <div class="p-2.5 bg-white rounded-none border border-sky-200">
+                <strong class="text-[#0284c7] block mb-0.5">Session 1 (Aerodynamics):</strong>
                 <em>Lift, thrust, angle of attack, boundary layer, stall, lateral axis, pitch, aileron, rudder.</em>
               </div>
-              <div class="p-2.5 bg-white rounded-none border border-amber-200">
-                <strong class="text-amber-900 block mb-0.5">Session 2 (Aircraft Anatomy):</strong>
+              <div class="p-2.5 bg-white rounded-none border border-sky-200">
+                <strong class="text-[#0284c7] block mb-0.5">Session 2 (Aircraft Anatomy):</strong>
                 <em>Fuselage, empennage, slats, flaps, spoilers, radome, pitot tube, static port, walkaround.</em>
               </div>
-              <div class="p-2.5 bg-white rounded-none border border-amber-200">
-                <strong class="text-amber-900 block mb-0.5">Session 3 (Commercial Fleets):</strong>
+              <div class="p-2.5 bg-white rounded-none border border-sky-200">
+                <strong class="text-[#0284c7] block mb-0.5">Session 3 (Commercial Fleets):</strong>
                 <em>Narrowbody, widebody, turboprop, MTOW, range, payload, duopoly, hub-and-spoke.</em>
               </div>
-              <div class="p-2.5 bg-white rounded-none border border-amber-200">
-                <strong class="text-amber-900 block mb-0.5">Session 4 (Accidents &amp; Safety):</strong>
+              <div class="p-2.5 bg-white rounded-none border border-sky-200">
+                <strong class="text-[#0284c7] block mb-0.5">Session 4 (Accidents &amp; Safety):</strong>
                 <em>Flight Data Recorder (FDR), CVR, root cause, human factors, CFIT, airworthiness directive.</em>
               </div>
             </div>
@@ -496,8 +496,8 @@
           <div class="p-3.5 bg-white rounded-none border border-slate-200 space-y-2">
             <h5 class="text-xs font-bold text-slate-800 uppercase tracking-wide">Visual Supports Guidelines</h5>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-              <div class="p-2.5 bg-emerald-50/50 border border-emerald-200 rounded-none text-slate-700">
-                <strong class="text-emerald-800 block mb-1">&check; DO:</strong>
+              <div class="p-2.5 bg-sky-50/50 border border-sky-200 rounded-none text-slate-700">
+                <strong class="text-[#0284c7] block mb-1">&check; DO:</strong>
                 Use 4–6 clean slides, technical cutaway drawings, route maps, and key specification cards with short bullet cue points. Maintain eye contact!
               </div>
               <div class="p-2.5 bg-rose-50/50 border border-rose-200 rounded-none text-slate-700">
@@ -720,8 +720,8 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-              <div class="p-3 bg-emerald-50/50 border border-emerald-200 rounded-none text-slate-700">
-                <strong class="text-emerald-800 block mb-1">&check; DO:</strong>
+              <div class="p-3 bg-sky-50/50 border border-sky-200 rounded-none text-slate-700">
+                <strong class="text-[#0284c7] block mb-1">&check; DO:</strong>
                 Use 4–6 professional slides with bullet cue points, incident maps, technical diagrams, and key data cards. Maintain direct eye contact with the press gallery!
               </div>
               <div class="p-3 bg-rose-50/50 border border-rose-200 rounded-none text-slate-700">
@@ -1055,16 +1055,16 @@
 
           <!-- Performance Bands -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
-            <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-none">
-              <strong class="text-emerald-800 block font-bold mb-1">Exemplary (18–20 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Exemplary (18–20 pts)</strong>
               <p class="text-slate-600">Dynamic student leadership; highly engaging communicative activity; crystal-clear instructions; 100% peer speaking engagement; rich technical vocabulary; equal team contribution.</p>
             </div>
             <div class="p-3 bg-blue-50 border border-blue-200 rounded-none">
               <strong class="text-blue-800 block font-bold mb-1">Solid B2 (14–17 pts)</strong>
               <p class="text-slate-600">Good lesson structure; classmates actively participate in pairwork; clear spoken instructions with minor slips; good aerodrome terminology; balanced teamwork.</p>
             </div>
-            <div class="p-3 bg-amber-50 border border-amber-200 rounded-none">
-              <strong class="text-amber-800 block font-bold mb-1">Developing (10–13 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Developing (10–13 pts)</strong>
               <p class="text-slate-600">Overly lecture-heavy; limited pair speaking time; instructions unclear requiring teacher intervention; unequal team participation; occasional reliance on written scripts.</p>
             </div>
             <div class="p-3 bg-rose-50 border border-rose-200 rounded-none">
@@ -1148,16 +1148,16 @@
 
           <!-- Performance Bands -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
-            <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-none">
-              <strong class="text-emerald-800 block font-bold mb-1">Exemplary (18–20 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Exemplary (18–20 pts)</strong>
               <p class="text-slate-600">Fluent, spontaneous delivery; precise technical aerospace vocabulary; high grammatical accuracy; 50/50 teamwork; portfolio fully updated.</p>
             </div>
             <div class="p-3 bg-blue-50 border border-blue-200 rounded-none">
               <strong class="text-blue-800 block font-bold mb-1">Solid B2 (14–17 pts)</strong>
               <p class="text-slate-600">Clear presentation; good course vocabulary; good grammar control with minor slips; balanced teamwork; portfolio maintained.</p>
             </div>
-            <div class="p-3 bg-amber-50 border border-amber-200 rounded-none">
-              <strong class="text-amber-800 block font-bold mb-1">Developing (10–13 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Developing (10–13 pts)</strong>
               <p class="text-slate-600">Frequent pauses, limited vocabulary, recurring grammar slips, uneven partner balance, incomplete vocabulary portfolio.</p>
             </div>
             <div class="p-3 bg-rose-50 border border-rose-200 rounded-none">
@@ -1241,16 +1241,16 @@
 
           <!-- Performance Bands -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
-            <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-none">
-              <strong class="text-emerald-800 block font-bold mb-1">Exemplary (18–20 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Exemplary (18–20 pts)</strong>
               <p class="text-slate-600">Fluent, spontaneous media delivery; precise technical aerospace vocabulary; high grammatical accuracy; 50/50 teamwork; portfolio fully updated.</p>
             </div>
             <div class="p-3 bg-blue-50 border border-blue-200 rounded-none">
               <strong class="text-blue-800 block font-bold mb-1">Solid B2 (14–17 pts)</strong>
               <p class="text-slate-600">Clear briefing; good course vocabulary; good grammar control with minor slips; balanced teamwork; portfolio maintained.</p>
             </div>
-            <div class="p-3 bg-amber-50 border border-amber-200 rounded-none">
-              <strong class="text-amber-800 block font-bold mb-1">Developing (10–13 pts)</strong>
+            <div class="p-3 bg-sky-50 border border-sky-200 rounded-none">
+              <strong class="text-[#0284c7] block font-bold mb-1">Developing (10–13 pts)</strong>
               <p class="text-slate-600">Frequent pauses, limited vocabulary, recurring grammar slips, uneven partner balance, incomplete vocabulary portfolio.</p>
             </div>
             <div class="p-3 bg-rose-50 border border-rose-200 rounded-none">
