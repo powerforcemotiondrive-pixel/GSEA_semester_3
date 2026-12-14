@@ -22,6 +22,7 @@ const RULES = [
   { name: 'shadow', regex: /\bshadow-(?:xs|2xs|sm|md|lg|xl|2xl|inner)\b/g },
   { name: 'heavy_font', regex: /\bfont-(?:black|extrabold)\b/g },
   { name: 'theme_inline', regex: /theme\.(?:primary|accent)/g },
+  { name: 'decorative_emoji', regex: /[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/gu },
 ];
 
 function stripCommentsPreserveUrls(line, inBlockComment) {
