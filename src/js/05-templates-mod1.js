@@ -739,23 +739,16 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Collaborative Reflection Exhibit -->
-          <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5  space-y-3">
-            <div class="flex flex-col sm:flex-row items-center gap-4">
-              <div class="w-full sm:w-1/3 rounded-none overflow-hidden  border border-slate-200 shrink-0">
-                <img src="images/s3_s7_peer_feedback_circle.jpg" alt="Peer Reflection Circle" class="w-full h-40 object-cover">
-              </div>
-              <div class="space-y-2">
-                <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-[#0284c7] bg-sky-50">
-                  Continuous Assessment Milestone
-                </span>
-                <h4 class="text-xs sm:text-sm font-bold text-slate-900">
-                  Formative Assessment &amp; Portfolio Integration
-                </h4>
-                <p class="text-xs text-slate-600 leading-relaxed">
-                  Congratulations on completing Module 1! Presenting a complex technical EASA extract, teaching key vocabulary, and leading interactive exercises for your peers develops the communication agility, instruction clarity, and leadership confidence required for international aviation operations. Be sure to log your key reflections, teacher feedback targets, and active vocabulary in your digital portfolio.
-                </p>
-              </div>
-            </div>
+          <div class="v2-card-accent p-4 sm:p-5 space-y-2">
+            <span class="v2-badge-sky px-2 py-0.5 text-[10px] uppercase tracking-wider">
+              Continuous Assessment Milestone
+            </span>
+            <h4 class="text-xs sm:text-sm font-bold text-slate-900">
+              Formative Assessment &amp; Portfolio Integration
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Congratulations on completing Module 1! Presenting a complex technical EASA extract, teaching key vocabulary, and leading interactive exercises for your peers develops the communication agility, instruction clarity, and leadership confidence required for international aviation operations. Be sure to log your key reflections, teacher feedback targets, and active vocabulary in your digital portfolio.
+            </p>
           </div>
 
         </div>
