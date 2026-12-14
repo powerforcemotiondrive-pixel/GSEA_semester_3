@@ -538,12 +538,12 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                       <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded border border-sky-200">${drl.focus}</span>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-[11.5px]">
-                      <div class="p-2 rounded-none bg-rose-50/60 border border-rose-200 text-rose-950">
-                        <strong class="block text-[10px] font-bold uppercase text-rose-700">❌ Hesitant / Vague:</strong>
+                      <div class="p-2 rounded-none bg-slate-50 border border-slate-200 text-slate-700">
+                        <strong class="block text-[10px] font-bold uppercase text-slate-600">Hesitant / Vague:</strong>
                         <em>"${drl.hesitant}"</em>
                       </div>
                       <div class="p-2 rounded-none bg-sky-50/60 border border-sky-200 text-[#0284c7]">
-                        <strong class="block text-[10px] font-bold uppercase text-[#0284c7]">✅ Plain B2 Presentation:</strong>
+                        <strong class="block text-[10px] font-bold uppercase text-[#0284c7]">Plain B2 Presentation:</strong>
                         <em>"${drl.fluent}"</em>
                       </div>
                     </div>
