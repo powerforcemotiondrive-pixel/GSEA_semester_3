@@ -751,7 +751,7 @@
             <div class="grid grid-cols-1 ${gridColsClass} gap-4">
               ${groups.map(g => `
               <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
-                <div class="p-3 text-white flex items-center justify-between" class="p-2.5 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex items-center justify-between">
+                <div class="p-2.5 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex items-center justify-between">
                   <div class="flex items-center gap-2">
                     
                     <h5 class="text-xs font-bold uppercase tracking-wider">Group ${g.letter} (${g.count} Students)</h5>
