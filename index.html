@@ -13010,7 +13010,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                       return `
                         <div class="p-3.5 flex flex-wrap items-center justify-between gap-2 bg-white border-b border-slate-200">
                           <div class="flex items-center gap-3">
-                            <span class="px-2 py-1 rounded-none font-mono text-[10px] font-bold text-white bg-amber-50 text-amber-800 border border-amber-200">${s.week}</span>
+                            <span class="px-2 py-1 rounded-none font-mono text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200">${s.week}</span>
                             <div>
                               <span class="font-bold text-amber-950 block">${s.title}</span>
                               <span class="text-amber-800 text-[11px] flex flex-wrap items-center gap-1">${s.subtitle}${roomBadgesHtml}</span>
@@ -13037,7 +13037,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 ${mod.num === 2 ? `
                 <div class="p-3.5 bg-white border-t border-slate-200 text-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
                   <div class="flex items-center gap-2.5">
-                    <span class="px-2 py-0.5 rounded-none font-mono text-[10px] font-bold text-white bg-amber-50 text-amber-800 border border-amber-200">Week 12</span>
+                    <span class="px-2 py-0.5 rounded-none font-mono text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200">Week 12</span>
                     <span><strong>MTF TEST:</strong> Friday PM (13h15 – 17h30) for full promo Week 12</span>
                   </div>
                   <span class="px-2.5 py-0.5 rounded-none text-[10px] font-bold bg-amber-200 text-amber-900 border border-amber-300">Official Exam</span>
@@ -13179,7 +13179,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           <div id="admin-rota-section-mtf" class="space-y-6">
           <!-- Section 2: Module 2 MTF Practice Test Oral Mock Trials Table -->
           <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
-            <div class="p-3.5 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+            <div class="p-3.5 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
                 <span class="px-2.5 py-1 rounded-none font-mono font-bold text-white text-[11px] bg-sky-600">
                   MTF ORAL
@@ -13194,7 +13194,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 </div>
               </div>
               <div class="flex items-center gap-2">
-                <span class="text-[10px] sm:text-[11px] font-mono text-sky-300 font-bold bg-slate-800 px-2.5 py-1 rounded-none border border-slate-700">
+                <span class="text-[10px] sm:text-[11px] font-mono text-[#0284c7] font-semibold bg-sky-50 px-2.5 py-1 rounded-none border border-sky-200">
                   24 Primary Slots across 2 Weeks
                 </span>
               </div>
@@ -13244,9 +13244,9 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
 
           <!-- Section 3: Overflow Examination Panels (Teacher 4 & Teacher 5) -->
           <div class="border border-slate-200 rounded-none overflow-hidden bg-white">
-            <div class="p-3.5 bg-amber-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+            <div class="p-3.5 bg-slate-100 text-slate-900 border-b border-slate-200 border-l-2 border-l-[#009FE3] flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
-                <span class="px-2.5 py-1 rounded-none font-mono font-bold text-amber-900 text-[11px] bg-amber-300">
+                <span class="px-2.5 py-1 rounded-none font-mono font-semibold text-amber-800 text-[11px] bg-amber-50 border border-amber-200">
                   OVERFLOW
                 </span>
                 <div>
@@ -13259,7 +13259,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 </div>
               </div>
               <div class="flex items-center gap-2">
-                <span class="text-[10px] sm:text-[11px] font-mono text-amber-100 font-bold bg-amber-800 px-2.5 py-1 rounded-none border border-amber-700">
+                <span class="text-[10px] sm:text-[11px] font-mono text-amber-800 font-semibold bg-amber-50 px-2.5 py-1 rounded-none border border-amber-200">
                   5 Overflow Candidates Accommodated
                 </span>
               </div>
@@ -13359,7 +13359,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
       const btnMtf = document.getElementById('btn-rota-filter-mtf');
       if (!secFe1 || !secMtf) return;
 
-      const activeClasses = ['bg-white', 'text-slate-800', 'shadow-2xs'];
+      const activeClasses = ['bg-white', 'text-slate-800'];
       const inactiveClasses = ['text-slate-500', 'hover:text-slate-800'];
 
       [btnAll, btnFe1, btnMtf].forEach(btn => {
@@ -13862,14 +13862,14 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
       bodyEl.innerHTML = `
         <div id="presentation-hub-content" class="space-y-6">
           <!-- Hero Overview Card -->
-          <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white rounded-none p-5 sm:p-6 shadow-md border border-slate-700">
+          <div class="bg-white text-slate-900 rounded-none p-5 sm:p-6 border border-slate-200 border-l-2 border-l-[#009FE3]">
             <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold text-orange-300 bg-orange-500/20 border border-orange-400/30">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-none text-xs font-bold text-[#0284c7] bg-sky-50 border border-sky-200 font-mono">
+                <span class="w-2 h-2 rounded-none bg-emerald-400 animate-pulse"></span>
                 <span>Student Course Orientation • Promotion GSEA 25A</span>
               </span>
               <div class="flex items-center gap-2">
-                <a href="presentation.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-none text-xs font-bold bg-orange-600 hover:bg-orange-500 text-white shadow-md transition-all cursor-pointer">
+                <a href="presentation.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-none text-xs font-bold bg-[#009FE3] hover:bg-[#0284c7] text-white transition-all cursor-pointer">
                   <span>Launch Keynote Deck (11 Slides)</span>
                   <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                 </a>
@@ -13884,20 +13884,20 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
 
             <!-- Metrics Strip -->
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4 pt-4 border-t border-slate-700/80 text-center">
-              <div class="p-2.5 rounded-lg bg-white/5 border border-white/10">
-                <span class="block text-base sm:text-xl font-black text-orange-400">30 hrs</span>
+              <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+                <span class="block text-base sm:text-xl font-bold text-[#0284c7]">30 hrs</span>
                 <span class="text-[10px] text-slate-300 font-bold uppercase tracking-wider">15 Weeks &bull; 2 hrs/wk</span>
               </div>
-              <div class="p-2.5 rounded-lg bg-white/5 border border-white/10">
-                <span class="block text-base sm:text-xl font-black text-emerald-400">2 Modules</span>
+              <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+                <span class="block text-base sm:text-xl font-bold text-emerald-400">2 Modules</span>
                 <span class="text-[10px] text-slate-300 font-bold uppercase tracking-wider">EASA Docs &amp; MTF Prep</span>
               </div>
-              <div class="p-2.5 rounded-lg bg-white/5 border border-white/10">
-                <span class="block text-base sm:text-xl font-black text-teal-400">11 Slides</span>
+              <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+                <span class="block text-base sm:text-xl font-bold text-[#0284c7]">11 Slides</span>
                 <span class="text-[10px] text-slate-300 font-bold uppercase tracking-wider">Big-Screen Keynote</span>
               </div>
-              <div class="p-2.5 rounded-lg bg-white/5 border border-white/10">
-                <span class="block text-base sm:text-xl font-black text-amber-400">2 FEs</span>
+              <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
+                <span class="block text-base sm:text-xl font-bold text-amber-400">2 FEs</span>
                 <span class="text-[10px] text-slate-300 font-bold uppercase tracking-wider">FE1 Team &amp; FE2 Oral Mock</span>
               </div>
             </div>
@@ -13906,22 +13906,22 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           <!-- 4 Summary Highlights Cards -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <!-- Card 1 -->
-            <div class="bg-white border-2 border-slate-200 rounded-xl p-5 shadow-2xs space-y-2.5">
+            <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded bg-slate-900 text-white font-bold text-xs flex items-center justify-center">1</span>
+                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">1</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Slide Lineup &amp; Big-Screen Readability
                 </h3>
               </div>
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Engineered with extra-large typography, clear bullet points, and generous line-height so students seated at the back of the lecture hall can easily follow along. Fully responsive with arrow-key (<code class="text-orange-700 bg-orange-50 px-1 py-0.5 rounded">&larr;</code> <code class="text-orange-700 bg-orange-50 px-1 py-0.5 rounded">&rarr;</code>) and native fullscreen (<code class="text-orange-700 bg-orange-50 px-1 py-0.5 rounded">F</code> key) projection.
+                Engineered with extra-large typography, clear bullet points, and generous line-height so students seated at the back of the lecture hall can easily follow along. Fully responsive with arrow-key (<code class="text-[#0284c7] bg-sky-50 px-1 py-0.5 rounded">&larr;</code> <code class="text-[#0284c7] bg-sky-50 px-1 py-0.5 rounded">&rarr;</code>) and native fullscreen (<code class="text-[#0284c7] bg-sky-50 px-1 py-0.5 rounded">F</code> key) projection.
               </p>
             </div>
 
             <!-- Card 2 -->
-            <div class="bg-white border-2 border-slate-200 rounded-xl p-5 shadow-2xs space-y-2.5">
+            <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded bg-slate-900 text-white font-bold text-xs flex items-center justify-center">2</span>
+                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">2</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Module 1: EASA Aerodrome Documents &amp; Safety Cases
                 </h3>
@@ -13932,9 +13932,9 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             </div>
 
             <!-- Card 3 -->
-            <div class="bg-white border-2 border-slate-200 rounded-xl p-5 shadow-2xs space-y-2.5">
+            <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded bg-slate-900 text-white font-bold text-xs flex items-center justify-center">3</span>
+                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">3</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Module 2: MTF ICAO Level Test Preparation
                 </h3>
@@ -13945,9 +13945,9 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             </div>
 
             <!-- Card 4 -->
-            <div class="bg-white border-2 border-slate-200 rounded-xl p-5 shadow-2xs space-y-2.5">
+            <div class="bg-white border border-slate-200 rounded-none p-5 space-y-2.5">
               <div class="flex items-center gap-2 pb-2 border-b border-slate-100">
-                <span class="w-6 h-6 rounded bg-slate-900 text-white font-bold text-xs flex items-center justify-center">4</span>
+                <span class="w-6 h-6 rounded-none bg-sky-50 text-[#0284c7] border border-sky-200 font-mono font-bold text-xs flex items-center justify-center">4</span>
                 <h3 class="text-sm sm:text-base font-bold text-slate-900">
                   Continuous Assessment &amp; eCampus Homework
                 </h3>
@@ -13959,12 +13959,12 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- Bottom Direct Launcher Banner -->
-          <div class="p-4 rounded-xl bg-gradient-to-r from-orange-50 to-amber-50 border-2 border-orange-200 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
             <div class="flex items-center gap-2.5 text-slate-800 font-bold">
               <span class="text-xl"></span>
               <span>Ready to project the introduction slides in class?</span>
             </div>
-            <a href="presentation.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-bold text-white bg-orange-600 hover:bg-orange-500 px-4 py-2 rounded-lg shadow-xs transition-all cursor-pointer shrink-0">
+            <a href="presentation.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-bold text-white bg-[#009FE3] hover:bg-[#0284c7] px-4 py-2 rounded-none transition-all cursor-pointer shrink-0">
               <span>Open Presentation in New Window →</span>
             </a>
           </div>
@@ -14174,7 +14174,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 <div class="p-3 bg-slate-50 rounded-none border border-slate-200 space-y-1.5">
                   <div class="font-bold text-white flex items-center justify-between">
                     <span>Part I • Front Matter &amp; Course Foundations</span>
-                    <span class="font-mono text-[10px] text-amber-400">pp. 1–6</span>
+                    <span class="font-mono text-[10px] text-[#0284c7]">pp. 1–6</span>
                   </div>
                   <ul class="space-y-0.5 text-slate-300 pl-2">
                     <li>• Page 1: Official Front Cover (Flight-Deck Precision)</li>
@@ -14189,7 +14189,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 <div class="p-3 bg-slate-50 rounded-none border border-slate-200 space-y-1.5">
                   <div class="font-bold text-white flex items-center justify-between">
                     <span>Part II • EASA Rules &amp; Aerodrome Operations</span>
-                    <span class="font-mono text-[10px] text-amber-400">pp. 7–38</span>
+                    <span class="font-mono text-[10px] text-[#0284c7]">pp. 7–38</span>
                   </div>
                   <ul class="space-y-0.5 text-slate-300 pl-2">
                     <li>• pp. 7–16: Session 1 Worksheet + Part-ADR.OPS Regulatory Synthesis</li>
@@ -14201,7 +14201,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 <div class="p-3 bg-slate-50 rounded-none border border-slate-200 space-y-1.5">
                   <div class="font-bold text-white flex items-center justify-between">
                     <span>Part III • Audits, Incident Investigation &amp; CAP</span>
-                    <span class="font-mono text-[10px] text-amber-400">pp. 39–76</span>
+                    <span class="font-mono text-[10px] text-[#0284c7]">pp. 39–76</span>
                   </div>
                   <ul class="space-y-0.5 text-slate-300 pl-2">
                     <li>• pp. 39–50: Session 4 Worksheet + Airfield Audit Non-Conformance Log</li>
@@ -14213,7 +14213,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                 <div class="p-3 bg-slate-50 rounded-none border border-slate-200 space-y-1.5">
                   <div class="font-bold text-white flex items-center justify-between">
                     <span>Part IV • Formative Evaluation 1 Delivery</span>
-                    <span class="font-mono text-[10px] text-amber-400">pp. 77–79</span>
+                    <span class="font-mono text-[10px] text-[#0284c7]">pp. 77–79</span>
                   </div>
                   <ul class="space-y-0.5 text-slate-300 pl-2">
                     <li>• pp. 77–79: Session 7 Formative Evaluation 1 Worksheet</li>
