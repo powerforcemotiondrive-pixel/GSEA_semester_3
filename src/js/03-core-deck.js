@@ -514,21 +514,38 @@
         item.setAttribute('data-card-idx', idx);
         const badgeNum = page.isNoticeboard ? '00' : (page.sessionNum < 10 ? `0${page.sessionNum}` : `${page.sessionNum}`);
         const cleanTitle = page.title.replace(/^Session\s+\d+\s*[-–:]\s*/i, '');
+        const SHORT_MENU_TITLES = {
+          '00': 'Student Noticeboard',
+          '01': 'EASA Document Architecture',
+          '02': 'EASA Alphanumeric Matrix',
+          '03': 'Language of Obligation',
+          '04': 'Navigating AMC & GM',
+          '05': 'Analyzing Regulatory Changes',
+          '06': 'Capstone Simulation',
+          '07': 'Regulatory Extract & Eval',
+          '08': 'Course Admin',
+          '09': 'Student Guide',
+          '10': 'Documents Library',
+          '11': 'Learning Portfolio'
+        };
+        const displayTitle = SHORT_MENU_TITLES[badgeNum] || cleanTitle;
 
         if (page.isMuted) {
           item.setAttribute('aria-label', `${cleanTitle} (Muted)`);
           item.setAttribute('disabled', 'true');
-          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-2 border-transparent text-slate-400 cursor-not-allowed opacity-55 select-none";
+          item.title = cleanTitle;
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-[3px] border-transparent text-slate-400 cursor-not-allowed opacity-55 select-none";
           item.innerHTML = `
             <span class="flight-strip-badge font-mono tabular-nums text-[11px] text-slate-400 shrink-0">${badgeNum}</span>
-            <span class="flight-strip-title truncate flex-1">${cleanTitle}</span>
+            <span class="flight-strip-title truncate flex-1">${displayTitle}</span>
           `;
         } else {
           item.setAttribute('aria-label', `Navigate to ${cleanTitle}`);
-          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-2 border-transparent text-slate-700 hover:bg-slate-200/70 hover:text-slate-900 cursor-pointer transition-colors";
+          item.title = cleanTitle;
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-[3px] border-transparent text-slate-700 hover:bg-slate-200/70 hover:text-slate-900 cursor-pointer transition-colors";
           item.innerHTML = `
             <span class="flight-strip-badge font-mono tabular-nums text-[11px] text-slate-400 shrink-0">${badgeNum}</span>
-            <span class="flight-strip-title truncate flex-1">${cleanTitle}</span>
+            <span class="flight-strip-title truncate flex-1">${displayTitle}</span>
           `;
           item.addEventListener('click', () => {
             closeModalDrawer();
@@ -555,12 +572,12 @@
         const badge = item.querySelector('.flight-strip-badge');
 
         if (isActive) {
-          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] bg-white text-slate-900 font-semibold border-l-2 border-[#009FE3] cursor-pointer transition-colors";
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] bg-white text-[#0f172a] font-semibold border-l-[3px] border-l-[#0284c7] border-y border-slate-200 cursor-pointer transition-colors";
           if (badge) {
-            badge.className = "flight-strip-badge font-mono tabular-nums text-[11px] text-[#009FE3] font-semibold shrink-0";
+            badge.className = "flight-strip-badge font-mono tabular-nums text-[11px] text-[#0284c7] font-semibold shrink-0";
           }
         } else {
-          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-2 border-transparent text-slate-700 hover:bg-slate-200/70 hover:text-slate-900 cursor-pointer transition-colors";
+          item.className = "w-full text-left px-3 py-1.5 rounded-none flex items-baseline gap-2.5 text-[13px] border-l-[3px] border-transparent text-slate-700 hover:bg-slate-200/70 hover:text-slate-900 cursor-pointer transition-colors";
           if (badge) {
             badge.className = "flight-strip-badge font-mono tabular-nums text-[11px] text-slate-400 shrink-0";
           }
@@ -568,7 +585,7 @@
       });
     }
 
-    const RESOURCE_GUIDE_TEXT = "Click the tabs below for the lesson plan, classroom activities, vocabulary, and study materials.";
+    const RESOURCE_GUIDE_TEXT = "Use Open Resources below for the lesson plan, classroom activities, vocabulary, and study materials.";
 
     function formatCardDescription(rawDesc, page, cardIdx) {
       if (!rawDesc) return { leadHtml: '', calloutsHtml: '' };
@@ -592,13 +609,13 @@
 
           const calloutsHtml = `
             <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Key Areas</span>
+              <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">Key Areas</span>
               <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">
                 ${areasText}
               </p>
             </div>
             <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Framework</span>
+              <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">Framework</span>
               <p class="text-xs sm:text-[13px] text-slate-700 font-normal leading-relaxed">
                 ${whyText}
               </p>
@@ -621,20 +638,20 @@
           </p>
         `;
         const calloutsHtml = `
-          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Focus</span>
+          <div class="p-3.5 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-1.5 h-full">
+            <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">Focus</span>
             <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.focus || ''}</p>
           </div>
-          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">APC (Approche par Compétences)</span>
+          <div class="p-3.5 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-1.5 h-full">
+            <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">APC (Approche par Compétences)</span>
             <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.feTip || ''}</p>
           </div>
-          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">Why We Are Doing This</span>
+          <div class="p-3.5 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-1.5 h-full">
+            <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">Why We Are Doing This</span>
             <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.why || ''}</p>
           </div>
-          <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-            <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">MTF</span>
+          <div class="p-3.5 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-1.5 h-full">
+            <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">MTF</span>
             <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">${c.mtf || ''}</p>
           </div>
         `;
@@ -670,7 +687,7 @@
           const focusLabel = (page && page.isImmersion) ? 'Academic Goals' : 'Focus';
           calloutsHtml += `
             <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">${focusLabel}</span>
+              <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">${focusLabel}</span>
               <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">
                 ${overviewText}
               </p>
@@ -685,7 +702,7 @@
             : milestoneText;
           calloutsHtml += `
             <div class="p-4 bg-white border border-slate-200 rounded-none flex flex-col items-start gap-2 h-full">
-              <span class="inline-flex items-center self-start text-[10px] font-mono font-semibold uppercase tracking-wider px-2 py-0.5 rounded-none bg-sky-50 border border-sky-200 text-[#0284c7]">${badgeText}</span>
+              <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7]">${badgeText}</span>
               <p class="text-xs sm:text-[13px] text-slate-700 leading-relaxed font-normal">
                 ${displayMilestone}
               </p>
@@ -2606,7 +2623,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           modIdx: 0,
           cardIdx: 2,
           sessionNum: 2,
-          week: 48,
+          week: 51,
           start: new Date('2026-11-23T00:00:00'),
           title: "Session 2 — Safety Alerts & Ramp Briefings",
           desc: "EASA Safety Information Bulletin (SIB 2024-09) on ramp collisions, speed limits, vehicle telematics, and 90-second spoken ramp briefings."
@@ -2758,7 +2775,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
     // --- Weekly Recommended Listening & e-Campus Homework Data (Semester 3 Noticeboard) ---
     const S3_WEEKLY_LISTENING_CONFIG = {
-      week: 48,
+      week: 51,
       title: "NATION-WIDE GROUND STOP Across The U.S. | Outage Nationally?",
       channel: "VASAviation",
       duration: "12 min",
@@ -2822,50 +2839,41 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       const promoCode = (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.promoName) ? ADMIN_PROMO_CONFIG.promoName : 'GSEA25A';
 
       noticeboardEl.innerHTML = `
-        <!-- 1. Arrival Banner (Variation A: Vertical Promotion ID + Right Cyan Line) -->
-        <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0B1426]">
-          <div class="relative w-full min-h-[160px] sm:h-44 md:h-48">
+        <!-- 1. Arrival Banner (Clean Campus Photo + Directional Left Scrim) -->
+        <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0f172a]">
+          <div class="relative w-full min-h-[176px] sm:h-48 md:h-52 flex flex-col justify-between">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="absolute inset-0 w-full h-full object-cover object-center select-none" />
-            <svg class="absolute top-4 left-5 w-5 h-5 opacity-90 select-none pointer-events-none z-30" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <rect x="1.5" y="1.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
-              <rect x="11.5" y="1.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
-              <rect x="1.5" y="11.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
-              <rect x="11.5" y="11.5" width="7" height="7" stroke="#ffffff" stroke-width="1.75" />
-            </svg>
-            <div class="absolute inset-0 z-10" style="background: linear-gradient(to top, rgba(11, 20, 38, 0.86) 0%, rgba(11, 20, 38, 0.25) 60%, transparent 100%), linear-gradient(to right, transparent 58%, rgba(11, 20, 38, 0.85) 84%, rgba(11, 20, 38, 0.96) 100%);"></div>
-            <div class="relative sm:absolute sm:inset-0 z-20 flex items-stretch justify-between gap-4 p-4 sm:p-5">
-              <div class="flex flex-col justify-end min-w-0 max-w-2xl space-y-1 pt-9 sm:pt-8">
-                <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider">
-                  ${heroBadge}
-                </span>
-                <h2 class="text-xl sm:text-2xl font-bold text-white leading-tight tracking-tight">
-                  Student Noticeboard
-                </h2>
-                <p class="text-xs sm:text-sm text-slate-200 font-normal leading-relaxed">
-                  ${heroSubtitle}
-                </p>
-              </div>
-              <div class="flex flex-col items-center justify-start gap-2 shrink-0 border-r-[3px] border-r-[#009FE3] pr-3 my-0.5">
-                <span class="font-mono text-base sm:text-lg font-bold tracking-[0.18em] text-white leading-none select-none" style="writing-mode: vertical-rl; transform: rotate(180deg);">${promoCode}</span>
-                <span class="w-[7px] h-[7px] bg-[#009FE3] shrink-0" aria-hidden="true"></span>
-              </div>
+            <div class="absolute inset-0 z-10" style="background: linear-gradient(to right, rgba(15, 23, 42, 0.82) 0%, rgba(15, 23, 42, 0.45) 55%, transparent 100%);"></div>
+            <div class="relative z-20 flex justify-end p-3 sm:p-4">
+              <span class="font-mono text-[11px] font-semibold tracking-widest text-slate-200 bg-[#0f172a]/75 border border-white/15 px-2 py-0.5 rounded-none select-none">${promoCode}</span>
+            </div>
+            <div class="relative z-20 px-4 pb-3.5 sm:px-5 sm:pb-4">
+              <div class="w-full h-px bg-white/25 mb-2.5" aria-hidden="true"></div>
+              <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider block">
+                ${heroBadge}
+              </span>
+              <h2 class="text-lg sm:text-xl font-bold text-white leading-tight tracking-tight mt-0.5">
+                Student Noticeboard
+              </h2>
+              <p class="text-xs sm:text-[13px] text-slate-200 font-normal leading-snug mt-1 max-w-2xl">
+                ${heroSubtitle}
+              </p>
             </div>
           </div>
         </div>
 
         <!-- 1b. Course Roadmap Card (Uniform 1px border-slate-200) -->
-        <div class="rounded-none border border-slate-200 bg-white p-4 sm:p-5 space-y-3.5">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-200">
+        <div class="rounded-none border border-slate-200 bg-white p-4 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pb-2.5 border-b border-slate-200">
             <div>
-              <div class="flex items-center gap-2">
-                <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] bg-sky-50 border border-sky-200 px-2 py-0.5 rounded-none">Course Roadmap</span>
-                <span class="text-[11px] font-mono text-slate-500 hidden sm:inline">LV125E Technical English</span>
+              <div class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-slate-500">
+                Course Roadmap <span class="text-slate-300 mx-1">//</span> <span class="text-[#0284c7]">LV125E Technical English</span>
               </div>
-              <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-tight mt-1">
+              <h3 class="text-sm sm:text-base font-bold text-[#0f172a] leading-tight mt-0.5">
                 Semester 3 Technical English: What to Expect &amp; How to Succeed
               </h3>
             </div>
-            <button type="button" onclick="window.openSemester3OverviewModal()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-none bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white text-xs font-semibold transition-colors cursor-pointer self-start sm:self-auto shrink-0">
+            <button type="button" onclick="window.openSemester3OverviewModal()" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-none bg-[#009FE3] hover:bg-[#0284c7] active:bg-[#0369a1] text-white text-xs font-semibold transition-colors cursor-pointer self-start sm:self-auto shrink-0">
               <span>Open Full Guide &amp; Tips</span>
               <span aria-hidden="true">&rarr;</span>
             </button>
@@ -2875,26 +2883,22 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
             Semester 3 develops your professional command of technical aviation documentation and spoken operational synthesis. You will learn to read and dissect complex EASA and ICAO safety rules, extract critical compliance requirements, and deliver clear, authoritative spoken briefings for your future career as GSEA graduates and TSEEAC professionals in aerodrome safety and civil aviation operations.
           </p>
 
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-0.5 text-[11px]">
-            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
-              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">01</div>
-              <div class="font-bold text-slate-900 leading-tight mt-0.5">Document Literacy</div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 -mx-4 -mb-4 mt-3 border-t border-slate-200 divide-y sm:divide-y-0 sm:divide-x divide-slate-200 bg-slate-50/60 text-[11px]">
+            <div class="px-3 py-2">
+              <div class="font-bold text-[#0f172a] leading-tight">Document Literacy</div>
               <div class="text-[10.5px] text-slate-500 mt-0.5">EASA Part-ADR &amp; ICAO rules</div>
             </div>
-            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
-              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">02</div>
-              <div class="font-bold text-slate-900 leading-tight mt-0.5">Spoken Synthesis</div>
+            <div class="px-3 py-2">
+              <div class="font-bold text-[#0f172a] leading-tight">Spoken Synthesis</div>
               <div class="text-[10.5px] text-slate-500 mt-0.5">Briefings &amp; Session 7 FE1</div>
             </div>
-            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
-              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">03</div>
-              <div class="font-bold text-slate-900 leading-tight mt-0.5">Weekly Self-Study</div>
+            <div class="px-3 py-2">
+              <div class="font-bold text-[#0f172a] leading-tight">Weekly Self-Study</div>
               <div class="text-[10.5px] text-slate-500 mt-0.5">Live Traffic (1h/wk eCampus)</div>
             </div>
-            <div class="p-2.5 rounded-none bg-slate-50 border border-slate-200">
-              <div class="font-mono text-[10px] text-[#009FE3] font-semibold">04</div>
-              <div class="font-bold text-slate-900 leading-tight mt-0.5">MTF Exam Target</div>
-              <div class="text-[10.5px] text-slate-500 mt-0.5">Week 12 • ICAO Level 4+</div>
+            <div class="px-3 py-2">
+              <div class="font-bold text-[#0f172a] leading-tight">MTF Exam Target</div>
+              <div class="text-[10.5px] text-slate-500 mt-0.5">Week 12 &bull; ICAO Level 4+</div>
             </div>
           </div>
         </div>
@@ -2911,7 +2915,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
               <div class="min-w-0">
                 <div class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-sky-50 text-[#0284c7] border border-sky-200 font-mono w-fit">ACTIVE LESSON</div>
                 <div class="text-xs sm:text-[13px] font-bold text-slate-900 truncate mt-1">Jump to Today's Lesson</div>
-                <div class="text-[10.5px] font-mono text-slate-500 truncate mt-0.5">Week ${activeInfo.weekNum} &bull; ${activeSessionName}</div>
+                <div class="text-[10.5px] font-mono text-slate-500 mt-0.5">Week ${activeInfo.weekNum} &bull; ${activeSessionName.replace(/^(Session\s+\d+)\s*[-–:]\s*.+$/i, '$1')}</div>
               </div>
               <span class="text-[#009FE3] font-bold text-sm ml-2 shrink-0">&rarr;</span>
             </button>
@@ -3018,11 +3022,11 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
             <!-- Card 1: Ground Safety Audit -->
-            <div class="p-4 rounded-none border border-slate-200/90 bg-white flex flex-col justify-between space-y-3">
-              <div class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono">EASA REGULATORY AUDIT</span>
-                  <span class="text-[10px] font-mono text-slate-400 font-semibold">Part-ADR.AR.C.055 • 4 min</span>
+            <div class="p-3.5 rounded-none border border-slate-200 bg-white flex flex-col justify-between space-y-2.5">
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono shrink-0">EASA REGULATORY AUDIT</span>
+                  <span class="text-[10px] font-mono text-slate-400 font-semibold shrink-0">Part-ADR.AR.C.055 &bull; 4 min</span>
                 </div>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
                   "Ground Safety Non-Compliances &amp; Level 1 / Level 2 Classifications"
@@ -3031,18 +3035,18 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   How airside safety inspectors identify, document, and categorize aerodrome non-conformities—from Jet A-1 fuel spill containment to runway rubber removal.
                 </p>
               </div>
-              <button type="button" onclick="window.openArticleReader(4, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs transition-all cursor-pointer">
+              <button type="button" onclick="window.openArticleReader(4, 0)" class="w-fit inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none border border-slate-200 hover:border-[#0284c7] bg-white hover:bg-slate-50 text-[#0284c7] font-semibold text-xs transition-colors cursor-pointer">
                 <span>Read Technical Article</span>
-                <span class="font-bold text-sm leading-none">⇥</span>
+                <span aria-hidden="true">&rarr;</span>
               </button>
             </div>
 
             <!-- Card 2: Corrective Action Plan (CAP) -->
-            <div class="p-4 rounded-none border border-slate-200/90 bg-white flex flex-col justify-between space-y-3">
-              <div class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-sky-50 text-[#0284c7] border border-sky-200">Safety Management</span>
-                  <span class="text-[10px] font-mono text-slate-400 font-semibold">Part-ADR.OR.D.005 • 5 min</span>
+            <div class="p-3.5 rounded-none border border-slate-200 bg-white flex flex-col justify-between space-y-2.5">
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-700 border border-slate-200 font-mono shrink-0">Safety Management</span>
+                  <span class="text-[10px] font-mono text-slate-400 font-semibold shrink-0">Part-ADR.OR.D.005 &bull; 5 min</span>
                 </div>
                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
                   "The Legal and Operational Framework of Corrective Action Plans"
@@ -3051,9 +3055,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   How aerodrome operators formulate root-cause analyses, prevent hazard recurrence, and present verifiable safety enhancements to authority auditors.
                 </p>
               </div>
-              <button type="button" onclick="window.openArticleReader(6, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs transition-all cursor-pointer">
+              <button type="button" onclick="window.openArticleReader(6, 0)" class="w-fit inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none border border-slate-200 hover:border-[#0284c7] bg-white hover:bg-slate-50 text-[#0284c7] font-semibold text-xs transition-colors cursor-pointer">
                 <span>Read Technical Article</span>
-                <span class="font-bold text-sm leading-none">⇥</span>
+                <span aria-hidden="true">&rarr;</span>
               </button>
             </div>
           </div>
@@ -3068,11 +3072,11 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">
             <!-- Left Card: Weekly Recommended Listening (YouTube Video Player) -->
-            <div class="p-4 rounded-none border border-slate-200/90 bg-white flex flex-col justify-between space-y-3">
+            <div class="p-3.5 rounded-none border border-slate-200 bg-white flex flex-col justify-between space-y-2.5">
               <div class="space-y-2">
-                <div class="flex items-center justify-between gap-1 pb-1 border-b border-slate-100">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-rose-50 text-rose-800 border border-rose-200">Recommended Listening • Week ${weeklyMedia.week}</span>
-                  <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="text-[10px] font-bold text-rose-700 bg-rose-50 border border-rose-200 hover:bg-rose-100 px-2 py-0.5 rounded-none shrink-0 no-underline transition-all">Watch on YouTube ↗</a>
+                <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-slate-200">
+                  <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-slate-600">Recommended Listening &bull; Week ${weeklyMedia.week}</span>
+                  <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="text-[10.5px] font-mono font-semibold text-[#0284c7] hover:text-[#0369a1] shrink-0 no-underline transition-colors">Watch on YouTube &rarr;</a>
                 </div>
                 <div>
                   <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug line-clamp-1" title="${weeklyMedia.title}">
@@ -3082,28 +3086,22 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                 </div>
 
                 <!-- Dual-Mode Player (Live Iframe on Web Server / LMS, Interactive Video Poster on Local file://) -->
-                <div class="aspect-video w-full my-2 bg-slate-950 rounded-none overflow-hidden border border-slate-200 relative group">
+                <div class="aspect-video w-full my-1.5 bg-[#0f172a] rounded-none overflow-hidden border border-slate-200 relative group">
                   ${(typeof window !== 'undefined' && window.location && window.location.protocol === 'file:') ? `
                     <!-- Local / Offline Poster Card (Prevents YouTube Error 153 on file://) -->
-                    <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="relative w-full h-full block bg-slate-800 overflow-hidden no-underline group/thumb cursor-pointer">
-                      <img src="https://img.youtube.com/vi/${weeklyMedia.videoId}/hqdefault.jpg" alt="${weeklyMedia.title}" class="w-full h-full object-cover opacity-70 group-hover/thumb:opacity-90 group-hover/thumb:scale-105 transition-all duration-300" onerror="this.style.display='none'" />
-                      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20 flex flex-col justify-between p-3">
-                        <div class="flex items-center justify-between">
-                          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-none text-[10px] font-bold font-mono bg-rose-700/90 text-white">
-                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
-                            <span>YouTube</span>
-                          </span>
-                          <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold bg-black/70 text-slate-200">${weeklyMedia.duration}</span>
+                    <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="relative w-full h-full block bg-[#0f172a] overflow-hidden no-underline group/thumb cursor-pointer">
+                      <img src="https://img.youtube.com/vi/${weeklyMedia.videoId}/hqdefault.jpg" alt="${weeklyMedia.title}" class="w-full h-full object-cover opacity-55 group-hover/thumb:opacity-75 transition-opacity duration-200" onerror="this.style.display='none'" />
+                      <div class="absolute inset-0 bg-[#0f172a]/50 flex flex-col justify-between p-3">
+                        <div class="flex items-center justify-end">
+                          <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-semibold bg-[#0f172a]/85 border border-white/15 text-slate-200">${weeklyMedia.duration}</span>
                         </div>
-                        <div class="flex flex-col items-center justify-center my-auto">
-                          <div class="w-12 h-12 rounded-none bg-rose-700 hover:bg-rose-500 text-white flex items-center justify-center group-hover/thumb:scale-110 transition-transform">
-                            <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                        <div class="flex items-center justify-center my-auto">
+                          <div class="w-11 h-11 rounded-none bg-[#0f172a]/90 border border-white/25 group-hover/thumb:border-[#009FE3] text-white flex items-center justify-center transition-colors">
+                            <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                           </div>
-                          <span class="text-white text-xs font-bold mt-2 drop-">Watch Video on YouTube</span>
-                          <span class="text-slate-300 text-[10.5px] mt-0.5">Click to play in new tab ↗</span>
                         </div>
-                        <div class="text-[10px] text-slate-400 font-mono text-center">
-                          Local / Offline Mode • YouTube requires external browser
+                        <div class="text-[10px] text-slate-300 font-mono text-center">
+                          Local / Offline Mode &bull; Opens in external browser
                         </div>
                       </div>
                     </a>
@@ -3118,22 +3116,21 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                 </p>
               </div>
 
-              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-mono">
-                <span>Listening practice for authentic RT &amp; MTF</span>
-                <a href="${weeklyMedia.watchUrl}" target="_blank" rel="noopener noreferrer" class="text-rose-600 hover:text-rose-800 font-bold underline">Open YouTube ↗</a>
+              <div class="pt-2 border-t border-slate-100 text-[10.5px] text-slate-500 font-mono">
+                Listening practice for authentic RT &amp; MTF
               </div>
             </div>
 
             <!-- Right Card: e-Campus Homework Schedule -->
-            <div class="p-4 rounded-none border border-sky-200/90 bg-gradient-to-br from-white via-sky-50/20 to-sky-50/50 flex flex-col justify-between space-y-3">
-              <div class="space-y-3">
-                <div class="flex items-center justify-between gap-1 pb-1 border-b border-sky-100">
-                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-none text-[10px] font-bold uppercase tracking-wider bg-sky-100 text-sky-900 border border-sky-200">Weekly Homework</span>
-                  <span class="text-[10px] font-mono text-sky-700 font-bold">e-Campus Course ID 175</span>
+            <div class="p-3.5 rounded-none border border-slate-200 bg-white flex flex-col justify-between space-y-2.5">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between gap-2 pb-1.5 border-b border-slate-200">
+                  <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-slate-600">Weekly Homework</span>
+                  <span class="text-[10px] font-mono text-slate-500 font-semibold shrink-0">e-Campus Course 175</span>
                 </div>
 
                 <div>
-                  <h4 class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
+                  <h4 class="text-xs sm:text-sm font-bold text-[#0f172a] leading-snug">
                     e-Campus Online Self-Study &amp; Listening Practice
                   </h4>
                   <p class="text-[11.5px] sm:text-xs text-slate-600 leading-relaxed font-normal mt-1">
@@ -3141,33 +3138,30 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   </p>
                 </div>
 
-                <!-- Active Week Homework Focus Box -->
-                <div class="p-3.5 rounded-none bg-sky-100/70 border border-sky-200 space-y-1.5">
-                  <div class="flex items-center justify-between">
-                    <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-sky-900">Current Assigned Tasks</span>
-                    <span class="px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-sky-600 text-white">Week ${weeklyMedia.week} Active</span>
+                <!-- Active Week Homework Focus Strip -->
+                <div class="p-3 rounded-none bg-slate-50 border border-slate-200 border-l-[3px] border-l-[#0284c7] space-y-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500">Current Assigned Tasks</span>
+                    <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] shrink-0">Week ${weeklyMedia.week} Active</span>
                   </div>
-                  <div class="text-sm font-semibold text-sky-950 flex items-center gap-1.5">
-                    <span>Complete:</span>
-                    <span class="underline decoration-sky-400 font-mono">${weeklyMedia.currentHomework}</span>
+                  <div class="text-xs sm:text-[13px] font-bold text-[#0f172a]">
+                    Complete: <span class="font-mono text-[#0284c7]">${weeklyMedia.currentHomework}</span>
                   </div>
-                  <p class="text-[11px] text-sky-900 leading-snug">
+                  <p class="text-[11px] text-slate-600 leading-snug">
                     Log in to ENAC e-Campus to complete your 2 weekly tasks before the next technical session.
                   </p>
                 </div>
+              </div>
 
-                <!-- Quick links -->
-                <div class="space-y-1.5 pt-1">
-                  <a href="${weeklyMedia.moodleUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-none bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs transition-all no-underline cursor-pointer">
-                    <span>Open e-Campus Moodle Portal (Course 175)</span>
-                    <span class="font-bold text-sm leading-none">↗</span>
-                  </a>
-
-                  <button type="button" onclick="window.openHomeworkScheduleModal()" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs border border-slate-300 transition-all cursor-pointer">
-                    <span>View Full 15-Week Homework Schedule</span>
-                    <span class="text-xs text-slate-400"></span>
-                  </button>
-                </div>
+              <!-- Compact Action Row -->
+              <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                <a href="${weeklyMedia.moodleUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none bg-[#009FE3] hover:bg-[#0284c7] text-white font-semibold text-xs transition-colors no-underline cursor-pointer">
+                  <span>Open e-Campus Moodle Portal (Course 175)</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+                <button type="button" onclick="window.openHomeworkScheduleModal()" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-none border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-xs transition-colors cursor-pointer">
+                  <span>15-Week Schedule</span>
+                </button>
               </div>
 
               <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[10.5px] text-slate-500 font-mono">
