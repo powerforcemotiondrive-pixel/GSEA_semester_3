@@ -28,7 +28,7 @@
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B1–B2</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#0284c7]">CEFR B1–B2</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-semibold text-slate-800">Role Context:</span>
                 <span class="text-slate-600">GSEA / TSEEAC</span>
@@ -338,7 +338,7 @@
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B2</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#0284c7]">CEFR B2</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-semibold text-slate-800">Role Context:</span>
                 <span class="text-slate-600">GSEA / TSEEAC</span>
@@ -768,7 +768,7 @@
                 <div class="p-4 bg-slate-50 border border-slate-200 rounded-none space-y-2.5">
                   <div class="flex items-center justify-between pb-1 border-b border-slate-200">
                     <span class="font-bold text-xs text-slate-900 uppercase">${d.item}</span>
-                    <span class="text-[10px] font-bold text-rose-700 bg-rose-50 border border-rose-200 px-2 py-0.5 rounded-none">Simulated Defect</span>
+                    <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-rose-700">Simulated Defect</span>
                   </div>
                   <p class="text-xs text-slate-700 font-medium"><strong>Observed Defect:</strong> ${d.defect}</p>
                   <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs pt-1">
@@ -899,7 +899,7 @@
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B2</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#0284c7]">CEFR B2</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-semibold text-slate-800">Role Context:</span>
                 <span class="text-slate-600">GSEA / TSEEAC</span>
@@ -1160,7 +1160,7 @@
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B2</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#0284c7]">CEFR B2</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-semibold text-slate-800">Role Context:</span>
                 <span class="text-slate-600">GSEA / TSEEAC</span>
@@ -1291,7 +1291,7 @@
                   <p class="text-[11px] text-slate-500">${groupResearchSprint.summary || 'In small groups (3-4 students), select one historical accident case study. You have 15 minutes to research and structure your 5-minute briefing.'}</p>
                 </div>
               </div>
-              <span class="text-[11px] font-bold text-rose-700 bg-rose-50 border border-rose-200 px-2 py-0.5 rounded-none uppercase tracking-wider shrink-0">15-Min Sprint</span>
+              <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-rose-700 shrink-0">15-Min Sprint</span>
             </div>
 
             ${renderActivityInstructions(groupResearchSprint, theme)}

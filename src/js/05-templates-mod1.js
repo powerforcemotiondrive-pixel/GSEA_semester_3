@@ -198,7 +198,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
             <div class="px-4 sm:px-5 py-2.5 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="font-semibold text-slate-800">Target Level:</span>
-                <span class="font-mono text-[11px] font-semibold bg-sky-50 text-[#0284c7] border border-sky-200 px-2 py-0.5 rounded-none">CEFR B2</span>
+                <span class="font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#0284c7]">CEFR B2</span>
                 <span class="text-slate-400">&bull;</span>
                 <span class="font-semibold text-slate-800">Role Context:</span>
                 <span class="text-slate-600">GSEA / TSEEAC</span>
@@ -211,7 +211,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           </div>
 
           <!-- 2. Live Reference Library • Direct PDF Access -->
-          <div id="easa-docs-panel-s${sessionNum}" class="no-print p-4 sm:p-5 bg-white border border-slate-200 border-l-4 border-l-[#009FE3] rounded-none space-y-3">
+          <div id="easa-docs-panel-s${sessionNum}" class="no-print p-4 sm:p-5 bg-white border border-slate-200 rounded-none space-y-3">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
               <div>
                 <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7] block">Live Reference Library &bull; Direct PDF Access</span>
@@ -237,7 +237,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
           ${typeof briefingHtml === 'string' ? briefingHtml : renderSessionBriefingBanner(sessionData, theme)}
 
           <!-- 4. MTF Spoken Practice Studio (Pop-Up Launcher) -->
-          <div class="no-print p-4 sm:p-5 bg-white border border-slate-200 border-l-4 border-l-[#009FE3] rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="no-print p-4 sm:p-5 bg-white border border-slate-200 rounded-none flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div class="space-y-1.5 min-w-0">
               <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#0284c7] block">Hour 2 &bull; Module 2 MTF Bridge</span>
               <h4 class="text-sm sm:text-base font-bold text-slate-900">MTF Spoken Practice Studio</h4>
@@ -362,7 +362,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <p class="text-[11px] text-slate-500">${opening.desc || 'Review the 4 core steps for leading your 30-minute interactive session with your classmates.'}</p>
                 </div>
               </div>
-              <span class="text-[11px] font-bold text-[#0284c7] bg-sky-50 border border-sky-200 px-2.5 py-1 rounded-none shrink-0">Session 7 Activity Steps</span>
+              <span class="text-[10.5px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] shrink-0">Session 7 Activity Steps</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
@@ -529,7 +529,7 @@ function renderModule1SessionLaunchpad(sessionNum, sessionData, theme, briefingH
                   <div class="p-3 bg-white border border-slate-200 rounded-none space-y-1.5  text-xs">
                     <div class="flex items-center justify-between text-[11px]">
                       <span class="font-bold text-slate-800">Scenario ${drlIdx + 1}: ${drl.scenario}</span>
-                      <span class="text-[10px] font-bold text-[#0284c7] bg-sky-50 px-2 py-0.5 rounded border border-sky-200">${drl.focus}</span>
+                      <span class="text-[10px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] rounded-none">${drl.focus}</span>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-[11.5px]">
                       <div class="p-2 rounded-none bg-slate-50 border border-slate-200 text-slate-700">
