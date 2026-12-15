@@ -155,20 +155,13 @@ try {
   const cmd = `zip -r -q "${zipOutput}" . -x "*.DS_Store"`;
   execSync(cmd, { cwd: stagingDir, stdio: 'inherit' });
 
-  // Copy to root
-  if (fs.existsSync(rootZip)) {
-    fs.unlinkSync(rootZip);
-  }
-  fs.copyFileSync(zipOutput, rootZip);
-
   // Clean staging
   fs.rmSync(stagingDir, { recursive: true, force: true });
 
   const stats = fs.statSync(zipOutput);
   const sizeMB = (stats.size / (1024 * 1024)).toFixed(2);
   console.log(`\n✅ Moodle Package created successfully!`);
-  console.log(`📍 Output 1: dist/GSEA_Semester_3_SCORM_MOODLE.zip (${sizeMB} MB)`);
-  console.log(`📍 Output 2: ./GSEA_Semester_3_SCORM_MOODLE.zip (${sizeMB} MB)`);
+  console.log(`📍 Output: dist/GSEA_Semester_3_SCORM_MOODLE.zip (${sizeMB} MB)`);
   console.log(`🛡️  Workspace files remain 100% anonymous (zero Git or AI leakage).`);
   console.log(`🚀 Ready for upload to ENAC Moodle / eCampus.`);
 } catch (err) {

@@ -190,12 +190,9 @@ try {
   // 7. Also generate a native compressed Apple DMG for instant 1-click mounting on macOS
   console.log('🍏 Generating Native Apple Mac DMG (Instant Finder window auto-open)...');
   const dmgOutput = path.join(distDir, 'GSEA_Semester_3_Mac.dmg');
-  const rootDmg = path.join(rootDir, 'GSEA_Semester_3_Mac.dmg');
   if (fs.existsSync(dmgOutput)) fs.unlinkSync(dmgOutput);
-  if (fs.existsSync(rootDmg)) fs.unlinkSync(rootDmg);
 
   execSync(`hdiutil convert "${isoOutput}" -format UDZO -o "${dmgOutput}"`, { cwd: rootDir, stdio: 'inherit' });
-  fs.copyFileSync(dmgOutput, rootDmg);
 
   const stats = fs.statSync(isoOutput);
   const sizeMB = (stats.size / (1024 * 1024)).toFixed(2);
@@ -203,8 +200,8 @@ try {
   const dmgSizeMB = (dmgStats.size / (1024 * 1024)).toFixed(2);
 
   console.log(`\n✅ Read-Only Packages created successfully!`);
-  console.log(`📍 Universal ISO (Windows PC & Universal): ./GSEA_Semester_3_Offline.iso (${sizeMB} MB)`);
-  console.log(`📍 Native Mac DMG (Mac 1-Click Auto-Open):  ./GSEA_Semester_3_Mac.dmg (${dmgSizeMB} MB)`);
+  console.log(`📍 Universal ISO (Windows PC & Universal): dist/GSEA_Semester_3_Offline.iso (${sizeMB} MB)`);
+  console.log(`📍 Native Mac DMG (Mac 1-Click Auto-Open):  dist/GSEA_Semester_3_Mac.dmg (${dmgSizeMB} MB)`);
   console.log(`🔒 Both are 100% write-protected and mount as read-only virtual drives.`);
   console.log(`🚀 Ready to drag & drop onto any USB key.`);
 } catch (err) {
