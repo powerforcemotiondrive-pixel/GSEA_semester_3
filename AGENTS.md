@@ -7,7 +7,7 @@
 *This section defines the active variables for the current cohort. Update this section when rotating students or semesters.*
 
 ### Courses & Timetable
-- **Technical English (AT • LV121E)**
+- **Technical English (AT • LV125E)**
   - **Schedule**: Wednesdays 13h15 – 15h15 (2 Hours)
   - **Group A Teacher**: Tracy NEILL
   - **Group B Teacher**: Ally HEWETT

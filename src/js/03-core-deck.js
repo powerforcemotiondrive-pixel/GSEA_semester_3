@@ -3051,7 +3051,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
                   How aerodrome operators formulate root-cause analyses, prevent hazard recurrence, and present verifiable safety enhancements to authority auditors.
                 </p>
               </div>
-              <button type="button" onclick="window.openArticleReader(6, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-[#009FE3] hover:bg-sky-50 text-[#0284c7] text-white font-bold text-xs transition-all cursor-pointer">
+              <button type="button" onclick="window.openArticleReader(6, 0)" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded-none bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs transition-all cursor-pointer">
                 <span>Read Technical Article</span>
                 <span class="font-bold text-sm leading-none">⇥</span>
               </button>
