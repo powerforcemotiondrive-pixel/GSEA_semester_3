@@ -290,3 +290,16 @@
     let modulesData = PROGRAMS_CONFIG[currentProgram].modules;
     let currentModuleIndex = 0;
     let currentIndex = 0;
+
+    // Centralized Cohort Configuration (Single Source of Truth)
+    const COHORT_CONFIG = {
+      promoName: "GSEA25A",
+      calendarWeek: 51,
+      fe1Date: "Fri 15 Jan",
+      mtfExamWeekLabel: "Week 12",
+      teachers: {
+        groupA: "Teacher A (TBC)",
+        groupB: "Teacher B (TBC)",
+        groupC: "Teacher C (TBC)"
+      }
+    };

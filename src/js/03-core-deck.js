@@ -2623,7 +2623,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           modIdx: 0,
           cardIdx: 2,
           sessionNum: 2,
-          week: 51,
+          week: (typeof COHORT_CONFIG !== 'undefined' ? COHORT_CONFIG.calendarWeek : 51),
           start: new Date('2026-11-23T00:00:00'),
           title: "Session 2 — Safety Alerts & Ramp Briefings",
           desc: "EASA Safety Information Bulletin (SIB 2024-09) on ramp collisions, speed limits, vehicle telematics, and 90-second spoken ramp briefings."
@@ -2650,7 +2650,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
           modIdx: 0,
           cardIdx: 5,
           sessionNum: 5,
-          week: 51,
+          week: (typeof COHORT_CONFIG !== 'undefined' ? COHORT_CONFIG.calendarWeek : 51),
           start: new Date('2026-12-14T00:00:00'),
           title: "Session 5 — Analyzing Regulatory Changes (EASA NPAs) & Real-World Rulemaking Case Studies",
           desc: "NPA Track-Diff analysis (ATM/ANS.OR.A.045 & ATCO.D.055), 60-second CRT counter-proposals, and four real-world rulemaking case studies."
@@ -2775,7 +2775,7 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
     // --- Weekly Recommended Listening & e-Campus Homework Data (Semester 3 Noticeboard) ---
     const S3_WEEKLY_LISTENING_CONFIG = {
-      week: 51,
+      week: (typeof COHORT_CONFIG !== 'undefined' ? COHORT_CONFIG.calendarWeek : 51),
       title: "NATION-WIDE GROUND STOP Across The U.S. | Outage Nationally?",
       channel: "VASAviation",
       duration: "12 min",
@@ -2821,9 +2821,9 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
 
       // Dynamic teacher placeholders
       const weeklyMedia = S3_WEEKLY_LISTENING_CONFIG;
-      let teacherA = "Teacher A (TBC)";
-      let teacherB = "Teacher B (TBC)";
-      let teacherC = "Teacher C (TBC)";
+      let teacherA = (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupA) ? COHORT_CONFIG.teachers.groupA : "Teacher A (TBC)";
+      let teacherB = (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupB) ? COHORT_CONFIG.teachers.groupB : "Teacher B (TBC)";
+      let teacherC = (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupC) ? COHORT_CONFIG.teachers.groupC : "Teacher C (TBC)";
       try {
         if (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.groups) {
           teacherA = ADMIN_PROMO_CONFIG.groups[0]?.teacherPlaceholder || teacherA;

@@ -16,7 +16,7 @@
       "name": "Group A",
       "count": 11,
       "pairTrioBadge": "2 Teams of 4 + 1 Team of 3",
-      "teacherPlaceholder": "Teacher A (TBC)",
+      "teacherPlaceholder": (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupA) ? COHORT_CONFIG.teachers.groupA : "Teacher A (TBC)",
       "slot": "Friday 13h15 - 15h15",
       "headerBg": "#1e293b",
       "dotClass": "bg-[#009FE3]",
