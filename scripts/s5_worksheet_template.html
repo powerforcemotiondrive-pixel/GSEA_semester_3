@@ -4,87 +4,349 @@
   <meta charset="UTF-8">
   <title>Session 5: Analyzing Regulatory Changes (EASA NPAs) &amp; Real-World Rulemaking Case Studies — GSEA Semester 3</title>
   <style>
-    @font-face { font-family: "IBM Plex Sans"; src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
-    @font-face { font-family: "IBM Plex Sans"; src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
-    @font-face { font-family: "IBM Plex Sans"; src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
-    @font-face { font-family: "IBM Plex Sans"; src: url("../fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
-    @font-face { font-family: "IBM Plex Mono"; src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
-    @font-face { font-family: "IBM Plex Mono"; src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("../fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("../fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+    }
 
     @page {
       size: A4 portrait;
       margin: 14mm 16mm 18mm 16mm;
-      @bottom-left { content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E)"; font-family: "IBM Plex Mono", monospace; font-size: 7.5pt; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 5px; }
-      @bottom-center { content: "Session 5 — EASA NPAs & Rulemaking Case Studies"; font-family: "IBM Plex Mono", monospace; font-size: 7.5pt; color: #64748b; border-top: 1px solid #cbd5e1; padding-top: 5px; }
-      @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: "IBM Plex Mono", monospace; font-size: 7.5pt; font-weight: 600; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 5px; }
+      @bottom-left {
+        content: "ENAC • GSEA Semester 3 Technical English (AT • LV125E)";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+      @bottom-center {
+        content: "Session 5 — Analyzing Regulatory Changes (EASA NPAs) & Rulemaking Case Studies";
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        color: #64748b;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
+      @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        font-size: 7.5pt;
+        font-weight: 600;
+        color: #475569;
+        border-top: 1px solid #cbd5e1;
+        padding-top: 5px;
+        vertical-align: top;
+      }
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "IBM Plex Sans", sans-serif; color: #0f172a; background: #ffffff; font-size: 9.8pt; line-height: 1.45; }
-    .header-bar { border-bottom: 2px solid #009FE3; padding-bottom: 10px; margin-bottom: 14px; }
-    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 8pt; font-weight: 600; color: #009FE3; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 3px; }
-    h1 { font-size: 16pt; font-weight: 700; color: #0f172a; line-height: 1.2; margin-bottom: 3px; }
-    .subtitle { font-size: 9.5pt; color: #475569; }
-    h2 { font-size: 11.5pt; font-weight: 700; color: #0f172a; margin: 14px 0 8px 0; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
-    h3 { font-size: 10.2pt; font-weight: 700; color: #0f172a; margin: 10px 0 6px 0; }
-    .part-num { font-family: "IBM Plex Mono", monospace; color: #009FE3; margin-right: 6px; }
-    .card { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3px solid #009FE3; padding: 10px 12px; margin-bottom: 10px; }
-    .card-plain { background: #ffffff; border: 1px solid #cbd5e1; padding: 10px 12px; margin-bottom: 10px; }
-    .label { font-family: "IBM Plex Mono", monospace; font-size: 7.8pt; font-weight: 600; color: #0284c7; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
-    p, li { color: #334155; font-size: 9.5pt; margin-bottom: 4px; }
-    ul, ol { padding-left: 18px; margin-bottom: 8px; }
-    code { font-family: "IBM Plex Mono", monospace; font-size: 8.5pt; background: #f0f9ff; color: #0284c7; border: 1px solid #bae6fd; padding: 1px 4px; }
-    table { width: 100%; border-collapse: collapse; margin: 8px 0 10px 0; font-size: 9pt; }
-    th, td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; vertical-align: top; }
-    th { background: #f1f5f9; color: #0f172a; font-weight: 700; font-size: 8.2pt; text-transform: uppercase; letter-spacing: 0.04em; }
-    .diff-del { text-decoration: line-through; color: #be123c; background: #fff1f2; padding: 0 3px; }
-    .diff-add { text-decoration: underline; color: #0284c7; background: #f0f9ff; font-weight: 600; padding: 0 3px; }
-    .write-box { border: 1px solid #cbd5e1; background: #ffffff; min-height: 36px; margin: 4px 0 8px 0; padding: 6px 8px; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      border-radius: 0;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 9.1pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #009FE3;
+    }
+    .header-left { flex: 1; min-width: 0; }
+    .kicker {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #009FE3;
+      margin-bottom: 3px;
+    }
+    h1 {
+      margin: 0 0 3px;
+      font-size: 15.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .subtitle { margin: 0; font-size: 9pt; color: #475569; }
+    .header-logo { height: 36px; width: auto; display: block; flex-shrink: 0; }
+
+    .orientation-note {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #009FE3;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.6pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+
+    h2 {
+      margin: 14px 0 7px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #cbd5e1;
+      font-size: 11pt;
+      font-weight: 700;
+      color: #0284c7;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      break-after: avoid;
+    }
+    .part-num {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #009FE3;
+    }
+    h3 {
+      margin: 9px 0 5px;
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0f172a;
+      break-after: avoid;
+    }
+
+    p { margin: 0 0 6px; color: #334155; }
+    ul, ol { margin: 3px 0 7px; padding-left: 17px; }
+    li { margin-bottom: 3px; color: #334155; }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.9pt;
+      background: #f1f5f9;
+      padding: 1px 4px;
+      border: 1px solid #e2e8f0;
+      color: #0f172a;
+    }
+
+    .box-tint {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #009FE3;
+      padding: 9px 11px;
+      margin-bottom: 8px;
+      break-inside: avoid;
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 9.2pt;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    .answer-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 3px solid #15803d;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.4pt;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+    .answer-label {
+      font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+      font-size: 7.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #15803d;
+      margin-bottom: 4px;
+    }
+    .flow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .flow-step {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-top: 2px solid #009FE3;
+      padding: 6px 8px;
+      font-size: 8pt;
+      text-align: center;
+    }
+    .flow-step strong { display: block; color: #0f172a; margin-bottom: 2px; }
+    .script-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 3px solid #0284c7;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 8.7pt;
+      font-style: italic;
+      color: #0f172a;
+      break-inside: avoid;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.3pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    tr { break-inside: avoid; }
+    .diff-del { color: #b91c1c; text-decoration: line-through; }
+    .diff-add { color: #0369a1; text-decoration: underline; font-weight: 600; }
     .page-break { page-break-before: always; }
-    .teacher-only { display: block; }
-    body.student-only .teacher-only { display: none !important; }
   </style>
 </head>
 <body>
-  <script>
-    if (new URLSearchParams(window.location.search).get('studentOnly') === '1') {
-      document.body.classList.add('student-only');
-    }
-  </script>
 
-  <!-- PART A: STUDENT WORKSHEET -->
-  <div class="header-bar">
-    <div class="kicker">GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 5</div>
-    <h1>Analyzing Regulatory Changes (EASA NPAs) &amp; Rulemaking Case Studies</h1>
-    <div class="subtitle">Part A: Student Worksheet &bull; 2 Hours Total (Hour 1: NPA Diffs &bull; Hour 2: EASA PDF Search Workshop)</div>
+  <header class="doc-header">
+    <div class="header-left">
+      <div class="kicker">ENAC GSEA SEMESTER 3 &bull; TECHNICAL ENGLISH (AT LV125E) &bull; MODULE 1, SESSION 5</div>
+      <h1>Session 5: Analyzing Regulatory Changes (EASA NPAs) &amp; Real-World Rulemaking Case Studies</h1>
+      <p class="subtitle">Integrated Student Worksheet, NPA Diff Analysis, Real EASA PDF Searches, Incident Dossiers, Answer Keys &amp; Glossary</p>
+    </div>
+    <img src="../images/enac_rf_logo.png" alt="ENAC" class="header-logo" />
+  </header>
+
+  <h2><span class="part-num">SECTION 1</span> How Hour 1 and Hour 2 Connect (Workflow Overview)</h2>
+  <p>In Sessions 2&ndash;4, you navigated consolidated EASA rules that are already in force. In Session 5, you examine <strong>how EASA rules change</strong>&mdash;and what happens in real operations when new technologies, cyber threats, or airspace hazards outpace existing rules:</p>
+  <div class="box-tint">
+    <ul>
+      <li><strong>Hour 1 &mdash; Read NPA &ldquo;Track Changes&rdquo; &amp; Push Back:</strong> Before a rule becomes law, EASA publishes a <em>Notice of Proposed Amendment (NPA)</em>. You verify the current baseline in your EASA PDFs, spot exact word additions/deletions, calculate the staffing and maintenance burden on a regional civil aviation centre, and deliver a 60-second counter-proposal.</li>
+      <li style="margin-bottom: 0;"><strong>Hour 2 &mdash; Real-World Rulemaking &amp; EASA PDF Search Workshop:</strong> Working in four teams, you examine real-world operational incidents and emerging aviation risks (drone/UAS airfield incursions, aviation cybersecurity, runway surface condition reporting <code>GRF</code>, and wake turbulence separation <code>RECAT</code>), search your EASA PDFs to find the live rules and recent amendments, and present a 3-minute briefing.</li>
+    </ul>
   </div>
 
-  <div class="card">
-    <div class="label">Session Objectives &amp; Required EASA PDFs</div>
-    <p>By the end of this session, you will be able to: (1) explain the 6-stage EASA rulemaking lifecycle; (2) scan a Notice of Proposed Amendment (NPA) and identify operational impacts; and (3) locate binding rules in EASA <em>Easy Access Rules</em> PDFs.</p>
-    <p style="margin-bottom:0;"><strong>EASA PDFs on Laptop:</strong> <code>EASA_EAR_ATM-ANS.pdf</code> (Reg. (EU) 2017/373) &bull; <code>EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf</code> (Reg. (EU) 2015/340) &bull; <code>EASA_EAR_Aerodromes_139-2014_Apr2022.pdf</code> &bull; <code>EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf</code></p>
+  <div class="orientation-note">
+    <strong>What You Need Open on Your Pair Laptop (4 Official EASA PDFs):</strong>
+    <ul style="margin: 4px 0 0; padding-left: 16px;">
+      <li><strong>PDF 1:</strong> <em>Easy Access Rules for Air Traffic Management / Air Navigation Services (ATM/ANS)</em> &mdash; Regulation (EU) 2017/373</li>
+      <li><strong>PDF 2:</strong> <em>Easy Access Rules for Air Traffic Controllers&rsquo; Licensing (Part-ATCO)</em> &mdash; Regulation (EU) 2015/340</li>
+      <li><strong>PDF 3:</strong> <em>Easy Access Rules for Aerodromes (ADR)</em> &mdash; Regulation (EU) No 139/2014 (including Runway Surface Condition / GRF rules)</li>
+      <li><strong>PDF 4:</strong> <em>Easy Access Rules for Information Security (Part-IS)</em> &mdash; Reg. (EU) 2022/1645 / 2023/203 &amp; <em>Easy Access Rules for UAS</em> &mdash; Reg. (EU) 2019/947 &amp; <em>SERA</em> (Reg. 923/2012)</li>
+    </ul>
   </div>
 
-  <h2><span class="part-num">SECTION 1</span> Hour 1 &mdash; EASA Rulemaking &amp; NPA Diff Analysis (60 Min)</h2>
+  <h2><span class="part-num">SECTION 2</span> Hour 1 &mdash; Analyzing Regulatory Changes: EASA NPAs (60 Min)</h2>
 
-  <h3>Section 1A: The 6-Stage EASA Rulemaking Lifecycle</h3>
-  <p><code>EPAS</code> (Safety Plan) &rarr; <code>ToR</code> (Terms of Reference) &rarr; <code>NPA</code> (Public Consultation, 8&ndash;12 weeks) &rarr; <code>CRD</code> (Comment-Response Document) &rarr; <code>EASA Opinion</code> (Hard Law proposal) &rarr; <code>ED Decision</code> (Soft Law: AMC &amp; GM).</p>
+  <h3>Section 1A: Session Objectives &amp; Teacher Playbook</h3>
+  <ul>
+    <li>Understand the 6-stage EASA Rulemaking Lifecycle (<code>EPAS &rarr; ToR &rarr; NPA &rarr; CRD &rarr; Opinion &rarr; ED Decision</code>).</li>
+    <li>Rapidly analyze a live EASA Notice of Proposed Amendment (<code>NPA</code>) to isolate proposed changes in <code>IR</code>, <code>AMC</code>, and <code>GM</code>.</li>
+    <li>Evaluate the operational, technical, and staffing impacts of proposed rule changes on the TSEEAC profile and formulate constructive comments for the EASA Comment Response Tool (<code>CRT</code>).</li>
+  </ul>
 
-  <h3>Section 1B: 4-Point NPA Triage Scan</h3>
+  <p><strong>Teacher Analogy (Track Changes in a Contract Draft):</strong> An <code>NPA</code> is not law yet; it is a draft contract circulated with &ldquo;Track Changes&rdquo; turned on. If technical engineers and operational managers fail to read the underlined additions and object during the 8&ndash;12 week public consultation window, unworkable rules get adopted into EU law and paralyze regional airports for a decade.</p>
+
+  <div class="flow-grid">
+    <div class="flow-step"><strong>1. Safety Need</strong>(EPAS &amp; ToR)</div>
+    <div class="flow-step"><strong>2. Draft &ldquo;Track-Diffs&rdquo;</strong>(EASA NPA)</div>
+    <div class="flow-step"><strong>3. Public Comments</strong>(CRT Tool)</div>
+    <div class="flow-step"><strong>4. Final Law</strong>(Opinion / ED Decision)</div>
+  </div>
+
+  <div class="script-box">
+    <strong>Exact Opening Script &amp; Hook (00:00&ndash;00:03):</strong> Turn to the class: &ldquo;An NPA has zero legal force today. But if you ignore it today, it becomes binding law tomorrow. For the next 60 minutes, you are not students&mdash;you are technical staff representatives and TSEEAC managers. EASA is proposing two drastic changes that could double training budgets and stall technical maintenance. You have 60 seconds to tell EASA why their proposed wording will break regional aviation.&rdquo;
+  </div>
+
+  <h3>Section 1B: Step-by-Step Classroom Sequence</h3>
   <ol>
-    <li><strong>Executive Summary:</strong> What is changing and who is affected?</li>
-    <li><strong>&ldquo;Why we need to change the rule&rdquo;:</strong> What safety or operational problem triggered the NPA?</li>
-    <li><strong>Draft Regulatory Text:</strong> Scan <span class="diff-del">strikethrough deletions</span> and <span class="diff-add">underlined additions</span>.</li>
-    <li><strong>Regulatory Impact Assessment (RIA):</strong> Check cost, staffing, and proportionality for TSEEAC units.</li>
+    <li><strong>Step 1 &mdash; The 6-Stage EASA Rulemaking Lifecycle (00:00&ndash;00:10):</strong>
+      <ul>
+        <li><strong>1. EPAS:</strong> European Plan for Aviation Safety identifies the emerging safety, security, or environmental risk.</li>
+        <li><strong>2. ToR:</strong> Terms of Reference define the mandate, scope, and timeline for the EASA Rulemaking Group.</li>
+        <li><strong>3. NPA:</strong> Notice of Proposed Amendment published for public consultation (typically 8&ndash;12 weeks).</li>
+        <li><strong>4. CRD:</strong> Comment-Response Document summarizes every stakeholder comment submitted via the <code>CRT</code> and explains whether EASA accepted or rejected it.</li>
+        <li><strong>5. EASA Opinion:</strong> Formal legislative proposal sent to the European Commission to adopt binding Hard Law (Implementing/Delegated Regulation).</li>
+        <li><strong>6. EASA ED Decision:</strong> Executive Director Decision issuing updated Soft Law (<code>AMC</code> and <code>GM</code>) once the regulation is adopted.</li>
+      </ul>
+    </li>
+    <li><strong>Step 2 &mdash; The 4-Point NPA Triage Scan (00:10&ndash;00:22):</strong> When opening a 200-page NPA, scan four sections in order: (1) <em>Executive Summary</em>; (2) <em>&ldquo;Why we need to change the rule&rdquo;</em>; (3) <em>Draft Regulatory Text</em> (strikethrough deletions and underlined additions); and (4) <em>Regulatory Impact Assessment (RIA)</em> checking cost, staffing, and proportionality.</li>
+    <li><strong>Step 3 &mdash; Paired Diff Analysis &amp; Laptop Baseline Check (00:22&ndash;00:42):</strong> Open your <em>ATM/ANS</em> and <em>Part-ATCO</em> PDFs to verify the current baseline clauses in Section 1C, isolate the exact NPA &ldquo;Track-Diffs&rdquo;, assess the TSEEAC ground impact, and draft a pragmatic 2-sentence CRT comment.</li>
+    <li><strong>Step 4 &mdash; Speaking Task: The 60-Second Staff Pitch (00:42&ndash;00:50):</strong> Pairs stand up to deliver a crisp 60-second oral objection to EASA (roleplayed by the instructor), explaining why the proposed wording creates an unsustainable operational bottleneck and proposing an alternative wording.</li>
+    <li><strong>Step 5 &mdash; Stakeholder Consultation Pitches (00:50&ndash;01:00):</strong> Selected pairs deliver 2-minute formal consultation pitches representing DSAC, DSNA, or GSEA/TSEEAC operational staff.</li>
   </ol>
 
-  <h3>Section 1C: Regulatory Delta Analysis (Student Tasks)</h3>
-  <p><strong>Instructions:</strong> Verify each baseline clause in your EASA PDF (<strong>Case 1:</strong> <code>EASA_EAR_ATM-ANS.pdf</code>; <strong>Case 2:</strong> <code>EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf</code>), compare it against the Proposed NPA Amendment, and answer Questions 1&ndash;3 below each case.</p>
+  <div class="page-break"></div>
+
+  <h3>Section 1C: Regulatory Delta Analysis Worksheet (Student Tasks &amp; Answer Key)</h3>
+  <p><strong>Student Instructions:</strong> First locate the baseline clause in your EASA PDF on your laptop, then compare it against the Proposed NPA Text Diff below and answer Questions 1&ndash;3 for each case.</p>
 
   <table>
     <thead>
       <tr>
-        <th style="width: 48%;">Baseline Regulation (Current Consolidated Text)</th>
+        <th style="width: 48%;">Baseline Regulation (Current Consolidated PDF Text)</th>
         <th style="width: 52%;">Proposed NPA Amendment (NPA Text Diff)</th>
       </tr>
     </thead>
@@ -107,20 +369,17 @@
     </tbody>
   </table>
 
-  <div class="card-plain">
-    <div class="label">Case 1 &mdash; Student Questions (1&ndash;3)</div>
-    <p><strong>1. Diff / New Obligations:</strong> What new requirement does the NPA add?</p>
-    <div class="write-box"></div>
-    <p><strong>2. TSEEAC Operational Impact:</strong> How does this affect CNS maintenance supervisors on the ground?</p>
-    <div class="write-box"></div>
-    <p><strong>3. Draft CRT Comment &amp; Alternative Wording:</strong> Write a 2-sentence stakeholder comment proposing a proportionality threshold.</p>
-    <div class="write-box"></div>
+  <div class="answer-box">
+    <div class="answer-label">Case 1 Analysis Questions &amp; Teacher Answer Key</div>
+    <p><strong>1. Delta Identification:</strong> Mandates an Information Security (cybersecurity) risk assessment under <code>Part-IS</code> for all functional system changes and introduces a new obligation for continuous monitoring and logging of external network interfaces.</p>
+    <p><strong>2. Operational Impact (TSEEAC Lens):</strong> TSEEAC CNS maintenance supervisors can no longer perform pure functional safety checks; they must execute formal cyber-risk validations, manage continuous network access logs, and apply Part-IS protocols even during routine hardware replacements.</p>
+    <p style="margin-bottom: 0;"><strong>3. Model CRT Stakeholder Comment:</strong> <em>&ldquo;While supporting enhanced cybersecurity, we request that AMC clarifies a proportionality threshold for &lsquo;minor routine hardware swaps&rsquo; exempt from full Part-IS security logging, preventing administrative overload on regional CNS maintenance units.&rdquo;</em></p>
   </div>
 
   <table>
     <thead>
       <tr>
-        <th style="width: 48%;">Baseline Regulation (Current Consolidated Text)</th>
+        <th style="width: 48%;">Baseline Regulation (Current Consolidated PDF Text)</th>
         <th style="width: 52%;">Proposed NPA Amendment (NPA Text Diff)</th>
       </tr>
     </thead>
@@ -129,130 +388,127 @@
         <td>
           <strong>Case 2: <code>ATCO.D.055</code> Unit refresher training</strong><br>
           (a) Air traffic controllers shall undergo refresher training at least annually.<br>
-          (b) Refresher training shall include: (1) standard procedures and changes; (2) abnormal and emergency situations&hellip;
+          (b) Refresher training shall include:<br>
+          (1) standard procedures and changes;<br>
+          (2) abnormal and emergency situations&hellip;
         </td>
         <td>
           <strong>Case 2: <code>ATCO.D.055</code> Unit refresher training</strong><br>
           (a) Air traffic controllers shall undergo refresher training at least <span class="diff-del">annually</span> <span class="diff-add">every 6 calendar months</span>.<br>
-          (b) Refresher training shall include: (1) standard procedures and changes; (2) abnormal and emergency situations;<br>
+          (b) Refresher training shall include:<br>
+          (1) standard procedures and changes;<br>
+          (2) abnormal and emergency situations;<br>
           <span class="diff-add">(3) human performance degradation, fatigue management, and automated system degradation scenarios conducted exclusively on certified Synthetic Training Devices (STDs).</span>
         </td>
       </tr>
     </tbody>
   </table>
 
-  <div class="card-plain">
-    <div class="label">Case 2 &mdash; Student Questions (1&ndash;3)</div>
-    <p><strong>1. Diff / New Obligations:</strong> What changes in training frequency and delivery?</p>
-    <div class="write-box"></div>
-    <p><strong>2. TSEEAC Operational Impact:</strong> What bottleneck does this create for small regional towers?</p>
-    <div class="write-box"></div>
-    <p><strong>3. Draft CRT Comment &amp; Alternative Wording:</strong> Write a 2-sentence stakeholder comment proposing a realistic alternative.</p>
-    <div class="write-box"></div>
-  </div>
-
-  <div class="card">
-    <div class="label">Step 4 &mdash; Speaking Task: 60-Second Counter-Proposal</div>
-    <p>In pairs, deliver a 60-second oral objection to EASA (roleplayed by your instructor) explaining the operational bottleneck and your alternative wording. Jot down your 3 key speaking points:</p>
-    <div class="write-box"></div>
+  <div class="answer-box">
+    <div class="answer-label">Case 2 Analysis Questions &amp; Teacher Answer Key</div>
+    <p><strong>1. Delta Identification:</strong> Doubles training frequency (from annually to every 6 calendar months) and mandates fatigue/automation degradation scenarios conducted <em>exclusively</em> on certified Synthetic Training Devices (STDs).</p>
+    <p><strong>2. Operational Impact (TSEEAC Lens):</strong> Creates severe simulator scheduling pressure, travel overhead, and operational roster shortages at small regional control towers that do not have dedicated on-site simulators, sharply increasing workload for TSEEAC training managers.</p>
+    <p style="margin-bottom: 0;"><strong>3. Model CRT Stakeholder Comment:</strong> <em>&ldquo;Doubling refresher frequency to 6 months with mandatory STD exclusivity creates acute roster and travel bottlenecks for small regional towers without on-site simulators. We recommend retaining an annual STD cycle supplemented by modular 6-month computer-based training (CBT) modules.&rdquo;</em></p>
   </div>
 
   <div class="page-break"></div>
 
-  <h2><span class="part-num">SECTION 2</span> Hour 2 &mdash; Real-World Rulemaking &amp; EASA PDF Search Workshop (60 Min)</h2>
+  <h2><span class="part-num">SECTION 3</span> Hour 2 &mdash; Real-World Rulemaking &amp; EASA PDF Search Workshop (60 Min)</h2>
 
-  <h3>Section 2A: 60-Minute Team Sequence</h3>
+  <h3>Section 2A: Team Activity Instructions &amp; 4-Part Briefing Structure</h3>
   <ol>
-    <li><strong>Investigation &amp; Briefing Prep (00:00&ndash;00:25):</strong> In 4 teams, read your assigned Case Study below, locate the exact clause in your primary EASA PDF, and prepare a <strong>3-minute team briefing</strong> + a <strong>30-second class lookup challenge</strong>.</li>
-    <li><strong>Team Briefings &amp; Lookup Challenges (00:25&ndash;00:50):</strong> Each team presents (3 min) and runs its 30-second class PDF search challenge (~6 min per team).</li>
-    <li><strong>Debrief &amp; Self-Check (00:50&ndash;01:00):</strong> Whole-class synthesis and glossary review.</li>
+    <li><strong>Step 1 &mdash; Team Assignment &amp; EASA PDF Investigation (15 Mins):</strong> Divide into 4 teams. Each team reads one real-world operational trigger below (Section 2B) that forced EASA to create or amend regulations, then searches the specified EASA <em>Easy Access Rules</em> PDF on their laptop to verify the resulting rule in force today.</li>
+    <li><strong>Step 2 &mdash; Prepare a 3-Minute Spoken Briefing (4-Part Structure):</strong>
+      <ul>
+        <li><strong>1. Real-World Trigger:</strong> What incident or emerging hazard forced regulators to act?</li>
+        <li><strong>2. EASA Rule Found on Laptop:</strong> Cite the exact EASA regulation/point you located and summarize its core <code>shall</code> / <code>should</code> requirement in plain English.</li>
+        <li><strong>3. Impact on TSEEAC / Airport Staff:</strong> How did this rule change daily work for controllers, airfield inspectors, or CNS engineers?</li>
+        <li><strong>4. Class Search Challenge:</strong> Give the class one quick EASA code from your text to look up in 30 seconds.</li>
+      </ul>
+    </li>
+    <li><strong>Step 3 &mdash; Group Presentations &amp; Live Lookup Check (30 Mins &mdash; ~7 Mins per Team):</strong> Teams present without reading verbatim from notes while classmates race to verify the cited rule in their PDFs.</li>
   </ol>
 
-  <h3>Section 2B: Case Studies &amp; Primary EASA PDF Mapping</h3>
-  <table>
-    <thead>
-      <tr>
-        <th style="width: 24%;">Case Study</th>
-        <th style="width: 34%;">Primary EASA PDF &amp; Clause</th>
-        <th style="width: 42%;">Team Task</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Case 1:</strong> Runway Incursion &amp; Hot Spots</td>
-        <td><code>EASA_EAR_Aerodromes_139-2014_Apr2022.pdf</code><br>Part-ADR.OPS / CS-ADR-DSN</td>
-        <td>Verify runway-holding position markings &amp; hot-spot briefing rules.</td>
-      </tr>
-      <tr>
-        <td><strong>Case 2:</strong> Just Culture &amp; Occurrence Reporting</td>
-        <td><code>EASA_EAR_Occurrence_Reporting_376-2014_Dec2022.pdf</code><br>Reg. (EU) 376/2014 Art. 4 &amp; Art. 16</td>
-        <td>Verify 72-hour mandatory reporting &amp; non-punitive Just Culture protection.</td>
-      </tr>
-      <tr>
-        <td><strong>Case 3:</strong> Fatigue &amp; Unit Refresher Training</td>
-        <td><code>EASA_EAR_ATCO_Licensing_Certification_Nov2026.pdf</code><br>Part-ATCO (ATCO.D.055)</td>
-        <td>Verify refresher training scope and unit competence scheme requirements.</td>
-      </tr>
-      <tr>
-        <td><strong>Case 4:</strong> RECAT-EU Wake Turbulence Separation</td>
-        <td><code>EASA_EAR_ATM-ANS.pdf</code> (Reg. (EU) 2017/373)<br>Part-ATS (<code>ATS.TR.210</code> / <code>AMC1 ATS.TR.210</code>)</td>
-        <td>Verify wake turbulence separation minima and controller application rules.</td>
-      </tr>
-    </tbody>
-  </table>
+  <h3>Section 2B: Four Real-World EASA Rulemaking Case Studies + PDF Search Tasks</h3>
 
-  <div class="card-plain">
-    <div class="label">Hour 2 Notes &mdash; 3-Minute Briefing &amp; 30-Second Lookup Challenge</div>
-    <p><strong>Our 3-Minute Briefing Key Points (Trigger &rarr; EASA Rule &rarr; TSEEAC Impact):</strong></p>
-    <div class="write-box" style="min-height: 52px;"></div>
-    <p><strong>Our 30-Second Class Lookup Challenge Question (Clause / Keyword):</strong></p>
-    <div class="write-box"></div>
+  <div class="card">
+    <div class="card-title">Case Study 1: Gatwick Airport Drone Disruption &amp; Counter-UAS Airfield Protection (December 2018 &rarr; EU UAS &amp; ADR Rules)</div>
+    <p><strong>Real-World Trigger:</strong> Between 19 and 21 December 2018, repeated sightings of unauthorized drones near the active runway at London Gatwick (EGKK) forced airport authorities to suspend all flight operations for 33 hours, cancelling over 1,000 flights and affecting 140,000 passengers. At the time, airports and ATC units lacked clear harmonized European rules for UAS geographical zones, counter-drone coordination, and runway-reopening risk assessments.</p>
+    <p style="margin-bottom: 0;"><strong>Team 1 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for Unmanned Aircraft Systems (UAS)</em> (Reg. 2019/947) and <em>Aerodromes</em> (Reg. 139/2014). Search <code>UAS.OPEN.010</code> / <code>Article 15</code> (UAS geographical zones around aerodromes) and <code>ADR.OPS.B.015</code> / <code>GM1 ADR.OPS.B.015</code> (Monitoring of aerodrome and surroundings). What rules now restrict drone flights near runways and require aerodrome operators to monitor unauthorized UAS activity?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 1 Presentation Key &amp; EASA Answer</div>
+    Under Reg. (EU) 2019/947 <code>Article 15</code>, Member States establish protected <strong>UAS geographical zones</strong> prohibiting or restricting drone operations around airports unless explicitly authorized; under <code>ADR.OPS.B.015</code> and its Guidance Material, aerodrome operators must monitor the aerodrome and its surroundings for unauthorized drone hazards and coordinate immediate runway suspension/reopening protocols with ATC.
   </div>
 
   <div class="card">
-    <div class="label">Plain-English Glossary &amp; End-of-Session Self-Check</div>
-    <p><strong>NPA:</strong> Public draft of a proposed rule change &bull; <strong>CRD:</strong> EASA's published replies to consultation comments &bull; <strong>Part-IS:</strong> EASA cybersecurity rules &bull; <strong>STD:</strong> Certified ATC simulator.</p>
-    <p style="margin-bottom:0;"><strong>Self-Check:</strong> Can you trace the 6-stage lifecycle from memory? <code>EPAS &rarr; ToR &rarr; NPA &rarr; CRD &rarr; Opinion &rarr; ED Decision</code></p>
+    <div class="card-title">Case Study 2: Southwest Airlines Flight 1248 Runway Overrun &amp; The Global Reporting Format (GRF) (Chicago Midway, 2005 &rarr; EASA GRF Amendment)</div>
+    <p><strong>Real-World Trigger:</strong> Landing in a winter snowstorm at Chicago Midway (KMDW), a Boeing 737-700 overran the wet/snow-covered runway onto a city street, killing a child in a passing car. Investigations into this and multiple European winter runway excursions showed that subjective braking descriptions (&ldquo;medium&rdquo;, &ldquo;poor&rdquo;) and friction-tester numbers did not match actual aircraft stopping performance&mdash;prompting ICAO and EASA to overhaul runway surface reporting worldwide via the <strong>Global Reporting Format (GRF)</strong>.</p>
+    <p style="margin-bottom: 0;"><strong>Team 2 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for Aerodromes</em> (Reg. 139/2014). Search <code>ADR.OPS.A.060</code> / <code>ADR.OPS.B.035</code> (Runway surface condition assessment and reporting) and <code>AMC1 ADR.OPS.A.060</code> (Runway Condition Report &mdash; RCR &amp; RWYCC codes 0&ndash;6). How must airfield staff assess and report runway contamination in thirds today?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 2 Presentation Key &amp; EASA Answer</div>
+    Under EASA GRF rules (<code>ADR.OPS.A.060</code> / <code>ADR.OPS.B.035</code>), trained airfield staff must assess contaminant type and depth across each <strong>third of the runway</strong> and issue a standardized <strong>Runway Condition Report (RCR)</strong> assigning a Runway Condition Code (<code>RWYCC</code> from 6 = dry down to 0 = nil braking) to ATC and AIS so pilots can calculate exact landing distances.
   </div>
 
-  <!-- PART B: TEACHER GUIDE & ANSWER KEY -->
-  <div class="teacher-only page-break">
-    <div class="header-bar">
-      <div class="kicker">GSEA SEMESTER 3 &bull; TEACHER GUIDE &amp; ANSWER KEY &bull; SESSION 5</div>
-      <h1>Part B: Teacher Guide, Pacing &amp; Model Answers</h1>
-      <div class="subtitle">Instructor Reference Only (Excluded from Student Book)</div>
-    </div>
+  <div class="page-break"></div>
 
-    <div class="card">
-      <div class="label">Opening Hook &amp; Analogy (00:00&ndash;00:05)</div>
-      <p style="margin-bottom:0;">Ask students: <em>&ldquo;If EASA proposes a new rule tomorrow that doubles your workload, how can a TSEEAC technician push back before it becomes law?&rdquo;</em> Use the <code>EPAS &rarr; ToR &rarr; NPA &rarr; CRD &rarr; Opinion &rarr; ED Decision</code> lifecycle to show that the <strong>NPA consultation window (CRT)</strong> is their exact lever.</p>
-    </div>
-
-    <h3>Hour 1 Pacing Guide (60 Min)</h3>
-    <ul>
-      <li><strong>00:00&ndash;00:10:</strong> Hook + 6-Stage EASA Rulemaking Lifecycle (Section 1A).</li>
-      <li><strong>00:10&ndash;00:20:</strong> 4-Point NPA Triage Scan (Section 1B).</li>
-      <li><strong>00:20&ndash;00:45:</strong> Paired Diff Analysis &amp; Laptop Verification (Section 1C, Cases 1 &amp; 2).</li>
-      <li><strong>00:45&ndash;01:00:</strong> 60-Second Counter-Proposal Pitches (Step 4) + EASA roleplay debrief.</li>
-    </ul>
-
-    <h3>Section 1C Model Answers &amp; CRT Comments</h3>
-    <div class="card-plain">
-      <div class="label">Case 1: ATM/ANS.OR.A.045 (Part-IS Cybersecurity)</div>
-      <p><strong>1. Diff:</strong> Mandates an Information Security risk assessment under <code>Part-IS</code> for all functional system changes and continuous monitoring/logging of external network interfaces.</p>
-      <p><strong>2. TSEEAC Impact:</strong> CNS maintenance supervisors must execute cyber-risk validations and manage network access logs even during routine hardware replacements.</p>
-      <p style="margin-bottom:0;"><strong>3. Model CRT Comment:</strong> <em>&ldquo;While supporting enhanced cybersecurity, we request that AMC clarifies a proportionality threshold for &lsquo;minor routine hardware swaps&rsquo; exempt from full Part-IS security logging, preventing administrative overload on regional CNS maintenance units.&rdquo;</em></p>
-    </div>
-
-    <div class="card-plain">
-      <div class="label">Case 2: ATCO.D.055 (Unit Refresher Training)</div>
-      <p><strong>1. Diff:</strong> Doubles training frequency (from annually to every 6 calendar months) and mandates fatigue/automation degradation scenarios conducted exclusively on certified STDs.</p>
-      <p><strong>2. TSEEAC Impact:</strong> Creates severe simulator scheduling pressure, travel overhead, and roster shortages at small regional towers without on-site simulators.</p>
-      <p style="margin-bottom:0;"><strong>3. Model CRT Comment:</strong> <em>&ldquo;Doubling refresher frequency to 6 months with mandatory STD exclusivity creates acute roster and travel bottlenecks for small regional towers without on-site simulators. We recommend retaining an annual STD cycle supplemented by modular 6-month CBT modules.&rdquo;</em></p>
-    </div>
-
-    <h3>Hour 2 Lookup Challenge Tips</h3>
-    <p>Encourage teams to use <code>Ctrl+F</code> / <code>Cmd+F</code> with exact clause numbers (e.g., <code>ATS.TR.210</code> for Case 4 in <code>EASA_EAR_ATM-ANS.pdf</code>) so the 30-second class lookup challenge stays fast and focused.</p>
+  <div class="card">
+    <div class="card-title">Case Study 3: Aviation Cyber Threats &amp; EASA Part-IS (Information Security Management) (2020&ndash;2026 Implementation)</div>
+    <p><strong>Real-World Trigger:</strong> As ATC radar networks, satellite navigation (GNSS), and airport departure systems became increasingly interconnected via IP networks, GPS jamming/spoofing incidents and ransomware attacks against aviation suppliers surged across Europe. Because legacy rules focused purely on accidental technical failures rather than deliberate cyberattacks, EASA introduced <strong>Part-IS</strong> (Regulations (EU) 2022/1645 and 2023/203) across ANSPs, aerodromes, and airlines.</p>
+    <p style="margin-bottom: 0;"><strong>Team 3 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for Information Security (Part-IS)</em> (Reg. 2023/203). Search <code>IS.I.OR.200</code> (Information security management system &mdash; <code>ISMS</code>) and <code>IS.I.OR.205</code> (Information security risk assessment). What must an ANSP or aerodrome operator continuously identify, protect against, and report under Part-IS?</p>
   </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 3 Presentation Key &amp; EASA Answer</div>
+    Under <code>IS.I.OR.200</code> and <code>IS.I.OR.205</code>, organizations must establish an <strong>Information Security Management System (ISMS)</strong>, identify critical assets and external interfaces, perform ongoing cyber-risk assessments, detect and respond to information security incidents, and report aviation-safety-relevant cyber events to the Competent Authority (DSAC).
+  </div>
+
+  <div class="card">
+    <div class="card-title">Case Study 4: Airbus A380 Wake Turbulence Incidents &amp; RECAT-EU Separation Standards (2008&ndash;2015 &rarr; SERA / ATM/ANS Updates)</div>
+    <p><strong>Real-World Trigger:</strong> Following the entry into service of the Airbus A380 super-heavy airliner, several smaller aircraft experienced severe wake-vortex upsets even when controllers applied legacy 1970s ICAO weight-category separation minima (Light, Medium, Heavy). In response, EUROCONTROL and EASA validated <strong>RECAT-EU</strong> (Wake Turbulence Re-categorisation), splitting aircraft into six refined wake categories to boost both safety behind super-heavies and runway capacity for medium/upper-heavy jets.</p>
+    <p style="margin-bottom: 0;"><strong>Team 4 EASA PDF Search Task:</strong> Open <em>Easy Access Rules for ATM/ANS</em> (Part-ATS) and <em>SERA</em>. Search <code>ATS.TR.210</code> / <code>AMC1 ATS.TR.210</code> (Operation of air traffic control service &mdash; Wake turbulence separation minima). What factors determine the distance-based or time-based wake turbulence separation a controller must apply?</p>
+  </div>
+  <div class="answer-box">
+    <div class="answer-label">Case 4 Presentation Key &amp; EASA Answer</div>
+    Under <code>ATS.TR.210</code> and <code>AMC1 ATS.TR.210</code>, controllers must apply prescribed distance-based or time-based wake turbulence separation minima whenever a smaller/lighter aircraft operates behind or crosses behind a larger lead aircraft (including the <code>SUPER</code> category for the A380-800 or RECAT-EU categories), with increased spacing required during approaches, departures, and low-altitude crossings.
+  </div>
+
+  <div class="page-break"></div>
+
+  <h3>Section 2C: Student Vocabulary Glossary (Plain English)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 28%;">Term / Acronym</th>
+        <th style="width: 72%;">Plain-English Aviation Definition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>CBT (Computer-Based Training)</strong></td><td>Self-paced digital training modules used to review theoretical procedures or human factors between simulator sessions.</td></tr>
+      <tr><td><strong>CRD (Comment-Response Document)</strong></td><td>The official report published by EASA after an NPA consultation, answering stakeholder comments and explaining rule revisions.</td></tr>
+      <tr><td><strong>CRT (Comment Response Tool)</strong></td><td>EASA&rsquo;s online platform where aviation authorities, unions, ANSPs, and engineers submit comments on draft NPAs.</td></tr>
+      <tr><td><strong>ED Decision</strong></td><td>Executive Director Decision; the legal instrument by which EASA adopts or amends Soft Law (<code>AMC</code> and <code>GM</code>).</td></tr>
+      <tr><td><strong>EPAS</strong></td><td>European Plan for Aviation Safety; EASA&rsquo;s 5-year strategic safety plan identifying key hazards and future rulemaking tasks.</td></tr>
+      <tr><td><strong>GRF / RCR / RWYCC</strong></td><td>Global Reporting Format; standardized Runway Condition Report (<code>RCR</code>) assigning a Runway Condition Code (<code>0&ndash;6</code>) per runway third.</td></tr>
+      <tr><td><strong>ISMS (Part-IS)</strong></td><td>Information Security Management System; mandatory EASA framework protecting aviation systems against cyber threats.</td></tr>
+      <tr><td><strong>NPA</strong></td><td>Notice of Proposed Amendment; a draft regulatory change published by EASA for public stakeholder consultation (8&ndash;12 weeks).</td></tr>
+      <tr><td><strong>Opinion (EASA Opinion)</strong></td><td>EASA&rsquo;s formal legislative recommendation sent to the European Commission to adopt or amend binding EU Hard Law.</td></tr>
+      <tr><td><strong>Proportionality</strong></td><td>The regulatory principle that administrative and technical requirements should match the actual size and risk of an operation.</td></tr>
+      <tr><td><strong>RECAT-EU</strong></td><td>European Wake Turbulence Re-categorisation; refined 6-category wake spacing standards improving safety and airport capacity.</td></tr>
+      <tr><td><strong>RIA (Regulatory Impact Assessment)</strong></td><td>The section of an NPA analyzing the safety benefits, financial costs, staffing burden, and environmental effects of a proposed rule.</td></tr>
+      <tr><td><strong>ToR (Terms of Reference)</strong></td><td>The founding charter defining the objectives, scope, and schedule of an EASA rulemaking task before an NPA is drafted.</td></tr>
+      <tr><td><strong>UAS Geographical Zone</strong></td><td>A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited.</td></tr>
+    </tbody>
+  </table>
+
+  <h2><span class="part-num">SECTION 4</span> End-of-Session Self-Check &amp; Wrap-Up</h2>
+  <p>Complete this printable checklist before leaving the classroom:</p>
+  <ul>
+    <li>&#9744; I can list the 6 steps of the EASA Rulemaking Lifecycle (<code>EPAS &rarr; ToR &rarr; NPA &rarr; CRD &rarr; Opinion &rarr; ED Decision</code>).</li>
+    <li>&#9744; I can read an NPA &ldquo;Track-Diff&rdquo; table, identify exact new obligations, and evaluate their staffing and maintenance impact on TSEEAC teams.</li>
+    <li>&#9744; I can deliver a concise 60-second spoken objection and pragmatic counter-proposal during a stakeholder consultation pitch.</li>
+    <li>&#9744; I can search live EASA <em>Easy Access Rules</em> PDFs (<code>UAS</code>, <code>ADR/GRF</code>, <code>Part-IS</code>, <code>ATM/ANS</code>) to verify how real-world incidents shaped current rules.</li>
+  </ul>
+
 </body>
 </html>

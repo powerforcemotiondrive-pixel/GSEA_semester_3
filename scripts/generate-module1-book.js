@@ -41,12 +41,6 @@ async function run() {
   }
   console.log('  ✓ Front matter PDF rendered to:', tempFrontMatterPdf);
 
-  // 2b. Render Session 5 Student-Only PDF (Part A only, excluding Part B Teacher Guide)
-  const s5Html = path.join(scriptsDir, 's5_worksheet_template.html');
-  const tempS5StudentPdf = '/tmp/s5_student_only.pdf';
-  const s5Cmd = `"${chromePath}" --headless --disable-gpu --user-data-dir="/tmp/chrome-pdf-temp-m1" --run-all-compositor-stages-before-draw --no-pdf-header-footer --print-to-pdf="${tempS5StudentPdf}" "file://${s5Html}?studentOnly=1"`;
-  execSync(s5Cmd);
-
   // 3. Define ordered list of PDF components to concatenate
   const pdfFilesToMerge = [
     tempFrontMatterPdf,
@@ -54,7 +48,7 @@ async function run() {
     path.join(docsDir, 'GSEA_S3_M1_S2_Lesson_Worksheet.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S3_Lesson_Worksheet.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S4_Lesson_Worksheet_v2.pdf'),
-    tempS5StudentPdf,
+    path.join(docsDir, 'GSEA_S3_M1_S5_Lesson_Worksheet.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S6_Lesson_Worksheet.pdf'),
     path.join(docsDir, 'GSEA_S3_M1_S7_Lesson_Worksheet.pdf')
   ];
