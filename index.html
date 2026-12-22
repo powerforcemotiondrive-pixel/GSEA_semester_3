@@ -1577,6 +1577,7 @@
       menuEl.innerHTML = '';
       const mod = modulesData[currentModuleIndex];
 
+      let adminDividerAdded = false;
       mod.pages.forEach((page, idx) => {
         if (page.sessionNum === 1) {
           const divider = document.createElement('div');
@@ -1585,7 +1586,8 @@
           menuEl.appendChild(divider);
         }
 
-        if (page.isAdmin) {
+        if (!adminDividerAdded && (page.sessionNum === 8 || page.isAdmin)) {
+          adminDividerAdded = true;
           const divider = document.createElement('div');
           divider.className = "mt-1.5 pt-2 pb-1 px-3 border-t border-slate-200/80 text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 select-none";
           divider.textContent = "Admin & Guides";
