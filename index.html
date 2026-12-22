@@ -1604,21 +1604,25 @@
         item.setAttribute('data-card-idx', idx);
         const badgeNum = page.isNoticeboard ? '00' : (page.sessionNum < 10 ? `0${page.sessionNum}` : `${page.sessionNum}`);
         const cleanTitle = page.title.replace(/^Session\s+\d+\s*[-–:]\s*/i, '');
-        const SHORT_MENU_TITLES = {
+        const SHORT_MENU_TITLES_SHARED = {
           '00': 'Student Noticeboard',
+          '08': 'Course Admin',
+          '09': 'Student Guide',
+          '10': 'Documents Library',
+          '11': 'Learning Portfolio'
+        };
+        const SHORT_MENU_TITLES_M1 = {
           '01': 'EASA Architecture',
           '02': 'Alphanumeric Matrix',
           '03': 'Obligation Language',
           '04': 'AMC & GM',
           '05': 'Regulatory Changes',
           '06': 'Capstone Simulation',
-          '07': 'FE1 Evaluation',
-          '08': 'Course Admin',
-          '09': 'Student Guide',
-          '10': 'Documents Library',
-          '11': 'Learning Portfolio'
+          '07': 'FE1 Evaluation'
         };
-        const displayTitle = SHORT_MENU_TITLES[badgeNum] || cleanTitle;
+        const displayTitle = SHORT_MENU_TITLES_SHARED[badgeNum]
+          || (currentModuleIndex === 0 ? SHORT_MENU_TITLES_M1[badgeNum] : null)
+          || cleanTitle;
 
         if (page.isMuted) {
           item.setAttribute('aria-label', `${cleanTitle} (Muted)`);
