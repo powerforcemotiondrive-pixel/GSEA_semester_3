@@ -1316,33 +1316,6 @@
                 "Obstacle Warning Light",
                 "Missed Approach Climb Gradient"
               ]
-            },
-            {
-              "topic": "Aerodrome Works Safety",
-              "sourceTag": "EASA Part-ADR.OPS",
-              "heading": "Managing Runway Safety During Maintenance: Displaced Thresholds & Hand-Back Criteria",
-              "title": "Managing Runway Safety During Maintenance: Displaced Thresholds & Hand-Back Criteria",
-              "snippet": "Operational synthesis detailing Point ADR.OPS.B.070 requirements for declared distance recalculations, buffer zone demarcation, and joint broom-clean inspections before returning runways to live air traffic.",
-              "summary": "Operational synthesis detailing Point ADR.OPS.B.070 requirements for declared distance recalculations, buffer zone demarcation, and joint broom-clean inspections before returning runways to live air traffic.",
-              "readTime": "Estimated read: 4-5 mins",
-              "url": "https://skybrary.aero/articles/aerodrome-works-safety",
-              "content": [
-                "Major aerodrome maintenance—such as pavement resurfacing, friction re-grooving, or underground drainage repair—frequently takes place on active runways during night curfews or under temporary displaced threshold regimes under Point ADR.OPS.B.070.",
-                "When heavy civil engineering plant vehicles (asphalt milling machines, dump trucks, and roller compactors) operate on a runway, an uncompromised physical buffer zone must separate the work area from live aircraft movements. Temporary low-profile, frangible red-and-white lighted barricades must delineate the boundary, and illuminated runway closed crosses ('X') must cover obscured markings.",
-                "The critical operational milestone is the daily 'hand-back' procedure. Before a runway can be returned to operational air traffic at dawn, a joint inspection team uniting the aerodrome safety officer, the civil works contractor, and an air traffic controller must conduct a physical walkdown.",
-                "The runway must be verified as 100% 'broom-clean', with zero residual gravel or metallic debris that could cause Foreign Object Debris (FOD) ingestion into jet engines. Temporary declared distances (TORA, TODA, ASDA, LDA) must be cross-checked against published AIP Supplements and trigger NOTAMs."
-              ],
-              "takeaways": [
-                "Work areas on active runways must be separated from live aircraft by frangible lighted barriers.",
-                "Returning a runway to air traffic requires a mandatory joint 'broom-clean' walkdown inspection.",
-                "All temporary declared distances must match published NOTAMs and flight dispatch data before opening."
-              ],
-              "vocab": [
-                "Hand-Back Procedure",
-                "Broom-Clean Condition",
-                "Frangible Barricade",
-                "Declared Distances"
-              ]
             }
           ],
           "resources": [
@@ -1441,6 +1414,10 @@
               "Equipment and temporary scaffolding <strong>should</strong> remain strictly outside the cleared runway strip while active.",
               "Dedicated apron-only servicing equipment <strong>may</strong> be exempted from flashing beacons under conditions defined in the aerodrome manual."
             ]
+          },
+          "tip": {
+            "title": "Reading Tip • EASA Hierarchy",
+            "content": "Always check whether a requirement sits in an Implementing Rule (binding) or AMC/GM (advisory) before quoting it."
           }
         },
         "title": "EASA Rules & Modal Precision"
@@ -2450,37 +2427,10 @@
                 "Cabin Pressurization Stress",
                 "Non-Destructive Testing (NDT)"
               ]
-            },
-            {
-              "topic": "Apron Markings & Design",
-              "sourceTag": "EASA Infrastructure Standards • CS-ADR-DSN",
-              "heading": "Designing Apron Visual Road Markings under CS-ADR-DSN",
-              "title": "Designing Apron Visual Road Markings under CS-ADR-DSN",
-              "snippet": "A civil engineering guide to implementing standardized speed roundels, stop bars, yield markings, and convex blind-spot mirrors across complex apron layouts.",
-              "summary": "A civil engineering guide to implementing standardized speed roundels, stop bars, yield markings, and convex blind-spot mirrors across complex apron layouts.",
-              "readTime": "Estimated read: 4 mins",
-              "url": "https://www.easa.europa.eu/en/domains/aerodromes",
-              "content": [
-                "Under EASA Certification Specifications (CS-ADR-DSN), visual movement area markings must provide unmistakable guidance to ground operators day and night.",
-                "Apron roadways require retroreflective white or yellow boundary lines, high-contrast speed limit roundels at all major entry junctions, and mandatory stop bars before active taxi lane crossings. In congested baggage tunnels, convex safety mirrors must be positioned at every 90-degree corner to eliminate blind-spot collisions.",
-                "Furthermore, Equipment Clearance Areas (ECA) surrounding aircraft parking stands must be painted with bold red boundary hatching to signal to vehicle operators that no GSE may enter the box until the arriving aircraft has brought its engines to a full stop and anti-collision beacons are switched off.",
-                "Standardized paint markings, refreshed semi-annually with high-friction glass beads, ensure that night-shift drivers navigating heavy rain can instantly distinguish between safe driving lanes and prohibited aircraft maneuvering zones."
-              ],
-              "takeaways": [
-                "Standardized road markings provide high-contrast visual cues preventing vehicle encroachment onto aircraft taxi lanes.",
-                "Equipment Clearance Areas (ECA) must remain 100% clear until aircraft engines and beacons are off.",
-                "High-friction glass bead paint guarantees night conspicuity in adverse weather conditions."
-              ],
-              "vocab": [
-                "Equipment Clearance Area (ECA)",
-                "Retroreflective Marking",
-                "Stop Bar Marking",
-                "Apron Roadway Roundel"
-              ]
             }
           ],
           "grammar": {
-            "title": "De-Nominalization: Turning Stiff Rules into Active Commands",
+            "title": "Active Ramp Commands & Modal Obligations",
             "badge": "CEFR B1–B2 Spoken Precision",
             "patternTitle": "The Simplification Formula",
             "formula": "Heavy Stiff Noun Phrase -> Direct Imperative Verb + Clear Operational Object",
@@ -2493,11 +2443,10 @@
             "trap": "<strong>⚠️ Spoken English Pitfall:</strong> French speakers frequently translate noun-heavy structures literally (<em>'procéder à la vérification'</em> -> <em>'proceed to the verification'</em>). In English ramp briefings, this sounds bureaucratic and slows comprehension. Always use the active verb: <strong>'Check the area'</strong> or <strong>'Inspect the stand'</strong>!",
             "examplesTitle": "Authentic EASA Part-ADR.OPS Simplification Examples",
             "examples": [
-              "Stiff: <em>'The execution of surveillance of vehicle velocity shall be conducted.'</em> -> Active: <strong>'Monitor vehicle speed continuously.'</strong>",
-              "Stiff: <em>'Prior to the commencement of aircraft pushback operations...'</em> -> Active: <strong>'Before you push back the aircraft...'</strong>",
-              "Stiff: <em>'Effect the immediate notification of structural contacts.'</em> -> Active: <strong>'Report any aircraft contact immediately.'</strong>",
-              "Stiff: <em>'Maintain verification of driver authorization documentation.'</em> -> Active: <strong>'Check driver permits daily.'</strong>"
-            ]
+              "Passive: Vehicles are required to respect the 15 km/h apron limit. -> Active: Drivers must not exceed 15 km/h on the apron.",
+              "Passive: Ramp contacts must be reported immediately. -> Active: Ground staff must report any ramp contact immediately."
+            ],
+            "rule": "Convert passive regulatory prose into direct active commands using must / must not + base verb."
           },
           "resources": [
             {
@@ -2574,7 +2523,11 @@
               "desc": "Federal aviation administration advisory circulars, pavement marking standards, and FOD control guides.",
               "url": "https://www.faa.gov/airports/airport_safety"
             }
-          ]
+          ],
+          "tip": {
+            "title": "Reading Tip • Safety Alerts (SIBs)",
+            "content": "Scan the Recommendation section of an EASA SIB first to spot immediate ramp actions."
+          }
         },
         "presentation": {
           "title": "Session 2 Class Presentation • Ramp Safety & Apron Speed Management",
@@ -3560,37 +3513,10 @@
                 "Engineered Material Arresting System (EMAS)",
                 "Overrun Deceleration"
               ]
-            },
-            {
-              "topic": "Aeronautical Information",
-              "sourceTag": "Point ADR.OPS.B.070 • AIS & Flight Ops",
-              "heading": "Translating Recalculated Declared Distances into Cockpit Flight Management Systems (FMS)",
-              "title": "Translating Recalculated Declared Distances into Cockpit Flight Management Systems (FMS)",
-              "snippet": "The critical operational coordination between aerodrome civil engineers, AIS cartographers, and airline dispatchers during displaced threshold reconfigurations.",
-              "summary": "The critical operational coordination between aerodrome civil engineers, AIS cartographers, and airline dispatchers during displaced threshold reconfigurations.",
-              "readTime": "Estimated read: 4 mins",
-              "url": "https://skybrary.aero/articles/declared-distances",
-              "content": [
-                "Recalculating declared distances on paper is meaningless unless the data flows accurately into the cockpit Flight Management System (FMS) before takeoff.",
-                "Through AIP Supplements published at least 28 days in advance and Class 1 trigger NOTAMs, revised Take-Off Run Available (TORA) and Landing Distance Available (LDA) coordinates are ingested into global airline flight planning software.",
-                "Before pushback, airline dispatchers verify that takeoff and landing performance calculations account for the displaced threshold. Flight crews cross-check their electronic flight bags (EFB) against ATIS broadcast letters to ensure aircraft gross takeoff weight does not exceed the temporary runway length.",
-                "Close coordination between aerodrome reporting officers and aeronautical information service (AIS) providers prevents flight crews from attempting full-length takeoffs on shortened runways."
-              ],
-              "takeaways": [
-                "Revised runway declared distances must be published via AIP Supplements 28 days prior to works.",
-                "Flight dispatchers and pilots cross-check electronic flight bags (EFB) against live ATIS broadcasts.",
-                "Trigger NOTAMs ensure that global navigation databases update temporary runway threshold coordinates."
-              ],
-              "vocab": [
-                "Declared Distances (TORA/LDA)",
-                "AIP Supplement",
-                "Trigger NOTAM",
-                "Electronic Flight Bag (EFB)"
-              ]
             }
           ],
           "grammar": {
-            "title": "Connecting Words for Explaining Rules & Conditions",
+            "title": "Conditional Modals for Exemptions (Article 71)",
             "badge": "CEFR B1–B2 Focus",
             "patternTitle": "The Conditional Regulatory Pattern",
             "formula": "Main Safety Rule + CONNECTING WORD (Provided that / Subject to / In lieu of) + Condition Clause",
@@ -3604,11 +3530,10 @@
             "trap": "<strong>⚠️ Spoken English Pitfall:</strong> French speakers frequently confuse 'provided that' with 'in case of' (<em>'en cas de'</em>). In aviation briefings, 'in case of' introduces an emergency contingency (<em>'in case of fire, evacuate'</em>), whereas 'provided that' introduces a mandatory condition for permission (<em>'landings are permitted provided that the runway is dry'</em>). Never mix them up!",
             "examplesTitle": "Authentic EASA Part-ADR.OPS Operational Examples",
             "examples": [
-              "Operations on Runway 26 are authorized <strong>provided that</strong> the pavement condition is certified as dry.",
-              "The temporary exemption is granted <strong>subject to</strong> daily joint safety audits between ATC and airport operations.",
-              "A temporary 120-metre RESA has been established <strong>in lieu of</strong> the standard 240-metre buffer zone.",
-              "<strong>Notwithstanding</strong> normal airside speed limits, emergency fire vehicles may exceed 30 km/h during standby deployment."
-            ]
+              "An aerodrome may apply for an Article 71 exemption only if equivalent safety is maintained.",
+              "If RESA is reduced, flight crews must receive recalculated declared distances via NOTAM."
+            ],
+            "rule": "Use may / could / must to explain temporary operational exemptions and mandatory risk mitigations."
           },
           "resources": [
             {
@@ -3685,7 +3610,11 @@
               "desc": "Federal aviation administration advisory circulars, pavement marking standards, and FOD control guides.",
               "url": "https://www.faa.gov/airports/airport_safety"
             }
-          ]
+          ],
+          "tip": {
+            "title": "Writing Tip • Exemption Requests",
+            "content": "State the exact rule reference, operational constraint, and compensating safety measure in three short sentences."
+          }
         },
         "presentation": {
           "title": "Session 3 Class Presentation • Operational Exemptions & Runway Safety Cases",
@@ -4271,6 +4200,108 @@
               "term": "Useful Ops Desk Phrases",
               "definition": "\"Yes, provided that you issue an immediate NOTAM...\" | \"No, because a local LoA cannot override an EASA AMC without an AltMoC...\" | \"Switch to your standby frequency immediately and mandate full readbacks.\"",
               "part": "Hour 1"
+            },
+            {
+              "num": "14",
+              "term": "AMC (Acceptable Means of Compliance)",
+              "definition": "Non-binding standards adopted by EASA that illustrate one way to establish compliance with an Implementing Rule.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "15",
+              "term": "GM (Guidance Material)",
+              "definition": "Non-binding explanatory text that helps stakeholders understand the meaning and intent of a regulation or AMC.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "16",
+              "term": "Root Cause Analysis",
+              "definition": "A structured investigation method used to identify the underlying systemic cause of an incident rather than just surface symptoms.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "17",
+              "term": "Contributing Factor",
+              "definition": "An action, omission, or condition that did not cause an incident alone but increased its likelihood or severity.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "18",
+              "term": "Safety Recommendation",
+              "definition": "A formal proposal issued by an investigation authority to prevent future occurrences without assigning blame.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "19",
+              "term": "Occurrence Reporting",
+              "definition": "Mandatory or voluntary submission of safety-related events to the competent authority under EU Regulation 376/2014.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "20",
+              "term": "Human Factors",
+              "definition": "The study of how human capabilities, limitations, workload, and environment affect operational safety and performance.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "21",
+              "term": "Runway Incursion",
+              "definition": "Any occurrence at an aerodrome involving the incorrect presence of an aircraft, vehicle, or person on the protected area of a surface designated for landing and takeoff.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "22",
+              "term": "FOD (Foreign Object Debris)",
+              "definition": "Any object located in an inappropriate place on the movement area that can damage aircraft or injure personnel.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "23",
+              "term": "Wildlife / Bird Strike Hazard",
+              "definition": "The risk of collision between aircraft and birds or other wildlife on or near an aerodrome.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "24",
+              "term": "Aerodrome Manual",
+              "definition": "The key operational document describing an aerodrome’s organization, facilities, procedures, and compliance with Part-ADR.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "25",
+              "term": "SMS (Safety Management System)",
+              "definition": "A systematic, organization-wide approach to managing safety, including policy, risk management, assurance, and promotion.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "26",
+              "term": "Hazard Identification",
+              "definition": "The process of recognizing conditions or objects that have the potential to cause injury, damage, or operational disruption.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "27",
+              "term": "Risk Mitigation",
+              "definition": "Measures implemented to reduce the probability or severity of a potential safety hazard to an acceptable level.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "28",
+              "term": "Corrective Action",
+              "definition": "A concrete step taken to eliminate the cause of a detected non-compliance or safety deficiency.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "29",
+              "term": "Investigation Report",
+              "definition": "The formal document detailing factual findings, analysis, conclusions, and safety recommendations after an incident.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "30",
+              "term": "Just Culture",
+              "definition": "A safety culture where front-line staff are not punished for honest mistakes, encouraging open reporting of hazards.",
+              "part": "Hour 1"
             }
           ]
         },
@@ -4408,33 +4439,6 @@
                 "Absorbent Boom",
                 "Hydrocarbon Contamination"
               ]
-            },
-            {
-              "topic": "Visual Aids Maintenance",
-              "sourceTag": "CS-ADR-DSN.M.710 • Visual Aids",
-              "heading": "The Invisible Threat: Managing Airfield Vegetation to Protect Optical Lighting Systems",
-              "title": "The Invisible Threat: Managing Airfield Vegetation to Protect Optical Lighting Systems",
-              "snippet": "Case studies demonstrating how unmaintained grass strips degrade runway guard light and stop bar conspicuity, contributing to runway confusion incidents.",
-              "summary": "Case studies demonstrating how unmaintained grass strips degrade runway guard light and stop bar conspicuity, contributing to runway confusion incidents.",
-              "readTime": "Estimated read: 5 mins",
-              "url": "https://skybrary.aero/articles/runway-guard-lights-rgl",
-              "content": [
-                "Airfield lighting fixtures rely on precise optical beam angles to project high-intensity warning signals into approaching aircraft cockpits. Under CS-ADR-DSN.M.710, elevated Runway Guard Lights (Configuration A flasher units) must remain fully conspicuous day and night.",
-                "During spring and summer growing seasons, airfield soil strips bordering taxiways experience rapid grass growth. If groundskeeping mowing cycles are delayed by just two weeks, wild weeds can reach 600 mm in height, completely eclipsing elevated light fixtures positioned at 450 mm above ground level.",
-                "Cockpit simulator tests conducted by accident investigation boards reveal that obscuring guard light flasher beams by 60% increases pilot runway confusion incidents by more than 40% during night operations in rain. Deprived of the flashing yellow visual cue, flight crews mistakenly cross holding position lines onto active runways.",
-                "For this reason, certified aerodrome manuals mandate that vegetation within 15 meters of any visual lighting aid must never exceed 200 mm in height, supported by daily optical inspections at dawn and dusk."
-              ],
-              "takeaways": [
-                "Runway Guard Lights project critical visual cues warning flight crews before crossing active runways.",
-                "Overgrown grass exceeding 200 mm obscures yellow flasher beams and sharply increases runway incursion risks.",
-                "Daily dawn and dusk optical inspections ensure visual aids maintain certified luminous conspicuity."
-              ],
-              "vocab": [
-                "Runway Guard Lights (RGL)",
-                "Optical Conspicuity",
-                "Unpaved Runway Strip",
-                "Inadvertent Runway Incursion"
-              ]
             }
           ],
           "grammar": {
@@ -4550,7 +4554,11 @@
               "description": "Official EASA PDF covering SERA.14001 and SERA.14055 (radiotelephony procedures and readback requirements).",
               "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
             }
-          ]
+          ],
+          "tip": {
+            "title": "Writing Tip • Incident Summaries",
+            "content": "Separate verified facts from past-modal deductions (must have / could have) in your investigation notes."
+          }
         },
         "presentation": {
           "title": "Session 4 Class Presentation • Ground Inspection & Audit Findings",
@@ -5294,6 +5302,102 @@
               "term": "UAS Geographical Zone",
               "definition": "A defined volume of airspace around airports or critical infrastructure where drone operations are restricted or prohibited.",
               "part": "Hour 2"
+            },
+            {
+              "num": "15",
+              "term": "NPA (Notice of Proposed Amendment)",
+              "definition": "A public consultation document issued by EASA proposing new rules or changes to existing regulations, AMC, or GM.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "16",
+              "term": "CRD (Comment-Response Document)",
+              "definition": "An EASA publication summarizing stakeholder feedback on an NPA and explaining how comments were addressed.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "17",
+              "term": "RIA (Regulatory Impact Assessment)",
+              "definition": "An evaluation of the safety, economic, environmental, and social effects of a proposed regulatory change.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "18",
+              "term": "EASA Opinion",
+              "definition": "A formal legislative proposal sent by EASA to the European Commission to amend EU aviation regulations.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "19",
+              "term": "Implementing Rule (IR)",
+              "definition": "A legally binding regulation adopted by the European Commission that must be complied with across EU Member States.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "20",
+              "term": "Explanatory Note",
+              "definition": "The introductory section of an NPA that outlines the background, safety issue, and objectives of the proposed change.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "21",
+              "term": "Stakeholder Consultation",
+              "definition": "The formal period during which airlines, aerodromes, ANSPs, and authorities submit comments on a draft NPA.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "22",
+              "term": "Transition Period",
+              "definition": "The defined timeframe allowing organizations to adapt procedures and systems before a new rule becomes mandatory.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "23",
+              "term": "Emerging Risk",
+              "definition": "A new or evolving safety threat driven by novel technologies, traffic growth, or changing operational environments.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "24",
+              "term": "UAS / Drone Integration",
+              "definition": "The safe incorporation of unmanned aircraft systems into shared airspace and aerodrome environments.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "25",
+              "term": "Vertiport Operations",
+              "definition": "Aerodrome infrastructure and procedures designed specifically for electric vertical takeoff and landing (eVTOL) aircraft.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "26",
+              "term": "Lithium-Ion Battery Fire",
+              "definition": "A high-energy thermal runaway event requiring specialized firefighting and containment procedures.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "27",
+              "term": "Cyber Resilience",
+              "definition": "The ability of aviation IT and operational systems to withstand, detect, and recover from cyberattacks.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "28",
+              "term": "GNSS Interference / Spoofing",
+              "definition": "Intentional or unintentional disruption or falsification of satellite navigation signals affecting approach and surface ops.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "29",
+              "term": "SAF (Sustainable Aviation Fuel) Handling",
+              "definition": "Storage, refueling, and quality-control procedures for low-carbon aviation fuels at aerodromes.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "30",
+              "term": "Climate Adaptation",
+              "definition": "Updating aerodrome design and winter/storm procedures to cope with more frequent extreme weather events.",
+              "part": "Hour 2"
             }
           ]
         },
@@ -5385,37 +5489,10 @@
                 "De-Identified Data",
                 "Safety Trend Analysis"
               ]
-            },
-            {
-              "topic": "Aerodrome Operations & Physics",
-              "sourceTag": "FAA & EASA Pavement Friction Digest",
-              "heading": "The Physics of Runway Surface Friction: Hydroplaning Dynamics and Contaminated Pavements",
-              "title": "The Physics of Runway Surface Friction: Hydroplaning Dynamics and Contaminated Pavements",
-              "snippet": "Analyzing dynamic hydroplaning speed equations, pavement microtexture drainage, and mandatory stopping distance penalties during heavy rainfall.",
-              "summary": "Analyzing dynamic hydroplaning speed equations, pavement microtexture drainage, and mandatory stopping distance penalties during heavy rainfall.",
-              "readTime": "5 min read",
-              "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
-              "content": [
-                "When an airliner touches down at 140 knots on a rain-slicked runway, safe deceleration depends entirely on friction between tire rubber and asphalt pavement. When rainfall exceeds the drainage capacity of pavement grooves, water builds up into a continuous sheet, introducing the severe danger of dynamic hydroplaning.",
-                "Dynamic hydroplaning occurs when high water pressure builds up in front of a rolling tire, lifting the tire completely off the asphalt surface. Riding on a fluid layer of standing water, friction drops to virtually zero. Under NASA hydrodynamic formulas, the minimum speed at which dynamic hydroplaning begins equals nine times the square root of tire pressure in pounds per square inch (PSI). For a commercial airliner with 200 PSI tire pressure, hydroplaning can occur at speeds as low as 127 knots.",
-                "Once hydroplaning occurs, conventional wheel braking and nosewheel steering become completely ineffective. If an aircraft experiences an asymmetric reverse thrust burst or sudden crosswind gust, it can rapidly yaw and drift sideways off the runway. Aerodrome regulations mandate that whenever standing water exceeds 3 mm over 25% of the runway, flight crews must apply substantial stopping distance penalties and verify certified crosswind limits before committing to land."
-              ],
-              "takeaways": [
-                "Dynamic hydroplaning occurs when water pressure lifts aircraft tires entirely off the runway surface.",
-                "Hydroplaning speed is directly proportional to tire inflation pressure and water layer depth.",
-                "Contaminated runways exceeding 3mm water depth require mandatory landing distance recalculations."
-              ],
-              "vocab": [
-                "Dynamic Hydroplaning",
-                "Pavement Microtexture",
-                "Contaminated Runway",
-                "Stopping Distance Penalty",
-                "Friction Coefficient"
-              ]
             }
           ],
           "grammar": {
-            "title": "Cause, Effect & Chronological Staging Formulas",
+            "title": "Rulemaking & NPA Modals (Shall / Should / May)",
             "badge": "B2 Functional Technical Grammar Focus",
             "patternTitle": "Expressing Causal Chains & Chronological Sequence",
             "formula": "STEM FROM [LATENT CAUSE] • BE TRIGGERED BY [ACTIVE ERROR] • RESULT IN [CONSEQUENCE] • BE ATTRIBUTABLE TO [UNDERLYING FACTOR]",
@@ -5430,9 +5507,10 @@
             "trap": "<strong>⚠️ Preposition & Directionality Trap:</strong> Never say <em>result of</em> when using a verb—always say <strong>resulted in</strong> (cause → effect) or <strong>resulted from</strong> (effect ← cause). Also, remember that <em>stem from</em> points backward to an origin, whereas <em>lead to</em> points forward to a consequence.",
             "examplesTitle": "Authentic Occurrence Debrief Examples",
             "examples": [
-              "<em>\"The initial towbar failure was <strong>triggered by</strong> an abrupt steering correction, <strong>resulting in</strong> a 30-minute departure delay.\"</em>",
-              "<em>\"The runway excursion <strong>stemmed from</strong> a latent organizational decision to dispatch with a deferred anti-skid valve in waterlogged conditions.\"</em>"
-            ]
+              "The aerodrome operator shall update the Aerodrome Manual within 90 days.",
+              "Operators should implement telematics monitoring; they may phase in geofencing by zone."
+            ],
+            "rule": "Distinguish proposed binding obligations (shall) from advisory AMC/GM (should) and optional measures (may) in EASA NPAs."
           },
           "resources": [
             {
@@ -5537,7 +5615,11 @@
               "description": "Wake turbulence separation & airspace rulemaking cross-checks.",
               "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
             }
-          ]
+          ],
+          "tip": {
+            "title": "Reading Tip • EASA NPAs",
+            "content": "Read the Explanatory Note before the rule text to understand the safety problem the NPA is solving."
+          }
         }
       },
       "6": {
@@ -6148,6 +6230,126 @@
               "term": "Stop-Bars",
               "definition": "Row of red in-pavement lights across a taxiway holding position that aircraft and vehicles shall not cross when illuminated.",
               "part": "Hour 1"
+            },
+            {
+              "num": "11",
+              "term": "CAP (Corrective Action Plan)",
+              "definition": "A structured plan detailing actions, owners, and deadlines to resolve audit findings or operational incidents.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "12",
+              "term": "Executive Briefing",
+              "definition": "A concise, decision-focused spoken summary delivered to senior management during or after an operational event.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "13",
+              "term": "Crisis Communication",
+              "definition": "Coordinated internal and external messaging during an emergency to ensure accurate, timely information flow.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "14",
+              "term": "Stakeholder Alignment",
+              "definition": "Ensuring ATC, RFFS, airport operations, and airlines share a common understanding of priorities and actions.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "15",
+              "term": "Escalation Protocol",
+              "definition": "The predefined chain of command for notifying senior leaders or authorities when an incident exceeds normal thresholds.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "16",
+              "term": "Operational Continuity",
+              "definition": "Maintaining essential aerodrome services safely while managing a disruption or partial closure.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "17",
+              "term": "Runway Closure",
+              "definition": "The temporary withdrawal of a runway from service due to an incident, inspection, or emergency maintenance.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "18",
+              "term": "NOTAM Issuance",
+              "definition": "Publishing an official Notice to Airmen alerting flight crews to hazards, closures, or procedural changes.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "19",
+              "term": "Temporary Operating Procedure",
+              "definition": "A short-term, risk-assessed procedure used while normal infrastructure or systems are unavailable.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "20",
+              "term": "Safety Assurance",
+              "definition": "Ongoing monitoring and auditing to verify that risk controls and corrective actions remain effective.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "21",
+              "term": "Audit Finding",
+              "definition": "A documented observation where current practice does not meet regulatory or internal standards.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "22",
+              "term": "Level 1 / Level 2 Non-Compliance",
+              "definition": "EASA classifications distinguishing immediate safety-critical breaches (Level 1) from less urgent compliance gaps (Level 2).",
+              "part": "Hour 1"
+            },
+            {
+              "num": "23",
+              "term": "Containment Measure",
+              "definition": "An immediate short-term action taken to stop a hazard from spreading while a permanent fix is developed.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "24",
+              "term": "Verification of Effectiveness",
+              "definition": "Confirming through testing or audit that a corrective action actually solved the root cause.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "25",
+              "term": "Cross-Functional Team",
+              "definition": "A group combining specialists from operations, safety, maintenance, and ATC to solve a complex issue.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "26",
+              "term": "Incident Command Post",
+              "definition": "The designated coordination center where on-scene commanders manage an active aerodrome emergency.",
+              "part": "Hour 1"
+            },
+            {
+              "num": "27",
+              "term": "Holding Statement",
+              "definition": "A brief, factual initial statement prepared for media or passengers while facts are still being verified.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "28",
+              "term": "Post-Incident Debrief",
+              "definition": "A structured review held after an event to capture what worked well and what needs improvement.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "29",
+              "term": "Lessons Learned",
+              "definition": "Actionable insights documented after an incident or simulation to strengthen future training and procedures.",
+              "part": "Hour 2"
+            },
+            {
+              "num": "30",
+              "term": "Regulatory Notification",
+              "definition": "Formal communication to the national aviation authority (e.g., DSAC) regarding a significant safety event or CAP.",
+              "part": "Hour 1"
             }
           ]
         },
@@ -6190,51 +6392,8 @@
                 "Aquaplaning Risk"
               ],
               "content": "On international commercial runways, each wide-body touchdown deposits between 1.5 and 3.0 kilograms of vulcanized aircraft tire rubber onto the runway touchdown zone. Under the extreme friction and temperature of spin-up upon contact, molten rubber is forced into the transverse asphalt grooves and microscopic surface pores. Over months of heavy flight schedules, this progressive accretion creates a smooth, glass-like coating that prevents surface water drainage and severely compromises aircraft braking action.\n\nWhen water films exceed 1.0 millimeter during precipitation, an aircraft landing on rubber-contaminated asphalt cannot evacuate water from beneath its tires. The resulting dynamic aquaplaning hydrodynamic pressure lifts the tire completely off the pavement, depriving the flight crew of directional steering and wheel braking. To prevent runway overruns and lateral excursions, EASA CS-ADR-DSN.B.015 establishes strict friction thresholds: the Minimum Friction Level (mu = 0.34) below which operations are restricted, and the Maintenance Planning Level (mu = 0.43) which triggers mandatory corrective remediation.\n\nModern aerodromes utilize specialized ultra-high-pressure (UHP) hydro-blasting technology to de-rubberize runways. Operating during night curfews, specialized vehicles project needle-thin water jets at pressures exceeding 2,200 bar onto the pavement. The kinetic energy of the water shatters the brittle rubber deposits without chemical solvents, immediately vacuuming the residue into on-board waste tanks. This process re-opens the original grooving pattern and restores aggregate micro-texture.\n\nVerification of friction recovery requires rigorous scientific instrumentation. Technicians deploy Continuous Friction Measuring Equipment (CFME)—such as the GripTester, Mu-Meter, or surface friction trailer—conducting test runs at 65 km/h and 95 km/h under an artificial 1.0mm water film. Only when consecutive survey runs confirm that average friction values exceed mu = 0.52 across the entire touchdown zone can the aerodrome operator request formal authority closure of the safety finding."
-            },
-            {
-              "title": "From Audit Finding to Verification: Best Practices in Civil Aviation Authority Oversight",
-              "subtitle": "How safety managers and state inspectors collaborate through transparent communication, verifiable milestones, and closed-loop SMS.",
-              "source": "Eurocontrol Safety Portals",
-              "readTime": "Estimated read: 6-8 mins",
-              "url": "https://www.eurocontrol.int",
-              "takeaways": [
-                "Authority compliance meetings succeed when aerodrome safety managers use precise, formulaic commitment language rather than vague promises.",
-                "Interim risk mitigations must be continually monitored and adapted if civil engineering works experience supply chain delays.",
-                "A closed-loop Safety Management System (SMS) incorporates post-closure monitoring to verify that corrective actions remain effective over time."
-              ],
-              "vocab": [
-                "Safety Oversight",
-                "Verification Benchmark",
-                "Interim Mitigation",
-                "Closed-Loop SMS"
-              ],
-              "content": "The relationship between an aerodrome safety directorate and national civil aviation inspectors (such as DSAC or CAA auditors) is frequently perceived as adversarial. However, modern safety management principles under ICAO Annex 19 and EASA regulations define compliance oversight as a collaborative, risk-based partnership designed to identify organizational weaknesses before they manifest as airside accidents.\n\nWhen non-compliances are identified during scheduled aerodrome audits or incident debriefs, the negotiation of the Corrective Action Plan represents a critical communication juncture. Inspectors assess not only the technical feasibility of proposed repairs, but the operational culture of the operator. Safety managers who present structured root-cause analyses, realistic milestone dates, and clear interim risk containment measures inspire regulatory confidence and secure rapid concurrence.\n\nEffective regulatory dialogue relies on precise, formulaic spoken language. Experienced aerodrome managers avoid ambiguous phrasing such as 'we hope to finish soon,' choosing instead legally defined commitment structures: 'We undertake to install temporary concrete barriers within 48 hours,' 'Pending formal certification, a NOTAM shall restrict wet operations,' and 'We respectfully request authority concurrence for a 14-day extension based on supplier delivery schedules.' This precision allows inspectors to document compliance objectively.\n\nCrucially, EASA oversight models emphasize closed-loop verification. Finding closure is not the end of the safety cycle; it initiates post-implementation monitoring within the airport's Safety Management System (SMS). Twelve months after closure, internal auditors verify whether the corrective measures successfully prevented hazard recurrence. Through auditable tracking and transparent communication, European aerodromes maintain the highest global safety standards."
             }
           ],
-          "grammarClinic": {
-            "title": "Language Clinic: Formulaic Spoken Commitments & Diplomatic Negotiations",
-            "desc": "Master professional spoken patterns for regulatory audits: making binding commitments, establishing interim conditions, and requesting formal authority concurrence.",
-            "patterns": [
-              {
-                "title": "1. Making Binding Institutional Commitments",
-                "formula": "We undertake to + [Verb Base] + [Milestone Action] + within / by [Target Date]",
-                "example": "We undertake to complete UHP hydro-blasting across the touchdown zone within 14 calendar days.",
-                "usage": "Use 'undertake to' during authority meetings to signal formal institutional responsibility."
-              },
-              {
-                "title": "2. Establishing Interim Provisional Safeguards",
-                "formula": "Pending + [Permanent Action], an operational restriction shall + [Enforced Safeguard]",
-                "example": "Pending definitive blast fence replacement, an operational restriction shall enforce idle thrust at Holding Point P1.",
-                "usage": "Use 'pending' + 'shall' to demonstrate that risks are fully controlled during civil works."
-              },
-              {
-                "title": "3. Conditional Regulatory Concurrence",
-                "formula": "Subject to authority concurrence, our engineering unit will + [Action]",
-                "example": "Subject to authority concurrence, our engineering unit will transition to bi-monthly CFME survey runs.",
-                "usage": "Diplomatic phrasing acknowledging the state inspector's ultimate statutory approval authority."
-              }
-            ]
-          },
           "resources": [
             {
               "tag": "EASA Aerodromes Portal",
@@ -6365,7 +6524,19 @@
               "description": "SERA.8015 procedural separation & cross-module relay rules.",
               "url": "https://powerforcemotiondrive-pixel.github.io/ENAC_docs/EASA/EASA_EAR_SERA.pdf"
             }
-          ]
+          ],
+          "grammar": {
+            "title": "Executive Briefing Modals (Must / Will / Should)",
+            "rule": "Use high-clarity modals in CAPs and executive briefings to separate immediate containment (must), committed actions (will), and recommendations (should).",
+            "examples": [
+              "We must close Runway 14R immediately for FOD inspection.",
+              "Maintenance will complete hydro-blasting by 18:00; DSAC should receive the CAP by Friday."
+            ]
+          },
+          "tip": {
+            "title": "Writing Tip • Corrective Action Plans",
+            "content": "Every CAP action needs an owner, a deadline, and a verification method—avoid vague verbs."
+          }
         }
       },
       "7": {
