@@ -54,3 +54,11 @@ When onboarding a new cohort or scaling up from 2 groups to 3 groups (Group A, G
 3. **Validate & Build**:
    - Run `npm run package` to ensure Tailwind styles and asset manifests remain 100% verified.
 
+---
+
+## 4. V2 Colour Discipline & Culture Corner Exception
+
+- **Strict Default**: All lesson cards, exercises, and UI must adhere to the V2 3-colour palette (Navy/Slate, White, Cyan `#009FE3`).
+- **Single Named Exception**: `amber-*` accents are permitted **only** in the Noticeboard **Culture Corner** band (non-regulatory/cultural context) and genuine warning/alert states.
+- **Automated Gate**: `scripts/audit-v2.js` enforces this rule across `src/` and `admin.html`, failing the build if `amber-*` or `yellow-*` classes appear anywhere outside the allowlisted Culture Corner block.
+

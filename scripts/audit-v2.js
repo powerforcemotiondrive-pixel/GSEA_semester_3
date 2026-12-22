@@ -17,7 +17,7 @@ const jsFiles = fs.readdirSync(jsDir)
 const targets = [...jsFiles, 'src/template.html', 'admin.html'];
 
 const RULES = [
-  { name: 'banned_color', regex: /\b(?:amber|orange|emerald|indigo|purple|blue|teal|pink|violet)-\d+\b/g },
+  { name: 'banned_color', regex: /\b(?:amber|yellow|orange|emerald|indigo|purple|blue|teal|pink|violet)-\d+\b/g },
   { name: 'rounded_corner', regex: /\brounded-(?:xl|2xl|3xl|lg|md|sm|full)\b/g },
   { name: 'shadow', regex: /\bshadow-(?:xs|2xs|sm|md|lg|xl|2xl|inner)\b/g },
   { name: 'heavy_font', regex: /\bfont-(?:black|extrabold)\b/g },
@@ -61,9 +61,14 @@ for (const relPath of targets) {
 
   const lines = fs.readFileSync(fullPath, 'utf8').split(/\r?\n/);
   let inBlockComment = false;
+  let inCultureCorner = false;
 
   lines.forEach((rawLine, idx) => {
     const lineNum = idx + 1;
+    if (relPath === 'src/js/03-core-deck.js') {
+      if (rawLine.includes('Zone 4 — Culture Corner')) inCultureCorner = true;
+      else if (rawLine.includes('Zone 5 — Teaching Team')) inCultureCorner = false;
+    }
     if (rawLine.includes('v2-audit-ignore')) {
       return;
     }
@@ -75,6 +80,14 @@ for (const relPath of targets) {
       rule.regex.lastIndex = 0;
       let match;
       while ((match = rule.regex.exec(cleaned)) !== null) {
+        // Allowlist: amber-* only inside Noticeboard Culture Corner in src/js/03-core-deck.js
+        if (
+          inCultureCorner &&
+          rule.name === 'banned_color' &&
+          match[0].startsWith('amber-')
+        ) {
+          continue;
+        }
         // Allowlist: .moodle-deck-canvas shadow-sm in src/template.html
         if (
           relPath === 'src/template.html' &&

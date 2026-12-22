@@ -277,8 +277,8 @@
             name: "Module 2",
             subtitle: "MTF ICAO Level 4 Test Preparation",
             supertitle: "GSEA AT SEMESTER 3 - MODULE 2: MTF ICAO LEVEL 4 TEST PREPARATION",
-            disabled: true,
-            isMuted: true,
+            disabled: false,
+            isMuted: false,
             ...AAS_MODULE_THEMES[2],
             pages: createModulePages(2, 'aas')
           }

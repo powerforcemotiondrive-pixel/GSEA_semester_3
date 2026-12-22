@@ -2,16 +2,16 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-14T20:39:33.353Z
+# Generated: 2026-12-15T20:40:13.633Z
 # ============================================================================
 
 184f9106faa7cf244a037e4ef0b905b84e2310b7a0c2047aa2efb1967135479d  imsmanifest.xml
 213a8b854ed5afdf4242468f5d58241ab231c22711ef9f286aac8c93281e48e6  COPYRIGHT.md
-7d2d65d8c316a80f37b341ca57bdd0e1d197b28a40116a88bea8ccd6d3ddacda  index.html
+281b106fcbbc7b34daf14001e2b6711fbc1a04f4475fec2ccf3470f6964a55f6  index.html
 705ea88569747e93a0553aaabba8cb10d606c420f357e87072dcfac868961cbd  admin.html
 aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.html
 35344ddf205b1c25dc00fdcc5042b1b128efe50e8136da35e251aed2236ba5e5  portfolio.html
-37afe37cf72dbd1bd6c24ecca0310157565f31162b2fa2e5becc34bcead90a65  output.css
+dc7c5822a0f73266ff45002e2b005ed064be3c799659a11866e62cfac612f13b  output.css
 08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7  fonts/ibm-plex-mono-latin-400-normal.woff2
 01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22  fonts/ibm-plex-mono-latin-500-normal.woff2
 0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83  fonts/ibm-plex-mono-latin-600-normal.woff2
@@ -23,7 +23,6 @@ aad60366f1c4ac3189886821bc3980fe61594c4e6ee4601d6e809c71b779e3dc  presentation.h
 bfac1fbaa7fb337e34eed50c87e7a9a449c5be80112aeed6c2ae0254e0724881  images/aas_m1card1.jpg
 f52e89458efa94b0699a10d97147f8a9b99d46395b563ef0f9210a5f2de99fd3  images/aas_m1card2.jpg
 e0334c57519ecb7b3677770af7648e2b89d60539902763194f701ce3b0de0f1c  images/aas_m1card3.jpg
-dac529332f2e3991c76f6baa5c041a409d4b5586f94439deec384a9b3c5d5288  images/aas_m1card4.jpg
 bfa22cce7c6a3b32ed89a911375c2c699b23612d945e5e932dbe7e8a05feeb0c  images/aas_m2card1.jpg
 1067e1424b944748a187fb83b87d8ec8ec4ea1adf734cea4f354b2568b02c905  images/aas_m2card2.jpg
 9df1ce23c2dcabcd81d16af5b3ef5251af9823662fc185795658c11a6e5bab9e  images/aas_m2card3.jpg
@@ -41,8 +40,6 @@ f2287bb65f200efd4effdaf67b07c5d910badb842d766c278a165b041285fdc3  images/charts/
 4009992ccb1ade6981044b509931fd153c418d3c2a9825fb65207a94b545918c  images/ddrs_aas_mod3.jpg
 53052cf828d43ecdc2d87dae624d7cf8f068cac83c7f60d38be82f803e290cf9  images/enac_logo_white.png
 5d79967df86da2a1590f716612e30f494049b40adfb9b43019b375b644bef0d0  images/enac_rf_logo.png
-9aeef869b02d3b9e5a57c9ad0fec384c4749110a075b69b434a72b132c66f277  images/fe_aas_mod1.jpg
-5fd3f0c9363dbad60d3b3ca10e01e29022c2c9b76d0764ecea7846199dabcc48  images/fe_aas_mod2.jpg
 397b1b7733621795c3d8b6a347021495fa9dffa965c8fd21d00326a44ea86ab8  images/fe_progress_check.jpg
 97d91a319302db1cabc8ca70842b47f5eabb4e04a4e379ca2c411f49b0b39c33  images/noticeboard_banner.jpg
 24622e60e6cdac9f76ca364d26d443ae71e6e0e8c5fb2f238f21ab2814675e2f  images/s3_m1_session1_easa.jpg
@@ -66,7 +63,5 @@ b9e4e422ace1a120b5b445d55d5a21a0191e9db95b393d99ccc171514cad341d  images/s3_s5_r
 b8a8bce1ff4e8fdb64da9a8b5479a36e90c5bafea27fdc6156cbab7137fcc236  images/s3_s6_fod_barrier_installation.jpg
 4a7cb0e4f0e9f4123b042eb5c2a545778440e30c16554c346b321ea7ca95a829  images/s3_s6_fuel_dyke_remediation.jpg
 ead010b1cdf0fcb5c119986f6aafa8eabac482e74f918d3a6dfda507d86f7ec1  images/s3_s6_runway_rubber_removal.jpg
-f4f208452e2ff8dfc993a9788290f0c9074d342a2bbcecc83858597348697e03  images/s3_s7_peer_feedback_circle.jpg
-68488977b52c6db564522eabe9c4775f189ace81c3a91ad090395cba74f6e9db  images/s3_s7_peer_lesson_delivery.jpg
 0a09399212bd7a24235638e477ea5e8c1441854c268c3edcd1bc45ab194e95d2  images/semester_objectives.jpg
 6970e2b956c8d6557969a7b3484ffc7590642b8b8e4450ef3ea1a35599700568  images/turnaround_apron.jpg

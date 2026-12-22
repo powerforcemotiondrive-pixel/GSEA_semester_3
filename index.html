@@ -1062,8 +1062,8 @@
             name: "Module 2",
             subtitle: "MTF ICAO Level 4 Test Preparation",
             supertitle: "GSEA AT SEMESTER 3 - MODULE 2: MTF ICAO LEVEL 4 TEST PREPARATION",
-            disabled: true,
-            isMuted: true,
+            disabled: false,
+            isMuted: false,
             ...AAS_MODULE_THEMES[2],
             pages: createModulePages(2, 'aas')
           }
@@ -3898,38 +3898,258 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
       { series: "ALT", week: "Week 12", date: "Fri 26 Mar", tasks: "ALT 7 & ALT 8", topic: "Post-Exam Consolidation & Self-Study Wrap-up", isCurrent: false }
     ];
 
+    function renderRefactoredNoticeboardPreview(noticeboardEl) {
+      const activeInfo = getActiveNoticeboardSession();
+      const activeModIdx = activeInfo.modIdx;
+      const activeCardIdx = activeInfo.cardIdx;
+      const isMod2 = currentModuleIndex === 1;
+      const heroImage = isMod2 ? "images/noticeboard_banner_m2.jpg" : "images/noticeboard_banner.jpg";
+      const promoCode = (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.promoName) ? ADMIN_PROMO_CONFIG.promoName : 'GSEA26A';
+
+      noticeboardEl.innerHTML = `
+        <!-- 1. Arrival Banner (Matches Current Banner Depth & Style) -->
+        <section class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0f172a]">
+          <div class="relative w-full min-h-[176px] sm:h-48 md:h-52 flex flex-col justify-between">
+            <img src="${heroImage}" alt="Semester 3 Noticeboard" class="absolute inset-0 w-full h-full object-cover object-center select-none" />
+            <div class="absolute inset-0 z-10" style="background: linear-gradient(to right, rgba(15, 23, 42, 0.82) 0%, rgba(15, 23, 42, 0.45) 55%, transparent 100%);"></div>
+
+            <div class="relative z-20 flex justify-end p-3 sm:p-4">
+              <span class="font-mono text-[11px] font-semibold tracking-widest text-slate-200 bg-[#0f172a]/75 border border-white/15 px-2 py-0.5 rounded-none select-none">${promoCode}</span>
+            </div>
+
+            <div class="relative z-20 px-4 pb-3.5 sm:px-5 sm:pb-4">
+              <div class="w-full h-px bg-white/25 mb-2.5" aria-hidden="true"></div>
+              <span class="text-[10.5px] sm:text-[11px] font-mono font-semibold text-[#38bdf8] uppercase tracking-wider block">
+                TECHNICAL ENGLISH (LV125E) &bull; SEMESTER 3 NOTICEBOARD
+              </span>
+              <h1 class="text-lg sm:text-xl font-bold text-white leading-tight tracking-tight mt-0.5">
+                Student Noticeboard
+              </h1>
+              <div class="mt-1.5 inline-flex flex-wrap items-center gap-x-2 gap-y-1 bg-[#0f172a]/80 border border-white/15 px-2.5 py-1 text-[10.5px] font-mono font-semibold text-slate-100 uppercase tracking-wider">
+                <span class="text-[#38bdf8]">WEEK 51</span>
+                <span class="text-slate-500">&bull;</span>
+                <span>MODULE 1</span>
+                <span class="text-slate-500">&bull;</span>
+                <span class="text-white">NEXT SESSION: FRI 13:15</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Zone 1 — Happening Now (Action Strip) -->
+        <section class="space-y-2">
+          <div class="flex items-center justify-between px-0.5">
+            <h2 class="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-600">Happening Now</h2>
+            <span class="text-[10.5px] font-mono text-slate-400">Active Focus &amp; Deadlines</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+            <div class="lg:col-span-7 rounded-none border border-slate-200 border-l-4 border-l-[#009FE3] bg-white p-4 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-none text-[10px] font-semibold uppercase tracking-wider bg-sky-50 text-[#0284c7] border border-sky-200 font-mono">ACTIVE LESSON</span>
+                  <span class="text-[11px] font-mono text-slate-500">Week 51 &bull; Module 1</span>
+                </div>
+                <h3 class="text-base sm:text-lg font-bold text-[#0f172a] leading-snug mt-2">
+                  Session 5: Analyzing Regulatory Changes (EASA NPAs)
+                </h3>
+                <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mt-1">
+                  Examine how Notices of Proposed Amendment (NPAs) modify Part-ADR rules, distinguish mandatory from advisory language, and prepare concise operational briefings.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5 pt-2 border-t border-slate-100">
+                <button type="button" onclick="switchModule(${activeModIdx}, ${activeCardIdx})" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-none bg-[#009FE3] hover:bg-[#0284c7] text-white text-xs font-semibold transition-colors cursor-pointer">
+                  <span>Open Session 5 Lesson</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+                <button type="button" onclick="openModalDrawer('admin_calendar', 1, 8)" class="inline-flex items-center justify-center px-3 py-2 rounded-none border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition-colors cursor-pointer">
+                  Weekly Calendar
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 rounded-none border border-slate-200 bg-white p-4 flex flex-col justify-between gap-2.5">
+              <div>
+                <div class="text-[10.5px] font-mono font-bold uppercase tracking-wider text-slate-500 pb-2 border-b border-slate-100">
+                  This Week&rsquo;s Tasks &amp; Milestones
+                </div>
+                <ul class="divide-y divide-slate-100 text-xs mt-1">
+                  <li class="py-2 flex items-start justify-between gap-2">
+                    <span class="font-semibold text-slate-800">e-Campus</span>
+                    <span class="text-slate-600 text-right">PLT 1 &amp; PLT 2</span>
+                  </li>
+                  <li class="py-2 flex items-start justify-between gap-2">
+                    <span class="font-semibold text-slate-800">Portfolio</span>
+                    <span class="text-slate-600 text-right">+3 technical terms &amp; 1 reflection line</span>
+                  </li>
+                  <li class="py-2 flex items-start justify-between gap-2">
+                    <span class="font-semibold text-slate-800">Upcoming FE1</span>
+                    <span class="font-mono text-[11px] font-semibold text-[#0284c7] text-right">Fri 15 Jan</span>
+                  </li>
+                  <li class="pt-2 flex items-start justify-between gap-2">
+                    <span class="font-semibold text-slate-800">MTF Exam</span>
+                    <span class="font-mono text-[11px] font-semibold text-slate-600 text-right">Week 12 (ICAO L4+)</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Zone 2 — Study Tips & Method -->
+        <section class="bg-slate-50 border border-slate-200 p-4 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h2 class="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-600">Study Tips &amp; Method</h2>
+            <span class="text-[10.5px] font-mono text-slate-400">3 Core Habits</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="bg-white/80 border border-slate-200/80 p-3.5 rounded-none">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-[#0284c7]">01 &bull; Precision</div>
+              <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 mt-1">Modal Precision</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mt-1">
+                <span class="font-semibold text-slate-800">&ldquo;shall / must&rdquo;</span> = mandatory compliance vs. <span class="font-semibold text-slate-800">&ldquo;should / may&rdquo;</span> = advisory or optional guidance.
+              </p>
+            </div>
+
+            <div class="bg-white/80 border border-slate-200/80 p-3.5 rounded-none">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-[#0284c7]">02 &bull; Speaking</div>
+              <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 mt-1">Active Spoken English</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mt-1">
+                Convert passive regulatory prose into clear, direct spoken instructions for operational briefings.
+              </p>
+            </div>
+
+            <div class="bg-white/80 border border-slate-200/80 p-3.5 rounded-none">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-[#0284c7]">03 &bull; Retention</div>
+              <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 mt-1">Portfolio Habit</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mt-1">
+                Log 3 new technical terms and 1 reflection line right after Friday class while concepts are fresh.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Zone 3 — Aviation Pulse (Current Events + Media) -->
+        <section class="space-y-2.5">
+          <div class="flex items-center justify-between px-0.5">
+            <h2 class="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-600">Aviation Pulse &bull; Current Events &amp; Media</h2>
+            <span class="text-[10.5px] font-mono text-slate-400">Weekly Reading &amp; Listening</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 items-stretch">
+            <article class="rounded-none border border-slate-200 bg-white p-3.5 flex flex-col justify-between gap-2.5">
+              <div>
+                <span class="inline-block text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 border border-slate-200">Technical Reading</span>
+                <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 mt-2 leading-snug">EASA NPA Structure &amp; Aerodrome Safety Bulletins</h3>
+                <p class="text-xs text-slate-600 leading-relaxed mt-1">
+                  Scan the Explanatory Note first to identify the safety issue, then check the proposed AMC/GM amendments.
+                </p>
+              </div>
+              <div class="text-[11px] font-mono text-[#0284c7] pt-2 border-t border-slate-100">e-Campus &bull; Module 1 Folder</div>
+            </article>
+
+            <article class="rounded-none border border-slate-200 bg-white p-3.5 flex flex-col justify-between gap-2.5">
+              <div>
+                <span class="inline-block text-[10px] font-mono font-semibold uppercase tracking-wider text-[#0284c7] bg-sky-50 px-2 py-0.5 border border-sky-200">ATC Listening / Media</span>
+                <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 mt-2 leading-snug">LFBO / LFPG Runway Incursion &amp; Ground Ops Brief</h3>
+                <p class="text-xs text-slate-600 leading-relaxed mt-1">
+                  Compact 4-min audio/video clip: note standard phraseology under workload and readback accuracy.
+                </p>
+              </div>
+              <div class="bg-slate-900 text-slate-100 px-2.5 py-1.5 text-[11px] font-mono flex items-center justify-between">
+                <span>&#9654; PLT 1 &amp; PLT 2 Audio</span>
+                <span class="text-slate-400">04:15</span>
+              </div>
+            </article>
+
+            <article class="rounded-none border border-slate-200 bg-white p-3.5 flex flex-col justify-between gap-2.5">
+              <div>
+                <span class="inline-block text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 border border-slate-200">Current Events</span>
+                <h3 class="text-xs sm:text-[13px] font-bold text-slate-900 mt-2 leading-snug">Winter Ops: De-icing &amp; Runway Surface Reporting</h3>
+                <p class="text-xs text-slate-600 leading-relaxed mt-1">
+                  Global Reporting Format (GRF) SNOWTAM updates across European hubs as winter weather intensifies.
+                </p>
+              </div>
+              <div class="text-[11px] font-mono text-slate-500 pt-2 border-t border-slate-100">ICAO GRF &bull; Seasonal Brief</div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 5. Zone 4 — Culture Corner -->
+        <section class="rounded-none bg-amber-50/70 border border-amber-200/80 p-4 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h2 class="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-900">Culture Corner &bull; General &amp; Cultural Context</h2>
+            <span class="text-[10.5px] font-mono text-amber-700">Non-EASA</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+            <div class="bg-white/75 border border-amber-200/70 p-3 rounded-none">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-800">Culture / Heritage</div>
+              <h3 class="font-bold text-slate-900 mt-1">Toulouse &amp; Aeropostale</h3>
+              <p class="text-slate-600 leading-relaxed mt-1">
+                From Montaudran&rsquo;s early night-mail pioneers to modern flight-test corridors, aviation history shapes local vocabulary.
+              </p>
+            </div>
+
+            <div class="bg-white/75 border border-amber-200/70 p-3 rounded-none">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-800">France / Europe</div>
+              <h3 class="font-bold text-slate-900 mt-1">Cross-Border Airspace</h3>
+              <p class="text-slate-600 leading-relaxed mt-1">
+                Coordinating between French DSNA centers and neighboring European ANSPs relies on shared English clarity.
+              </p>
+            </div>
+
+            <div class="bg-white/75 border border-amber-200/70 p-3 rounded-none">
+              <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-800">Discussion Prompt</div>
+              <h3 class="font-bold text-slate-900 mt-1">2-Minute Warm-Up</h3>
+              <p class="text-slate-600 leading-relaxed mt-1">
+                &ldquo;Which airport design or passenger experience outside France impressed you most, and why?&rdquo;
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. Zone 5 — Teaching Team & Course Administration -->
+        <footer class="rounded-none border border-slate-200 bg-white px-4 py-3 text-xs text-slate-600">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-2.5">
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+              <div>
+                <span class="font-mono text-[10.5px] uppercase tracking-wider text-slate-400 mr-1.5">Coordinator</span>
+                <span class="font-semibold text-slate-900">Phil PARRIS</span>
+                <span class="text-slate-400 mx-1">&bull;</span>
+                <span class="font-mono text-[11px] text-[#0284c7]">phil.parris@enac.fr</span>
+              </div>
+              <div>
+                <span class="font-mono text-[10.5px] uppercase tracking-wider text-slate-400 mr-1.5">AT (LV125E)</span>
+                <span>Wed 13h15&ndash;15h15</span>
+              </div>
+              <div>
+                <span class="font-mono text-[10.5px] uppercase tracking-wider text-slate-400 mr-1.5">AG (LV101E)</span>
+                <span>Fri 08h00&ndash;10h00</span>
+              </div>
+            </div>
+            <div class="font-mono text-[10.5px] text-slate-500">
+              ENAC &bull; Département LH / LAN &bull; GSEA Semester 3
+            </div>
+          </div>
+        </footer>
+      `;
+    }
+
     // --- Student Noticeboard Engine (Card 00) ---
     function renderNoticeboardContent(theme) {
       const noticeboardEl = document.getElementById('deck-noticeboard-view');
       if (!noticeboardEl) return;
 
-      // Calendar Date Sync: Automatically determines active session and week
       const activeInfo = getActiveNoticeboardSession();
       const activeModIdx = activeInfo.modIdx;
       const activeCardIdx = activeInfo.cardIdx;
-      const activeSessionName = activeInfo.sessionName;
-
-      // Dynamic teacher placeholders
-      const weeklyMedia = S3_WEEKLY_LISTENING_CONFIG;
-      let teacherA = (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupA) ? COHORT_CONFIG.teachers.groupA : "Teacher A (TBC)";
-      let teacherB = (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupB) ? COHORT_CONFIG.teachers.groupB : "Teacher B (TBC)";
-      let teacherC = (typeof COHORT_CONFIG !== 'undefined' && COHORT_CONFIG.teachers?.groupC) ? COHORT_CONFIG.teachers.groupC : "Teacher C (TBC)";
-      try {
-        if (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.groups) {
-          teacherA = ADMIN_PROMO_CONFIG.groups[0]?.teacherPlaceholder || teacherA;
-          teacherB = ADMIN_PROMO_CONFIG.groups[1]?.teacherPlaceholder || teacherB;
-          teacherC = ADMIN_PROMO_CONFIG.groups[2]?.teacherPlaceholder || teacherC;
-        }
-      } catch (e) {}
-
-      // Hero banner image, badge, and subtitle
-      const heroImage = "images/noticeboard_banner.jpg";
-      const heroBadge = "TECHNICAL ENGLISH (LV125E) • SEMESTER 3 NOTICEBOARD";
-      const heroSubtitle = "Welcome to Semester 3 Technical English! Here is your home bulletin for weekly lessons, EASA regulations, MTF ICAO Level 4 exam preparation, study resources, and course announcements.";
-      const promoCode = (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.promoName) ? ADMIN_PROMO_CONFIG.promoName : 'GSEA25A';
+      const isMod2 = currentModuleIndex === 1;
+      const heroImage = isMod2 ? "images/noticeboard_banner_m2.jpg" : "images/noticeboard_banner.jpg";
+      const promoCode = (typeof ADMIN_PROMO_CONFIG !== 'undefined' && ADMIN_PROMO_CONFIG.promoName) ? ADMIN_PROMO_CONFIG.promoName : 'GSEA26A';
 
       noticeboardEl.innerHTML = `
-        <!-- 1. Arrival Banner (Clean Campus Photo + Directional Left Scrim) -->
         <div class="relative overflow-hidden rounded-none border border-slate-200 bg-[#0f172a]">
           <div class="relative w-full min-h-[176px] sm:h-48 md:h-52 flex flex-col justify-between">
             <img src="${heroImage}" alt="Semester 3 Noticeboard" class="absolute inset-0 w-full h-full object-cover object-center select-none" />
