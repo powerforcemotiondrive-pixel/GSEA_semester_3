@@ -302,7 +302,7 @@
                     </div>
                     <div class="pt-3 mt-3 border-t border-slate-100 flex items-center justify-between text-xs">
                       <span class="text-[11px] text-slate-400">${readTime}</span>
-                      <button type="button" onclick="window.openArticleReader(modalState.sessionNum, ${idx})" class="inline-flex items-center gap-1.5 text-white font-bold text-xs px-3.5 py-1.5 rounded-none hover:opacity-95 transition-all cursor-pointer" >
+                      <button type="button" onclick="window.openArticleReader(modalState.sessionNum, ${idx})" class="inline-flex items-center gap-1.5 bg-[#009FE3] hover:bg-[#0284c7] text-white font-bold text-xs px-3.5 py-1.5 rounded-none transition-all cursor-pointer" >
                         <span>Read Article</span>
                         <span>&rarr;</span>
                       </button>
