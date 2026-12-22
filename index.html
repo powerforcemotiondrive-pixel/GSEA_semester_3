@@ -4141,6 +4141,8 @@ ${((overview && overview.hideSpeakingTask) || (sessionData && (sessionData.sessi
     function renderNoticeboardContent(theme) {
       const noticeboardEl = document.getElementById('deck-noticeboard-view');
       if (!noticeboardEl) return;
+      renderRefactoredNoticeboardPreview(noticeboardEl);
+      return;
 
       const activeInfo = getActiveNoticeboardSession();
       const activeModIdx = activeInfo.modIdx;
